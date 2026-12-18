@@ -143,7 +143,7 @@
     h += '<div style="height:9px;background:#eee9df;border-radius:999px;margin-top:8px;overflow:hidden"><i style="display:block;height:100%;width:' + Math.round(lessonXp(n) * 100 / lessonMax(n)) + '%;background:linear-gradient(90deg,#0e7c6b,#2fa894)"></i></div></div>';
     h += partRow(L, 'words', '🔤', 'Words', wDone + ' of ' + (PER.words + PER.work + PER.func) + ' words' + (q ? ' · quiz ' + q.score + '/' + q.total : ''), xpOf(n, 'words') + xpOf(n, 'quiz'), XPMAX.words + XPMAX.quiz, wDone >= 55);
     h += partRow(L, 'book', L.book.kind === 'reading' ? '📖' : L.book.kind === 'vocab' ? '📚' : '✍️', esc(L.book.title), L.book.kind === 'writing' ? 'Writing from the book' : 'From In the Workplace', xpOf(n, 'book'), XPMAX.book, xpOf(n, 'book') >= XPMAX.book);
-    h += partRow(L, 'listening', '🎧', 'Listening', 'Listen to the book passage', xpOf(n, 'listening'), XPMAX.listening, xpOf(n, 'listening') >= XPMAX.listening);
+    h += partRow(L, 'listening', '🎧', 'Listening', 'Two recordings', xpOf(n, 'listening'), XPMAX.listening, xpOf(n, 'listening') >= XPMAX.listening);
     h += partRow(L, 'speaking', '🎙️', 'Speaking', 'Record your voice', xpOf(n, 'speaking'), XPMAX.speaking, xpOf(n, 'speaking') >= XPMAX.speaking);
     h += partRow(L, 'grammar', '📘', 'Grammar', esc(DATA_GRAMMAR[L.grammar].t), xpOf(n, 'grammar'), XPMAX.grammar, xpOf(n, 'grammar') >= XPMAX.grammar);
     if (passed(n) && n < DATA_LESSONS.length) h += '<button class="btn" data-go="lesson" data-n="' + (n + 1) + '">Next lesson unlocked ›</button>';
@@ -318,18 +318,19 @@
 
   // ---------- listening ----------
   function partListening(n) {
-    var L = lesson(n), id = L.listen.id, h = '<h1 class="pt">Listening</h1>';
-    var tr = (DATA_LISTEN.tracks || []).filter(function (t) { return t.id === id; })[0];
-    var vd = (DATA_LISTEN.videos || []).filter(function (t) { return t.id === id; })[0];
-    h += '<p class="sub">Listen twice, then write what you caught · ' + XPMAX.listening + ' XP</p>';
-    if (vd) {
-      h += '<div class="card"><div class="ar" style="margin-bottom:8px">' + esc(vd.title) + '</div><video controls preload="metadata" playsinline src="' + esc(vd.file) + '"></video></div>';
-    } else if (tr) {
-      h += '<div class="card"><div class="ar" style="margin-bottom:8px">' + esc(tr.title) + '</div><audio controls preload="metadata" src="' + esc(tr.file) + '"></audio></div>';
-    } else {
-      h += '<div class="empty">Audio file not found.</div>';
-    }
-    h += '<p class="credit">Text: <b>In the Workplace</b>, Bow Valley College, CC BY-SA 4.0, read aloud.</p>';
+    var L = lesson(n), h = '<h1 class="pt">Listening</h1>';
+    var ids = (L.listen && L.listen.items) || [];
+    var items = (DATA_LISTEN.tracks || []).filter(function (t) { return ids.indexOf(t.id) >= 0; });
+    h += '<p class="sub">Two recordings: a phone call you will recognise, then the book passage. Listen twice, then write what you caught · ' + XPMAX.listening + ' XP</p>';
+    if (!items.length) h += '<div class="empty">Audio file not found.</div>';
+    items.forEach(function (tr, i) {
+      var label = tr.kind === 'book' ? 'The book passage' : 'A call you will hear at work';
+      h += '<div class="card"><div class="lbl2">' + (i + 1) + ' · ' + esc(label) + '</div>';
+      h += '<div class="ar" style="margin:2px 0 8px">' + esc(tr.title) + '</div>';
+      h += '<audio controls preload="metadata" src="' + esc(tr.file) + '"></audio>';
+      if (tr.kind === 'book') h += '<p class="credit">Text: <b>In the Workplace</b>, Bow Valley College, CC BY-SA 4.0, read aloud.</p>';
+      h += '</div>';
+    });
     h += '<div class="card"><div class="ar" style="margin-bottom:6px">Write 3 phrases you heard</div><textarea id="lnotes" style="min-height:90px">' + esc((S.listen[n] && S.listen[n].notes) || '') + '</textarea></div>';
     h += '<button class="btn" data-listendone="' + n + '">Listening done</button>';
     if (xpOf(n, 'listening') >= XPMAX.listening) h += '<p class="msg ok">Counted ✓</p>';

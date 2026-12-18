@@ -135,6 +135,7 @@
   }
   function maybeGate() {
     if (!sb || USER || !SPLASH_DONE) return;
+    if (/[?&]nogate/.test(location.search)) return;
     paintGate();
   }
 
