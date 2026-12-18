@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101d1a">
+<title>Afify English Plan</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<meta name="apple-mobile-web-app-title" content="Afify English Plan">
+</head>
+<body>
+<div class="appbar"><div class="wrap">
+  <img class="mark" src="assets/icon.svg" alt="" width="30" height="30">
+  <div class="brand">Afify <span>English Plan</span></div>
+  <div class="xppill" id="xppill">0 XP</div>
+  <button class="accbtn" id="accbtn" type="button">Sign in</button>
+</div></div>
+<main class="wrap" id="main"></main>
+<nav class="tabs"><div class="in">
+  <button data-tab="home" class="on"><svg viewBox="0 0 24 24"><path d="M4 4.5h6a3 3 0 0 1 3 3V20a2.5 2.5 0 0 0-2.5-2.5H4z"/><path d="M20 4.5h-4a3 3 0 0 0-3 3V20a2.5 2.5 0 0 1 2.5-2.5H20z"/></svg>Journey</button>
+  <button data-tab="lesson"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M8 3v3M16 3v3"/></svg>Lesson</button>
+  <button data-tab="review"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.5-5.8"/><path d="M20 4v5h-5"/></svg>Review</button>
+  <button data-tab="account"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>Account</button>
+</div></nav>
+<div id="splash" class="splash" role="presentation">
+  <div class="smark"><img src="assets/icon.svg" alt="" width="72" height="72"></div>
+  <div class="sname">Afify <span>English Plan</span></div>
+  <div class="stag">English for work, one lesson a day</div>
+  <div class="sline"><i></i></div>
+</div>
+<div id="gate" class="gate" hidden></div>
+<div class="toast"><div id="toast"></div></div>
+<script src="assets/vendor/supabase.js"></script>
+<script src="data/config.js"></script>
+<script src="data/audio.js"></script>
+<script src="data/words.js"></script>
+<script src="data/work.js"></script>
+<script src="data/func.js"></script>
+<script src="data/grammar.js"></script>
+<script src="data/lessons.js"></script>
+<script src="data/listening.js"></script>
+<script src="data/pron.js"></script>
+<script src="data/videos.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/auth.js"></script>
+</body>
+</html>

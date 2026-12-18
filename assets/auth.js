@@ -1,0 +1,259 @@
+/* Accounts, sync and the admin panel for the lesson-based app. */
+(function () {
+  'use strict';
+  var sb = null, USER = null, PROFILE = null, MODE = 'signin', BUSY = false, LASTMSG = null;
+
+  function el(id) { return document.getElementById(id); }
+  function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  function fmtDate(iso) {
+    if (!iso) return '—';
+    var d = new Date(iso), diff = Math.round((Date.now() - d.getTime()) / 86400000);
+    if (diff <= 0) return 'today';
+    if (diff === 1) return 'yesterday';
+    if (diff < 7) return diff + ' days ago';
+    return d.getDate() + '/' + (d.getMonth() + 1) + '/' + d.getFullYear();
+  }
+  function msg(k, t) { LASTMSG = t ? { kind: k, text: t } : null; }
+
+  try {
+    if (window.supabase && window.SUPA && /^https:\/\//.test(window.SUPA.url || '')) {
+      sb = window.supabase.createClient(window.SUPA.url, window.SUPA.key, { auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: false } });
+    }
+  } catch (e) { sb = null; }
+
+  window.HOOKS = window.HOOKS || {};
+  window.HOOKS.done = function (lesson, key, on) {
+    if (!sb || !USER) return;
+    var q = on
+      ? sb.from('progress').upsert({ user_id: USER.id, day: lesson, item_key: key }, { onConflict: 'user_id,day,item_key' })
+      : sb.from('progress').delete().eq('user_id', USER.id).eq('day', lesson).eq('item_key', key);
+    q.then(function (r) { if (r.error) console.warn('progress', r.error.message); });
+  };
+  window.HOOKS.quiz = function (r) {
+    if (!sb || !USER) return;
+    sb.from('quiz_attempts').insert({ user_id: USER.id, day: r.day, score: r.score, total: r.total })
+      .then(function (x) { if (x.error) console.warn('quiz', x.error.message); });
+    if (r.wrong && r.wrong.length) {
+      var rows = r.wrong.map(function (it) { return { user_id: USER.id, item_key: it.k, word: it.w, ar: it.ar || '', syn: it.syn || '', ant: it.ant || '', ex: it.ex || '', kind: 'word' }; });
+      sb.from('review_items').upsert(rows, { onConflict: 'user_id,item_key' }).then(function () {});
+    }
+  };
+  window.HOOKS.reviewRemove = function (k) {
+    if (!sb || !USER) return;
+    sb.from('review_items').delete().eq('user_id', USER.id).eq('item_key', k).then(function () {});
+  };
+  window.HOOKS.submit = function (lesson, kind, text, n, audio) {
+    if (!sb || !USER) return;
+    var row = { user_id: USER.id, lesson: lesson, kind: kind, body: text, amount: n || 0, created_at: new Date().toISOString() };
+    if (audio) row.audio = audio;
+    sb.from('submissions').insert(row).then(function (r) { if (r.error) console.warn('submit', r.error.message); });
+  };
+
+  function updateBtn() {
+    var b = el('accbtn'); if (!b) return;
+    if (USER) { var n = (PROFILE && PROFILE.display_name) || ''; b.textContent = n ? n.slice(0, 1) : 'Account'; b.classList.add('on'); }
+    else { b.textContent = 'Sign in'; b.classList.remove('on'); }
+  }
+
+  // ---------- account panel (rendered inside the app's account tab) ----------
+  window.AUTH_PAINT = function () {
+    var box = el('accwrap');
+    if (!box) { updateBtn(); return; }
+    var h = '';
+    if (!sb) {
+      h = '<h1 class="pt">Account</h1><div class="card"><p class="muted">The server is not reachable right now, so progress is saved on this device only.</p></div>';
+      box.innerHTML = h; updateBtn(); return;
+    }
+    if (USER) {
+      var name = (PROFILE && PROFILE.display_name) || (USER.email || '').split('@')[0];
+      var adm = PROFILE && PROFILE.role === 'admin';
+      h = '<h1 class="pt">Account</h1><div class="card">';
+      h += '<div class="w" style="font-size:17px">' + esc(name) + ' <span class="badge' + (adm ? ' adm' : '') + '">' + (adm ? 'admin' : 'student') + '</span></div>';
+      h += '<div class="em" style="margin-top:4px">' + esc(USER.email || '') + '</div>';
+      h += '<div class="meta"><span class="mini">XP <b>' + (window.APP ? APP.totalXp() : 0) + '</b></span><span class="mini">lessons passed <b>' + passedCount() + '</b></span></div>';
+      h += '<p class="muted" style="margin-top:10px">Your progress syncs to the server.</p>';
+      if (adm) h += '<button class="btn" id="toadmin">Dashboard</button>';
+      h += '<button class="btn ghost" id="signout">Sign out</button></div>';
+      h += '<div class="card"><div class="w" style="font-size:15px">The name shown to others</div>';
+      h += '<label class="field" style="margin-top:10px"><span>Name</span><input id="dn" type="text" value="' + esc(name) + '" maxlength="40"></label>';
+      h += '<button class="btn small" id="savedn">Save name</button></div>';
+    } else {
+      h = '<h1 class="pt">Account</h1><div class="card">';
+      h += '<p class="muted" style="margin:0 0 12px">Sign in so your progress is saved on the server and opens on any device.</p>';
+      h += '<div class="seg2"><button data-mode="signin" class="' + (MODE === 'signin' ? 'on' : '') + '">Sign in</button><button data-mode="signup" class="' + (MODE === 'signup' ? 'on' : '') + '">New account</button></div>';
+      if (MODE === 'signup') h += '<label class="field"><span>Your name</span><input id="f-name" type="text" maxlength="40"></label>';
+      h += '<label class="field"><span>Email</span><input id="f-email" type="email" dir="ltr"></label>';
+      h += '<label class="field"><span>Password</span><input id="f-pass" type="password" dir="ltr"></label>';
+      if (LASTMSG) h += '<div class="msg ' + LASTMSG.kind + '">' + esc(LASTMSG.text) + '</div>';
+      h += '<button class="btn" id="go">' + (MODE === 'signup' ? 'Create account' : 'Sign in') + '</button></div>';
+    }
+    h += '<div id="adminbox"></div>';
+    box.innerHTML = h;
+    updateBtn();
+    var so = el('signout'); if (so) so.onclick = doOut;
+    var sd = el('savedn'); if (sd) sd.onclick = saveName;
+    var ta = el('toadmin'); if (ta) ta.onclick = renderAdmin;
+    var g = el('go'); if (g) g.onclick = submit;
+    box.querySelectorAll('[data-mode]').forEach(function (b) { b.onclick = function () { MODE = b.getAttribute('data-mode'); LASTMSG = null; window.AUTH_PAINT(); }; });
+  };
+  // ---------- opening gate: sign in / create account ----------
+  var GATE_READY = false, SPLASH_DONE = false;
+  function gateHTML() {
+    var h = '<div class="gin">';
+    h += '<img class="gmark" src="assets/icon.svg" alt="" width="56" height="56">';
+    h += '<div class="gbrand">Afify <span>English Plan</span></div>';
+    h += '<p class="gsub">' + (MODE === 'signup'
+      ? 'Create your account so your progress follows you to any device.'
+      : 'Sign in to keep your progress on every device.') + '</p>';
+    h += '<div class="gcard">';
+    if (MODE === 'signup') h += '<label class="field"><span>Your name</span><input id="f-name" type="text" maxlength="40" autocomplete="name"></label>';
+    h += '<label class="field"><span>Email</span><input id="f-email" type="email" dir="ltr" autocomplete="email"></label>';
+    h += '<label class="field"><span>Password</span><input id="f-pass" type="password" dir="ltr" autocomplete="' + (MODE === 'signup' ? 'new-password' : 'current-password') + '"></label>';
+    if (LASTMSG) h += '<div class="msg ' + LASTMSG.kind + '">' + esc(LASTMSG.text) + '</div>';
+    h += '<button class="btn" id="go">' + (MODE === 'signup' ? 'Create account' : 'Sign in') + '</button>';
+    h += '<button class="gswitch" data-gmode="' + (MODE === 'signup' ? 'signin' : 'signup') + '">' + (MODE === 'signup' ? 'I already have an account' : 'New here? Create an account') + '</button>';
+    h += '</div>';
+    h += '<button class="gskip" id="gskip">Continue without an account</button>';
+    return h;
+  }
+  function paintGate() {
+    var g = el('gate');
+    if (!g || !sb) return;
+    g.innerHTML = gateHTML();
+    g.hidden = false;
+    document.body.classList.add('gated');
+    var go = el('go'); if (go) go.onclick = submit;
+    var sk = el('gskip'); if (sk) sk.onclick = closeGate;
+    g.querySelectorAll('[data-gmode]').forEach(function (b) {
+      b.onclick = function () { MODE = b.getAttribute('data-gmode'); LASTMSG = null; paintGate(); };
+    });
+  }
+  function closeGate() {
+    var g = el('gate');
+    if (g) { g.hidden = true; g.innerHTML = ''; }
+    document.body.classList.remove('gated');
+  }
+  function maybeGate() {
+    if (!sb || USER || !SPLASH_DONE) return;
+    paintGate();
+  }
+
+  function repaint() {
+    var g = el('gate');
+    if (g && !g.hidden) { paintGate(); return; }
+    window.AUTH_PAINT();
+  }
+  function passedCount() { var c = 0; for (var i = 1; i <= (window.APP ? APP.lessons() : 0); i++) if (APP.passed(i)) c++; return c; }
+
+  function submit() {
+    if (BUSY) return;
+    var email = ((el('f-email') || {}).value || '').trim(), pass = (el('f-pass') || {}).value || '', name = (el('f-name') || {}).value || '';
+    if (email.indexOf('@') < 1) { msg('err', 'Enter a valid email.'); repaint(); return; }
+    if (pass.length < 6) { msg('err', 'The password must be 6 characters or more.'); repaint(); return; }
+    BUSY = true;
+    var p = MODE === 'signup' ? sb.auth.signUp({ email: email, password: pass, options: { data: { display_name: name.trim() } } })
+                              : sb.auth.signInWithPassword({ email: email, password: pass });
+    p.then(function (r) {
+      BUSY = false;
+      if (r.error) { msg('err', arErr(r.error.message)); repaint(); return; }
+      if (MODE === 'signup' && !r.data.session) { msg('ok', 'Account created. Confirm your email, then sign in.'); MODE = 'signin'; repaint(); return; }
+      USER = r.data.user || (r.data.session && r.data.session.user);
+      msg('ok', 'Welcome back.');
+      afterLogin();
+    }).catch(function () { BUSY = false; msg('err', 'Cannot reach the server.'); repaint(); });
+  }
+  function arErr(m) {
+    if (/Invalid login credentials/i.test(m)) return 'Wrong email or password.';
+    if (/already registered|already exists/i.test(m)) return 'That email already has an account. Try signing in.';
+    if (/Password should be at least/i.test(m)) return 'Password too short.';
+    if (/Email not confirmed/i.test(m)) return 'Confirm your email first.';
+    return String(m || '');
+  }
+  function doOut() {
+    sb.auth.signOut().then(function () { USER = null; PROFILE = null; window.AUTH_PAINT(); });
+  }
+  function saveName() {
+    var v = ((el('dn') || {}).value || '').trim().slice(0, 40);
+    if (!v || !USER) return;
+    sb.from('profiles').update({ display_name: v }).eq('id', USER.id).then(function (r) {
+      if (r.error) return;
+      PROFILE.display_name = v; window.AUTH_PAINT(); if (window.APP) APP.toast('Saved');
+    });
+  }
+  function loadProfile() {
+    return sb.from('profiles').select('*').eq('id', USER.id).maybeSingle().then(function (r) {
+      if (r.data) { PROFILE = r.data; return; }
+      return sb.from('profiles').insert({ id: USER.id, email: USER.email, display_name: (USER.user_metadata && USER.user_metadata.display_name) || (USER.email || '').split('@')[0] }).select().maybeSingle().then(function (r2) { if (r2.data) PROFILE = r2.data; });
+    });
+  }
+  function afterLogin() {
+    updateBtn();
+    closeGate();
+    loadProfile().then(function () {
+      updateBtn();
+      sb.from('review_items').select('*').eq('user_id', USER.id).then(function (r) {
+        var S = window.APP ? APP.getState() : null;
+        if (!S || !r.data) return;
+        r.data.forEach(function (x) { S.review.push({ k: x.item_key, w: x.word, ar: x.ar || '', syn: x.syn || '', ant: x.ant || '', ex: x.ex || '' }); });
+        var seen = {}, uniq = [];
+        S.review.forEach(function (x) { if (!seen[x.k]) { seen[x.k] = 1; uniq.push(x); } });
+        S.review = uniq;
+        sb.from('profiles').update({ last_active: new Date().toISOString() }).eq('id', USER.id);
+        window.AUTH_PAINT();
+      });
+    });
+  }
+
+  // ---------- admin ----------
+  function renderAdmin() {
+    var box = el('adminbox');
+    if (!box || !PROFILE || PROFILE.role !== 'admin') return;
+    box.innerHTML = '<div class="empty">Loading…</div>';
+    Promise.all([
+      sb.from('profiles').select('*').order('last_active', { ascending: false }),
+      sb.from('quiz_attempts').select('user_id,day,score,total,taken_at').order('taken_at', { ascending: false }).limit(2000),
+      sb.from('progress').select('user_id'),
+      sb.from('submissions').select('user_id,lesson,kind,amount,created_at').order('created_at', { ascending: false }).limit(200)
+    ]).then(function (res) {
+      var users = res[0].data || [], quizzes = res[1].data || [], prog = res[2].data || [], subs = res[3].data || [];
+      var byU = {}, prU = {}, subU = {};
+      quizzes.forEach(function (q) { (byU[q.user_id] = byU[q.user_id] || []).push(q); });
+      prog.forEach(function (p) { prU[p.user_id] = (prU[p.user_id] || 0) + 1; });
+      subs.forEach(function (s) { (subU[s.user_id] = subU[s.user_id] || []).push(s); });
+      var h = '<h1 class="pt">Dashboard</h1><p class="sub">' + users.length + ' accounts</p>';
+      users.forEach(function (u) {
+        var qs = byU[u.id] || [];
+        var avg = qs.length ? Math.round(qs.reduce(function (a, q) { return a + q.score * 100 / Math.max(1, q.total); }, 0) / qs.length) : null;
+        h += '<div class="urow"><div class="nm">' + esc(u.display_name || 'No name') + (u.role === 'admin' ? '<span class="badge adm">admin</span>' : '') + '</div>';
+        h += '<div class="em">' + esc(u.email || '') + '</div>';
+        h += '<div class="meta"><span class="mini">Last active <b>' + esc(fmtDate(u.last_active)) + '</b></span><span class="mini">Words <b>' + (prU[u.id] || 0) + '</b></span>';
+        if (avg !== null) h += '<span class="mini">Average <b>' + avg + '%</b></span>';
+        h += '</div>';
+        if (qs.length) { h += '<div class="scores">'; qs.slice(0, 10).forEach(function (q) { var pc = Math.round(q.score * 100 / Math.max(1, q.total)); h += '<span class="sc ' + (pc >= 70 ? 'good' : pc < 40 ? 'bad' : '') + '">Lesson ' + q.day + ': ' + q.score + '/' + q.total + '</span>'; }); h += '</div>'; }
+        var ss = subU[u.id] || [];
+        if (ss.length) { h += '<div class="scores">'; ss.slice(0, 6).forEach(function (s) { h += '<span class="sc">' + (s.kind === 'speaking' ? '🎙️' : '✍️') + ' lessons ' + s.lesson + ' · ' + (s.amount || 0) + (s.kind === 'speaking' ? 's' : 'words') + '</span>'; }); h += '</div>'; }
+        h += '</div>';
+      });
+      box.innerHTML = h;
+    });
+  }
+
+  // ---------- boot ----------
+  var b = el('accbtn');
+  if (b) b.onclick = function () {
+    if (!USER && sb) { MODE = 'signin'; LASTMSG = null; paintGate(); return; }
+    var t = document.querySelector('nav.tabs button[data-tab="account"]'); if (t) t.click();
+  };
+  window.addEventListener('splash:done', function () { SPLASH_DONE = true; if (GATE_READY) maybeGate(); });
+  if (sb) {
+    sb.auth.getSession().then(function (r) {
+      var s = r && r.data && r.data.session;
+      GATE_READY = true;
+      if (s && s.user) { USER = s.user; afterLogin(); }
+      else { updateBtn(); if (SPLASH_DONE) maybeGate(); }
+    });
+    sb.auth.onAuthStateChange(function (e) { if (e === 'SIGNED_OUT') { USER = null; PROFILE = null; updateBtn(); } });
+  } else updateBtn();
+  if (/^#\/signup/.test(location.hash || '')) { MODE = 'signup'; window.addEventListener('splash:done', function () { SPLASH_DONE = true; paintGate(); }); }
+  try { window.AUTH_PAINT(); } catch (e) {}
+})();
