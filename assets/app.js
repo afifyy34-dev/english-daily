@@ -12,10 +12,11 @@
   function load() {
     var s = null;
     try { s = JSON.parse(localStorage.getItem(LS) || 'null'); } catch (e) {}
-    if (!s || s.v !== 2) s = { v: 2, start: todayISO(), xp: {}, words: {}, answers: {}, quiz: {}, review: [], writing: {}, speaking: {}, grammar: {}, book: {}, listen: {} };
+    if (!s || s.v !== 2) s = { revealed: {}, v: 2, start: todayISO(), xp: {}, words: {}, answers: {}, quiz: {}, review: [], writing: {}, speaking: {}, grammar: {}, book: {}, listen: {} };
     return s;
   }
   var S = load();
+  if (!S.revealed) S.revealed = {};
   function save() { try { localStorage.setItem(LS, JSON.stringify(S)); } catch (e) {} }
   function toast(m) { var t = document.getElementById('toast'); t.textContent = m; t.classList.add('show'); clearTimeout(toast._h); toast._h = setTimeout(function () { t.classList.remove('show'); }, 1600); }
   function el(id) { return document.getElementById(id); }
@@ -182,6 +183,7 @@
     return out;
   }
   function audioFor(key) { var f = (window.DATA_AUDIO || {})[key]; return f ? 'audio/w/' + f : ''; }
+  function audioWord(key) { var f = (window.DATA_AUDIO || {})[key]; return f ? 'audio/w2/' + f : ''; }
   function speak(text, rate) {
     try {
       if (!window.speechSynthesis) { toast('This browser cannot speak'); return; }
@@ -194,24 +196,40 @@
       window.speechSynthesis.speak(u);
     } catch (e) { toast('Speech is not available'); }
   }
+  var RECW = {};   // per-word recordings made by the learner (data URLs, this session)
   function wordCard(n, it, done) {
-    var h = '<div class="wcard' + (done ? ' done' : '') + '">';
-    h += '<div class="wtop"><div class="emoji">' + (it.em || '·') + '</div><div class="wmain">';
-    h += '<div class="w">' + esc(it.w) + (it.pos ? '<span class="pos">' + esc(it.pos) + '</span>' : '') + '</div>';
-    if (meaningLang() === 'ar' && it.ar) {
-      h += '<div class="ar" dir="rtl" style="text-align:right">' + esc(it.ar) + (it.how ? ' · <span class="muted" style="font-size:12.5px">' + esc(it.how) + '</span>' : '') + '</div>';
-    } else if (it.how) {
-      h += '<div class="ar" style="font-size:12.5px">' + esc(it.how) + '</div>';
+    var key = n + ':' + it.k;
+    var revealed = !!S.revealed[key];
+    var mine = RECW[it.k];
+    var h = '<div class="wcard fc' + (done ? ' done' : '') + '">';
+    h += '<div class="fctap" data-reveal="' + esc(key) + '">';
+    if (revealed) {
+      h += '<div class="fcmedia"><div class="emoji">' + (it.em || '·') + '</div></div>';
     }
-    var chips = '';
-    if (it.syn) chips += '<span class="chip syn">Synonym: <bdi>' + esc(it.syn) + '</bdi></span>';
-    if (it.ant) chips += '<span class="chip ant">Opposite: <bdi>' + esc(it.ant) + '</bdi></span>';
-    if (chips) h += '<div class="chips">' + chips + '</div>';
-    if (it.ex) h += '<div class="ex">' + esc(it.ex) + '</div>';
-    h += '</div></div><div class="acts">';
-    h += '<button class="iconbtn" data-audio="' + esc(audioFor(it.k)) + '" data-speak="' + esc(it.w) + '" data-say="' + esc(it.ex || '') + '">🔊 Listen</button>';
-    h += '<button class="iconbtn' + (done ? ' on' : '') + '" data-done="' + esc(n + ':' + it.k) + '">' + (done ? '✓ Learned' : 'Mark as learned') + '</button>';
-    h += '</div></div>';
+    h += '<div class="w">' + esc(it.w) + (it.pos ? '<span class="pos">' + esc(it.pos) + '</span>' : '') + '</div>';
+    if (revealed) {
+      if (meaningLang() === 'ar' && it.ar) {
+        h += '<div class="ar" dir="rtl" style="text-align:center">' + esc(it.ar) + (it.how ? ' · <span class="muted" style="font-size:12.5px">' + esc(it.how) + '</span>' : '') + '</div>';
+      } else if (it.how) {
+        h += '<div class="ar" style="font-size:12.5px">' + esc(it.how) + '</div>';
+      }
+      var chips = '';
+      if (it.syn) chips += '<span class="chip syn">Synonym: <bdi>' + esc(it.syn) + '</bdi></span>';
+      if (it.ant) chips += '<span class="chip ant">Opposite: <bdi>' + esc(it.ant) + '</bdi></span>';
+      if (chips) h += '<div class="chips">' + chips + '</div>';
+      if (it.ex) h += '<div class="ex">' + esc(it.ex) + '</div>';
+    } else {
+      h += '<div class="fchint">Tap the card to see the meaning</div>';
+    }
+    h += '</div>';
+    h += '<div class="acts">';
+    h += '<button class="iconbtn" data-audio="' + esc(audioWord(it.k)) + '" data-speak="' + esc(it.w) + '">🔊 Word</button>';
+    if (it.ex) h += '<button class="iconbtn" data-sentence="' + esc(audioFor(it.k)) + '" data-say="' + esc(it.ex) + '">🔊 Sentence</button>';
+    h += '<button class="iconbtn" data-recword="' + esc(it.k) + '">🎙️ ' + (mine ? 'Record again' : 'Record me') + '</button>';
+    if (mine) h += '<button class="iconbtn" data-playmine="' + esc(it.k) + '">▶ My voice</button>';
+    h += '<button class="iconbtn' + (done ? ' on' : '') + '" data-done="' + esc(key) + '">' + (done ? '✓ Learned' : 'Mark as learned') + '</button>';
+    h += '</div>';
+    h += '</div>';
     return h;
   }
   function partWords(n) {
@@ -406,33 +424,64 @@
 
   function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
 
-  var WA = null, WFAIL = {};
-  function playWord(btn) {
-    var src = btn.getAttribute('data-audio');
-    var w = btn.getAttribute('data-speak'), ex = btn.getAttribute('data-say') || '';
+  function playAudio(src, btn, onFail) {
+    if (!src) { if (onFail) onFail(); return; }
+    var a = new Audio();
+    a.preload = 'auto';
+    a.setAttribute('playsinline', '');
     var settled = false;
-    function fail(why) {
+    function finish(ok) {
       if (settled) return;
       settled = true;
-      btn.classList.remove('busy');
-      if (window.speechSynthesis) {
-        speak(w, 0.9);
-        if (ex) setTimeout(function () { speak(ex, 0.95); }, 900);
-        toast('Word audio did not load, using the phone voice');
-      } else {
-        toast('Audio cannot play on this device');
-      }
+      if (btn) btn.classList.remove('busy');
+      if (!ok && onFail) onFail();
     }
-    if (!src) { fail('no-src'); return; }
+    a.addEventListener('ended', function () { finish(true); });
+    a.addEventListener('error', function () { finish(false); });
+    a.src = src;
+    var p = a.play();
+    if (p && p.catch) p.catch(function () { finish(false); });
+    // if it is still loading after 9s, stop the spinner but do not fake a failure
+    setTimeout(function () { if (!settled && a.readyState < 2) { if (btn) btn.classList.remove('busy'); } }, 9000);
+  }
+  function playWord(btn) {
+    var src = btn.getAttribute('data-audio');
     btn.classList.add('busy');
-    if (!WA) { WA = new Audio(); WA.preload = 'auto'; }
-    WA.onerror = function () { fail('error'); };
-    WA.onended = function () { settled = true; btn.classList.remove('busy'); };
-    try { WA.pause(); } catch (e) {}
-    WA.src = src;
-    var p = WA.play();
-    if (p && p.catch) p.catch(function () { fail('rejected'); });
-    setTimeout(function () { if (!settled && WA.readyState < 2) fail('timeout'); }, 2500);
+    playAudio(src, btn, function () {
+      var w = btn.getAttribute('data-speak');
+      if (window.speechSynthesis) { speak(w, 0.9); toast('Word audio did not load, using the phone voice'); }
+      else toast('Audio cannot play on this device');
+    });
+  }
+  function playSentence(btn) {
+    var src = btn.getAttribute('data-sentence');
+    btn.classList.add('busy');
+    playAudio(src, btn, function () {
+      var ex = btn.getAttribute('data-say');
+      if (window.speechSynthesis && ex) { speak(ex, 0.95); toast('Sentence audio did not load, using the phone voice'); }
+      else toast('Audio cannot play on this device');
+    });
+  }
+
+  var WMR = null;
+  function recordWord(key) {
+    if (!window.MediaRecorder) { toast('Recording is not available in this browser'); return; }
+    if (WMR && WMR.state === 'recording') { WMR.stop(); return; }
+    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) { toast('Microphone permission needed'); return; }
+    navigator.mediaDevices.getUserMedia({ audio: true }).then(function (stream) {
+      var chunks = [], mr = new MediaRecorder(stream);
+      WMR = mr;
+      mr.ondataavailable = function (e) { if (e.data && e.data.size) chunks.push(e.data); };
+      mr.onstop = function () {
+        stream.getTracks().forEach(function (t) { t.stop(); });
+        var blob = new Blob(chunks, { type: chunks[0] && chunks[0].type || 'audio/webm' });
+        var fr = new FileReader();
+        fr.onload = function () { RECW[key] = fr.result; toast('Recorded, tap My voice to hear it'); render(); };
+        fr.readAsDataURL(blob);
+      };
+      mr.start();
+      toast('Recording, tap Record me again to stop');
+    }).catch(function () { toast('Microphone permission needed'); });
   }
 
   // ---------- wiring ----------
@@ -456,8 +505,27 @@
     m.querySelectorAll('[data-page]').forEach(function (b) {
       b.onclick = function () { VIEW.page = +b.getAttribute('data-page'); render(); };
     });
-    m.querySelectorAll('[data-speak]').forEach(function (b) {
+    m.querySelectorAll('[data-reveal]').forEach(function (c) {
+      c.onclick = function () {
+        var k = c.getAttribute('data-reveal');
+        S.revealed[k] = S.revealed[k] ? 0 : 1;
+        save(); render();
+      };
+    });
+    m.querySelectorAll('[data-audio]').forEach(function (b) {
       b.onclick = function () { playWord(b); };
+    });
+    m.querySelectorAll('[data-sentence]').forEach(function (b) {
+      b.onclick = function () { playSentence(b); };
+    });
+    m.querySelectorAll('[data-recword]').forEach(function (b) {
+      b.onclick = function () { recordWord(b.getAttribute('data-recword')); };
+    });
+    m.querySelectorAll('[data-playmine]').forEach(function (b) {
+      b.onclick = function () {
+        var u = RECW[b.getAttribute('data-playmine')];
+        if (u) playAudio(u, b, function () { toast('Could not play your recording'); });
+      };
     });
     m.querySelectorAll('[data-done]').forEach(function (b) {
       b.onclick = function () {
