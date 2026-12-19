@@ -264,11 +264,15 @@
   function viewHome() {
     var cur = currentLesson(), passedN = 0;
     for (var i = 1; i <= DATA_LESSONS.length; i++) if (passed(i)) passedN++;
+    var isUnitNow = window.UNITS && UNITS.isUnit(cur);
+    var nextLabel = isUnitNow ? ('Unit ' + cur + ' · ' + UNITS.get(cur).title) : lesson(cur).title;
+    var nextExtra = '';
+    if (isUnitNow) { var pg = UNITS.progress(cur); nextExtra = ' (' + pg.got + ' of ' + pg.total + ' parts)'; }
     var h = '<div class="hero"><div class="lbl">Total XP</div>';
     h += '<div class="big"><bdi>' + totalXp() + '</bdi> <small>XP</small></div>';
     h += '<div class="bar"><i style="width:' + Math.round(passedN * 100 / DATA_LESSONS.length) + '%"></i></div>';
-    h += '<div class="row"><span class="chip2"><bdi>' + passedN + '</bdi> of <bdi>' + DATA_LESSONS.length + '</bdi> lessons passed</span>';
-    h += '<span class="chip2">Current lesson: <bdi>' + cur + '</bdi></span>';
+    h += '<div class="row"><span class="chip2"><bdi>' + passedN + '</bdi> of <bdi>' + DATA_LESSONS.length + '</bdi> done</span>';
+    h += '<span class="chip2">Next: ' + esc(nextLabel) + nextExtra + '</span>';
     h += '<button data-go="lesson" data-n="' + cur + '">Continue ›</button></div>';
     h += '<div class="row" style="margin-top:8px"><button class="chip2" data-go="board" style="border:0;cursor:pointer">🏆 Leaderboard</button></div></div>';
     h += '<h1 class="pt" style="font-size:17px">Chapters and lessons</h1><p class="sub">Five chapters in order. Each lesson unlocks when you pass the one before it.</p>';
