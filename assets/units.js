@@ -548,11 +548,25 @@
     return h;
   }
 
+  var RULE_LABELS = {
+    'articles': 'articles', 'plural noun': 'plural nouns', 'can or cant': "can / can't",
+    'distinct required vocabulary': 'unit vocabulary', 'detected required elements': 'content elements',
+    'word': 'words', 'sentence': 'sentences', 'duplicate sentence': 'repeated sentences',
+    'copied prompt ratio': 'text copied from the prompt', 'intelligible word': 'words heard',
+    'workplace role': 'workplace roles', 'work area': 'work areas', 'cooperation': 'cooperation'
+  };
+  function friendlyRule(s) {
+    var m = /^([a-z_]+)\s*(>=|<=)\s*([\d.]+)\s*\(got\s*([\d.]+)\)$/i.exec(String(s).trim());
+    if (!m) return String(s).replace(/_/g, ' ');
+    var name = m[1].replace(/_matches$/, '').replace(/_count$/, '').replace(/_/g, ' ');
+    var lab = RULE_LABELS[name] || name;
+    return lab + ': need ' + (m[2] === '>=' ? 'at least ' : 'at most ') + m[3] + ', got ' + m[4];
+  }
   function ruleLine(rule, spec) {
     if (rule.ok) return '<p class="msg ok">Passed ✓ ' + (spec.xp_rule.xp || 0) + ' XP</p>';
     var bits = [];
-    if (rule.failed.length) bits.push('not met yet: ' + rule.failed.slice(0, 4).join('; '));
-    if (rule.unknown.length) bits.push('cannot be checked automatically: ' + rule.unknown.slice(0, 4).join(', '));
+    if (rule.failed.length) bits.push('not met yet: ' + rule.failed.slice(0, 4).map(friendlyRule).join('; '));
+    if (rule.unknown.length) bits.push('cannot be checked automatically: ' + rule.unknown.slice(0, 4).map(friendlyRule).join(', '));
     return '<p class="msg">' + esc(bits.join(' · ')) + '</p>';
   }
 

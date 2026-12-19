@@ -1,1472 +1,1470 @@
 {
- "unit": 3,
- "title": "People & Workplace",
- "objectives": [
-  "Identify common people and roles in a workplace.",
-  "Name important departments, work areas, and office items.",
-  "Talk about workplace responsibilities and cooperation between colleagues.",
-  "Use a, an, and the with singular countable nouns.",
-  "Form regular and selected irregular plural nouns.",
-  "Use can and can't to describe ability and permission.",
-  "Understand short workplace conversations and describe a professional environment."
- ],
- "words": [
-  {
-   "word": "colleague",
-   "pos": "noun",
-   "meaning_ar": "زميل عمل",
-   "synonym": "coworker",
-   "antonym": "stranger",
-   "sentence": "My colleague showed me how to use the new printer.",
-   "emoji": "🤝"
-  },
-  {
-   "word": "supervisor",
-   "pos": "noun",
-   "meaning_ar": "مشرف",
-   "synonym": "manager",
-   "antonym": "subordinate",
-   "sentence": "The supervisor checks the quality of our work.",
-   "emoji": "🧑‍💼"
-  },
-  {
-   "word": "teammate",
-   "pos": "noun",
-   "meaning_ar": "زميل في الفريق",
-   "synonym": "team member",
-   "antonym": "opponent",
-   "sentence": "My teammate helps me with difficult tasks.",
-   "emoji": "🫱🏻‍🫲🏽"
-  },
-  {
-   "word": "receptionist",
-   "pos": "noun",
-   "meaning_ar": "موظف استقبال",
-   "synonym": "front-desk clerk",
-   "antonym": "",
-   "sentence": "The receptionist answers visitors' questions.",
-   "emoji": "🛎️"
-  },
-  {
-   "word": "applicant",
-   "pos": "noun",
-   "meaning_ar": "مُتقدّم لوظيفة",
-   "synonym": "candidate",
-   "antonym": "employer",
-   "sentence": "Each applicant must complete a short form.",
-   "emoji": "📝"
-  },
-  {
-   "word": "department",
-   "pos": "noun",
-   "meaning_ar": "قسم أو إدارة",
-   "synonym": "division",
-   "antonym": "",
-   "sentence": "The sales department has eight employees.",
-   "emoji": "🏢"
-  },
-  {
-   "word": "branch",
-   "pos": "noun",
-   "meaning_ar": "فرع",
-   "synonym": "office",
-   "antonym": "",
-   "sentence": "Our company has a branch in Alexandria.",
-   "emoji": "🏬"
-  },
-  {
-   "word": "headquarters",
-   "pos": "noun",
-   "meaning_ar": "المقر الرئيسي",
-   "synonym": "main office",
-   "antonym": "",
-   "sentence": "The headquarters is in the city centre.",
-   "emoji": "🏙️"
-  },
-  {
-   "word": "workstation",
-   "pos": "noun",
-   "meaning_ar": "محطة أو مكان العمل",
-   "synonym": "work area",
-   "antonym": "",
-   "sentence": "Please keep your workstation tidy.",
-   "emoji": "🖥️"
-  },
-  {
-   "word": "uniform",
-   "pos": "noun",
-   "meaning_ar": "زيّ موحّد",
-   "synonym": "work clothes",
-   "antonym": "casual clothes",
-   "sentence": "All kitchen staff wear a clean uniform.",
-   "emoji": "👔"
-  },
-  {
-   "word": "badge",
-   "pos": "noun",
-   "meaning_ar": "شارة تعريف",
-   "synonym": "ID badge",
-   "antonym": "",
-   "sentence": "Visitors must wear a badge inside the building.",
-   "emoji": "🎫"
-  },
-  {
-   "word": "contract",
-   "pos": "noun",
-   "meaning_ar": "عقد",
-   "synonym": "agreement",
-   "antonym": "",
-   "sentence": "Read your contract before signing it.",
-   "emoji": "📄"
-  },
-  {
-   "word": "salary",
-   "pos": "noun",
-   "meaning_ar": "راتب",
-   "synonym": "pay",
-   "antonym": "debt",
-   "sentence": "The company pays salaries at the end of each month.",
-   "emoji": "💵"
-  },
-  {
-   "word": "meeting",
-   "pos": "noun",
-   "meaning_ar": "اجتماع",
-   "synonym": "conference",
-   "antonym": "",
-   "sentence": "Our team has a meeting every Tuesday.",
-   "emoji": "👥"
-  },
-  {
-   "word": "appointment",
-   "pos": "noun",
-   "meaning_ar": "موعد",
-   "synonym": "scheduled visit",
-   "antonym": "",
-   "sentence": "I have an appointment with the director at noon.",
-   "emoji": "📅"
-  },
-  {
-   "word": "task",
-   "pos": "noun",
-   "meaning_ar": "مهمة",
-   "synonym": "duty",
-   "antonym": "",
-   "sentence": "My first task is to organize these documents.",
-   "emoji": "📋"
-  },
-  {
-   "word": "deadline",
-   "pos": "noun",
-   "meaning_ar": "موعد نهائي للتسليم",
-   "synonym": "due date",
-   "antonym": "",
-   "sentence": "The deadline for this report is Thursday.",
-   "emoji": "⏳"
-  },
-  {
-   "word": "report",
-   "pos": "noun",
-   "meaning_ar": "تقرير",
-   "synonym": "summary",
-   "antonym": "",
-   "sentence": "Please send the report to the supervisor.",
-   "emoji": "📊"
-  },
-  {
-   "word": "printer",
-   "pos": "noun",
-   "meaning_ar": "طابعة",
-   "synonym": "printing machine",
-   "antonym": "",
-   "sentence": "The printer is next to the reception desk.",
-   "emoji": "🖨️"
-  },
-  {
-   "word": "document",
-   "pos": "noun",
-   "meaning_ar": "مستند",
-   "synonym": "paperwork",
-   "antonym": "",
-   "sentence": "Keep every important document in this folder.",
-   "emoji": "📁"
-  },
-  {
-   "word": "drawer",
-   "pos": "noun",
-   "meaning_ar": "درج",
-   "synonym": "compartment",
-   "antonym": "",
-   "sentence": "The spare keys are in the top drawer.",
-   "emoji": "🗄️"
-  },
-  {
-   "word": "conference room",
-   "pos": "noun",
-   "meaning_ar": "قاعة اجتماعات",
-   "synonym": "meeting room",
-   "antonym": "",
-   "sentence": "The interview will take place in the conference room.",
-   "emoji": "🏛️"
-  },
-  {
-   "word": "promotion",
-   "pos": "noun",
-   "meaning_ar": "ترقية",
-   "synonym": "advancement",
-   "antonym": "demotion",
-   "sentence": "Nora received a promotion after two successful projects.",
-   "emoji": "📈"
-  },
-  {
-   "word": "training",
-   "pos": "noun",
-   "meaning_ar": "تدريب",
-   "synonym": "instruction",
-   "antonym": "",
-   "sentence": "New staff attend safety training on their first day.",
-   "emoji": "🎓"
-  },
-  {
-   "word": "cooperate",
-   "pos": "verb",
-   "meaning_ar": "يتعاون",
-   "synonym": "collaborate",
-   "antonym": "compete",
-   "sentence": "Good teams cooperate to solve problems.",
-   "emoji": "🧩"
-  }
- ],
- "grammar": [
-  {
-   "title": "Articles: A, An, and The",
-   "explanation": "Use a before a singular countable noun that begins with a consonant sound: a colleague, a uniform. Use an before a singular countable noun that begins with a vowel sound: an applicant, an appointment. Use the when the listener knows which person or thing you mean, or when it is specific: the supervisor, the printer near the door. Do not use a or an with plural nouns.",
-   "examples": [
-    "Nora is a receptionist.",
-    "We need an applicant for this position.",
-    "Please speak to the supervisor.",
-    "There are three documents on the desk.",
-    "The conference room is on the second floor."
-   ],
-   "exercises": [
+  "unit": 3,
+  "title": "People & Workplace",
+  "objectives": [
+    "Identify common people and roles in a workplace.",
+    "Name important departments, work areas, and office items.",
+    "Talk about workplace responsibilities and cooperation between colleagues.",
+    "Use a, an, and the with singular countable nouns.",
+    "Form regular and selected irregular plural nouns.",
+    "Use can and can't to describe ability and permission.",
+    "Understand short workplace conversations and describe a professional environment."
+  ],
+  "words": [
     {
-     "id": "U3-G1-E1",
-     "type": "multiple_choice",
-     "question": "Nora is ___ applicant for the position.",
-     "options": [
-      "a",
-      "an",
-      "the",
-      "—"
-     ],
-     "answer": "an"
+      "word": "colleague",
+      "pos": "noun",
+      "meaning_ar": "زميل عمل",
+      "synonym": "coworker",
+      "antonym": "stranger",
+      "sentence": "My colleague showed me how to use the new printer.",
+      "emoji": "🤝"
     },
     {
-     "id": "U3-G1-E2",
-     "type": "multiple_choice",
-     "question": "Please ask ___ supervisor who called earlier.",
-     "options": [
-      "a",
-      "an",
-      "the",
-      "—"
-     ],
-     "answer": "the"
+      "word": "supervisor",
+      "pos": "noun",
+      "meaning_ar": "مشرف",
+      "synonym": "manager",
+      "antonym": "subordinate",
+      "sentence": "The supervisor checks the quality of our work.",
+      "emoji": "🧑‍💼"
     },
     {
-     "id": "U3-G1-E3",
-     "type": "multiple_choice",
-     "question": "My brother works in ___ department.",
-     "options": [
-      "a",
-      "an",
-      "the",
-      "—"
-     ],
-     "answer": "a"
+      "word": "teammate",
+      "pos": "noun",
+      "meaning_ar": "زميل في الفريق",
+      "synonym": "team member",
+      "antonym": "opponent",
+      "sentence": "My teammate helps me with difficult tasks.",
+      "emoji": "🫱🏻‍🫲🏽"
     },
     {
-     "id": "U3-G1-E4",
-     "type": "fill_blank",
-     "question": "We have ___ appointment with the director. (a / an)",
-     "options": [],
-     "answer": "an"
+      "word": "receptionist",
+      "pos": "noun",
+      "meaning_ar": "موظف استقبال",
+      "synonym": "front-desk clerk",
+      "antonym": "",
+      "sentence": "The receptionist answers visitors' questions.",
+      "emoji": "🛎️"
     },
     {
-     "id": "U3-G1-E5",
-     "type": "fill_blank",
-     "question": "Please put the files on ___ desk near the window. (a / the)",
-     "options": [],
-     "answer": "the"
+      "word": "applicant",
+      "pos": "noun",
+      "meaning_ar": "مُتقدّم لوظيفة",
+      "synonym": "candidate",
+      "antonym": "employer",
+      "sentence": "Each applicant must complete a short form.",
+      "emoji": "📝"
+    },
+    {
+      "word": "department",
+      "pos": "noun",
+      "meaning_ar": "قسم أو إدارة",
+      "synonym": "division",
+      "antonym": "",
+      "sentence": "The sales department has eight employees.",
+      "emoji": "🏢"
+    },
+    {
+      "word": "branch",
+      "pos": "noun",
+      "meaning_ar": "فرع",
+      "synonym": "office",
+      "antonym": "",
+      "sentence": "Our company has a branch in Alexandria.",
+      "emoji": "🏬"
+    },
+    {
+      "word": "headquarters",
+      "pos": "noun",
+      "meaning_ar": "المقر الرئيسي",
+      "synonym": "main office",
+      "antonym": "",
+      "sentence": "The headquarters is in the city centre.",
+      "emoji": "🏙️"
+    },
+    {
+      "word": "workstation",
+      "pos": "noun",
+      "meaning_ar": "محطة أو مكان العمل",
+      "synonym": "work area",
+      "antonym": "",
+      "sentence": "Please keep your workstation tidy.",
+      "emoji": "🖥️"
+    },
+    {
+      "word": "uniform",
+      "pos": "noun",
+      "meaning_ar": "زيّ موحّد",
+      "synonym": "work clothes",
+      "antonym": "casual clothes",
+      "sentence": "All kitchen staff wear a clean uniform.",
+      "emoji": "👔"
+    },
+    {
+      "word": "badge",
+      "pos": "noun",
+      "meaning_ar": "شارة تعريف",
+      "synonym": "ID badge",
+      "antonym": "",
+      "sentence": "Visitors must wear a badge inside the building.",
+      "emoji": "🎫"
+    },
+    {
+      "word": "contract",
+      "pos": "noun",
+      "meaning_ar": "عقد",
+      "synonym": "agreement",
+      "antonym": "",
+      "sentence": "Read your contract before signing it.",
+      "emoji": "📄"
+    },
+    {
+      "word": "salary",
+      "pos": "noun",
+      "meaning_ar": "راتب",
+      "synonym": "pay",
+      "antonym": "debt",
+      "sentence": "The company pays salaries at the end of each month.",
+      "emoji": "💵"
+    },
+    {
+      "word": "meeting",
+      "pos": "noun",
+      "meaning_ar": "اجتماع",
+      "synonym": "conference",
+      "antonym": "",
+      "sentence": "Our team has a meeting every Tuesday.",
+      "emoji": "👥"
+    },
+    {
+      "word": "appointment",
+      "pos": "noun",
+      "meaning_ar": "موعد",
+      "synonym": "scheduled visit",
+      "antonym": "",
+      "sentence": "I have an appointment with the director at noon.",
+      "emoji": "📅"
+    },
+    {
+      "word": "task",
+      "pos": "noun",
+      "meaning_ar": "مهمة",
+      "synonym": "duty",
+      "antonym": "",
+      "sentence": "My first task is to organize these documents.",
+      "emoji": "📋"
+    },
+    {
+      "word": "deadline",
+      "pos": "noun",
+      "meaning_ar": "موعد نهائي للتسليم",
+      "synonym": "due date",
+      "antonym": "",
+      "sentence": "The deadline for this report is Thursday.",
+      "emoji": "⏳"
+    },
+    {
+      "word": "report",
+      "pos": "noun",
+      "meaning_ar": "تقرير",
+      "synonym": "summary",
+      "antonym": "",
+      "sentence": "Please send the report to the supervisor.",
+      "emoji": "📊"
+    },
+    {
+      "word": "printer",
+      "pos": "noun",
+      "meaning_ar": "طابعة",
+      "synonym": "printing machine",
+      "antonym": "",
+      "sentence": "The printer is next to the reception desk.",
+      "emoji": "🖨️"
+    },
+    {
+      "word": "document",
+      "pos": "noun",
+      "meaning_ar": "مستند",
+      "synonym": "paperwork",
+      "antonym": "",
+      "sentence": "Keep every important document in this folder.",
+      "emoji": "📁"
+    },
+    {
+      "word": "drawer",
+      "pos": "noun",
+      "meaning_ar": "درج",
+      "synonym": "compartment",
+      "antonym": "",
+      "sentence": "The spare keys are in the top drawer.",
+      "emoji": "🗄️"
+    },
+    {
+      "word": "conference room",
+      "pos": "noun",
+      "meaning_ar": "قاعة اجتماعات",
+      "synonym": "meeting room",
+      "antonym": "",
+      "sentence": "The interview will take place in the conference room.",
+      "emoji": "🏛️"
+    },
+    {
+      "word": "promotion",
+      "pos": "noun",
+      "meaning_ar": "ترقية",
+      "synonym": "advancement",
+      "antonym": "demotion",
+      "sentence": "Nora received a promotion after two successful projects.",
+      "emoji": "📈"
+    },
+    {
+      "word": "training",
+      "pos": "noun",
+      "meaning_ar": "تدريب",
+      "synonym": "instruction",
+      "antonym": "",
+      "sentence": "New staff attend safety training on their first day.",
+      "emoji": "🎓"
+    },
+    {
+      "word": "cooperate",
+      "pos": "verb",
+      "meaning_ar": "يتعاون",
+      "synonym": "collaborate",
+      "antonym": "compete",
+      "sentence": "Good teams cooperate to solve problems.",
+      "emoji": "🧩"
     }
-   ]
-  },
-  {
-   "title": "Countable Nouns: Singular and Plural Forms",
-   "explanation": "Countable nouns can be singular or plural. Most nouns form the plural with -s: report/reports. Add -es to many nouns ending in -s, -sh, -ch, -x, or -z: branch/branches. For a consonant + y, change y to -ies: company/companies. Some nouns have irregular plural forms, such as person/people and man/men. Use a number or words such as many with plural nouns.",
-   "examples": [
-    "One colleague works here; four colleagues work upstairs.",
-    "Our company has two branches.",
-    "The departments share their reports.",
-    "Three people are waiting outside.",
-    "How many meetings do you have today?"
-   ],
-   "exercises": [
-    {
-     "id": "U3-G2-E1",
-     "type": "multiple_choice",
-     "question": "The plural of 'branch' is ___.",
-     "options": [
-      "branchs",
-      "branches",
-      "branchies",
-      "branch"
-     ],
-     "answer": "branches"
-    },
-    {
-     "id": "U3-G2-E2",
-     "type": "multiple_choice",
-     "question": "There are five ___ in this department.",
-     "options": [
-      "person",
-      "personses",
-      "people",
-      "peoples"
-     ],
-     "answer": "people"
-    },
-    {
-     "id": "U3-G2-E3",
-     "type": "multiple_choice",
-     "question": "Two ___ are waiting for the interview.",
-     "options": [
-      "applicant",
-      "applicantes",
-      "applicants",
-      "applicanties"
-     ],
-     "answer": "applicants"
-    },
-    {
-     "id": "U3-G2-E4",
-     "type": "fill_blank",
-     "question": "Our company has three ___. (branch)",
-     "options": [],
-     "answer": "branches"
-    },
-    {
-     "id": "U3-G2-E5",
-     "type": "fill_blank",
-     "question": "There are many ___. (document)",
-     "options": [],
-     "answer": "documents"
-    }
-   ]
-  },
-  {
-   "title": "Can and Can't: Ability and Permission",
-   "explanation": "Use can + the base form of a verb to describe ability or ask for/give permission. Use can't + the base form for inability or something not permitted. Do not add -s after can with he or she. Questions are formed by putting can before the subject: Can you help? Short answers are Yes, I can and No, I can't.",
-   "examples": [
-    "Mina can operate the printer.",
-    "New employees can attend the training.",
-    "You can't enter this room without a badge.",
-    "Can I use your workstation?",
-    "Can your teammate prepare the report?"
-   ],
-   "exercises": [
-    {
-     "id": "U3-G3-E1",
-     "type": "multiple_choice",
-     "question": "Rami ___ use the new printer.",
-     "options": [
-      "can",
-      "cans",
-      "does can",
-      "is can"
-     ],
-     "answer": "can"
-    },
-    {
-     "id": "U3-G3-E2",
-     "type": "multiple_choice",
-     "question": "Visitors ___ enter the staff area without permission.",
-     "options": [
-      "can",
-      "can't",
-      "cans",
-      "don't can"
-     ],
-     "answer": "can't"
-    },
-    {
-     "id": "U3-G3-E3",
-     "type": "multiple_choice",
-     "question": "___ you help me with this document?",
-     "options": [
-      "Do",
-      "Are",
-      "Can",
-      "Does"
-     ],
-     "answer": "Can"
-    },
-    {
-     "id": "U3-G3-E4",
-     "type": "fill_blank",
-     "question": "She can ___ the meeting room. (book / books)",
-     "options": [],
-     "answer": "book"
-    },
-    {
-     "id": "U3-G3-E5",
-     "type": "fill_blank",
-     "question": "Can I ___ your pen? (use / uses)",
-     "options": [],
-     "answer": "use"
-    }
-   ]
-  }
- ],
- "listening": [
-  {
-   "id": "U3-L1",
-   "title": "A New Colleague",
-   "script": "Laila: Good morning. Are you the new applicant, Karim?\nKarim: Yes, I am. Today is my first day at the company.\nLaila: Welcome. I work in the finance department. Who is your supervisor?\nKarim: Mr Adel. He is waiting for me near the reception desk.\nLaila: I can show you the way. Your workstation is beside the printer.\nKarim: Thank you. Do I need a badge?\nLaila: Yes. The receptionist will give you one. Please wear it inside the building.",
-   "questions": [
-    {
-     "id": "U3-L1-Q1",
-     "type": "multiple_choice",
-     "question": "Which department does Laila work in?",
-     "options": [
-      "Sales",
-      "Finance",
-      "Training",
-      "Design"
-     ],
-     "answer": "Finance"
-    },
-    {
-     "id": "U3-L1-Q2",
-     "type": "multiple_choice",
-     "question": "Who is Karim's supervisor?",
-     "options": [
-      "Mr Adel",
-      "Mr Samir",
-      "Mr Hany",
-      "Mr Omar"
-     ],
-     "answer": "Mr Adel"
-    },
-    {
-     "id": "U3-L1-Q3",
-     "type": "multiple_choice",
-     "question": "Where is Karim's workstation?",
-     "options": [
-      "Beside the printer",
-      "Near the main gate",
-      "Inside the kitchen",
-      "Across the street"
-     ],
-     "answer": "Beside the printer"
-    },
-    {
-     "id": "U3-L1-Q4",
-     "type": "multiple_choice",
-     "question": "Who will give Karim a badge?",
-     "options": [
-      "Laila",
-      "The director",
-      "The receptionist",
-      "His teammate"
-     ],
-     "answer": "The receptionist"
-    },
-    {
-     "id": "U3-L1-Q5",
-     "type": "multiple_choice",
-     "question": "Where should Karim wear the badge?",
-     "options": [
-      "Only outside",
-      "Inside the building",
-      "At home",
-      "In the car"
-     ],
-     "answer": "Inside the building"
-    }
-   ]
-  },
-  {
-   "id": "U3-L2",
-   "title": "Working Together",
-   "script": "Omar: Have you finished the report, Dina?\nDina: Almost. I need one more document from the sales department.\nOmar: I can get it for you. We have a meeting with the supervisor at eleven.\nDina: Thanks. Can you also check the figures on page four?\nOmar: Of course. We can cooperate and finish before the deadline.\nDina: Great. After the meeting, I have an appointment with the training team.\nOmar: No problem. I'll send you the updated report before then.",
-   "questions": [
-    {
-     "id": "U3-L2-Q1",
-     "type": "multiple_choice",
-     "question": "What does Dina need?",
-     "options": [
-      "A new uniform",
-      "A document from sales",
-      "A printer",
-      "A salary form"
-     ],
-     "answer": "A document from sales"
-    },
-    {
-     "id": "U3-L2-Q2",
-     "type": "multiple_choice",
-     "question": "When is the meeting?",
-     "options": [
-      "At nine",
-      "At ten",
-      "At eleven",
-      "At noon"
-     ],
-     "answer": "At eleven"
-    },
-    {
-     "id": "U3-L2-Q3",
-     "type": "multiple_choice",
-     "question": "What does Dina ask Omar to check?",
-     "options": [
-      "The figures on page four",
-      "The meeting room",
-      "Her contract",
-      "The deadline"
-     ],
-     "answer": "The figures on page four"
-    },
-    {
-     "id": "U3-L2-Q4",
-     "type": "multiple_choice",
-     "question": "What will help them finish before the deadline?",
-     "options": [
-      "Working separately",
-      "Cooperating",
-      "Changing departments",
-      "Cancelling the meeting"
-     ],
-     "answer": "Cooperating"
-    },
-    {
-     "id": "U3-L2-Q5",
-     "type": "multiple_choice",
-     "question": "Who does Dina meet after the meeting?",
-     "options": [
-      "The finance team",
-      "The receptionist",
-      "The training team",
-      "The applicants"
-     ],
-     "answer": "The training team"
-    }
-   ]
-  }
- ],
- "reading": [
-  {
-   "id": "U3-R1",
-   "title": "Mariam's First Month",
-   "text": "Mariam has joined the customer support department at a large company. On her first day, her teammate Salma introduces her to the supervisor, Mr Nabil. He gives Mariam a badge and shows her the workstation beside the window. Mariam receives a short training guide and learns how to use the printer and save each document in the correct folder. The department has twelve employees, and they cooperate when a difficult task arrives. Every Wednesday, the team attends a meeting in the conference room. This week, Mariam must prepare a short report before Thursday's deadline. She can ask Salma for help, but she can't share private customer details outside the department. At the end of the month, the supervisor will review her work and discuss her progress.",
-   "questions": [
-    {
-     "id": "U3-R1-Q1",
-     "type": "multiple_choice",
-     "question": "Which department has Mariam joined?",
-     "options": [
-      "Finance",
-      "Customer support",
-      "Sales",
-      "Training"
-     ],
-     "answer": "Customer support"
-    },
-    {
-     "id": "U3-R1-Q2",
-     "type": "multiple_choice",
-     "question": "Who introduces Mariam to the supervisor?",
-     "options": [
-      "Salma",
-      "Mr Nabil",
-      "The receptionist",
-      "A customer"
-     ],
-     "answer": "Salma"
-    },
-    {
-     "id": "U3-R1-Q3",
-     "type": "multiple_choice",
-     "question": "What does Mr Nabil give Mariam?",
-     "options": [
-      "A contract",
-      "A salary",
-      "A badge",
-      "A promotion"
-     ],
-     "answer": "A badge"
-    },
-    {
-     "id": "U3-R1-Q4",
-     "type": "multiple_choice",
-     "question": "When does the team attend a meeting?",
-     "options": [
-      "Every Monday",
-      "Every Wednesday",
-      "Every Thursday",
-      "At the end of each month"
-     ],
-     "answer": "Every Wednesday"
-    },
-    {
-     "id": "U3-R1-Q5",
-     "type": "multiple_choice",
-     "question": "When is the report deadline?",
-     "options": [
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday"
-     ],
-     "answer": "Thursday"
-    },
-    {
-     "id": "U3-R1-Q6",
-     "type": "multiple_choice",
-     "question": "What can't Mariam share outside the department?",
-     "options": [
-      "Training guides",
-      "Private customer details",
-      "Meeting times",
-      "Office supplies"
-     ],
-     "answer": "Private customer details"
-    }
-   ]
-  }
- ],
- "speaking": [
-  {
-   "id": "U3-S1",
-   "prompt": "Describe the people and places in a workplace you know or imagine. Mention at least four roles, two departments or work areas, and what two colleagues do to support each other. Use complete sentences.",
-   "target_seconds": 60,
-   "key_phrases": [
-    "A colleague of mine",
-    "The supervisor is responsible for",
-    "Our department",
-    "My teammate can",
-    "We cooperate by",
-    "The receptionist works near"
-   ]
-  },
-  {
-   "id": "U3-S2",
-   "prompt": "Role-play meeting a new colleague on their first day. Welcome them, introduce two people, explain where important items are, and tell them one thing they can do and one thing they can't do.",
-   "target_seconds": 50,
-   "key_phrases": [
-    "Welcome to the team",
-    "This is our supervisor",
-    "You can use",
-    "You can't enter",
-    "Please wear your badge",
-    "Can I help you?"
-   ]
-  }
- ],
- "writing": [
-  {
-   "id": "U3-W1",
-   "prompt": "Write a short workplace profile (90–110 words). Describe one workplace, at least three people and their roles, two work areas or departments, and two ways colleagues cooperate. Include one rule about permission or ability using can or can't, and use a/an/the and plural nouns accurately.",
-   "min_words": 90
-  }
- ],
- "assessment": [
-  {
-   "id": "U3-A1",
-   "type": "multiple_choice",
-   "question": "Choose the correct article: She is ___ receptionist.",
-   "options": [
-    "a",
-    "an",
-    "the",
-    "—"
-   ],
-   "answer": "a"
-  },
-  {
-   "id": "U3-A2",
-   "type": "multiple_choice",
-   "question": "Choose the correct plural of 'company'.",
-   "options": [
-    "companys",
-    "companies",
-    "companyes",
-    "company"
-   ],
-   "answer": "companies"
-  },
-  {
-   "id": "U3-A3",
-   "type": "multiple_choice",
-   "question": "There are four ___ in the meeting room.",
-   "options": [
-    "person",
-    "people",
-    "peoples",
-    "persones"
-   ],
-   "answer": "people"
-  },
-  {
-   "id": "U3-A4",
-   "type": "multiple_choice",
-   "question": "You ___ use this printer; it is available for all staff.",
-   "options": [
-    "can",
-    "cans",
-    "does can",
-    "are"
-   ],
-   "answer": "can"
-  },
-  {
-   "id": "U3-A5",
-   "type": "multiple_choice",
-   "question": "Visitors ___ enter the storage room without permission.",
-   "options": [
-    "can",
-    "can't",
-    "are",
-    "doesn't"
-   ],
-   "answer": "can't"
-  },
-  {
-   "id": "U3-A6",
-   "type": "multiple_choice",
-   "question": "Choose the correct sentence.",
-   "options": [
-    "He can prepares the report.",
-    "He cans prepare the report.",
-    "He can prepare the report.",
-    "He can to prepare the report."
-   ],
-   "answer": "He can prepare the report."
-  },
-  {
-   "id": "U3-A7",
-   "type": "multiple_choice",
-   "question": "Which word means 'موعد نهائي للتسليم'?",
-   "options": [
-    "Appointment",
-    "Deadline",
-    "Promotion",
-    "Salary"
-   ],
-   "answer": "Deadline"
-  },
-  {
-   "id": "U3-A8",
-   "type": "multiple_choice",
-   "question": "Which person usually guides visitors when they arrive?",
-   "options": [
-    "Applicant",
-    "Teammate",
-    "Receptionist",
-    "Supervisor"
-   ],
-   "answer": "Receptionist"
-  },
-  {
-   "id": "U3-A9",
-   "type": "multiple_choice",
-   "question": "Choose the correct phrase.",
-   "options": [
-    "an uniform",
-    "a uniform",
-    "the uniforms is",
-    "a uniforms"
-   ],
-   "answer": "a uniform"
-  },
-  {
-   "id": "U3-A10",
-   "type": "multiple_choice",
-   "question": "Which sentence describes teamwork?",
-   "options": [
-    "We cooperate to complete the task.",
-    "We salary the document.",
-    "We badge the department.",
-    "We deadline the report."
-   ],
-   "answer": "We cooperate to complete the task."
-  }
- ],
- "scoring": {
-  "normalization": {
-   "trim_whitespace": true,
-   "case_insensitive": true,
-   "collapse_internal_whitespace": true,
-   "ignore_terminal_punctuation": true
-  },
-  "listening": [
-   {
-    "recording_id": "U3-L1",
-    "question_ids": [
-     "U3-L1-Q1",
-     "U3-L1-Q2",
-     "U3-L1-Q3",
-     "U3-L1-Q4",
-     "U3-L1-Q5"
-    ],
-    "correct_answers": {
-     "U3-L1-Q1": [
-      "Finance"
-     ],
-     "U3-L1-Q2": [
-      "Mr Adel"
-     ],
-     "U3-L1-Q3": [
-      "Beside the printer"
-     ],
-     "U3-L1-Q4": [
-      "The receptionist"
-     ],
-     "U3-L1-Q5": [
-      "Inside the building"
-     ]
-    },
-    "min_correct": 4,
-    "total_questions": 5,
-    "xp_rule": {
-     "award_xp_if": "correct_count >= 4",
-     "xp": 20,
-     "no_xp_if_below_threshold": true
-    }
-   },
-   {
-    "recording_id": "U3-L2",
-    "question_ids": [
-     "U3-L2-Q1",
-     "U3-L2-Q2",
-     "U3-L2-Q3",
-     "U3-L2-Q4",
-     "U3-L2-Q5"
-    ],
-    "correct_answers": {
-     "U3-L2-Q1": [
-      "A document from sales"
-     ],
-     "U3-L2-Q2": [
-      "At eleven"
-     ],
-     "U3-L2-Q3": [
-      "The figures on page four"
-     ],
-     "U3-L2-Q4": [
-      "Cooperating"
-     ],
-     "U3-L2-Q5": [
-      "The training team"
-     ]
-    },
-    "min_correct": 4,
-    "total_questions": 5,
-    "xp_rule": {
-     "award_xp_if": "correct_count >= 4",
-     "xp": 20,
-     "no_xp_if_below_threshold": true
-    }
-   }
   ],
   "grammar": [
-   {
-    "exercise_ids": [
-     "U3-G1-E1",
-     "U3-G1-E2",
-     "U3-G1-E3",
-     "U3-G1-E4",
-     "U3-G1-E5"
-    ],
-    "correct_answers": {
-     "U3-G1-E1": [
-      "an"
-     ],
-     "U3-G1-E2": [
-      "the"
-     ],
-     "U3-G1-E3": [
-      "a"
-     ],
-     "U3-G1-E4": [
-      "an"
-     ],
-     "U3-G1-E5": [
-      "the"
-     ]
+    {
+      "title": "Articles: A, An, and The",
+      "explanation": "Use a before a singular countable noun that begins with a consonant sound: a colleague, a uniform. Use an before a singular countable noun that begins with a vowel sound: an applicant, an appointment. Use the when the listener knows which person or thing you mean, or when it is specific: the supervisor, the printer near the door. Do not use a or an with plural nouns.",
+      "examples": [
+        "Nora is a receptionist.",
+        "We need an applicant for this position.",
+        "Please speak to the supervisor.",
+        "There are three documents on the desk.",
+        "The conference room is on the second floor."
+      ],
+      "exercises": [
+        {
+          "id": "U3-G1-E1",
+          "type": "multiple_choice",
+          "question": "Nora is ___ applicant for the position.",
+          "options": [
+            "a",
+            "an",
+            "the",
+            "—"
+          ],
+          "answer": "an"
+        },
+        {
+          "id": "U3-G1-E2",
+          "type": "multiple_choice",
+          "question": "Please ask ___ supervisor who called earlier.",
+          "options": [
+            "a",
+            "an",
+            "the",
+            "—"
+          ],
+          "answer": "the"
+        },
+        {
+          "id": "U3-G1-E3",
+          "type": "multiple_choice",
+          "question": "My brother works in ___ department.",
+          "options": [
+            "a",
+            "an",
+            "the",
+            "—"
+          ],
+          "answer": "a"
+        },
+        {
+          "id": "U3-G1-E4",
+          "type": "fill_blank",
+          "question": "We have ___ appointment with the director. (a / an)",
+          "options": [],
+          "answer": "an"
+        },
+        {
+          "id": "U3-G1-E5",
+          "type": "fill_blank",
+          "question": "Please put the files on ___ desk near the window. (a / the)",
+          "options": [],
+          "answer": "the"
+        }
+      ]
     },
-    "min_correct": 4,
-    "total_questions": 5,
-    "xp_rule": {
-     "award_xp_if": "correct_count >= 4",
-     "xp": 15,
-     "no_xp_if_below_threshold": true
-    }
-   },
-   {
-    "exercise_ids": [
-     "U3-G2-E1",
-     "U3-G2-E2",
-     "U3-G2-E3",
-     "U3-G2-E4",
-     "U3-G2-E5"
-    ],
-    "correct_answers": {
-     "U3-G2-E1": [
-      "branches"
-     ],
-     "U3-G2-E2": [
-      "people"
-     ],
-     "U3-G2-E3": [
-      "applicants"
-     ],
-     "U3-G2-E4": [
-      "branches"
-     ],
-     "U3-G2-E5": [
-      "documents"
-     ]
+    {
+      "title": "Countable Nouns: Singular and Plural Forms",
+      "explanation": "Countable nouns can be singular or plural. Most nouns form the plural with -s: report/reports. Add -es to many nouns ending in -s, -sh, -ch, -x, or -z: branch/branches. For a consonant + y, change y to -ies: company/companies. Some nouns have irregular plural forms, such as person/people and man/men. Use a number or words such as many with plural nouns.",
+      "examples": [
+        "One colleague works here; four colleagues work upstairs.",
+        "Our company has two branches.",
+        "The departments share their reports.",
+        "Three people are waiting outside.",
+        "How many meetings do you have today?"
+      ],
+      "exercises": [
+        {
+          "id": "U3-G2-E1",
+          "type": "multiple_choice",
+          "question": "The plural of 'branch' is ___.",
+          "options": [
+            "branchs",
+            "branches",
+            "branchies",
+            "branch"
+          ],
+          "answer": "branches"
+        },
+        {
+          "id": "U3-G2-E2",
+          "type": "multiple_choice",
+          "question": "There are five ___ in this department.",
+          "options": [
+            "person",
+            "personses",
+            "people",
+            "peoples"
+          ],
+          "answer": "people"
+        },
+        {
+          "id": "U3-G2-E3",
+          "type": "multiple_choice",
+          "question": "Two ___ are waiting for the interview.",
+          "options": [
+            "applicant",
+            "applicantes",
+            "applicants",
+            "applicanties"
+          ],
+          "answer": "applicants"
+        },
+        {
+          "id": "U3-G2-E4",
+          "type": "fill_blank",
+          "question": "Our company has three ___. (branch)",
+          "options": [],
+          "answer": "branches"
+        },
+        {
+          "id": "U3-G2-E5",
+          "type": "fill_blank",
+          "question": "There are many ___. (document)",
+          "options": [],
+          "answer": "documents"
+        }
+      ]
     },
-    "min_correct": 4,
-    "total_questions": 5,
-    "xp_rule": {
-     "award_xp_if": "correct_count >= 4",
-     "xp": 15,
-     "no_xp_if_below_threshold": true
+    {
+      "title": "Can and Can't: Ability and Permission",
+      "explanation": "Use can + the base form of a verb to describe ability or ask for/give permission. Use can't + the base form for inability or something not permitted. Do not add -s after can with he or she. Questions are formed by putting can before the subject: Can you help? Short answers are Yes, I can and No, I can't.",
+      "examples": [
+        "Mina can operate the printer.",
+        "New employees can attend the training.",
+        "You can't enter this room without a badge.",
+        "Can I use your workstation?",
+        "Can your teammate prepare the report?"
+      ],
+      "exercises": [
+        {
+          "id": "U3-G3-E1",
+          "type": "multiple_choice",
+          "question": "Rami ___ use the new printer.",
+          "options": [
+            "can",
+            "cans",
+            "does can",
+            "is can"
+          ],
+          "answer": "can"
+        },
+        {
+          "id": "U3-G3-E2",
+          "type": "multiple_choice",
+          "question": "Visitors ___ enter the staff area without permission.",
+          "options": [
+            "can",
+            "can't",
+            "cans",
+            "don't can"
+          ],
+          "answer": "can't"
+        },
+        {
+          "id": "U3-G3-E3",
+          "type": "multiple_choice",
+          "question": "___ you help me with this document?",
+          "options": [
+            "Do",
+            "Are",
+            "Can",
+            "Does"
+          ],
+          "answer": "Can"
+        },
+        {
+          "id": "U3-G3-E4",
+          "type": "fill_blank",
+          "question": "She can ___ the meeting room. (book / books)",
+          "options": [],
+          "answer": "book"
+        },
+        {
+          "id": "U3-G3-E5",
+          "type": "fill_blank",
+          "question": "Can I ___ your pen? (use / uses)",
+          "options": [],
+          "answer": "use"
+        }
+      ]
     }
-   },
-   {
-    "exercise_ids": [
-     "U3-G3-E1",
-     "U3-G3-E2",
-     "U3-G3-E3",
-     "U3-G3-E4",
-     "U3-G3-E5"
-    ],
-    "correct_answers": {
-     "U3-G3-E1": [
-      "can"
-     ],
-     "U3-G3-E2": [
-      "can't"
-     ],
-     "U3-G3-E3": [
-      "Can"
-     ],
-     "U3-G3-E4": [
-      "book"
-     ],
-     "U3-G3-E5": [
-      "use"
-     ]
-    },
-    "min_correct": 4,
-    "total_questions": 5,
-    "xp_rule": {
-     "award_xp_if": "correct_count >= 4",
-     "xp": 15,
-     "no_xp_if_below_threshold": true
-    }
-   }
   ],
-  "speaking": [
-   {
-    "prompt_id": "U3-S1",
-    "required_elements": [
-     {
-      "element": "workplace_roles",
-      "phrase_groups": [
-       [
-        "supervisor",
-        "teammate",
-        "colleague",
-        "receptionist",
-        "applicant"
-       ]
-      ],
-      "minimum_matches": 3
-     },
-     {
-      "element": "work_areas",
-      "phrase_groups": [
-       [
-        "department",
-        "workstation",
-        "office",
-        "conference room"
-       ]
-      ],
-      "minimum_matches": 2
-     },
-     {
-      "element": "cooperation",
-      "phrase_groups": [
-       [
-        "help",
-        "support",
-        "cooperate",
-        "work together"
-       ]
-      ],
-      "minimum_matches": 1
-     }
-    ],
-    "minimum_required_elements": 3,
-    "minimum_intelligible_words": 45,
-    "required_phrase_groups": [
-     {
-      "group_id": "workplace_roles",
-      "accepted_patterns": [
-       "supervisor",
-       "teammate",
-       "colleague",
-       "receptionist",
-       "applicant"
-      ],
-      "minimum_matches": 3
-     },
-     {
-      "group_id": "work_areas",
-      "accepted_patterns": [
-       "department",
-       "workstation",
-       "office",
-       "conference room"
-      ],
-      "minimum_matches": 2
-     },
-     {
-      "group_id": "cooperation",
-      "accepted_patterns": [
-       "help",
-       "support",
-       "cooperate",
-       "work together"
-      ],
-      "minimum_matches": 1
-     }
-    ],
-    "fail_conditions": [
-     "Response is empty or contains fewer than 45 intelligible words.",
-     "Fewer than three workplace roles are identified.",
-     "No two work areas or departments are identified.",
-     "No example of colleague support is given."
-    ],
-    "xp_rule": {
-     "award_xp_if": "intelligible_word_count >= 45 AND detected_required_elements >= 3 AND workplace_role_matches >= 3 AND work_area_matches >= 2 AND cooperation_matches >= 1",
-     "xp": 25,
-     "no_xp_if_fail_condition": true
+  "listening": [
+    {
+      "id": "U3-L1",
+      "title": "A New Colleague",
+      "script": "Laila: Good morning. Are you the new applicant, Karim?\nKarim: Yes, I am. Today is my first day at the company.\nLaila: Welcome. I work in the finance department. Who is your supervisor?\nKarim: Mr Adel. He is waiting for me near the reception desk.\nLaila: I can show you the way. Your workstation is beside the printer.\nKarim: Thank you. Do I need a badge?\nLaila: Yes. The receptionist will give you one. Please wear it inside the building.",
+      "questions": [
+        {
+          "id": "U3-L1-Q1",
+          "type": "multiple_choice",
+          "question": "Which department does Laila work in?",
+          "options": [
+            "Sales",
+            "Finance",
+            "Training",
+            "Design"
+          ],
+          "answer": "Finance"
+        },
+        {
+          "id": "U3-L1-Q2",
+          "type": "multiple_choice",
+          "question": "Who is Karim's supervisor?",
+          "options": [
+            "Mr Adel",
+            "Mr Samir",
+            "Mr Hany",
+            "Mr Omar"
+          ],
+          "answer": "Mr Adel"
+        },
+        {
+          "id": "U3-L1-Q3",
+          "type": "multiple_choice",
+          "question": "Where is Karim's workstation?",
+          "options": [
+            "Beside the printer",
+            "Near the main gate",
+            "Inside the kitchen",
+            "Across the street"
+          ],
+          "answer": "Beside the printer"
+        },
+        {
+          "id": "U3-L1-Q4",
+          "type": "multiple_choice",
+          "question": "Who will give Karim a badge?",
+          "options": [
+            "Laila",
+            "The director",
+            "The receptionist",
+            "His teammate"
+          ],
+          "answer": "The receptionist"
+        },
+        {
+          "id": "U3-L1-Q5",
+          "type": "multiple_choice",
+          "question": "Where should Karim wear the badge?",
+          "options": [
+            "Only outside",
+            "Inside the building",
+            "At home",
+            "In the car"
+          ],
+          "answer": "Inside the building"
+        }
+      ]
     },
-    "assessment_limitations": {
-     "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
-     "not_automatically_assessed": [
-      "Pronunciation quality",
-      "Natural fluency",
-      "Whether the examples are realistic"
-     ],
-     "closest_checkable_proxy": "Check the required roles, work areas, and cooperation phrases; do not treat keyword detection as a complete speaking assessment."
+    {
+      "id": "U3-L2",
+      "title": "Working Together",
+      "script": "Omar: Have you finished the report, Dina?\nDina: Almost. I need one more document from the sales department.\nOmar: I can get it for you. We have a meeting with the supervisor at eleven.\nDina: Thanks. Can you also check the figures on page four?\nOmar: Of course. We can cooperate and finish before the deadline.\nDina: Great. After the meeting, I have an appointment with the training team.\nOmar: No problem. I'll send you the updated report before then.",
+      "questions": [
+        {
+          "id": "U3-L2-Q1",
+          "type": "multiple_choice",
+          "question": "What does Dina need?",
+          "options": [
+            "A new uniform",
+            "A document from sales",
+            "A printer",
+            "A salary form"
+          ],
+          "answer": "A document from sales"
+        },
+        {
+          "id": "U3-L2-Q2",
+          "type": "multiple_choice",
+          "question": "When is the meeting?",
+          "options": [
+            "At nine",
+            "At ten",
+            "At eleven",
+            "At noon"
+          ],
+          "answer": "At eleven"
+        },
+        {
+          "id": "U3-L2-Q3",
+          "type": "multiple_choice",
+          "question": "What does Dina ask Omar to check?",
+          "options": [
+            "The figures on page four",
+            "The meeting room",
+            "Her contract",
+            "The deadline"
+          ],
+          "answer": "The figures on page four"
+        },
+        {
+          "id": "U3-L2-Q4",
+          "type": "multiple_choice",
+          "question": "What will help them finish before the deadline?",
+          "options": [
+            "Working separately",
+            "Cooperating",
+            "Changing departments",
+            "Cancelling the meeting"
+          ],
+          "answer": "Cooperating"
+        },
+        {
+          "id": "U3-L2-Q5",
+          "type": "multiple_choice",
+          "question": "Who does Dina meet after the meeting?",
+          "options": [
+            "The finance team",
+            "The receptionist",
+            "The training team",
+            "The applicants"
+          ],
+          "answer": "The training team"
+        }
+      ]
     }
-   },
-   {
-    "prompt_id": "U3-S2",
-    "required_elements": [
-     {
-      "element": "welcome_the_new_colleague",
-      "phrase_groups": [
-       [
-        "welcome to the team",
-        "nice to meet you",
-        "glad you are here"
-       ]
-      ],
-      "minimum_matches": 1
-     },
-     {
-      "element": "introduce_two_people",
-      "phrase_groups": [
-       [
-        "this is",
-        "meet",
-        "his name is",
-        "her name is"
-       ]
-      ],
-      "minimum_matches": 2
-     },
-     {
-      "element": "explain_two_locations_or_items",
-      "phrase_groups": [
-       [
-        "the printer is",
-        "the kitchen is",
-        "the meeting room is",
-        "it is next to",
-        "on the left",
-        "on the right"
-       ]
-      ],
-      "minimum_matches": 2
-     },
-     {
-      "element": "one_can_permission_or_ability_statement",
-      "phrase_groups": [
-       [
-        "you can",
-        "can use",
-        "you are able to"
-       ]
-      ],
-      "minimum_matches": 1
-     },
-     {
-      "element": "one_cant_restriction",
-      "phrase_groups": [
-       [
-        "you can't",
-        "cannot",
-        "not allowed",
-        "don't use"
-       ]
-      ],
-      "minimum_matches": 1
-     }
-    ],
-    "minimum_required_elements": 4,
-    "minimum_intelligible_words": 40,
-    "required_phrase_groups": [
-     {
-      "group_id": "welcoming",
-      "accepted_patterns": [
-       "welcome to the team",
-       "nice to meet you",
-       "glad you are here"
-      ],
-      "minimum_matches": 1
-     },
-     {
-      "group_id": "can_statement",
-      "accepted_patterns": [
-       "you can",
-       "can I",
-       "can use"
-      ],
-      "minimum_matches": 1
-     },
-     {
-      "group_id": "cant_statement",
-      "accepted_patterns": [
-       "you can't",
-       "cannot"
-      ],
-      "minimum_matches": 1
-     }
-    ],
-    "fail_conditions": [
-     "Response is empty or contains fewer than 40 intelligible words.",
-     "Welcome phrase is missing.",
-     "No can statement is detected.",
-     "No can't or cannot restriction is detected."
-    ],
-    "xp_rule": {
-     "award_xp_if": "intelligible_word_count >= 40 AND detected_required_elements >= 4 AND welcoming_matches >= 1 AND can_statement_matches >= 1 AND cant_statement_matches >= 1",
-     "xp": 25,
-     "no_xp_if_fail_condition": true
-    },
-    "assessment_limitations": {
-     "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
-     "not_automatically_assessed": [
-      "Pronunciation quality",
-      "Natural turn-taking",
-      "Politeness and tone"
-     ],
-     "closest_checkable_proxy": "Check the required role-play content and permission phrases; human review is needed for conversational quality."
-    }
-   }
-  ],
-  "writing": [
-   {
-    "task_id": "U3-W1",
-    "minimum_words": 90,
-    "minimum_sentences": 8,
-    "maximum_identical_sentences": 1,
-    "required_elements": [
-     {
-      "element": "workplace_description",
-      "phrase_groups": [
-       [
-        "work",
-        "office",
-        "company",
-        "department"
-       ]
-      ],
-      "minimum_matches": 1
-     },
-     {
-      "element": "three_people_and_roles",
-      "phrase_groups": [
-       [
-        "supervisor",
-        "colleague",
-        "teammate",
-        "receptionist",
-        "manager",
-        "agent"
-       ]
-      ],
-      "minimum_matches": 3
-     },
-     {
-      "element": "two_departments_or_work_areas",
-      "phrase_groups": [
-       [
-        "department",
-        "workstation",
-        "office",
-        "conference room",
-        "reception"
-       ]
-      ],
-      "minimum_matches": 2
-     },
-     {
-      "element": "two_examples_of_cooperation",
-      "phrase_groups": [
-       [
-        "help",
-        "support",
-        "cooperate",
-        "work together"
-       ]
-      ],
-      "minimum_matches": 2
-     },
-     {
-      "element": "one_can_or_cant_rule",
-      "phrase_groups": [
-       [
-        "can help",
-        "can use",
-        "can attend",
-        "can't enter",
-        "cannot share",
-        "you can",
-        "you can't"
-       ]
-      ],
-      "minimum_matches": 1
-     }
-    ],
-    "minimum_required_elements": 5,
-    "required_vocabulary": [
-     "colleague",
-     "supervisor",
-     "teammate",
-     "department",
-     "workstation",
-     "meeting",
-     "task",
-     "cooperate",
-     "report",
-     "receptionist"
-    ],
-    "minimum_required_vocabulary_count": 6,
-    "required_grammar_patterns": [
-     {
-      "pattern_id": "articles",
-      "accepted_patterns": [
-       "a colleague",
-       "an applicant",
-       "the supervisor",
-       "a department",
-       "the printer"
-      ],
-      "minimum_matches": 3
-     },
-     {
-      "pattern_id": "plural_nouns",
-      "accepted_patterns": [
-       "colleagues",
-       "departments",
-       "reports",
-       "tasks",
-       "people",
-       "branches"
-      ],
-      "minimum_matches": 2
-     },
-     {
-      "pattern_id": "can_or_cant",
-      "accepted_patterns": [
-       "can help",
-       "can use",
-       "can attend",
-       "can't enter",
-       "cannot share"
-      ],
-      "minimum_matches": 1
-     }
-    ],
-    "structure_checklist": [
-     {
-      "element": "workplace",
-      "required_elements": [
-       "workplace_type",
-       "work_area_or_department"
-      ]
-     },
-     {
-      "element": "people_and_roles",
-      "required_elements": [
-       "three_distinct_people_or_roles"
-      ]
-     },
-     {
-      "element": "teamwork",
-      "required_elements": [
-       "two_cooperation_examples"
-      ]
-     },
-     {
-      "element": "workplace_rule",
-      "required_elements": [
-       "can_or_cant_statement"
-      ]
-     }
-    ],
-    "fail_conditions": [
-     "Text is empty or contains fewer than 90 words.",
-     "Text contains fewer than 8 detectable sentences.",
-     "Fewer than five required content elements are detected.",
-     "Fewer than six distinct required vocabulary items are detected.",
-     "Fewer than three accepted article patterns are detected.",
-     "Fewer than two plural noun patterns are detected.",
-     "No can or can't pattern is detected.",
-     "Two or more sentences are identical after normalization.",
-     "More than 50 percent of the text is an exact continuous copy of the task prompt."
-    ],
-    "xp_rule": {
-     "award_xp_if": "word_count >= 90 AND sentence_count >= 8 AND detected_required_elements >= 5 AND distinct_required_vocabulary_count >= 6 AND article_matches >= 3 AND plural_noun_matches >= 2 AND can_or_cant_matches >= 1 AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
-     "xp": 25,
-     "no_xp_if_fail_condition": true
-    },
-    "assessment_limitations": {
-     "automatic_proxy": "Keyword and phrase matching, sentence-boundary counting, vocabulary counting, and duplicate-text detection.",
-     "not_automatically_assessed": [
-      "Full grammatical accuracy",
-      "Natural paragraph flow",
-      "Factual accuracy of the workplace description"
-     ],
-     "closest_checkable_proxy": "Evaluate only the explicit checklist and patterns; do not label the entire paragraph grammatically correct based on checklist completion."
-    }
-   }
   ],
   "reading": [
-   {
-    "passage_id": "U3-R1",
-    "question_ids": [
-     "U3-R1-Q1",
-     "U3-R1-Q2",
-     "U3-R1-Q3",
-     "U3-R1-Q4",
-     "U3-R1-Q5",
-     "U3-R1-Q6"
-    ],
-    "correct_answers": {
-     "U3-R1-Q1": [
-      "Customer support"
-     ],
-     "U3-R1-Q2": [
-      "Salma"
-     ],
-     "U3-R1-Q3": [
-      "A badge"
-     ],
-     "U3-R1-Q4": [
-      "Every Wednesday"
-     ],
-     "U3-R1-Q5": [
-      "Thursday"
-     ],
-     "U3-R1-Q6": [
-      "Private customer details"
-     ]
-    },
-    "min_correct": 5,
-    "total_questions": 6,
-    "xp_rule": {
-     "award_xp_if": "correct_count >= 5",
-     "xp": 20,
-     "no_xp_if_below_threshold": true
+    {
+      "id": "U3-R1",
+      "title": "Mariam's First Month",
+      "text": "Mariam has joined the customer support department at a large company. On her first day, her teammate Salma introduces her to the supervisor, Mr Nabil. He gives Mariam a badge and shows her the workstation beside the window. Mariam receives a short training guide and learns how to use the printer and save each document in the correct folder. The department has twelve employees, and they cooperate when a difficult task arrives. Every Wednesday, the team attends a meeting in the conference room. This week, Mariam must prepare a short report before Thursday's deadline. She can ask Salma for help, but she can't share private customer details outside the department. At the end of the month, the supervisor will review her work and discuss her progress.",
+      "questions": [
+        {
+          "id": "U3-R1-Q1",
+          "type": "multiple_choice",
+          "question": "Which department has Mariam joined?",
+          "options": [
+            "Finance",
+            "Customer support",
+            "Sales",
+            "Training"
+          ],
+          "answer": "Customer support"
+        },
+        {
+          "id": "U3-R1-Q2",
+          "type": "multiple_choice",
+          "question": "Who introduces Mariam to the supervisor?",
+          "options": [
+            "Salma",
+            "Mr Nabil",
+            "The receptionist",
+            "A customer"
+          ],
+          "answer": "Salma"
+        },
+        {
+          "id": "U3-R1-Q3",
+          "type": "multiple_choice",
+          "question": "What does Mr Nabil give Mariam?",
+          "options": [
+            "A contract",
+            "A salary",
+            "A badge",
+            "A promotion"
+          ],
+          "answer": "A badge"
+        },
+        {
+          "id": "U3-R1-Q4",
+          "type": "multiple_choice",
+          "question": "When does the team attend a meeting?",
+          "options": [
+            "Every Monday",
+            "Every Wednesday",
+            "Every Thursday",
+            "At the end of each month"
+          ],
+          "answer": "Every Wednesday"
+        },
+        {
+          "id": "U3-R1-Q5",
+          "type": "multiple_choice",
+          "question": "When is the report deadline?",
+          "options": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "answer": "Thursday"
+        },
+        {
+          "id": "U3-R1-Q6",
+          "type": "multiple_choice",
+          "question": "What can't Mariam share outside the department?",
+          "options": [
+            "Training guides",
+            "Private customer details",
+            "Meeting times",
+            "Office supplies"
+          ],
+          "answer": "Private customer details"
+        }
+      ]
     }
-   }
   ],
-  "assessment": {
-   "question_ids": [
-    "U3-A1",
-    "U3-A2",
-    "U3-A3",
-    "U3-A4",
-    "U3-A5",
-    "U3-A6",
-    "U3-A7",
-    "U3-A8",
-    "U3-A9",
-    "U3-A10"
-   ],
-   "correct_answers": {
-    "U3-A1": [
-     "a"
+  "speaking": [
+    {
+      "id": "U3-S1",
+      "prompt": "Describe the people and places in a workplace you know or imagine. Mention at least four roles, two departments or work areas, and what two colleagues do to support each other. Use complete sentences.",
+      "target_seconds": 60,
+      "key_phrases": [
+        "A colleague of mine",
+        "The supervisor is responsible for",
+        "Our department",
+        "My teammate can",
+        "We cooperate by",
+        "The receptionist works near"
+      ]
+    },
+    {
+      "id": "U3-S2",
+      "prompt": "Role-play meeting a new colleague on their first day. Welcome them, introduce two people, explain where important items are, and tell them one thing they can do and one thing they can't do.",
+      "target_seconds": 50,
+      "key_phrases": [
+        "Welcome to the team",
+        "This is our supervisor",
+        "You can use",
+        "You can't enter",
+        "Please wear your badge",
+        "Can I help you?"
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "U3-W1",
+      "prompt": "Write a short workplace profile (90–110 words). Describe one workplace, at least three people and their roles, two work areas or departments, and two ways colleagues cooperate. Include one rule about permission or ability using can or can't, and use a/an/the and plural nouns accurately.",
+      "min_words": 90
+    }
+  ],
+  "assessment": [
+    {
+      "id": "U3-A1",
+      "type": "multiple_choice",
+      "question": "Choose the correct article: She is ___ receptionist.",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "—"
+      ],
+      "answer": "a"
+    },
+    {
+      "id": "U3-A2",
+      "type": "multiple_choice",
+      "question": "Choose the correct plural of 'company'.",
+      "options": [
+        "companys",
+        "companies",
+        "companyes",
+        "company"
+      ],
+      "answer": "companies"
+    },
+    {
+      "id": "U3-A3",
+      "type": "multiple_choice",
+      "question": "There are four ___ in the meeting room.",
+      "options": [
+        "person",
+        "people",
+        "peoples",
+        "persones"
+      ],
+      "answer": "people"
+    },
+    {
+      "id": "U3-A4",
+      "type": "multiple_choice",
+      "question": "You ___ use this printer; it is available for all staff.",
+      "options": [
+        "can",
+        "cans",
+        "does can",
+        "are"
+      ],
+      "answer": "can"
+    },
+    {
+      "id": "U3-A5",
+      "type": "multiple_choice",
+      "question": "Visitors ___ enter the storage room without permission.",
+      "options": [
+        "can",
+        "can't",
+        "are",
+        "doesn't"
+      ],
+      "answer": "can't"
+    },
+    {
+      "id": "U3-A6",
+      "type": "multiple_choice",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "He can prepares the report.",
+        "He cans prepare the report.",
+        "He can prepare the report.",
+        "He can to prepare the report."
+      ],
+      "answer": "He can prepare the report."
+    },
+    {
+      "id": "U3-A7",
+      "type": "multiple_choice",
+      "question": "Which word means 'موعد نهائي للتسليم'?",
+      "options": [
+        "Appointment",
+        "Deadline",
+        "Promotion",
+        "Salary"
+      ],
+      "answer": "Deadline"
+    },
+    {
+      "id": "U3-A8",
+      "type": "multiple_choice",
+      "question": "Which person usually guides visitors when they arrive?",
+      "options": [
+        "Applicant",
+        "Teammate",
+        "Receptionist",
+        "Supervisor"
+      ],
+      "answer": "Receptionist"
+    },
+    {
+      "id": "U3-A9",
+      "type": "multiple_choice",
+      "question": "Choose the correct phrase.",
+      "options": [
+        "an uniform",
+        "a uniform",
+        "the uniforms is",
+        "a uniforms"
+      ],
+      "answer": "a uniform"
+    },
+    {
+      "id": "U3-A10",
+      "type": "multiple_choice",
+      "question": "Which sentence describes teamwork?",
+      "options": [
+        "We cooperate to complete the task.",
+        "We salary the document.",
+        "We badge the department.",
+        "We deadline the report."
+      ],
+      "answer": "We cooperate to complete the task."
+    }
+  ],
+  "scoring": {
+    "normalization": {
+      "trim_whitespace": true,
+      "case_insensitive": true,
+      "collapse_internal_whitespace": true,
+      "ignore_terminal_punctuation": true
+    },
+    "listening": [
+      {
+        "recording_id": "U3-L1",
+        "question_ids": [
+          "U3-L1-Q1",
+          "U3-L1-Q2",
+          "U3-L1-Q3",
+          "U3-L1-Q4",
+          "U3-L1-Q5"
+        ],
+        "correct_answers": {
+          "U3-L1-Q1": [
+            "Finance"
+          ],
+          "U3-L1-Q2": [
+            "Mr Adel"
+          ],
+          "U3-L1-Q3": [
+            "Beside the printer"
+          ],
+          "U3-L1-Q4": [
+            "The receptionist"
+          ],
+          "U3-L1-Q5": [
+            "Inside the building"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "recording_id": "U3-L2",
+        "question_ids": [
+          "U3-L2-Q1",
+          "U3-L2-Q2",
+          "U3-L2-Q3",
+          "U3-L2-Q4",
+          "U3-L2-Q5"
+        ],
+        "correct_answers": {
+          "U3-L2-Q1": [
+            "A document from sales"
+          ],
+          "U3-L2-Q2": [
+            "At eleven"
+          ],
+          "U3-L2-Q3": [
+            "The figures on page four"
+          ],
+          "U3-L2-Q4": [
+            "Cooperating"
+          ],
+          "U3-L2-Q5": [
+            "The training team"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
     ],
-    "U3-A2": [
-     "companies"
+    "grammar": [
+      {
+        "exercise_ids": [
+          "U3-G1-E1",
+          "U3-G1-E2",
+          "U3-G1-E3",
+          "U3-G1-E4",
+          "U3-G1-E5"
+        ],
+        "correct_answers": {
+          "U3-G1-E1": [
+            "an"
+          ],
+          "U3-G1-E2": [
+            "the"
+          ],
+          "U3-G1-E3": [
+            "a"
+          ],
+          "U3-G1-E4": [
+            "an"
+          ],
+          "U3-G1-E5": [
+            "the"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U3-G2-E1",
+          "U3-G2-E2",
+          "U3-G2-E3",
+          "U3-G2-E4",
+          "U3-G2-E5"
+        ],
+        "correct_answers": {
+          "U3-G2-E1": [
+            "branches"
+          ],
+          "U3-G2-E2": [
+            "people"
+          ],
+          "U3-G2-E3": [
+            "applicants"
+          ],
+          "U3-G2-E4": [
+            "branches"
+          ],
+          "U3-G2-E5": [
+            "documents"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U3-G3-E1",
+          "U3-G3-E2",
+          "U3-G3-E3",
+          "U3-G3-E4",
+          "U3-G3-E5"
+        ],
+        "correct_answers": {
+          "U3-G3-E1": [
+            "can"
+          ],
+          "U3-G3-E2": [
+            "can't"
+          ],
+          "U3-G3-E3": [
+            "Can"
+          ],
+          "U3-G3-E4": [
+            "book"
+          ],
+          "U3-G3-E5": [
+            "use"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      }
     ],
-    "U3-A3": [
-     "people"
+    "speaking": [
+      {
+        "prompt_id": "U3-S1",
+        "required_elements": [
+          {
+            "element": "workplace_roles",
+            "phrase_groups": [
+              [
+                "supervisor",
+                "teammate",
+                "colleague",
+                "receptionist",
+                "applicant"
+              ]
+            ],
+            "minimum_matches": 3
+          },
+          {
+            "element": "work_areas",
+            "phrase_groups": [
+              [
+                "department",
+                "workstation",
+                "office",
+                "conference room"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "cooperation",
+            "phrase_groups": [
+              [
+                "help",
+                "support",
+                "cooperate",
+                "work together"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 3,
+        "minimum_intelligible_words": 45,
+        "required_phrase_groups": [
+          {
+            "group_id": "workplace_roles",
+            "accepted_patterns": [
+              "supervisor",
+              "teammate",
+              "colleague",
+              "receptionist",
+              "applicant"
+            ],
+            "minimum_matches": 3
+          },
+          {
+            "group_id": "work_areas",
+            "accepted_patterns": [
+              "department",
+              "workstation",
+              "office",
+              "conference room"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "group_id": "cooperation",
+            "accepted_patterns": [
+              "help",
+              "support",
+              "cooperate",
+              "work together"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 45 intelligible words.",
+          "Fewer than three workplace roles are identified.",
+          "No two work areas or departments are identified.",
+          "No example of colleague support is given."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 45 AND detected_required_elements >= 3 AND workplace_role_matches >= 3 AND work_area_matches >= 2 AND cooperation_matches >= 1",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Natural fluency",
+            "Whether the examples are realistic"
+          ],
+          "closest_checkable_proxy": "Check the required roles, work areas, and cooperation phrases; do not treat keyword detection as a complete speaking assessment."
+        }
+      },
+      {
+        "prompt_id": "U3-S2",
+        "required_elements": [
+          {
+            "element": "welcome_the_new_colleague",
+            "phrase_groups": [
+              [
+                "welcome to the team",
+                "nice to meet you",
+                "glad you are here"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "introduce_two_people",
+            "phrase_groups": [
+              [
+                "this is",
+                "meet",
+                "his name is",
+                "her name is"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "explain_two_locations_or_items",
+            "phrase_groups": [
+              [
+                "the printer is",
+                "the kitchen is",
+                "the meeting room is",
+                "it is next to",
+                "on the left",
+                "on the right"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "one_can_permission_or_ability_statement",
+            "phrase_groups": [
+              [
+                "you can",
+                "can use",
+                "you are able to"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "one_cant_restriction",
+            "phrase_groups": [
+              [
+                "you can't",
+                "cannot",
+                "not allowed",
+                "don't use"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 4,
+        "minimum_intelligible_words": 40,
+        "required_phrase_groups": [
+          {
+            "group_id": "welcoming",
+            "accepted_patterns": [
+              "welcome to the team",
+              "nice to meet you",
+              "glad you are here"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "can_statement",
+            "accepted_patterns": [
+              "you can",
+              "can I",
+              "can use"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "cant_statement",
+            "accepted_patterns": [
+              "you can't",
+              "cannot"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 40 intelligible words.",
+          "Welcome phrase is missing.",
+          "No can statement is detected.",
+          "No can't or cannot restriction is detected."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 40 AND detected_required_elements >= 4 AND welcoming_matches >= 1 AND can_statement_matches >= 1 AND cant_statement_matches >= 1",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Natural turn-taking",
+            "Politeness and tone"
+          ],
+          "closest_checkable_proxy": "Check the required role-play content and permission phrases; human review is needed for conversational quality."
+        }
+      }
     ],
-    "U3-A4": [
-     "can"
+    "writing": [
+      {
+        "task_id": "U3-W1",
+        "minimum_words": 90,
+        "minimum_sentences": 8,
+        "maximum_identical_sentences": 1,
+        "required_elements": [
+          {
+            "element": "workplace_description",
+            "phrase_groups": [
+              [
+                "work",
+                "office",
+                "company",
+                "department"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "three_people_and_roles",
+            "phrase_groups": [
+              [
+                "supervisor",
+                "colleague",
+                "teammate",
+                "receptionist",
+                "manager",
+                "agent"
+              ]
+            ],
+            "minimum_matches": 3
+          },
+          {
+            "element": "two_departments_or_work_areas",
+            "phrase_groups": [
+              [
+                "department",
+                "workstation",
+                "office",
+                "conference room",
+                "reception"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "two_examples_of_cooperation",
+            "phrase_groups": [
+              [
+                "help",
+                "support",
+                "cooperate",
+                "work together"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "one_can_or_cant_rule",
+            "phrase_groups": [
+              [
+                "can help",
+                "can use",
+                "can attend",
+                "can't enter",
+                "cannot share",
+                "you can",
+                "you can't"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 5,
+        "required_vocabulary": [
+          "colleague",
+          "supervisor",
+          "teammate",
+          "department",
+          "workstation",
+          "meeting",
+          "task",
+          "cooperate",
+          "report",
+          "receptionist"
+        ],
+        "minimum_required_vocabulary_count": 6,
+        "required_grammar_patterns": [
+          {
+            "pattern_id": "articles",
+            "accepted_patterns": [
+              "a",
+              "an",
+              "the"
+            ],
+            "minimum_matches": 3
+          },
+          {
+            "pattern_id": "plural_nouns",
+            "accepted_patterns": [
+              "colleagues",
+              "departments",
+              "reports",
+              "tasks",
+              "people",
+              "branches"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "pattern_id": "can_or_cant",
+            "accepted_patterns": [
+              "can help",
+              "can use",
+              "can attend",
+              "can't enter",
+              "cannot share"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "structure_checklist": [
+          {
+            "element": "workplace",
+            "required_elements": [
+              "workplace_type",
+              "work_area_or_department"
+            ]
+          },
+          {
+            "element": "people_and_roles",
+            "required_elements": [
+              "three_distinct_people_or_roles"
+            ]
+          },
+          {
+            "element": "teamwork",
+            "required_elements": [
+              "two_cooperation_examples"
+            ]
+          },
+          {
+            "element": "workplace_rule",
+            "required_elements": [
+              "can_or_cant_statement"
+            ]
+          }
+        ],
+        "fail_conditions": [
+          "Text is empty or contains fewer than 90 words.",
+          "Text contains fewer than 8 detectable sentences.",
+          "Fewer than five required content elements are detected.",
+          "Fewer than six distinct required vocabulary items are detected.",
+          "Fewer than three accepted article patterns are detected.",
+          "Fewer than two plural noun patterns are detected.",
+          "No can or can't pattern is detected.",
+          "Two or more sentences are identical after normalization.",
+          "More than 50 percent of the text is an exact continuous copy of the task prompt."
+        ],
+        "xp_rule": {
+          "award_xp_if": "word_count >= 90 AND sentence_count >= 8 AND detected_required_elements >= 5 AND distinct_required_vocabulary_count >= 6 AND article_matches >= 3 AND plural_noun_matches >= 2 AND can_or_cant_matches >= 1 AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Keyword and phrase matching, sentence-boundary counting, vocabulary counting, and duplicate-text detection.",
+          "not_automatically_assessed": [
+            "Full grammatical accuracy",
+            "Natural paragraph flow",
+            "Factual accuracy of the workplace description"
+          ],
+          "closest_checkable_proxy": "Evaluate only the explicit checklist and patterns; do not label the entire paragraph grammatically correct based on checklist completion."
+        }
+      }
     ],
-    "U3-A5": [
-     "can't"
+    "reading": [
+      {
+        "passage_id": "U3-R1",
+        "question_ids": [
+          "U3-R1-Q1",
+          "U3-R1-Q2",
+          "U3-R1-Q3",
+          "U3-R1-Q4",
+          "U3-R1-Q5",
+          "U3-R1-Q6"
+        ],
+        "correct_answers": {
+          "U3-R1-Q1": [
+            "Customer support"
+          ],
+          "U3-R1-Q2": [
+            "Salma"
+          ],
+          "U3-R1-Q3": [
+            "A badge"
+          ],
+          "U3-R1-Q4": [
+            "Every Wednesday"
+          ],
+          "U3-R1-Q5": [
+            "Thursday"
+          ],
+          "U3-R1-Q6": [
+            "Private customer details"
+          ]
+        },
+        "min_correct": 5,
+        "total_questions": 6,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 5",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
     ],
-    "U3-A6": [
-     "He can prepare the report."
-    ],
-    "U3-A7": [
-     "Deadline"
-    ],
-    "U3-A8": [
-     "Receptionist"
-    ],
-    "U3-A9": [
-     "a uniform"
-    ],
-    "U3-A10": [
-     "We cooperate to complete the task."
-    ]
-   },
-   "min_correct": 8,
-   "total_questions": 10,
-   "xp_rule": {
-    "award_xp_if": "correct_count >= 8",
-    "xp": 30,
-    "no_xp_if_below_threshold": true
-   }
-  },
-  "unit_completion": {
-   "completion_rule": "Award unit completion only when both listening recordings, all three grammar sections, the reading passage, both speaking prompts, the writing task, and the final assessment meet their individual scoring thresholds."
+    "assessment": {
+      "question_ids": [
+        "U3-A1",
+        "U3-A2",
+        "U3-A3",
+        "U3-A4",
+        "U3-A5",
+        "U3-A6",
+        "U3-A7",
+        "U3-A8",
+        "U3-A9",
+        "U3-A10"
+      ],
+      "correct_answers": {
+        "U3-A1": [
+          "a"
+        ],
+        "U3-A2": [
+          "companies"
+        ],
+        "U3-A3": [
+          "people"
+        ],
+        "U3-A4": [
+          "can"
+        ],
+        "U3-A5": [
+          "can't"
+        ],
+        "U3-A6": [
+          "He can prepare the report."
+        ],
+        "U3-A7": [
+          "Deadline"
+        ],
+        "U3-A8": [
+          "Receptionist"
+        ],
+        "U3-A9": [
+          "a uniform"
+        ],
+        "U3-A10": [
+          "We cooperate to complete the task."
+        ]
+      },
+      "min_correct": 8,
+      "total_questions": 10,
+      "xp_rule": {
+        "award_xp_if": "correct_count >= 8",
+        "xp": 30,
+        "no_xp_if_below_threshold": true
+      }
+    },
+    "unit_completion": {
+      "completion_rule": "Award unit completion only when both listening recordings, all three grammar sections, the reading passage, both speaking prompts, the writing task, and the final assessment meet their individual scoring thresholds."
+    }
   }
- }
 }
