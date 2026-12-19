@@ -270,3 +270,4 @@ body{padding-bottom:calc(118px + env(safe-area-inset-bottom))}
 html[data-theme="dark"] .sheet .in{background:var(--card)}
 html[data-theme="dark"] .seg2{background:transparent}
 html[data-theme="dark"] .seg2 button.on{background:rgba(47,168,148,.16);color:var(--teal)}
+.fcmedia .emoji{display:inline-block;width:auto}
