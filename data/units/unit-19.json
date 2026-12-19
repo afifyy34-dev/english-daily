@@ -1,0 +1,1509 @@
+{
+  "unit": 19,
+  "title": "Presentations and Numbers",
+  "objectives": [
+    "Talk about numbers, percentages and simple changes in data.",
+    "Describe a chart and say what the numbers show.",
+    "Use the passive voice in the present simple and the past simple.",
+    "Report what someone said about the numbers with say and tell.",
+    "Join ideas with because, so, but, however and although.",
+    "Understand two short presentations with numbers.",
+    "Give the opening of a presentation and write a short summary of a chart."
+  ],
+  "words": [
+    {
+      "word": "present",
+      "pos": "verb",
+      "meaning_ar": "يعرض",
+      "synonym": "show",
+      "antonym": "",
+      "sentence": "I will present the results in five minutes.",
+      "emoji": "🎤"
+    },
+    {
+      "word": "presentation",
+      "pos": "noun",
+      "meaning_ar": "عرض تقديمي",
+      "synonym": "talk",
+      "antonym": "",
+      "sentence": "Her presentation was short and clear.",
+      "emoji": "📊"
+    },
+    {
+      "word": "slide",
+      "pos": "noun",
+      "meaning_ar": "شريحة",
+      "synonym": "page",
+      "antonym": "",
+      "sentence": "The second slide shows the total.",
+      "emoji": "🖼️"
+    },
+    {
+      "word": "chart",
+      "pos": "noun",
+      "meaning_ar": "رسم بياني",
+      "synonym": "diagram",
+      "antonym": "",
+      "sentence": "The chart shows sales for six months.",
+      "emoji": "📈"
+    },
+    {
+      "word": "graph",
+      "pos": "noun",
+      "meaning_ar": "مخطط بياني",
+      "synonym": "chart",
+      "antonym": "",
+      "sentence": "The graph goes up after March.",
+      "emoji": "📉"
+    },
+    {
+      "word": "number",
+      "pos": "noun",
+      "meaning_ar": "رقم",
+      "synonym": "figure",
+      "antonym": "",
+      "sentence": "Write the number in the first box.",
+      "emoji": "🔢"
+    },
+    {
+      "word": "percent",
+      "pos": "noun",
+      "meaning_ar": "بالمائة",
+      "synonym": "per cent",
+      "antonym": "",
+      "sentence": "Twenty percent of customers said no.",
+      "emoji": "％"
+    },
+    {
+      "word": "figure",
+      "pos": "noun",
+      "meaning_ar": "رقم أو إحصائية",
+      "synonym": "number",
+      "antonym": "",
+      "sentence": "The figures are shown on the last slide.",
+      "emoji": "🧮"
+    },
+    {
+      "word": "increase",
+      "pos": "verb",
+      "meaning_ar": "يزيد",
+      "synonym": "go up",
+      "antonym": "decrease",
+      "sentence": "Sales increased by ten percent.",
+      "emoji": "⬆️"
+    },
+    {
+      "word": "decrease",
+      "pos": "verb",
+      "meaning_ar": "ينقص",
+      "synonym": "go down",
+      "antonym": "increase",
+      "sentence": "Costs decreased last year.",
+      "emoji": "⬇️"
+    },
+    {
+      "word": "rise",
+      "pos": "verb",
+      "meaning_ar": "يرتفع",
+      "synonym": "go up",
+      "antonym": "fall",
+      "sentence": "Prices rise every summer.",
+      "emoji": "↗️"
+    },
+    {
+      "word": "fall",
+      "pos": "verb",
+      "meaning_ar": "ينخفض",
+      "synonym": "go down",
+      "antonym": "rise",
+      "sentence": "The number falls after the summer.",
+      "emoji": "↘️"
+    },
+    {
+      "word": "total",
+      "pos": "noun",
+      "meaning_ar": "الإجمالي",
+      "synonym": "sum",
+      "antonym": "",
+      "sentence": "The total was three hundred units.",
+      "emoji": "➕"
+    },
+    {
+      "word": "average",
+      "pos": "noun",
+      "meaning_ar": "المتوسط",
+      "synonym": "mean",
+      "antonym": "",
+      "sentence": "The average answer was four out of five.",
+      "emoji": "⚖️"
+    },
+    {
+      "word": "result",
+      "pos": "noun",
+      "meaning_ar": "نتيجة",
+      "synonym": "outcome",
+      "antonym": "",
+      "sentence": "The results were good this year.",
+      "emoji": "🏁"
+    },
+    {
+      "word": "data",
+      "pos": "noun",
+      "meaning_ar": "بيانات",
+      "synonym": "information",
+      "antonym": "",
+      "sentence": "The data was checked twice.",
+      "emoji": "💾"
+    },
+    {
+      "word": "survey",
+      "pos": "noun",
+      "meaning_ar": "استبيان",
+      "synonym": "questionnaire",
+      "antonym": "",
+      "sentence": "Two hundred people completed the survey.",
+      "emoji": "📝"
+    },
+    {
+      "word": "audience",
+      "pos": "noun",
+      "meaning_ar": "الجمهور",
+      "synonym": "listeners",
+      "antonym": "",
+      "sentence": "The audience asked three questions.",
+      "emoji": "👥"
+    },
+    {
+      "word": "screen",
+      "pos": "noun",
+      "meaning_ar": "شاشة",
+      "synonym": "display",
+      "antonym": "",
+      "sentence": "The numbers are on the screen now.",
+      "emoji": "🖥️"
+    },
+    {
+      "word": "explain",
+      "pos": "verb",
+      "meaning_ar": "يشرح",
+      "synonym": "describe",
+      "antonym": "",
+      "sentence": "Could you explain the second figure?",
+      "emoji": "🗨️"
+    },
+    {
+      "word": "show",
+      "pos": "verb",
+      "meaning_ar": "يُظهر",
+      "synonym": "display",
+      "antonym": "hide",
+      "sentence": "This slide shows the main result.",
+      "emoji": "👁️"
+    },
+    {
+      "word": "main",
+      "pos": "adjective",
+      "meaning_ar": "رئيسي",
+      "synonym": "most important",
+      "antonym": "minor",
+      "sentence": "The main point is the price.",
+      "emoji": "⭐"
+    },
+    {
+      "word": "half",
+      "pos": "noun",
+      "meaning_ar": "نصف",
+      "synonym": "fifty percent",
+      "antonym": "",
+      "sentence": "Half of the people said yes.",
+      "emoji": "➗"
+    },
+    {
+      "word": "double",
+      "pos": "verb",
+      "meaning_ar": "يُضاعف",
+      "synonym": "increase twice",
+      "antonym": "halve",
+      "sentence": "The number doubled in two years.",
+      "emoji": "✖️"
+    },
+    {
+      "word": "compare",
+      "pos": "verb",
+      "meaning_ar": "يقارن",
+      "synonym": "contrast",
+      "antonym": "",
+      "sentence": "Compare the two charts, please.",
+      "emoji": "🔍"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "The Passive Voice in the Present Simple and the Past Simple",
+      "explanation": "The passive is be and a past participle. In the present simple use is or are: The results are shown on the slide. In the past simple use was or were: The survey was completed in March. Use the passive when the result is more important than the person, or when we do not know who did the action. Add by and a person when the person matters: The figures were checked by the manager. The negative is isn't, aren't, wasn't or weren't and a past participle. For a question, put is, are, was or were first: Was the survey finished?",
+      "examples": [
+        "The figures are shown in the chart.",
+        "The survey was completed in March.",
+        "The data wasn't checked before the call.",
+        "Were the numbers correct?",
+        "The results were explained by the manager."
+      ],
+      "exercises": [
+        {
+          "id": "U19-G1-E1",
+          "type": "multiple_choice",
+          "question": "The figures ___ shown on the second slide.",
+          "options": [
+            "are",
+            "is",
+            "was",
+            "be"
+          ],
+          "answer": "are"
+        },
+        {
+          "id": "U19-G1-E2",
+          "type": "multiple_choice",
+          "question": "The survey ___ completed last month.",
+          "options": [
+            "was",
+            "were",
+            "is",
+            "are"
+          ],
+          "answer": "was"
+        },
+        {
+          "id": "U19-G1-E3",
+          "type": "multiple_choice",
+          "question": "The numbers ___ checked before the presentation yesterday.",
+          "options": [
+            "were",
+            "was",
+            "is",
+            "are"
+          ],
+          "answer": "were"
+        },
+        {
+          "id": "U19-G1-E4",
+          "type": "fill_blank",
+          "question": "The chart ___ explained by the manager yesterday. (was / were)",
+          "options": [],
+          "answer": "was"
+        },
+        {
+          "id": "U19-G1-E5",
+          "type": "fill_blank",
+          "question": "The results ___ shown at the end. (are / is)",
+          "options": [],
+          "answer": "are"
+        }
+      ]
+    },
+    {
+      "title": "Linking Words for Reason and Contrast in Presentations",
+      "explanation": "Use because to give a reason and so to show a result: Sales increased because the price was lower. The price was lower, so sales increased. Use but in the middle of a sentence and however at the start of a new sentence to contrast two ideas: The first chart is clear, but the second one is difficult. The first chart is clear. However, the second one is difficult. Use although with a subject and a verb: Although the numbers were low, the team was happy.",
+      "examples": [
+        "Sales increased because the new price was lower.",
+        "The data was old, so we did not use it.",
+        "The chart is simple, but the numbers are not exact.",
+        "The first half was good. However, the second half was weak.",
+        "Although the survey was small, the results were clear."
+      ],
+      "exercises": [
+        {
+          "id": "U19-G2-E1",
+          "type": "multiple_choice",
+          "question": "Sales increased ___ the price was lower.",
+          "options": [
+            "because",
+            "but",
+            "so",
+            "however"
+          ],
+          "answer": "because"
+        },
+        {
+          "id": "U19-G2-E2",
+          "type": "multiple_choice",
+          "question": "The data was old, ___ we did not use it.",
+          "options": [
+            "so",
+            "because",
+            "although",
+            "but"
+          ],
+          "answer": "so"
+        },
+        {
+          "id": "U19-G2-E3",
+          "type": "multiple_choice",
+          "question": "The chart is clear, ___ the numbers are not exact.",
+          "options": [
+            "but",
+            "because",
+            "so",
+            "although"
+          ],
+          "answer": "but"
+        },
+        {
+          "id": "U19-G2-E4",
+          "type": "fill_blank",
+          "question": "___ the survey was small, the results were clear. (Although / However)",
+          "options": [],
+          "answer": "Although"
+        },
+        {
+          "id": "U19-G2-E5",
+          "type": "fill_blank",
+          "question": "The first half was good. ___ , the second half was weak. (However / Because)",
+          "options": [],
+          "answer": "However"
+        }
+      ]
+    },
+    {
+      "title": "Reported Speech: Say and Tell",
+      "explanation": "Use say when you do not name the person: He said the numbers were good. Use tell when you name the person: He told me the numbers were good. Do not use say with me: He said me is wrong. In reported speech the verb often moves back: are becomes were, is becomes was, will becomes would, can becomes could. We can leave out that. Use told us or told them for a group.",
+      "examples": [
+        "She said the results were ready.",
+        "She told me the survey was small.",
+        "He said the chart was easy to read.",
+        "They told us the numbers would change.",
+        "The manager said she could explain the figures."
+      ],
+      "exercises": [
+        {
+          "id": "U19-G3-E1",
+          "type": "multiple_choice",
+          "question": "She ___ me the results were ready.",
+          "options": [
+            "told",
+            "said",
+            "spoke",
+            "asked"
+          ],
+          "answer": "told"
+        },
+        {
+          "id": "U19-G3-E2",
+          "type": "multiple_choice",
+          "question": "He ___ the numbers were correct.",
+          "options": [
+            "said",
+            "told",
+            "spoke",
+            "asked"
+          ],
+          "answer": "said"
+        },
+        {
+          "id": "U19-G3-E3",
+          "type": "multiple_choice",
+          "question": "They told us they ___ send the data.",
+          "options": [
+            "would",
+            "will",
+            "can",
+            "are"
+          ],
+          "answer": "would"
+        },
+        {
+          "id": "U19-G3-E4",
+          "type": "fill_blank",
+          "question": "The manager ___ the figures were low. (said / told)",
+          "options": [],
+          "answer": "said"
+        },
+        {
+          "id": "U19-G3-E5",
+          "type": "fill_blank",
+          "question": "She ___ us the survey was finished. (told / said)",
+          "options": [],
+          "answer": "told"
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "id": "U19-L1",
+      "title": "The Sales Chart",
+      "script": "Presenter: Good morning, everyone. This slide shows our sales for the first half of the year. In January we sold two hundred units. In June we sold three hundred units. The total increased by fifty percent. The main reason is the new price: it was lower, so more customers bought the product. However, the average order was smaller. The figures are shown in the blue chart on the screen. Are there any questions?",
+      "questions": [
+        {
+          "id": "U19-L1-Q1",
+          "type": "multiple_choice",
+          "question": "What does the slide show?",
+          "options": [
+            "Sales for the first half of the year",
+            "Sales for one month",
+            "The new price list",
+            "The number of customers"
+          ],
+          "answer": "Sales for the first half of the year"
+        },
+        {
+          "id": "U19-L1-Q2",
+          "type": "multiple_choice",
+          "question": "How many units were sold in January?",
+          "options": [
+            "Two hundred",
+            "Three hundred",
+            "Fifty",
+            "One hundred"
+          ],
+          "answer": "Two hundred"
+        },
+        {
+          "id": "U19-L1-Q3",
+          "type": "multiple_choice",
+          "question": "How many units were sold in June?",
+          "options": [
+            "Three hundred",
+            "Two hundred",
+            "Five hundred",
+            "Three thousand"
+          ],
+          "answer": "Three hundred"
+        },
+        {
+          "id": "U19-L1-Q4",
+          "type": "multiple_choice",
+          "question": "By how much did the total increase?",
+          "options": [
+            "Fifty percent",
+            "Fifteen percent",
+            "Five percent",
+            "One hundred percent"
+          ],
+          "answer": "Fifty percent"
+        },
+        {
+          "id": "U19-L1-Q5",
+          "type": "multiple_choice",
+          "question": "Why did more customers buy the product?",
+          "options": [
+            "The price was lower",
+            "The product was bigger",
+            "The chart was blue",
+            "The orders were smaller"
+          ],
+          "answer": "The price was lower"
+        }
+      ]
+    },
+    {
+      "id": "U19-L2",
+      "title": "The Survey Results",
+      "script": "Mona: Karim, can I show you the survey results?\nKarim: Yes, please. How many people answered?\nMona: Two hundred people completed the survey. Half of them were customers, and half were from other companies.\nKarim: And what was the main result?\nMona: Eighty percent said the service was good, but only twenty percent said it was fast.\nKarim: So speed is the problem. The numbers are shown on the last slide, right?\nMona: Yes. And the average answer was four out of five.",
+      "questions": [
+        {
+          "id": "U19-L2-Q1",
+          "type": "multiple_choice",
+          "question": "How many people completed the survey?",
+          "options": [
+            "Two hundred",
+            "Eighty",
+            "Twenty",
+            "Four hundred"
+          ],
+          "answer": "Two hundred"
+        },
+        {
+          "id": "U19-L2-Q2",
+          "type": "multiple_choice",
+          "question": "Who answered the survey?",
+          "options": [
+            "Half customers and half people from other companies",
+            "Only customers",
+            "Only new customers",
+            "Only managers"
+          ],
+          "answer": "Half customers and half people from other companies"
+        },
+        {
+          "id": "U19-L2-Q3",
+          "type": "multiple_choice",
+          "question": "What percentage said the service was good?",
+          "options": [
+            "Eighty percent",
+            "Twenty percent",
+            "Fifty percent",
+            "Four percent"
+          ],
+          "answer": "Eighty percent"
+        },
+        {
+          "id": "U19-L2-Q4",
+          "type": "multiple_choice",
+          "question": "What is the problem?",
+          "options": [
+            "Speed",
+            "Price",
+            "The survey size",
+            "The last slide"
+          ],
+          "answer": "Speed"
+        },
+        {
+          "id": "U19-L2-Q5",
+          "type": "multiple_choice",
+          "question": "What was the average answer?",
+          "options": [
+            "Four out of five",
+            "Five out of five",
+            "Two out of five",
+            "Eighty out of a hundred"
+          ],
+          "answer": "Four out of five"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "U19-R1",
+      "title": "A Short Presentation",
+      "text": "Karim gives a short presentation every month. He uses four slides and he speaks for ten minutes. The first slide shows the main numbers for the month, and the last slide shows the next step. Before the presentation, the figures are checked by two people because one wrong number can change the story. Last month Karim presented the results of a customer survey. Two hundred people answered it, and half of them were customers. Eighty percent said the service was good, but only twenty percent said it was fast. Karim said the average answer was four out of five. The audience asked three questions, and one person suggested a new plan for faster answers. Karim wrote the suggestion in his notes and sent a summary by email the same day.",
+      "questions": [
+        {
+          "id": "U19-R1-Q1",
+          "type": "multiple_choice",
+          "question": "How often does Karim give a presentation?",
+          "options": [
+            "Every month",
+            "Every week",
+            "Every day",
+            "Every year"
+          ],
+          "answer": "Every month"
+        },
+        {
+          "id": "U19-R1-Q2",
+          "type": "multiple_choice",
+          "question": "How long does he speak?",
+          "options": [
+            "Ten minutes",
+            "Twenty minutes",
+            "Four minutes",
+            "Half an hour"
+          ],
+          "answer": "Ten minutes"
+        },
+        {
+          "id": "U19-R1-Q3",
+          "type": "multiple_choice",
+          "question": "Who checks the figures before the presentation?",
+          "options": [
+            "Two people",
+            "Karim only",
+            "The audience",
+            "One customer"
+          ],
+          "answer": "Two people"
+        },
+        {
+          "id": "U19-R1-Q4",
+          "type": "multiple_choice",
+          "question": "How many people answered the survey?",
+          "options": [
+            "Two hundred",
+            "Eighty",
+            "Twenty",
+            "Four"
+          ],
+          "answer": "Two hundred"
+        },
+        {
+          "id": "U19-R1-Q5",
+          "type": "multiple_choice",
+          "question": "What did only twenty percent of people say?",
+          "options": [
+            "That the service was fast",
+            "That the service was good",
+            "That the price was low",
+            "That the survey was long"
+          ],
+          "answer": "That the service was fast"
+        },
+        {
+          "id": "U19-R1-Q6",
+          "type": "multiple_choice",
+          "question": "What did Karim do after the presentation?",
+          "options": [
+            "He sent a summary by email",
+            "He changed the slides",
+            "He called the audience",
+            "He wrote a new survey"
+          ],
+          "answer": "He sent a summary by email"
+        }
+      ]
+    }
+  ],
+  "speaking": [
+    {
+      "id": "U19-S1",
+      "prompt": "Describe some simple numbers from your work or your week. Say what the numbers are, what increased or decreased, and why. Use at least two number expressions and the passive voice once.",
+      "target_seconds": 60,
+      "key_phrases": [
+        "The number is",
+        "The total was",
+        "It increased by",
+        "It fell by",
+        "Because",
+        "The figures are shown"
+      ]
+    },
+    {
+      "id": "U19-S2",
+      "prompt": "Give the opening of a short presentation. Greet the audience, say what you will show, explain one figure from a chart, and invite questions.",
+      "target_seconds": 50,
+      "key_phrases": [
+        "Good morning, everyone",
+        "This slide shows",
+        "I will explain",
+        "The figure is",
+        "Are there any questions?"
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "U19-W1",
+      "prompt": "Write a short summary of a chart or a survey for your manager (90-110 words). Say what the chart shows, give two numbers, explain one increase or decrease and why it happened, and finish with the main point.",
+      "min_words": 90
+    }
+  ],
+  "assessment": [
+    {
+      "id": "U19-A1",
+      "type": "multiple_choice",
+      "question": "Fill the gap: The results ___ shown on the last slide.",
+      "options": [
+        "are",
+        "is",
+        "was",
+        "be"
+      ],
+      "answer": "are"
+    },
+    {
+      "id": "U19-A2",
+      "type": "multiple_choice",
+      "question": "The survey ___ completed in March. Choose was or were.",
+      "options": [
+        "was",
+        "were",
+        "is",
+        "are"
+      ],
+      "answer": "was"
+    },
+    {
+      "id": "U19-A3",
+      "type": "multiple_choice",
+      "question": "In the report: The figures ___ checked last week.",
+      "options": [
+        "were",
+        "was",
+        "is",
+        "are"
+      ],
+      "answer": "were"
+    },
+    {
+      "id": "U19-A4",
+      "type": "multiple_choice",
+      "question": "Why did sales increase? ___ the price was lower.",
+      "options": [
+        "Because",
+        "But",
+        "However",
+        "Although"
+      ],
+      "answer": "Because"
+    },
+    {
+      "id": "U19-A5",
+      "type": "multiple_choice",
+      "question": "Which word means 'انخفاض'?",
+      "options": [
+        "Decrease",
+        "Increase",
+        "Total",
+        "Average"
+      ],
+      "answer": "Decrease"
+    },
+    {
+      "id": "U19-A6",
+      "type": "multiple_choice",
+      "question": "Which word means 'رسم بياني'?",
+      "options": [
+        "Chart",
+        "Screen",
+        "Slide",
+        "Survey"
+      ],
+      "answer": "Chart"
+    },
+    {
+      "id": "U19-A7",
+      "type": "multiple_choice",
+      "question": "What is half of two hundred?",
+      "options": [
+        "One hundred",
+        "Fifty",
+        "Two hundred",
+        "Four hundred"
+      ],
+      "answer": "One hundred"
+    },
+    {
+      "id": "U19-A8",
+      "type": "multiple_choice",
+      "question": "Complete the report: She said the numbers ___ correct.",
+      "options": [
+        "were",
+        "are",
+        "be",
+        "was"
+      ],
+      "answer": "were"
+    },
+    {
+      "id": "U19-A9",
+      "type": "multiple_choice",
+      "question": "Complete the sentence: He told ___ the survey was small.",
+      "options": [
+        "me",
+        "said",
+        "spoke",
+        "to"
+      ],
+      "answer": "me"
+    },
+    {
+      "id": "U19-A10",
+      "type": "multiple_choice",
+      "question": "Which sentence describes a change in numbers?",
+      "options": [
+        "Sales rose by ten percent.",
+        "The slide is blue.",
+        "I like the chart.",
+        "The room was full."
+      ],
+      "answer": "Sales rose by ten percent."
+    }
+  ],
+  "scoring": {
+    "normalization": {
+      "trim_whitespace": true,
+      "case_insensitive": true,
+      "collapse_internal_whitespace": true,
+      "ignore_terminal_punctuation": true
+    },
+    "listening": [
+      {
+        "recording_id": "U19-L1",
+        "question_ids": [
+          "U19-L1-Q1",
+          "U19-L1-Q2",
+          "U19-L1-Q3",
+          "U19-L1-Q4",
+          "U19-L1-Q5"
+        ],
+        "correct_answers": {
+          "U19-L1-Q1": [
+            "Sales for the first half of the year"
+          ],
+          "U19-L1-Q2": [
+            "Two hundred"
+          ],
+          "U19-L1-Q3": [
+            "Three hundred"
+          ],
+          "U19-L1-Q4": [
+            "Fifty percent"
+          ],
+          "U19-L1-Q5": [
+            "The price was lower"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "recording_id": "U19-L2",
+        "question_ids": [
+          "U19-L2-Q1",
+          "U19-L2-Q2",
+          "U19-L2-Q3",
+          "U19-L2-Q4",
+          "U19-L2-Q5"
+        ],
+        "correct_answers": {
+          "U19-L2-Q1": [
+            "Two hundred"
+          ],
+          "U19-L2-Q2": [
+            "Half customers and half people from other companies"
+          ],
+          "U19-L2-Q3": [
+            "Eighty percent"
+          ],
+          "U19-L2-Q4": [
+            "Speed"
+          ],
+          "U19-L2-Q5": [
+            "Four out of five"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "exercise_ids": [
+          "U19-G1-E1",
+          "U19-G1-E2",
+          "U19-G1-E3",
+          "U19-G1-E4",
+          "U19-G1-E5"
+        ],
+        "correct_answers": {
+          "U19-G1-E1": [
+            "are"
+          ],
+          "U19-G1-E2": [
+            "was"
+          ],
+          "U19-G1-E3": [
+            "were"
+          ],
+          "U19-G1-E4": [
+            "was"
+          ],
+          "U19-G1-E5": [
+            "are"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U19-G2-E1",
+          "U19-G2-E2",
+          "U19-G2-E3",
+          "U19-G2-E4",
+          "U19-G2-E5"
+        ],
+        "correct_answers": {
+          "U19-G2-E1": [
+            "because"
+          ],
+          "U19-G2-E2": [
+            "so"
+          ],
+          "U19-G2-E3": [
+            "but"
+          ],
+          "U19-G2-E4": [
+            "Although"
+          ],
+          "U19-G2-E5": [
+            "However"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U19-G3-E1",
+          "U19-G3-E2",
+          "U19-G3-E3",
+          "U19-G3-E4",
+          "U19-G3-E5"
+        ],
+        "correct_answers": {
+          "U19-G3-E1": [
+            "told"
+          ],
+          "U19-G3-E2": [
+            "said"
+          ],
+          "U19-G3-E3": [
+            "would"
+          ],
+          "U19-G3-E4": [
+            "said"
+          ],
+          "U19-G3-E5": [
+            "told"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "speaking": [
+      {
+        "prompt_id": "U19-S1",
+        "required_elements": [
+          {
+            "element": "numbers",
+            "phrase_groups": [
+              [
+                "the number",
+                "the total",
+                "percent",
+                "half",
+                "the average",
+                "the figure",
+                "hundred"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "change",
+            "phrase_groups": [
+              [
+                "increased",
+                "decreased",
+                "rose",
+                "fell",
+                "went up",
+                "went down",
+                "doubled"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "reason",
+            "phrase_groups": [
+              [
+                "because",
+                "so",
+                "that is why"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "passive",
+            "phrase_groups": [
+              [
+                "are shown",
+                "is shown",
+                "was shown",
+                "were shown",
+                "was completed",
+                "were checked"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 4,
+        "minimum_intelligible_words": 45,
+        "required_phrase_groups": [
+          {
+            "group_id": "numbers",
+            "accepted_patterns": [
+              "the number",
+              "the total",
+              "percent",
+              "half",
+              "the average",
+              "the figure",
+              "hundred"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "group_id": "change",
+            "accepted_patterns": [
+              "increased",
+              "decreased",
+              "rose",
+              "fell",
+              "went up",
+              "went down",
+              "doubled"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "reason",
+            "accepted_patterns": [
+              "because",
+              "so",
+              "that is why"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "passive",
+            "accepted_patterns": [
+              "are shown",
+              "is shown",
+              "was shown",
+              "were shown",
+              "was completed",
+              "were checked"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 45 intelligible words.",
+          "Fewer than two number expressions are detected.",
+          "No increase or decrease is described.",
+          "No reason with because, so or that is why is detected.",
+          "No passive phrase is detected."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 45 AND detected_required_elements >= 4 AND numbers_matches >= 2 AND change_matches >= 1 AND reason_matches >= 1 AND passive_matches >= 1",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation of numbers",
+            "Natural fluency",
+            "Whether the numbers are accurate",
+            "Clarity of the explanation"
+          ],
+          "closest_checkable_proxy": "Check the number expressions, the change, the reason and one passive phrase; do not treat keyword detection as a complete speaking assessment."
+        }
+      },
+      {
+        "prompt_id": "U19-S2",
+        "required_elements": [
+          {
+            "element": "opening",
+            "phrase_groups": [
+              [
+                "good morning",
+                "good afternoon",
+                "hello everyone",
+                "thank you for coming"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "what_you_will_show",
+            "phrase_groups": [
+              [
+                "i will show",
+                "i want to show",
+                "this slide shows",
+                "look at the chart",
+                "i will explain"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "figure",
+            "phrase_groups": [
+              [
+                "percent",
+                "the number",
+                "the total",
+                "the average",
+                "half",
+                "the figure"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "invitation",
+            "phrase_groups": [
+              [
+                "any questions",
+                "questions at the end",
+                "please ask",
+                "do you have a question"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 4,
+        "minimum_intelligible_words": 40,
+        "required_phrase_groups": [
+          {
+            "group_id": "opening",
+            "accepted_patterns": [
+              "good morning",
+              "good afternoon",
+              "hello everyone",
+              "thank you for coming"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "what_you_will_show",
+            "accepted_patterns": [
+              "i will show",
+              "i want to show",
+              "this slide shows",
+              "look at the chart",
+              "i will explain"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "figure",
+            "accepted_patterns": [
+              "percent",
+              "the number",
+              "the total",
+              "the average",
+              "half",
+              "the figure"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "invitation",
+            "accepted_patterns": [
+              "any questions",
+              "questions at the end",
+              "please ask",
+              "do you have a question"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 40 intelligible words.",
+          "No greeting is detected.",
+          "No statement about what the presentation will show is detected.",
+          "No figure is given.",
+          "No invitation to ask questions is detected."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 40 AND detected_required_elements >= 4 AND opening_matches >= 1 AND what_you_will_show_matches >= 1 AND figure_matches >= 1 AND invitation_matches >= 1",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Natural delivery",
+            "Whether the figure is explained correctly"
+          ],
+          "closest_checkable_proxy": "Check the greeting, the plan for the presentation, one figure and the invitation; human review is needed for delivery."
+        }
+      }
+    ],
+    "writing": [
+      {
+        "task_id": "U19-W1",
+        "minimum_words": 90,
+        "minimum_sentences": 8,
+        "maximum_identical_sentences": 1,
+        "required_elements": [
+          {
+            "element": "chart_reference",
+            "phrase_groups": [
+              [
+                "chart",
+                "slide",
+                "graph",
+                "survey",
+                "the figures"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "numbers",
+            "phrase_groups": [
+              [
+                "percent",
+                "the number",
+                "the total",
+                "the average",
+                "half"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "change",
+            "phrase_groups": [
+              [
+                "increased",
+                "decreased",
+                "rose",
+                "fell",
+                "went up",
+                "went down",
+                "doubled"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "reason",
+            "phrase_groups": [
+              [
+                "because",
+                "so",
+                "that is why"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "passive",
+            "phrase_groups": [
+              [
+                "are shown",
+                "is shown",
+                "was shown",
+                "were shown",
+                "was completed",
+                "were checked"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 5,
+        "required_vocabulary": [
+          "present",
+          "presentation",
+          "slide",
+          "chart",
+          "number",
+          "percent",
+          "increase",
+          "decrease",
+          "total",
+          "result"
+        ],
+        "minimum_required_vocabulary_count": 6,
+        "required_grammar_patterns": [
+          {
+            "pattern_id": "article",
+            "accepted_patterns": [
+              "a chart",
+              "the chart",
+              "a survey",
+              "the survey",
+              "the slide",
+              "a number",
+              "the total",
+              "the result"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "pattern_id": "plural_noun",
+            "accepted_patterns": [
+              "numbers",
+              "results",
+              "figures",
+              "people",
+              "customers",
+              "slides",
+              "surveys",
+              "percentages"
+            ],
+            "minimum_matches": 2
+          }
+        ],
+        "structure_checklist": [
+          {
+            "element": "what_the_chart_shows",
+            "required_elements": [
+              "chart_reference"
+            ]
+          },
+          {
+            "element": "numbers_and_change",
+            "required_elements": [
+              "numbers",
+              "change"
+            ]
+          },
+          {
+            "element": "reason",
+            "required_elements": [
+              "reason"
+            ]
+          },
+          {
+            "element": "passive_reporting",
+            "required_elements": [
+              "passive"
+            ]
+          }
+        ],
+        "fail_conditions": [
+          "Text is empty or contains fewer than 90 words.",
+          "Text contains fewer than 8 detectable sentences.",
+          "Fewer than five required content elements are detected.",
+          "Fewer than six distinct required vocabulary items are detected.",
+          "Fewer than two accepted article patterns are detected.",
+          "Fewer than two plural noun patterns are detected.",
+          "Two or more sentences are identical after normalization.",
+          "More than 50 percent of the text is an exact continuous copy of the task prompt."
+        ],
+        "xp_rule": {
+          "award_xp_if": "word_count >= 90 AND sentence_count >= 8 AND detected_required_elements >= 5 AND distinct_required_vocabulary_count >= 6 AND article_matches >= 2 AND plural_noun_matches >= 2 AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Keyword and phrase matching, sentence-boundary counting, vocabulary counting, and duplicate-text detection.",
+          "not_automatically_assessed": [
+            "Full grammatical accuracy",
+            "Natural summary flow",
+            "Whether the numbers are accurate"
+          ],
+          "closest_checkable_proxy": "Evaluate only the explicit checklist and patterns; do not label the whole summary grammatically correct because the checklist is complete."
+        }
+      }
+    ],
+    "reading": [
+      {
+        "passage_id": "U19-R1",
+        "question_ids": [
+          "U19-R1-Q1",
+          "U19-R1-Q2",
+          "U19-R1-Q3",
+          "U19-R1-Q4",
+          "U19-R1-Q5",
+          "U19-R1-Q6"
+        ],
+        "correct_answers": {
+          "U19-R1-Q1": [
+            "Every month"
+          ],
+          "U19-R1-Q2": [
+            "Ten minutes"
+          ],
+          "U19-R1-Q3": [
+            "Two people"
+          ],
+          "U19-R1-Q4": [
+            "Two hundred"
+          ],
+          "U19-R1-Q5": [
+            "That the service was fast"
+          ],
+          "U19-R1-Q6": [
+            "He sent a summary by email"
+          ]
+        },
+        "min_correct": 5,
+        "total_questions": 6,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 5",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "assessment": {
+      "question_ids": [
+        "U19-A1",
+        "U19-A2",
+        "U19-A3",
+        "U19-A4",
+        "U19-A5",
+        "U19-A6",
+        "U19-A7",
+        "U19-A8",
+        "U19-A9",
+        "U19-A10"
+      ],
+      "correct_answers": {
+        "U19-A1": [
+          "are"
+        ],
+        "U19-A2": [
+          "was"
+        ],
+        "U19-A3": [
+          "were"
+        ],
+        "U19-A4": [
+          "Because"
+        ],
+        "U19-A5": [
+          "Decrease"
+        ],
+        "U19-A6": [
+          "Chart"
+        ],
+        "U19-A7": [
+          "One hundred"
+        ],
+        "U19-A8": [
+          "were"
+        ],
+        "U19-A9": [
+          "me"
+        ],
+        "U19-A10": [
+          "Sales rose by ten percent."
+        ]
+      },
+      "min_correct": 8,
+      "total_questions": 10,
+      "xp_rule": {
+        "award_xp_if": "correct_count >= 8",
+        "xp": 30,
+        "no_xp_if_below_threshold": true
+      }
+    },
+    "unit_completion": {
+      "completion_rule": "Award unit completion only when both listening recordings, all three grammar sections, the reading passage, both speaking prompts, the writing task, and the final assessment meet their individual scoring thresholds."
+    }
+  }
+}

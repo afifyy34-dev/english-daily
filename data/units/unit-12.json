@@ -1,0 +1,1528 @@
+{
+ "unit": 12,
+ "title": "Closing a Call",
+ "objectives": [
+  "Summarise a call and check the details with the customer.",
+  "Confirm the next steps and the time of the next contact.",
+  "Choose between must, have to and should at the end of a call.",
+  "Use going to for the steps you agreed with the customer.",
+  "Use the past simple to summarise what happened in the call.",
+  "Understand the end of a call and the details the agent confirmed.",
+  "Close a call politely in speech and write a short summary note."
+ ],
+ "words": [
+  {
+   "word": "summary",
+   "pos": "noun",
+   "meaning_ar": "ملخص",
+   "synonym": "short report",
+   "antonym": "",
+   "sentence": "I sent a short summary by email.",
+   "emoji": "📋"
+  },
+  {
+   "word": "summarize",
+   "pos": "verb",
+   "meaning_ar": "يلخص",
+   "synonym": "give the main points",
+   "antonym": "",
+   "sentence": "Please summarize the call in three lines.",
+   "emoji": "✍️"
+  },
+  {
+   "word": "note",
+   "pos": "noun",
+   "meaning_ar": "ملاحظة",
+   "synonym": "written record",
+   "antonym": "",
+   "sentence": "I wrote a note before I closed the call.",
+   "emoji": "📝"
+  },
+  {
+   "word": "action",
+   "pos": "noun",
+   "meaning_ar": "إجراء",
+   "synonym": "step",
+   "antonym": "",
+   "sentence": "The next action is a call on Monday.",
+   "emoji": "▶️"
+  },
+  {
+   "word": "next step",
+   "pos": "noun",
+   "meaning_ar": "الخطوة التالية",
+   "synonym": "action",
+   "antonym": "",
+   "sentence": "The next step is to send the form.",
+   "emoji": "➡️"
+  },
+  {
+   "word": "confirm",
+   "pos": "verb",
+   "meaning_ar": "يؤكد",
+   "synonym": "check and agree",
+   "antonym": "cancel",
+   "sentence": "Can you confirm your address, please?",
+   "emoji": "✅"
+  },
+  {
+   "word": "resolution",
+   "pos": "noun",
+   "meaning_ar": "حل نهائي",
+   "synonym": "solution",
+   "antonym": "",
+   "sentence": "The customer was happy with the resolution.",
+   "emoji": "🏁"
+  },
+  {
+   "word": "resolved",
+   "pos": "adjective",
+   "meaning_ar": "تم حله",
+   "synonym": "solved",
+   "antonym": "open",
+   "sentence": "The problem is resolved now.",
+   "emoji": "✔️"
+  },
+  {
+   "word": "satisfied",
+   "pos": "adjective",
+   "meaning_ar": "راضٍ",
+   "synonym": "happy",
+   "antonym": "unhappy",
+   "sentence": "The customer was satisfied at the end of the call.",
+   "emoji": "😊"
+  },
+  {
+   "word": "thank",
+   "pos": "verb",
+   "meaning_ar": "يشكر",
+   "synonym": "say thank you",
+   "antonym": "",
+   "sentence": "I thanked the customer for her patience.",
+   "emoji": "🙏"
+  },
+  {
+   "word": "goodbye",
+   "pos": "noun",
+   "meaning_ar": "وداعًا",
+   "synonym": "bye",
+   "antonym": "hello",
+   "sentence": "She said goodbye and hung up.",
+   "emoji": "👋"
+  },
+  {
+   "word": "survey",
+   "pos": "noun",
+   "meaning_ar": "استبيان",
+   "synonym": "question list",
+   "antonym": "",
+   "sentence": "You will receive a short survey after the call.",
+   "emoji": "📊"
+  },
+  {
+   "word": "feedback",
+   "pos": "noun",
+   "meaning_ar": "تقييم أو ملاحظات",
+   "synonym": "comments",
+   "antonym": "",
+   "sentence": "Your feedback helps our team.",
+   "emoji": "💬"
+  },
+  {
+   "word": "rating",
+   "pos": "noun",
+   "meaning_ar": "تقييم بالدرجات",
+   "synonym": "score",
+   "antonym": "",
+   "sentence": "Please give the call a rating from one to five.",
+   "emoji": "⭐"
+  },
+  {
+   "word": "reference number",
+   "pos": "noun",
+   "meaning_ar": "رقم مرجعي",
+   "synonym": "case number",
+   "antonym": "",
+   "sentence": "Your reference number is R four seven two one.",
+   "emoji": "🔢"
+  },
+  {
+   "word": "email address",
+   "pos": "noun",
+   "meaning_ar": "عنوان البريد الإلكتروني",
+   "synonym": "email",
+   "antonym": "",
+   "sentence": "Can I confirm your email address?",
+   "emoji": "📧"
+  },
+  {
+   "word": "schedule",
+   "pos": "noun",
+   "meaning_ar": "جدول مواعيد",
+   "synonym": "timetable",
+   "antonym": "",
+   "sentence": "The engineer is on the schedule for Thursday.",
+   "emoji": "🗓️"
+  },
+  {
+   "word": "polite",
+   "pos": "adjective",
+   "meaning_ar": "مؤدب",
+   "synonym": "courteous",
+   "antonym": "rude",
+   "sentence": "Keep your voice polite until the end of the call.",
+   "emoji": "🙂"
+  },
+  {
+   "word": "question",
+   "pos": "noun",
+   "meaning_ar": "سؤال",
+   "synonym": "query",
+   "antonym": "answer",
+   "sentence": "Do you have any questions before we finish?",
+   "emoji": "❓"
+  },
+  {
+   "word": "urgent",
+   "pos": "adjective",
+   "meaning_ar": "عاجل",
+   "synonym": "very important",
+   "antonym": "",
+   "sentence": "This is urgent, so I will call the depot now.",
+   "emoji": "🚨"
+  },
+  {
+   "word": "reminder",
+   "pos": "noun",
+   "meaning_ar": "تذكير",
+   "synonym": "prompt",
+   "antonym": "",
+   "sentence": "I sent the customer a reminder about the appointment.",
+   "emoji": "⏰"
+  },
+  {
+   "word": "website",
+   "pos": "noun",
+   "meaning_ar": "موقع إلكتروني",
+   "synonym": "site",
+   "antonym": "",
+   "sentence": "The form is on our website.",
+   "emoji": "🌐"
+  },
+  {
+   "word": "form",
+   "pos": "noun",
+   "meaning_ar": "استمارة",
+   "synonym": "document to fill in",
+   "antonym": "",
+   "sentence": "Please fill in the form and send it back.",
+   "emoji": "📄"
+  },
+  {
+   "word": "sign",
+   "pos": "verb",
+   "meaning_ar": "يوقّع",
+   "synonym": "write your name",
+   "antonym": "",
+   "sentence": "You must sign the form before Friday.",
+   "emoji": "🖊️"
+  },
+  {
+   "word": "soon",
+   "pos": "adverb",
+   "meaning_ar": "قريبًا",
+   "synonym": "in a short time",
+   "antonym": "later",
+   "sentence": "The engineer will call you soon.",
+   "emoji": "⏱️"
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Must, Have To and Should: Choosing the Right One",
+   "explanation": "Use must for a strong rule or something you tell the customer to do: You must keep the receipt. Use have to for something that is necessary because of a rule or a system: I have to send the form before five. Use should for advice: You should call us when the light is red again. Mustn't means it is not allowed, and don't have to means it is not necessary. At the end of a call, use must and have to for duties and should for a helpful suggestion.",
+   "examples": [
+    "You must give the parcel to the driver.",
+    "I have to close the ticket at six o'clock.",
+    "You should keep this reference number.",
+    "You mustn't sign the form before you read it.",
+    "You don't have to print the email."
+   ],
+   "exercises": [
+    {
+     "id": "U12-G1-E1",
+     "type": "multiple_choice",
+     "question": "All agents ___ finish their notes before they close a call. It is a company rule.",
+     "options": [
+      "have to",
+      "should",
+      "mustn't",
+      "don't have to"
+     ],
+     "answer": "have to"
+    },
+    {
+     "id": "U12-G1-E2",
+     "type": "multiple_choice",
+     "question": "You ___ keep this reference number; it helps you later.",
+     "options": [
+      "should",
+      "mustn't",
+      "don't have to",
+      "have to"
+     ],
+     "answer": "should"
+    },
+    {
+     "id": "U12-G1-E3",
+     "type": "multiple_choice",
+     "question": "You ___ give the customer's code to another person. It is not allowed.",
+     "options": [
+      "mustn't",
+      "don't have to",
+      "should",
+      "have to"
+     ],
+     "answer": "mustn't"
+    },
+    {
+     "id": "U12-G1-E4",
+     "type": "fill_blank",
+     "question": "I ___ to send the summary before five o'clock. (have / has)",
+     "options": [],
+     "answer": "have"
+    },
+    {
+     "id": "U12-G1-E5",
+     "type": "multiple_choice",
+     "question": "You ___ print the email; the reference number is enough.",
+     "options": [
+      "don't have to",
+      "mustn't",
+      "must",
+      "have to"
+     ],
+     "answer": "don't have to"
+    }
+   ]
+  },
+  {
+   "title": "Going To for Next Steps You Have Agreed",
+   "explanation": "At the end of a call, use going to for the steps you and the customer agreed. These steps are already decided, so they are plans, not quick promises: I am going to send the summary by email. We are going to call you on Thursday at ten. Use will for a promise you make in the moment, and going to for a plan that is now fixed. Remember the form: am, is or are, then going to, then the base verb. For questions, put am, is or are before the subject: Are you going to keep the receipt?",
+   "examples": [
+    "I am going to send you the summary today.",
+    "We are going to call you on Thursday.",
+    "She is going to check the ticket tomorrow.",
+    "Are you going to keep the box?",
+    "They are not going to charge you again."
+   ],
+   "exercises": [
+    {
+     "id": "U12-G2-E1",
+     "type": "multiple_choice",
+     "question": "We ___ going to call you on Thursday at ten.",
+     "options": [
+      "are",
+      "will",
+      "do",
+      "have"
+     ],
+     "answer": "are"
+    },
+    {
+     "id": "U12-G2-E2",
+     "type": "multiple_choice",
+     "question": "She ___ going to send the summary by email.",
+     "options": [
+      "is",
+      "are",
+      "will",
+      "has"
+     ],
+     "answer": "is"
+    },
+    {
+     "id": "U12-G2-E3",
+     "type": "fill_blank",
+     "question": "I am going to ___ (send) the reference number now.",
+     "options": [],
+     "answer": "send"
+    },
+    {
+     "id": "U12-G2-E4",
+     "type": "fill_blank",
+     "question": "___ you going to keep the box? (Are / Do)",
+     "options": [],
+     "answer": "Are"
+    },
+    {
+     "id": "U12-G2-E5",
+     "type": "multiple_choice",
+     "question": "They are not ___ to charge you again.",
+     "options": [
+      "going",
+      "go",
+      "went",
+      "gone"
+     ],
+     "answer": "going"
+    }
+   ]
+  },
+  {
+   "title": "Past Simple: Summarising What Happened",
+   "explanation": "At the end of a call, use the past simple to summarise the finished actions: The customer called at nine. I checked the order and I found a problem with the address. Use time words to make the order clear: first, then, after that. Regular verbs add -ed (checked, called) and irregular verbs change (found, said, took, gave). Keep the summary short: one sentence for the problem, one for what you did, and one for the result.",
+   "examples": [
+    "The customer called about a broken table.",
+    "I checked the order and found a wrong address.",
+    "She gave me the reference number.",
+    "We sent the parcel on Monday.",
+    "The engineer fixed the line in the morning."
+   ],
+   "exercises": [
+    {
+     "id": "U12-G3-E1",
+     "type": "multiple_choice",
+     "question": "I ___ the order and found a wrong address.",
+     "options": [
+      "checked",
+      "check",
+      "checking",
+      "checks"
+     ],
+     "answer": "checked"
+    },
+    {
+     "id": "U12-G3-E2",
+     "type": "multiple_choice",
+     "question": "The customer ___ about a broken table.",
+     "options": [
+      "called",
+      "call",
+      "calling",
+      "calls"
+     ],
+     "answer": "called"
+    },
+    {
+     "id": "U12-G3-E3",
+     "type": "fill_blank",
+     "question": "She ___ me the reference number. (give)",
+     "options": [],
+     "answer": "gave"
+    },
+    {
+     "id": "U12-G3-E4",
+     "type": "fill_blank",
+     "question": "We ___ (send) the parcel on Monday.",
+     "options": [],
+     "answer": "sent"
+    },
+    {
+     "id": "U12-G3-E5",
+     "type": "multiple_choice",
+     "question": "The engineer ___ the line in the morning.",
+     "options": [
+      "fixed",
+      "fix",
+      "fixing",
+      "will fix"
+     ],
+     "answer": "fixed"
+    }
+   ]
+  }
+ ],
+ "listening": [
+  {
+   "id": "U12-L1",
+   "title": "Closing the Ticket",
+   "script": "Agent: Thank you for waiting, Mr Adel. I checked your order and I found the problem.\nCustomer: Good. What was it?\nAgent: The address on the order was wrong. The parcel went to your old flat in Nasr City.\nCustomer: Oh, I moved in March. I forgot to change the address.\nAgent: That is fine. We are going to send the parcel to your new address tomorrow morning.\nCustomer: And do I have to pay again?\nAgent: No, you don't have to pay anything. The delivery is free this time.\nCustomer: Good. And what must I do?\nAgent: You must show your passport to the driver. You should also keep this reference number: R four seven two one.\nCustomer: R four seven two one. OK.\nAgent: I am going to send you a summary by email in five minutes. Is there anything else I can help you with?\nCustomer: No, that is all. Thank you.\nAgent: Thank you for calling. Have a good day.",
+   "questions": [
+    {
+     "id": "U12-L1-Q1",
+     "type": "multiple_choice",
+     "question": "What was the problem with the order?",
+     "options": [
+      "The address was wrong",
+      "The parcel arrived broken",
+      "The payment failed",
+      "The order was late"
+     ],
+     "answer": "The address was wrong"
+    },
+    {
+     "id": "U12-L1-Q2",
+     "type": "multiple_choice",
+     "question": "Where did the parcel go?",
+     "options": [
+      "To the customer's old flat in Nasr City",
+      "To the shop",
+      "To the depot in Giza",
+      "To the customer's office"
+     ],
+     "answer": "To the customer's old flat in Nasr City"
+    },
+    {
+     "id": "U12-L1-Q3",
+     "type": "multiple_choice",
+     "question": "When will they send the parcel again?",
+     "options": [
+      "Tomorrow morning",
+      "Today at five",
+      "On Thursday",
+      "Next week"
+     ],
+     "answer": "Tomorrow morning"
+    },
+    {
+     "id": "U12-L1-Q4",
+     "type": "multiple_choice",
+     "question": "What must the customer show the driver?",
+     "options": [
+      "His passport",
+      "His receipt",
+      "His card",
+      "The email"
+     ],
+     "answer": "His passport"
+    },
+    {
+     "id": "U12-L1-Q5",
+     "type": "multiple_choice",
+     "question": "What is the reference number?",
+     "options": [
+      "R 4721",
+      "R 7421",
+      "R 4271",
+      "R 4712"
+     ],
+     "answer": "R 4721"
+    }
+   ]
+  },
+  {
+   "id": "U12-L2",
+   "title": "The End of a Long Call",
+   "script": "Supervisor: Mona, you were on that call for twenty minutes. Is everything closed?\nMona: Yes. The customer called because her card machine did not work for two days.\nSupervisor: Did you find the problem?\nMona: Yes, I did. The cable was out at the back. She moved the machine and the cable was fine again.\nSupervisor: Good. Did you write the notes?\nMona: Yes, I wrote them before I hung up. First I asked three questions, then I checked the line, and after that I explained the steps.\nSupervisor: And the customer?\nMona: She was happy at the end. I gave her the reference number and I promised to call her on Monday to check.\nSupervisor: You should also send the summary to the technical team. It is a new problem for us.\nMona: I am going to send it now. Do I have to write a full report?\nSupervisor: No, you don't have to write a full report. Three lines are enough.\nMona: OK. I will do it before I take the next call.",
+   "questions": [
+    {
+     "id": "U12-L2-Q1",
+     "type": "multiple_choice",
+     "question": "How long was Mona on the call?",
+     "options": [
+      "Twenty minutes",
+      "Ten minutes",
+      "Two days",
+      "Five minutes"
+     ],
+     "answer": "Twenty minutes"
+    },
+    {
+     "id": "U12-L2-Q2",
+     "type": "multiple_choice",
+     "question": "Why did the customer call?",
+     "options": [
+      "Her card machine did not work",
+      "She lost her card",
+      "She wanted a refund",
+      "She wanted a new machine"
+     ],
+     "answer": "Her card machine did not work"
+    },
+    {
+     "id": "U12-L2-Q3",
+     "type": "multiple_choice",
+     "question": "What was the problem?",
+     "options": [
+      "The cable was out",
+      "The screen was broken",
+      "The password was wrong",
+      "The machine was old"
+     ],
+     "answer": "The cable was out"
+    },
+    {
+     "id": "U12-L2-Q4",
+     "type": "multiple_choice",
+     "question": "When will Mona call the customer again?",
+     "options": [
+      "On Monday",
+      "Tomorrow",
+      "In two days",
+      "On Thursday"
+     ],
+     "answer": "On Monday"
+    },
+    {
+     "id": "U12-L2-Q5",
+     "type": "multiple_choice",
+     "question": "What does Mona have to write?",
+     "options": [
+      "Three lines, not a full report",
+      "A full report",
+      "Nothing",
+      "An email to the customer"
+     ],
+     "answer": "Three lines, not a full report"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "id": "U12-R1",
+   "title": "A Good Close",
+   "text": "A good close takes one minute, but customers remember it for a long time. Marwa works in a bank call centre and she closes every call the same way. First she repeats the problem in one sentence: 'You called about a card that did not work in the machine.' Then she says what she did: 'I checked the card and I found a small block on the account.' After that she gives the next step and the time: 'We are going to send a new card on Tuesday.' She also tells the customer what to do: 'You must keep your old card until the new one arrives, and you should call us when the machine says no again.' Finally she gives a reference number and asks one question: 'Is there anything else I can help you with?' Marwa wrote these five steps on a card next to her screen. Her manager says her calls are short, clear and polite.",
+   "questions": [
+    {
+     "id": "U12-R1-Q1",
+     "type": "multiple_choice",
+     "question": "How long does a good close take?",
+     "options": [
+      "One minute",
+      "Five minutes",
+      "Twenty minutes",
+      "One hour"
+     ],
+     "answer": "One minute"
+    },
+    {
+     "id": "U12-R1-Q2",
+     "type": "multiple_choice",
+     "question": "What does Marwa do first?",
+     "options": [
+      "She repeats the problem",
+      "She gives a reference number",
+      "She asks a question",
+      "She sends a card"
+     ],
+     "answer": "She repeats the problem"
+    },
+    {
+     "id": "U12-R1-Q3",
+     "type": "multiple_choice",
+     "question": "What did Marwa find on the account?",
+     "options": [
+      "A small block",
+      "A wrong address",
+      "A late payment",
+      "A new card"
+     ],
+     "answer": "A small block"
+    },
+    {
+     "id": "U12-R1-Q4",
+     "type": "multiple_choice",
+     "question": "When will the new card come?",
+     "options": [
+      "On Tuesday",
+      "On Monday",
+      "Tomorrow",
+      "Next month"
+     ],
+     "answer": "On Tuesday"
+    },
+    {
+     "id": "U12-R1-Q5",
+     "type": "multiple_choice",
+     "question": "What must the customer do with the old card?",
+     "options": [
+      "Keep it until the new card arrives",
+      "Send it back today",
+      "Cut it in half",
+      "Give it to the bank"
+     ],
+     "answer": "Keep it until the new card arrives"
+    },
+    {
+     "id": "U12-R1-Q6",
+     "type": "multiple_choice",
+     "question": "Where did Marwa write the five steps?",
+     "options": [
+      "On a card next to her screen",
+      "In the ticket",
+      "In an email",
+      "On the wall"
+     ],
+     "answer": "On a card next to her screen"
+    }
+   ]
+  }
+ ],
+ "speaking": [
+  {
+   "id": "U12-S1",
+   "prompt": "Close a call about a late delivery. Summarise the problem in one sentence, say what you did, confirm the next step and the time, and ask the customer to tell you about anything else they need.",
+   "target_seconds": 60,
+   "key_phrases": [
+    "So, you called about",
+    "I checked",
+    "I am going to",
+    "You should",
+    "Is there anything else",
+    "Thank you for calling"
+   ]
+  },
+  {
+   "id": "U12-S2",
+   "prompt": "Role-play the last thirty seconds of a call. The customer's problem is solved. Thank the customer, give the reference number, say what must happen next, and say goodbye politely. Use the past simple once to summarise the call.",
+   "target_seconds": 40,
+   "key_phrases": [
+    "Thank you for calling",
+    "Your reference number is",
+    "You must",
+    "We are going to",
+    "Have a good day"
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "U12-W1",
+   "prompt": "Write a short summary of a call you closed (90-110 words). Say what the customer called about, what you checked, what the customer must do, and what you are going to do next. Use the past simple for what happened and going to for the next step. Use at least six of the new words from this unit.",
+   "min_words": 90
+  }
+ ],
+ "assessment": [
+  {
+   "id": "U12-A1",
+   "type": "multiple_choice",
+   "question": "Complete the rule: The customer ___ show the receipt at the door. It is a rule of the shop.",
+   "options": [
+    "must",
+    "mustn't",
+    "doesn't have to",
+    "shouldn't"
+   ],
+   "answer": "must"
+  },
+  {
+   "id": "U12-A2",
+   "type": "multiple_choice",
+   "question": "Which sentence is advice, not a rule?",
+   "options": [
+    "You should call us when the light is red again.",
+    "You must show your passport.",
+    "I have to close the ticket.",
+    "You mustn't smoke here."
+   ],
+   "answer": "You should call us when the light is red again."
+  },
+  {
+   "id": "U12-A3",
+   "type": "multiple_choice",
+   "question": "Which sentence talks about a step you agreed with the customer?",
+   "options": [
+    "We are going to call you on Thursday at ten.",
+    "We called you on Thursday.",
+    "We were calling you.",
+    "We must call you."
+   ],
+   "answer": "We are going to call you on Thursday at ten."
+  },
+  {
+   "id": "U12-A4",
+   "type": "multiple_choice",
+   "question": "Which sentence summarises a call in the past simple?",
+   "options": [
+    "The customer called about a late parcel and I promised a refund.",
+    "The customer is calling about a late parcel.",
+    "The customer will call about a late parcel.",
+    "The customer was calling when I left."
+   ],
+   "answer": "The customer called about a late parcel and I promised a refund."
+  },
+  {
+   "id": "U12-A5",
+   "type": "multiple_choice",
+   "question": "Write the past form: I ___ the ticket at four o'clock, and the customer was happy.",
+   "options": [
+    "closed",
+    "close",
+    "closing",
+    "will close"
+   ],
+   "answer": "closed"
+  },
+  {
+   "id": "U12-A6",
+   "type": "multiple_choice",
+   "question": "Which word means 'ملخص'?",
+   "options": [
+    "Summary",
+    "Survey",
+    "Rating",
+    "Form"
+   ],
+   "answer": "Summary"
+  },
+  {
+   "id": "U12-A7",
+   "type": "multiple_choice",
+   "question": "What is the English word for 'راضٍ'?",
+   "options": [
+    "Satisfied",
+    "Urgent",
+    "Polite",
+    "Resolved"
+   ],
+   "answer": "Satisfied"
+  },
+  {
+   "id": "U12-A8",
+   "type": "multiple_choice",
+   "question": "The agent solved the problem and the customer is happy. Which sentence closes the call well?",
+   "options": [
+    "Thank you for calling. Have a good day.",
+    "You must call again tomorrow.",
+    "I don't know.",
+    "The line is busy."
+   ],
+   "answer": "Thank you for calling. Have a good day."
+  },
+  {
+   "id": "U12-A9",
+   "type": "multiple_choice",
+   "question": "What is a reference number for?",
+   "options": [
+    "To find the case again later",
+    "To pay the bill",
+    "To open the door",
+    "To test the line"
+   ],
+   "answer": "To find the case again later"
+  },
+  {
+   "id": "U12-A10",
+   "type": "multiple_choice",
+   "question": "Which sentence confirms the next step?",
+   "options": [
+    "I am going to send the summary by email today.",
+    "The call was long.",
+    "The customer was angry.",
+    "I was writing the note."
+   ],
+   "answer": "I am going to send the summary by email today."
+  }
+ ],
+ "scoring": {
+  "normalization": {
+   "trim_whitespace": true,
+   "case_insensitive": true,
+   "collapse_internal_whitespace": true,
+   "ignore_terminal_punctuation": true
+  },
+  "listening": [
+   {
+    "recording_id": "U12-L1",
+    "question_ids": [
+     "U12-L1-Q1",
+     "U12-L1-Q2",
+     "U12-L1-Q3",
+     "U12-L1-Q4",
+     "U12-L1-Q5"
+    ],
+    "correct_answers": {
+     "U12-L1-Q1": [
+      "The address was wrong"
+     ],
+     "U12-L1-Q2": [
+      "To the customer's old flat in Nasr City"
+     ],
+     "U12-L1-Q3": [
+      "Tomorrow morning"
+     ],
+     "U12-L1-Q4": [
+      "His passport"
+     ],
+     "U12-L1-Q5": [
+      "R 4721"
+     ]
+    },
+    "min_correct": 4,
+    "total_questions": 5,
+    "xp_rule": {
+     "award_xp_if": "correct_count >= 4",
+     "xp": 20,
+     "no_xp_if_below_threshold": true
+    }
+   },
+   {
+    "recording_id": "U12-L2",
+    "question_ids": [
+     "U12-L2-Q1",
+     "U12-L2-Q2",
+     "U12-L2-Q3",
+     "U12-L2-Q4",
+     "U12-L2-Q5"
+    ],
+    "correct_answers": {
+     "U12-L2-Q1": [
+      "Twenty minutes"
+     ],
+     "U12-L2-Q2": [
+      "Her card machine did not work"
+     ],
+     "U12-L2-Q3": [
+      "The cable was out"
+     ],
+     "U12-L2-Q4": [
+      "On Monday"
+     ],
+     "U12-L2-Q5": [
+      "Three lines, not a full report"
+     ]
+    },
+    "min_correct": 4,
+    "total_questions": 5,
+    "xp_rule": {
+     "award_xp_if": "correct_count >= 4",
+     "xp": 20,
+     "no_xp_if_below_threshold": true
+    }
+   }
+  ],
+  "grammar": [
+   {
+    "exercise_ids": [
+     "U12-G1-E1",
+     "U12-G1-E2",
+     "U12-G1-E3",
+     "U12-G1-E4",
+     "U12-G1-E5"
+    ],
+    "correct_answers": {
+     "U12-G1-E1": [
+      "have to"
+     ],
+     "U12-G1-E2": [
+      "should"
+     ],
+     "U12-G1-E3": [
+      "mustn't"
+     ],
+     "U12-G1-E4": [
+      "have"
+     ],
+     "U12-G1-E5": [
+      "don't have to"
+     ]
+    },
+    "min_correct": 4,
+    "total_questions": 5,
+    "xp_rule": {
+     "award_xp_if": "correct_count >= 4",
+     "xp": 15,
+     "no_xp_if_below_threshold": true
+    }
+   },
+   {
+    "exercise_ids": [
+     "U12-G2-E1",
+     "U12-G2-E2",
+     "U12-G2-E3",
+     "U12-G2-E4",
+     "U12-G2-E5"
+    ],
+    "correct_answers": {
+     "U12-G2-E1": [
+      "are"
+     ],
+     "U12-G2-E2": [
+      "is"
+     ],
+     "U12-G2-E3": [
+      "send"
+     ],
+     "U12-G2-E4": [
+      "Are"
+     ],
+     "U12-G2-E5": [
+      "going"
+     ]
+    },
+    "min_correct": 4,
+    "total_questions": 5,
+    "xp_rule": {
+     "award_xp_if": "correct_count >= 4",
+     "xp": 15,
+     "no_xp_if_below_threshold": true
+    }
+   },
+   {
+    "exercise_ids": [
+     "U12-G3-E1",
+     "U12-G3-E2",
+     "U12-G3-E3",
+     "U12-G3-E4",
+     "U12-G3-E5"
+    ],
+    "correct_answers": {
+     "U12-G3-E1": [
+      "checked"
+     ],
+     "U12-G3-E2": [
+      "called"
+     ],
+     "U12-G3-E3": [
+      "gave"
+     ],
+     "U12-G3-E4": [
+      "sent"
+     ],
+     "U12-G3-E5": [
+      "fixed"
+     ]
+    },
+    "min_correct": 4,
+    "total_questions": 5,
+    "xp_rule": {
+     "award_xp_if": "correct_count >= 4",
+     "xp": 15,
+     "no_xp_if_below_threshold": true
+    }
+   }
+  ],
+  "speaking": [
+   {
+    "prompt_id": "U12-S1",
+    "required_elements": [
+     {
+      "element": "summary_of_problem",
+      "phrase_groups": [
+       [
+        "you called about",
+        "so you called",
+        "the problem was",
+        "you told me"
+       ]
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "element": "what_you_did",
+      "phrase_groups": [
+       [
+        "i checked",
+        "i called",
+        "i sent",
+        "i found",
+        "i wrote",
+        "i asked"
+       ]
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "element": "next_step",
+      "phrase_groups": [
+       [
+        "i am going to",
+        "i'm going to",
+        "we are going to",
+        "i will",
+        "we will",
+        "going to"
+       ]
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "element": "advice_or_rule",
+      "phrase_groups": [
+       [
+        "you should",
+        "you must",
+        "you have to",
+        "you don't have to"
+       ]
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "element": "closing_question",
+      "phrase_groups": [
+       [
+        "anything else",
+        "is there anything",
+        "can i help you with anything else"
+       ]
+      ],
+      "minimum_matches": 1
+     }
+    ],
+    "minimum_required_elements": 4,
+    "minimum_intelligible_words": 50,
+    "required_phrase_groups": [
+     {
+      "group_id": "summary_of_problem",
+      "accepted_patterns": [
+       "you called about",
+       "so you called",
+       "the problem was",
+       "you told me"
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "group_id": "past_actions",
+      "accepted_patterns": [
+       "i checked",
+       "i called",
+       "i sent",
+       "i found",
+       "i wrote",
+       "i asked"
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "group_id": "next_step",
+      "accepted_patterns": [
+       "i am going to",
+       "i'm going to",
+       "we are going to",
+       "i will",
+       "we will",
+       "going to"
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "group_id": "closing_question",
+      "accepted_patterns": [
+       "anything else",
+       "is there anything",
+       "can i help you with anything else"
+      ],
+      "minimum_matches": 1
+     }
+    ],
+    "fail_conditions": [
+     "Response is empty or contains fewer than 50 intelligible words.",
+     "No summary of the problem is detected.",
+     "No statement about what you did is detected.",
+     "No next step and no closing question are detected."
+    ],
+    "xp_rule": {
+     "award_xp_if": "intelligible_word_count >= 50 AND detected_required_elements >= 4 AND summary_of_problem_matches >= 1 AND past_actions_matches >= 1 AND next_step_matches >= 1 AND closing_question_matches >= 1",
+     "xp": 25,
+     "no_xp_if_fail_condition": true
+    },
+    "assessment_limitations": {
+     "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+     "not_automatically_assessed": [
+      "Pronunciation quality",
+      "Natural fluency",
+      "Whether the summary is accurate"
+     ],
+     "closest_checkable_proxy": "Check the summary, the past actions, the next step and the closing question; human review is needed for the quality of the close."
+    }
+   },
+   {
+    "prompt_id": "U12-S2",
+    "required_elements": [
+     {
+      "element": "thanks",
+      "phrase_groups": [
+       [
+        "thank you for calling",
+        "thanks for calling",
+        "thank you for your time",
+        "thank you"
+       ]
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "element": "reference",
+      "phrase_groups": [
+       [
+        "reference number",
+        "your reference",
+        "the reference"
+       ]
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "element": "duty",
+      "phrase_groups": [
+       [
+        "you must",
+        "you have to",
+        "you should"
+       ]
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "element": "past_summary",
+      "phrase_groups": [
+       [
+        "called",
+        "checked",
+        "found",
+        "fixed",
+        "sent",
+        "gave",
+        "was",
+        "spoke"
+       ]
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "element": "goodbye",
+      "phrase_groups": [
+       [
+        "goodbye",
+        "have a good day",
+        "have a nice day",
+        "bye"
+       ]
+      ],
+      "minimum_matches": 1
+     }
+    ],
+    "minimum_required_elements": 4,
+    "minimum_intelligible_words": 35,
+    "required_phrase_groups": [
+     {
+      "group_id": "thanks",
+      "accepted_patterns": [
+       "thank you for calling",
+       "thanks for calling",
+       "thank you for your time",
+       "thank you"
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "group_id": "reference_number",
+      "accepted_patterns": [
+       "reference number",
+       "your reference",
+       "the reference"
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "group_id": "duty",
+      "accepted_patterns": [
+       "you must",
+       "you have to",
+       "you should"
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "group_id": "goodbye",
+      "accepted_patterns": [
+       "goodbye",
+       "have a good day",
+       "have a nice day",
+       "bye"
+      ],
+      "minimum_matches": 1
+     }
+    ],
+    "fail_conditions": [
+     "Response is empty or contains fewer than 35 intelligible words.",
+     "No thank-you phrase is detected.",
+     "The response does not give a reference number.",
+     "No duty statement and no goodbye are detected."
+    ],
+    "xp_rule": {
+     "award_xp_if": "intelligible_word_count >= 35 AND detected_required_elements >= 4 AND thanks_matches >= 1 AND reference_number_matches >= 1 AND duty_matches >= 1 AND goodbye_matches >= 1",
+     "xp": 20,
+     "no_xp_if_fail_condition": true
+    },
+    "assessment_limitations": {
+     "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+     "not_automatically_assessed": [
+      "Pronunciation quality",
+      "Natural fluency",
+      "Politeness and tone"
+     ],
+     "closest_checkable_proxy": "Check the thanks, the reference number, the duty statement and the goodbye; human review is needed for tone."
+    }
+   }
+  ],
+  "writing": [
+   {
+    "task_id": "U12-W1",
+    "minimum_words": 90,
+    "minimum_sentences": 8,
+    "maximum_identical_sentences": 1,
+    "required_elements": [
+     {
+      "element": "what_the_customer_wanted",
+      "phrase_groups": [
+       [
+        "called about",
+        "wanted to",
+        "asked about",
+        "the problem was"
+       ]
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "element": "past_actions",
+      "phrase_groups": [
+       [
+        "checked",
+        "found",
+        "sent",
+        "asked",
+        "wrote",
+        "called",
+        "gave"
+       ]
+      ],
+      "minimum_matches": 2
+     },
+     {
+      "element": "customer_duty",
+      "phrase_groups": [
+       [
+        "must",
+        "has to",
+        "have to",
+        "should"
+       ]
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "element": "next_step",
+      "phrase_groups": [
+       [
+        "i am going to",
+        "i'm going to",
+        "we are going to",
+        "going to",
+        "i will"
+       ]
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "element": "closing_detail",
+      "phrase_groups": [
+       [
+        "reference number",
+        "summary",
+        "email",
+        "ticket",
+        "thank you"
+       ]
+      ],
+      "minimum_matches": 1
+     }
+    ],
+    "minimum_required_elements": 5,
+    "required_vocabulary": [
+     "summary",
+     "summarize",
+     "note",
+     "action",
+     "next step",
+     "confirm",
+     "resolution",
+     "satisfied",
+     "reference number",
+     "schedule"
+    ],
+    "minimum_required_vocabulary_count": 6,
+    "required_grammar_patterns": [
+     {
+      "pattern_id": "possessive",
+      "accepted_patterns": [
+       "customer's",
+       "caller's",
+       "client's",
+       "manager's",
+       "company's"
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "pattern_id": "article",
+      "accepted_patterns": [
+       "a call",
+       "a summary",
+       "the customer",
+       "the ticket",
+       "the reference",
+       "an email"
+      ],
+      "minimum_matches": 2
+     },
+     {
+      "pattern_id": "plural_noun",
+      "accepted_patterns": [
+       "calls",
+       "notes",
+       "steps",
+       "minutes",
+       "days",
+       "questions",
+       "details",
+       "customers",
+       "orders",
+       "emails",
+       "parcels"
+      ],
+      "minimum_matches": 2
+     }
+    ],
+    "structure_checklist": [
+     {
+      "element": "the_summary",
+      "required_elements": [
+       "what_the_customer_wanted",
+       "past_actions"
+      ]
+     },
+     {
+      "element": "the_next_step",
+      "required_elements": [
+       "next_step"
+      ]
+     },
+     {
+      "element": "the_close",
+      "required_elements": [
+       "customer_duty",
+       "closing_detail"
+      ]
+     }
+    ],
+    "fail_conditions": [
+     "Text is empty or contains fewer than 90 words.",
+     "Text contains fewer than 8 detectable sentences.",
+     "Fewer than five required content elements are detected.",
+     "Fewer than six distinct required vocabulary items are detected.",
+     "No possessive 's pattern is detected.",
+     "Fewer than two accepted article patterns are detected.",
+     "Fewer than two plural noun patterns are detected.",
+     "Two or more sentences are identical after normalization.",
+     "More than 50 percent of the text is an exact continuous copy of the task prompt."
+    ],
+    "xp_rule": {
+     "award_xp_if": "word_count >= 90 AND sentence_count >= 8 AND detected_required_elements >= 5 AND distinct_required_vocabulary_count >= 6 AND grammar_possessive_matches >= 1 AND article_matches >= 2 AND plural_noun_matches >= 2 AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
+     "xp": 25,
+     "no_xp_if_fail_condition": true
+    },
+    "assessment_limitations": {
+     "automatic_proxy": "Keyword and phrase matching, sentence-boundary counting, vocabulary counting, and duplicate-text detection.",
+     "not_automatically_assessed": [
+      "Full grammatical accuracy",
+      "Natural paragraph flow",
+      "Factual accuracy of the summary"
+     ],
+     "closest_checkable_proxy": "Evaluate only the explicit checklist and patterns; do not label the whole summary grammatically correct because the checklist is complete."
+    }
+   }
+  ],
+  "reading": [
+   {
+    "passage_id": "U12-R1",
+    "question_ids": [
+     "U12-R1-Q1",
+     "U12-R1-Q2",
+     "U12-R1-Q3",
+     "U12-R1-Q4",
+     "U12-R1-Q5",
+     "U12-R1-Q6"
+    ],
+    "correct_answers": {
+     "U12-R1-Q1": [
+      "One minute"
+     ],
+     "U12-R1-Q2": [
+      "She repeats the problem"
+     ],
+     "U12-R1-Q3": [
+      "A small block"
+     ],
+     "U12-R1-Q4": [
+      "On Tuesday"
+     ],
+     "U12-R1-Q5": [
+      "Keep it until the new card arrives"
+     ],
+     "U12-R1-Q6": [
+      "On a card next to her screen"
+     ]
+    },
+    "min_correct": 5,
+    "total_questions": 6,
+    "xp_rule": {
+     "award_xp_if": "correct_count >= 5",
+     "xp": 20,
+     "no_xp_if_below_threshold": true
+    }
+   }
+  ],
+  "assessment": {
+   "question_ids": [
+    "U12-A1",
+    "U12-A2",
+    "U12-A3",
+    "U12-A4",
+    "U12-A5",
+    "U12-A6",
+    "U12-A7",
+    "U12-A8",
+    "U12-A9",
+    "U12-A10"
+   ],
+   "correct_answers": {
+    "U12-A1": [
+     "must"
+    ],
+    "U12-A2": [
+     "You should call us when the light is red again."
+    ],
+    "U12-A3": [
+     "We are going to call you on Thursday at ten."
+    ],
+    "U12-A4": [
+     "The customer called about a late parcel and I promised a refund."
+    ],
+    "U12-A5": [
+     "closed"
+    ],
+    "U12-A6": [
+     "Summary"
+    ],
+    "U12-A7": [
+     "Satisfied"
+    ],
+    "U12-A8": [
+     "Thank you for calling. Have a good day."
+    ],
+    "U12-A9": [
+     "To find the case again later"
+    ],
+    "U12-A10": [
+     "I am going to send the summary by email today."
+    ]
+   },
+   "min_correct": 8,
+   "total_questions": 10,
+   "xp_rule": {
+    "award_xp_if": "correct_count >= 8",
+    "xp": 30,
+    "no_xp_if_below_threshold": true
+   }
+  },
+  "unit_completion": {
+   "completion_rule": "Award unit completion only when both listening recordings, all three grammar sections, the reading passage, both speaking prompts, the writing task, and the final assessment meet their individual scoring thresholds."
+  }
+ }
+}

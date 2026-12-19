@@ -1,0 +1,1434 @@
+{
+  "unit": 17,
+  "title": "Emails and Messages at Work",
+  "objectives": [
+    "Name the parts of a work email and the words for sending, replying and forwarding.",
+    "Write a short, polite email to a colleague or a customer.",
+    "Ask for something and offer something politely with could and would.",
+    "Say what happens to a message with the passive voice in the present simple.",
+    "Join ideas with because, so, but, however and although.",
+    "Understand two short conversations about messages at work.",
+    "Leave a clear voice message and write a short email of your own."
+  ],
+  "words": [
+    {
+      "word": "email",
+      "pos": "noun",
+      "meaning_ar": "بريد إلكتروني",
+      "synonym": "e-mail",
+      "antonym": "",
+      "sentence": "I sent the email at nine o'clock.",
+      "emoji": "✉️"
+    },
+    {
+      "word": "message",
+      "pos": "noun",
+      "meaning_ar": "رسالة",
+      "synonym": "note",
+      "antonym": "",
+      "sentence": "Her message was short and clear.",
+      "emoji": "💬"
+    },
+    {
+      "word": "subject",
+      "pos": "noun",
+      "meaning_ar": "موضوع الرسالة",
+      "synonym": "topic",
+      "antonym": "",
+      "sentence": "Write a clear subject so the reader knows the topic.",
+      "emoji": "🏷️"
+    },
+    {
+      "word": "greeting",
+      "pos": "noun",
+      "meaning_ar": "تحية",
+      "synonym": "salutation",
+      "antonym": "",
+      "sentence": "Start the email with a friendly greeting.",
+      "emoji": "👋"
+    },
+    {
+      "word": "signature",
+      "pos": "noun",
+      "meaning_ar": "توقيع",
+      "synonym": "sign-off",
+      "antonym": "",
+      "sentence": "My signature has my name and my job title.",
+      "emoji": "✍️"
+    },
+    {
+      "word": "attach",
+      "pos": "verb",
+      "meaning_ar": "يُرفق",
+      "synonym": "add",
+      "antonym": "remove",
+      "sentence": "Please attach the file to your message.",
+      "emoji": "📎"
+    },
+    {
+      "word": "attachment",
+      "pos": "noun",
+      "meaning_ar": "مرفق",
+      "synonym": "enclosed file",
+      "antonym": "",
+      "sentence": "The attachment was too big, so I sent a link.",
+      "emoji": "📄"
+    },
+    {
+      "word": "reply",
+      "pos": "verb",
+      "meaning_ar": "يرد",
+      "synonym": "answer",
+      "antonym": "ignore",
+      "sentence": "Could you reply to my email before five?",
+      "emoji": "↩️"
+    },
+    {
+      "word": "forward",
+      "pos": "verb",
+      "meaning_ar": "يعيد إرسال",
+      "synonym": "send on",
+      "antonym": "",
+      "sentence": "Could you forward this message to the manager?",
+      "emoji": "➡️"
+    },
+    {
+      "word": "send",
+      "pos": "verb",
+      "meaning_ar": "يُرسل",
+      "synonym": "post",
+      "antonym": "receive",
+      "sentence": "I will send the list before five.",
+      "emoji": "📤"
+    },
+    {
+      "word": "receive",
+      "pos": "verb",
+      "meaning_ar": "يستقبل",
+      "synonym": "get",
+      "antonym": "send",
+      "sentence": "We receive about fifty emails every day.",
+      "emoji": "📥"
+    },
+    {
+      "word": "inbox",
+      "pos": "noun",
+      "meaning_ar": "صندوق الوارد",
+      "synonym": "mailbox",
+      "antonym": "",
+      "sentence": "New messages arrive in my inbox every morning.",
+      "emoji": "📬"
+    },
+    {
+      "word": "folder",
+      "pos": "noun",
+      "meaning_ar": "مجلد",
+      "synonym": "directory",
+      "antonym": "",
+      "sentence": "I put all the customer emails in one folder.",
+      "emoji": "📁"
+    },
+    {
+      "word": "draft",
+      "pos": "noun",
+      "meaning_ar": "مسودة",
+      "synonym": "rough copy",
+      "antonym": "",
+      "sentence": "I saved the email as a draft and sent it later.",
+      "emoji": "📝"
+    },
+    {
+      "word": "polite",
+      "pos": "adjective",
+      "meaning_ar": "مؤدب",
+      "synonym": "courteous",
+      "antonym": "rude",
+      "sentence": "A polite email starts with a greeting and ends with a thank you.",
+      "emoji": "🙂"
+    },
+    {
+      "word": "formal",
+      "pos": "adjective",
+      "meaning_ar": "رسمي",
+      "synonym": "official",
+      "antonym": "informal",
+      "sentence": "We use a formal style with new customers.",
+      "emoji": "👔"
+    },
+    {
+      "word": "informal",
+      "pos": "adjective",
+      "meaning_ar": "غير رسمي",
+      "synonym": "friendly",
+      "antonym": "formal",
+      "sentence": "Our messages to colleagues are informal.",
+      "emoji": "😊"
+    },
+    {
+      "word": "urgent",
+      "pos": "adjective",
+      "meaning_ar": "عاجل",
+      "synonym": "pressing",
+      "antonym": "",
+      "sentence": "The customer wrote urgent in the subject line.",
+      "emoji": "⏰"
+    },
+    {
+      "word": "request",
+      "pos": "noun",
+      "meaning_ar": "طلب",
+      "synonym": "ask",
+      "antonym": "",
+      "sentence": "She sent a request for the new price list.",
+      "emoji": "🙏"
+    },
+    {
+      "word": "apologize",
+      "pos": "verb",
+      "meaning_ar": "يعتذر",
+      "synonym": "say sorry",
+      "antonym": "",
+      "sentence": "I apologized because the file was late.",
+      "emoji": "😔"
+    },
+    {
+      "word": "confirm",
+      "pos": "verb",
+      "meaning_ar": "يؤكد",
+      "synonym": "check",
+      "antonym": "cancel",
+      "sentence": "Please confirm the date of the call.",
+      "emoji": "✅"
+    },
+    {
+      "word": "remind",
+      "pos": "verb",
+      "meaning_ar": "يذكّر",
+      "synonym": "prompt",
+      "antonym": "",
+      "sentence": "Could you remind me tomorrow morning?",
+      "emoji": "🔔"
+    },
+    {
+      "word": "check",
+      "pos": "verb",
+      "meaning_ar": "يتحقق",
+      "synonym": "look at",
+      "antonym": "ignore",
+      "sentence": "Check the address before you send the email.",
+      "emoji": "🔍"
+    },
+    {
+      "word": "clear",
+      "pos": "adjective",
+      "meaning_ar": "واضح",
+      "synonym": "easy to understand",
+      "antonym": "unclear",
+      "sentence": "The message was short and clear.",
+      "emoji": "💡"
+    },
+    {
+      "word": "delete",
+      "pos": "verb",
+      "meaning_ar": "يحذف",
+      "synonym": "remove",
+      "antonym": "save",
+      "sentence": "I deleted the old messages from my inbox.",
+      "emoji": "🗑️"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Could and Would for Polite Requests and Offers",
+      "explanation": "Use Could you ...? and Would you ...? to ask someone to do something politely. Use Could I ...? to ask for permission. Use Would you like me to ...? to offer to do something yourself, and Would you like ...? to offer something to another person. Could and would are followed by the base verb: Could you send, not Could you to send. Adding please makes the request softer. Short answers are Yes, of course. / Sure. / I am sorry, I can't.",
+      "examples": [
+        "Could you send me the new address, please?",
+        "Would you check this email before I send it?",
+        "Could I use your computer for a minute?",
+        "Would you like me to reply to this message?",
+        "Would you like a copy of the file?"
+      ],
+      "exercises": [
+        {
+          "id": "U17-G1-E1",
+          "type": "multiple_choice",
+          "question": "___ you send me the new address, please?",
+          "options": [
+            "Could",
+            "Are",
+            "Do",
+            "Does"
+          ],
+          "answer": "Could"
+        },
+        {
+          "id": "U17-G1-E2",
+          "type": "multiple_choice",
+          "question": "___ you like me to call the customer?",
+          "options": [
+            "Would",
+            "Could",
+            "Do",
+            "Are"
+          ],
+          "answer": "Would"
+        },
+        {
+          "id": "U17-G1-E3",
+          "type": "multiple_choice",
+          "question": "___ I open the window, please?",
+          "options": [
+            "Could",
+            "Do",
+            "Am",
+            "Have"
+          ],
+          "answer": "Could"
+        },
+        {
+          "id": "U17-G1-E4",
+          "type": "fill_blank",
+          "question": "___ you check this email before I send it? (Could / Are)",
+          "options": [],
+          "answer": "Could"
+        },
+        {
+          "id": "U17-G1-E5",
+          "type": "fill_blank",
+          "question": "Would you like me ___ write the reply? (to / for)",
+          "options": [],
+          "answer": "to"
+        }
+      ]
+    },
+    {
+      "title": "The Passive Voice in the Present Simple",
+      "explanation": "Use the passive when the action is more important than the person, or when we do not know who does it. Make it with is or are and a past participle: The email is sent every morning. The files are checked before we send them. The negative is isn't or aren't and a past participle: The attachment isn't opened. For a question, put is or are first: Is the message sent today? Many past participles look like the past simple: sent, checked, written, made, given, opened. Add by and a person when the person matters: The message is written by the manager.",
+      "examples": [
+        "The daily update is sent at nine.",
+        "All emails are checked before they leave the office.",
+        "The attachment isn't opened by the team.",
+        "Is the invoice sent every month?",
+        "The messages are written by the reception team."
+      ],
+      "exercises": [
+        {
+          "id": "U17-G2-E1",
+          "type": "multiple_choice",
+          "question": "The weekly update ___ sent every Monday.",
+          "options": [
+            "is",
+            "are",
+            "be",
+            "do"
+          ],
+          "answer": "is"
+        },
+        {
+          "id": "U17-G2-E2",
+          "type": "multiple_choice",
+          "question": "All files ___ checked before we send them.",
+          "options": [
+            "are",
+            "is",
+            "be",
+            "does"
+          ],
+          "answer": "are"
+        },
+        {
+          "id": "U17-G2-E3",
+          "type": "multiple_choice",
+          "question": "The attachment ___ opened by the team.",
+          "options": [
+            "isn't",
+            "aren't",
+            "doesn't",
+            "don't"
+          ],
+          "answer": "isn't"
+        },
+        {
+          "id": "U17-G2-E4",
+          "type": "fill_blank",
+          "question": "The emails ___ written by the manager. (are / is)",
+          "options": [],
+          "answer": "are"
+        },
+        {
+          "id": "U17-G2-E5",
+          "type": "fill_blank",
+          "question": "___ the message sent today? (Is / Does)",
+          "options": [],
+          "answer": "Is"
+        }
+      ]
+    },
+    {
+      "title": "Linking Words for Reason and Contrast",
+      "explanation": "Use because to give a reason and so to show a result: I called because the email was late. The file was big, so I sent a link. Use but in the middle of a sentence and however at the start of a new sentence to contrast two ideas: The email was short, but it was clear. The message was polite. However, it was very long. Use although with a subject and a verb: Although the email was long, it was clear.",
+      "examples": [
+        "I sent a voice message because the email was not clear.",
+        "The address was wrong, so the email came back.",
+        "The reply was short, but it was polite.",
+        "The email was formal. However, it was easy to read.",
+        "Although she was busy, she replied in ten minutes."
+      ],
+      "exercises": [
+        {
+          "id": "U17-G3-E1",
+          "type": "multiple_choice",
+          "question": "I called him ___ the file was not ready.",
+          "options": [
+            "because",
+            "but",
+            "so",
+            "however"
+          ],
+          "answer": "because"
+        },
+        {
+          "id": "U17-G3-E2",
+          "type": "multiple_choice",
+          "question": "The email was long, ___ it was clear.",
+          "options": [
+            "but",
+            "because",
+            "so",
+            "although"
+          ],
+          "answer": "but"
+        },
+        {
+          "id": "U17-G3-E3",
+          "type": "multiple_choice",
+          "question": "The address was wrong, ___ the message came back.",
+          "options": [
+            "so",
+            "because",
+            "although",
+            "however"
+          ],
+          "answer": "so"
+        },
+        {
+          "id": "U17-G3-E4",
+          "type": "fill_blank",
+          "question": "___ the email was late, the customer was patient. (Although / However)",
+          "options": [],
+          "answer": "Although"
+        },
+        {
+          "id": "U17-G3-E5",
+          "type": "fill_blank",
+          "question": "The email was polite. ___ , it was very long. (However / Because)",
+          "options": [],
+          "answer": "However"
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "id": "U17-L1",
+      "title": "The Wrong Address",
+      "script": "Sami: Good morning, Dina. Did you send the file to the customer?\nDina: Yes, I sent it at nine, but it came back.\nSami: Came back? Why?\nDina: Because I wrote the wrong address. The email went to the old office.\nSami: Oh no. Is the file urgent?\nDina: Yes, the customer needs it today. Could you check the address for me?\nSami: Of course. Send it to me and I will forward it.\nDina: Thank you. I will send it in five minutes.",
+      "questions": [
+        {
+          "id": "U17-L1-Q1",
+          "type": "multiple_choice",
+          "question": "What did Dina send at nine?",
+          "options": [
+            "The file to the customer",
+            "The price list to Sami",
+            "A message to the old office",
+            "A draft to her manager"
+          ],
+          "answer": "The file to the customer"
+        },
+        {
+          "id": "U17-L1-Q2",
+          "type": "multiple_choice",
+          "question": "Why did the email come back?",
+          "options": [
+            "The address was wrong",
+            "The file was too big",
+            "The customer was away",
+            "The message was deleted"
+          ],
+          "answer": "The address was wrong"
+        },
+        {
+          "id": "U17-L1-Q3",
+          "type": "multiple_choice",
+          "question": "Where did the email go?",
+          "options": [
+            "To the old office",
+            "To the new office",
+            "To Sami's inbox",
+            "To the customer's folder"
+          ],
+          "answer": "To the old office"
+        },
+        {
+          "id": "U17-L1-Q4",
+          "type": "multiple_choice",
+          "question": "What does Dina ask Sami to do?",
+          "options": [
+            "Check the address",
+            "Write the email",
+            "Call the customer",
+            "Send the invoice"
+          ],
+          "answer": "Check the address"
+        },
+        {
+          "id": "U17-L1-Q5",
+          "type": "multiple_choice",
+          "question": "What will Sami do with the file?",
+          "options": [
+            "Forward it",
+            "Delete it",
+            "Save it as a draft",
+            "Print it"
+          ],
+          "answer": "Forward it"
+        }
+      ]
+    },
+    {
+      "id": "U17-L2",
+      "title": "A Voice Message",
+      "script": "Nour: Nour: Hi Karim, it's Nour. I cannot open the file you sent this morning. Could you send it again, please? I need it before three because the manager wants the numbers. Also, would you like me to write the reply to the customer? I have time this afternoon. Please call me back when you can. Thank you.",
+      "questions": [
+        {
+          "id": "U17-L2-Q1",
+          "type": "multiple_choice",
+          "question": "What is Nour calling about?",
+          "options": [
+            "A file she cannot open",
+            "A customer she cannot call",
+            "A meeting she cannot attend",
+            "A message she deleted"
+          ],
+          "answer": "A file she cannot open"
+        },
+        {
+          "id": "U17-L2-Q2",
+          "type": "multiple_choice",
+          "question": "What does Nour ask Karim to do?",
+          "options": [
+            "Send the file again",
+            "Write the reply",
+            "Call the customer",
+            "Check the address"
+          ],
+          "answer": "Send the file again"
+        },
+        {
+          "id": "U17-L2-Q3",
+          "type": "multiple_choice",
+          "question": "When does Nour need the file?",
+          "options": [
+            "Before three",
+            "Before nine",
+            "After lunch",
+            "Tomorrow morning"
+          ],
+          "answer": "Before three"
+        },
+        {
+          "id": "U17-L2-Q4",
+          "type": "multiple_choice",
+          "question": "Why does she need the file?",
+          "options": [
+            "The manager wants the numbers",
+            "The customer wants a price list",
+            "She has a meeting with Karim",
+            "She wants to send an invoice"
+          ],
+          "answer": "The manager wants the numbers"
+        },
+        {
+          "id": "U17-L2-Q5",
+          "type": "multiple_choice",
+          "question": "What does Nour offer to do?",
+          "options": [
+            "Write the reply to the customer",
+            "Send the file to the manager",
+            "Call the customer",
+            "Check the numbers"
+          ],
+          "answer": "Write the reply to the customer"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "U17-R1",
+      "title": "A Day of Emails",
+      "text": "Rania works in a small office in Cairo. Every morning she opens her inbox at eight o'clock and reads the new messages. Some emails are short, and some are very long. Rania answers the urgent ones first because customers do not like to wait. She writes a clear subject line so the reader knows the topic. She always checks the address before she sends a message, because one wrong letter can send an email to the wrong person. Last week a customer asked for a new price list. Rania attached the file and replied in ten minutes. The customer was happy, but he asked for a formal letter too, so Rania wrote one in the afternoon. She signed it with her name and her job title. Rania says a good email is polite, short and easy to read.",
+      "questions": [
+        {
+          "id": "U17-R1-Q1",
+          "type": "multiple_choice",
+          "question": "What time does Rania open her inbox?",
+          "options": [
+            "At eight o'clock",
+            "At nine o'clock",
+            "At ten o'clock",
+            "At seven o'clock"
+          ],
+          "answer": "At eight o'clock"
+        },
+        {
+          "id": "U17-R1-Q2",
+          "type": "multiple_choice",
+          "question": "Which emails does she answer first?",
+          "options": [
+            "The urgent ones",
+            "The long ones",
+            "The formal ones",
+            "The old ones"
+          ],
+          "answer": "The urgent ones"
+        },
+        {
+          "id": "U17-R1-Q3",
+          "type": "multiple_choice",
+          "question": "Why does she write a clear subject line?",
+          "options": [
+            "So the reader knows the topic",
+            "So the email looks formal",
+            "So the file is smaller",
+            "So the customer replies fast"
+          ],
+          "answer": "So the reader knows the topic"
+        },
+        {
+          "id": "U17-R1-Q4",
+          "type": "multiple_choice",
+          "question": "What does she check before she sends a message?",
+          "options": [
+            "The address",
+            "The signature",
+            "The folder",
+            "The subject"
+          ],
+          "answer": "The address"
+        },
+        {
+          "id": "U17-R1-Q5",
+          "type": "multiple_choice",
+          "question": "What did the customer ask for last week?",
+          "options": [
+            "A new price list",
+            "A formal letter only",
+            "A new email address",
+            "A different manager"
+          ],
+          "answer": "A new price list"
+        },
+        {
+          "id": "U17-R1-Q6",
+          "type": "multiple_choice",
+          "question": "What did Rania do in the afternoon?",
+          "options": [
+            "She wrote a formal letter",
+            "She called the customer",
+            "She deleted her drafts",
+            "She checked her inbox"
+          ],
+          "answer": "She wrote a formal letter"
+        }
+      ]
+    }
+  ],
+  "speaking": [
+    {
+      "id": "U17-S1",
+      "prompt": "Leave a voice message for a colleague about a message you sent that has a problem. Say what you sent and when, explain the problem, ask for help politely with could or would, and thank them.",
+      "target_seconds": 60,
+      "key_phrases": [
+        "Hi, it's",
+        "I sent",
+        "The problem is",
+        "Could you",
+        "Would you like me to",
+        "Thank you"
+      ]
+    },
+    {
+      "id": "U17-S2",
+      "prompt": "Role-play a short call with your manager. You cannot finish a message today. Ask politely for help, offer to do one part yourself, and say why you need more time.",
+      "target_seconds": 50,
+      "key_phrases": [
+        "Could you",
+        "Would you like me to",
+        "I can",
+        "Because",
+        "I am sorry",
+        "Thank you"
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "U17-W1",
+      "prompt": "Write a short email to a colleague asking for a file you need today (90-110 words). Start with a greeting, say what you need and why, ask politely with could or would, add one sentence about the file, and end with a polite closing.",
+      "min_words": 90
+    }
+  ],
+  "assessment": [
+    {
+      "id": "U17-A1",
+      "type": "multiple_choice",
+      "question": "Complete the request: ___ you send me the price list, please?",
+      "options": [
+        "Could",
+        "Do",
+        "Are",
+        "Have"
+      ],
+      "answer": "Could"
+    },
+    {
+      "id": "U17-A2",
+      "type": "multiple_choice",
+      "question": "Which reply is the most polite?",
+      "options": [
+        "Yes, of course. I will send it now.",
+        "Send it yourself.",
+        "I am busy now.",
+        "No."
+      ],
+      "answer": "Yes, of course. I will send it now."
+    },
+    {
+      "id": "U17-A3",
+      "type": "multiple_choice",
+      "question": "Complete the offer: Would you like me ___ call the customer?",
+      "options": [
+        "to",
+        "for",
+        "that",
+        "of"
+      ],
+      "answer": "to"
+    },
+    {
+      "id": "U17-A4",
+      "type": "multiple_choice",
+      "question": "Fill the gap: The daily update ___ sent at nine every morning.",
+      "options": [
+        "is",
+        "are",
+        "be",
+        "do"
+      ],
+      "answer": "is"
+    },
+    {
+      "id": "U17-A5",
+      "type": "multiple_choice",
+      "question": "All messages ___ checked before they are sent.",
+      "options": [
+        "are",
+        "is",
+        "be",
+        "does"
+      ],
+      "answer": "are"
+    },
+    {
+      "id": "U17-A6",
+      "type": "multiple_choice",
+      "question": "Join the two ideas: The email was long, ___ it was clear.",
+      "options": [
+        "but",
+        "because",
+        "so",
+        "although"
+      ],
+      "answer": "but"
+    },
+    {
+      "id": "U17-A7",
+      "type": "multiple_choice",
+      "question": "Which word means 'مرفق'?",
+      "options": [
+        "Attachment",
+        "Subject",
+        "Inbox",
+        "Signature"
+      ],
+      "answer": "Attachment"
+    },
+    {
+      "id": "U17-A8",
+      "type": "multiple_choice",
+      "question": "Where do new emails arrive?",
+      "options": [
+        "In the inbox",
+        "In the signature",
+        "In the subject",
+        "In the draft"
+      ],
+      "answer": "In the inbox"
+    },
+    {
+      "id": "U17-A9",
+      "type": "multiple_choice",
+      "question": "What do you do before you send an email to a new address?",
+      "options": [
+        "Check the address",
+        "Delete the message",
+        "Forward the message",
+        "Write the signature"
+      ],
+      "answer": "Check the address"
+    },
+    {
+      "id": "U17-A10",
+      "type": "multiple_choice",
+      "question": "Which sentence uses the passive voice?",
+      "options": [
+        "The file is sent every Friday.",
+        "I send the file every Friday.",
+        "She writes the emails.",
+        "They check the file."
+      ],
+      "answer": "The file is sent every Friday."
+    }
+  ],
+  "scoring": {
+    "normalization": {
+      "trim_whitespace": true,
+      "case_insensitive": true,
+      "collapse_internal_whitespace": true,
+      "ignore_terminal_punctuation": true
+    },
+    "listening": [
+      {
+        "recording_id": "U17-L1",
+        "question_ids": [
+          "U17-L1-Q1",
+          "U17-L1-Q2",
+          "U17-L1-Q3",
+          "U17-L1-Q4",
+          "U17-L1-Q5"
+        ],
+        "correct_answers": {
+          "U17-L1-Q1": [
+            "The file to the customer"
+          ],
+          "U17-L1-Q2": [
+            "The address was wrong"
+          ],
+          "U17-L1-Q3": [
+            "To the old office"
+          ],
+          "U17-L1-Q4": [
+            "Check the address"
+          ],
+          "U17-L1-Q5": [
+            "Forward it"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "recording_id": "U17-L2",
+        "question_ids": [
+          "U17-L2-Q1",
+          "U17-L2-Q2",
+          "U17-L2-Q3",
+          "U17-L2-Q4",
+          "U17-L2-Q5"
+        ],
+        "correct_answers": {
+          "U17-L2-Q1": [
+            "A file she cannot open"
+          ],
+          "U17-L2-Q2": [
+            "Send the file again"
+          ],
+          "U17-L2-Q3": [
+            "Before three"
+          ],
+          "U17-L2-Q4": [
+            "The manager wants the numbers"
+          ],
+          "U17-L2-Q5": [
+            "Write the reply to the customer"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "exercise_ids": [
+          "U17-G1-E1",
+          "U17-G1-E2",
+          "U17-G1-E3",
+          "U17-G1-E4",
+          "U17-G1-E5"
+        ],
+        "correct_answers": {
+          "U17-G1-E1": [
+            "Could"
+          ],
+          "U17-G1-E2": [
+            "Would"
+          ],
+          "U17-G1-E3": [
+            "Could"
+          ],
+          "U17-G1-E4": [
+            "Could"
+          ],
+          "U17-G1-E5": [
+            "to"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U17-G2-E1",
+          "U17-G2-E2",
+          "U17-G2-E3",
+          "U17-G2-E4",
+          "U17-G2-E5"
+        ],
+        "correct_answers": {
+          "U17-G2-E1": [
+            "is"
+          ],
+          "U17-G2-E2": [
+            "are"
+          ],
+          "U17-G2-E3": [
+            "isn't"
+          ],
+          "U17-G2-E4": [
+            "are"
+          ],
+          "U17-G2-E5": [
+            "Is"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U17-G3-E1",
+          "U17-G3-E2",
+          "U17-G3-E3",
+          "U17-G3-E4",
+          "U17-G3-E5"
+        ],
+        "correct_answers": {
+          "U17-G3-E1": [
+            "because"
+          ],
+          "U17-G3-E2": [
+            "but"
+          ],
+          "U17-G3-E3": [
+            "so"
+          ],
+          "U17-G3-E4": [
+            "Although"
+          ],
+          "U17-G3-E5": [
+            "However"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "speaking": [
+      {
+        "prompt_id": "U17-S1",
+        "required_elements": [
+          {
+            "element": "polite_request",
+            "phrase_groups": [
+              [
+                "could you",
+                "would you",
+                "could i",
+                "would you mind"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "message_problem",
+            "phrase_groups": [
+              [
+                "i sent",
+                "sent you",
+                "email",
+                "message",
+                "file",
+                "attachment"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "reason",
+            "phrase_groups": [
+              [
+                "because",
+                "so",
+                "that is why"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 3,
+        "minimum_intelligible_words": 45,
+        "required_phrase_groups": [
+          {
+            "group_id": "polite_request",
+            "accepted_patterns": [
+              "could you",
+              "would you",
+              "could i",
+              "would you mind"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "message_problem",
+            "accepted_patterns": [
+              "i sent",
+              "sent you",
+              "email",
+              "message",
+              "file",
+              "attachment"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "group_id": "reason",
+            "accepted_patterns": [
+              "because",
+              "so",
+              "that is why"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 45 intelligible words.",
+          "No polite request with could or would is detected.",
+          "Fewer than two references to the email, message, file or attachment are detected.",
+          "No reason with because, so or that is why is detected."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 45 AND detected_required_elements >= 3 AND polite_request_matches >= 1 AND message_problem_matches >= 2 AND reason_matches >= 1",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Natural fluency",
+            "Politeness of tone",
+            "Whether the problem is described accurately"
+          ],
+          "closest_checkable_proxy": "Check the polite request, the references to the message, and the reason; do not treat keyword detection as a complete speaking assessment."
+        }
+      },
+      {
+        "prompt_id": "U17-S2",
+        "required_elements": [
+          {
+            "element": "polite_request",
+            "phrase_groups": [
+              [
+                "could you",
+                "would you",
+                "could i"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "offer",
+            "phrase_groups": [
+              [
+                "would you like me to",
+                "i can",
+                "let me",
+                "i will"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "reason",
+            "phrase_groups": [
+              [
+                "because",
+                "so"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 3,
+        "minimum_intelligible_words": 40,
+        "required_phrase_groups": [
+          {
+            "group_id": "polite_request",
+            "accepted_patterns": [
+              "could you",
+              "would you",
+              "could i"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "offer",
+            "accepted_patterns": [
+              "would you like me to",
+              "i can",
+              "let me",
+              "i will"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "reason",
+            "accepted_patterns": [
+              "because",
+              "so"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 40 intelligible words.",
+          "No polite request with could or would is detected.",
+          "No offer of help is detected.",
+          "No reason with because or so is detected."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 40 AND detected_required_elements >= 3 AND polite_request_matches >= 1 AND offer_matches >= 1 AND reason_matches >= 1",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Natural fluency",
+            "Politeness and tone",
+            "Whether the offer is realistic"
+          ],
+          "closest_checkable_proxy": "Check the request, the offer and the reason; human review is needed for politeness and tone."
+        }
+      }
+    ],
+    "writing": [
+      {
+        "task_id": "U17-W1",
+        "minimum_words": 90,
+        "minimum_sentences": 8,
+        "maximum_identical_sentences": 1,
+        "required_elements": [
+          {
+            "element": "greeting",
+            "phrase_groups": [
+              [
+                "dear",
+                "hello",
+                "hi"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "polite_request",
+            "phrase_groups": [
+              [
+                "could you",
+                "would you",
+                "can you"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "reason_or_result",
+            "phrase_groups": [
+              [
+                "because",
+                "so",
+                "that is why"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "message_detail",
+            "phrase_groups": [
+              [
+                "attach",
+                "attachment",
+                "subject",
+                "file",
+                "email"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "closing",
+            "phrase_groups": [
+              [
+                "thank you",
+                "thanks",
+                "best regards",
+                "kind regards",
+                "regards"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 5,
+        "required_vocabulary": [
+          "email",
+          "message",
+          "subject",
+          "attach",
+          "attachment",
+          "reply",
+          "send",
+          "receive",
+          "polite",
+          "urgent"
+        ],
+        "minimum_required_vocabulary_count": 6,
+        "required_grammar_patterns": [
+          {
+            "pattern_id": "article",
+            "accepted_patterns": [
+              "an email",
+              "the email",
+              "a message",
+              "the message",
+              "the subject",
+              "an attachment",
+              "the file",
+              "a reply"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "pattern_id": "plural_noun",
+            "accepted_patterns": [
+              "emails",
+              "messages",
+              "files",
+              "attachments",
+              "requests",
+              "customers",
+              "questions",
+              "words"
+            ],
+            "minimum_matches": 2
+          }
+        ],
+        "structure_checklist": [
+          {
+            "element": "greeting",
+            "required_elements": [
+              "greeting"
+            ]
+          },
+          {
+            "element": "request_and_reason",
+            "required_elements": [
+              "polite_request",
+              "reason_or_result"
+            ]
+          },
+          {
+            "element": "message_details",
+            "required_elements": [
+              "message_detail"
+            ]
+          },
+          {
+            "element": "closing",
+            "required_elements": [
+              "closing"
+            ]
+          }
+        ],
+        "fail_conditions": [
+          "Text is empty or contains fewer than 90 words.",
+          "Text contains fewer than 8 detectable sentences.",
+          "Fewer than five required content elements are detected.",
+          "Fewer than six distinct required vocabulary items are detected.",
+          "Fewer than two accepted article patterns are detected.",
+          "Fewer than two plural noun patterns are detected.",
+          "Two or more sentences are identical after normalization.",
+          "More than 50 percent of the text is an exact continuous copy of the task prompt."
+        ],
+        "xp_rule": {
+          "award_xp_if": "word_count >= 90 AND sentence_count >= 8 AND detected_required_elements >= 5 AND distinct_required_vocabulary_count >= 6 AND article_matches >= 2 AND plural_noun_matches >= 2 AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Keyword and phrase matching, sentence-boundary counting, vocabulary counting, and duplicate-text detection.",
+          "not_automatically_assessed": [
+            "Full grammatical accuracy",
+            "Natural email structure",
+            "Whether the request is realistic"
+          ],
+          "closest_checkable_proxy": "Evaluate only the explicit checklist and patterns; do not label the whole email grammatically correct because the checklist is complete."
+        }
+      }
+    ],
+    "reading": [
+      {
+        "passage_id": "U17-R1",
+        "question_ids": [
+          "U17-R1-Q1",
+          "U17-R1-Q2",
+          "U17-R1-Q3",
+          "U17-R1-Q4",
+          "U17-R1-Q5",
+          "U17-R1-Q6"
+        ],
+        "correct_answers": {
+          "U17-R1-Q1": [
+            "At eight o'clock"
+          ],
+          "U17-R1-Q2": [
+            "The urgent ones"
+          ],
+          "U17-R1-Q3": [
+            "So the reader knows the topic"
+          ],
+          "U17-R1-Q4": [
+            "The address"
+          ],
+          "U17-R1-Q5": [
+            "A new price list"
+          ],
+          "U17-R1-Q6": [
+            "She wrote a formal letter"
+          ]
+        },
+        "min_correct": 5,
+        "total_questions": 6,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 5",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "assessment": {
+      "question_ids": [
+        "U17-A1",
+        "U17-A2",
+        "U17-A3",
+        "U17-A4",
+        "U17-A5",
+        "U17-A6",
+        "U17-A7",
+        "U17-A8",
+        "U17-A9",
+        "U17-A10"
+      ],
+      "correct_answers": {
+        "U17-A1": [
+          "Could"
+        ],
+        "U17-A2": [
+          "Yes, of course. I will send it now."
+        ],
+        "U17-A3": [
+          "to"
+        ],
+        "U17-A4": [
+          "is"
+        ],
+        "U17-A5": [
+          "are"
+        ],
+        "U17-A6": [
+          "but"
+        ],
+        "U17-A7": [
+          "Attachment"
+        ],
+        "U17-A8": [
+          "In the inbox"
+        ],
+        "U17-A9": [
+          "Check the address"
+        ],
+        "U17-A10": [
+          "The file is sent every Friday."
+        ]
+      },
+      "min_correct": 8,
+      "total_questions": 10,
+      "xp_rule": {
+        "award_xp_if": "correct_count >= 8",
+        "xp": 30,
+        "no_xp_if_below_threshold": true
+      }
+    },
+    "unit_completion": {
+      "completion_rule": "Award unit completion only when both listening recordings, all three grammar sections, the reading passage, both speaking prompts, the writing task, and the final assessment meet their individual scoring thresholds."
+    }
+  }
+}

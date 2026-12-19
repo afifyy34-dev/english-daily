@@ -1,0 +1,1495 @@
+{
+  "unit": 20,
+  "title": "Working With a Team and Giving Feedback",
+  "objectives": [
+    "Talk about a team and the work each person does.",
+    "Give feedback that is kind and clear.",
+    "Ask for a change politely with could, would and would you mind.",
+    "Say what happened to a mistake with the passive voice in the past simple.",
+    "Join ideas with because, so, but, however and although.",
+    "Understand two short conversations about feedback at work.",
+    "Give feedback to a teammate in speech and in writing."
+  ],
+  "words": [
+    {
+      "word": "team",
+      "pos": "noun",
+      "meaning_ar": "فريق",
+      "synonym": "group",
+      "antonym": "",
+      "sentence": "Our team has six people.",
+      "emoji": "👥"
+    },
+    {
+      "word": "teamwork",
+      "pos": "noun",
+      "meaning_ar": "عمل جماعي",
+      "synonym": "cooperation",
+      "antonym": "",
+      "sentence": "Good teamwork makes the work faster.",
+      "emoji": "🤝"
+    },
+    {
+      "word": "feedback",
+      "pos": "noun",
+      "meaning_ar": "ملاحظات أو تقييم",
+      "synonym": "comments",
+      "antonym": "",
+      "sentence": "She gave me useful feedback about my work.",
+      "emoji": "💬"
+    },
+    {
+      "word": "help",
+      "pos": "verb",
+      "meaning_ar": "يساعد",
+      "synonym": "assist",
+      "antonym": "",
+      "sentence": "Could you help me with the list?",
+      "emoji": "🆘"
+    },
+    {
+      "word": "support",
+      "pos": "verb",
+      "meaning_ar": "يدعم",
+      "synonym": "help",
+      "antonym": "",
+      "sentence": "My team supported me all week.",
+      "emoji": "🫱"
+    },
+    {
+      "word": "mistake",
+      "pos": "noun",
+      "meaning_ar": "خطأ",
+      "synonym": "error",
+      "antonym": "",
+      "sentence": "I made a small mistake in the numbers.",
+      "emoji": "⚠️"
+    },
+    {
+      "word": "correct",
+      "pos": "verb",
+      "meaning_ar": "يصحح",
+      "synonym": "fix",
+      "antonym": "",
+      "sentence": "He corrected the last page.",
+      "emoji": "🔧"
+    },
+    {
+      "word": "thank",
+      "pos": "verb",
+      "meaning_ar": "يشكر",
+      "synonym": "say thanks",
+      "antonym": "",
+      "sentence": "I thanked her for her help.",
+      "emoji": "🙏"
+    },
+    {
+      "word": "trust",
+      "pos": "verb",
+      "meaning_ar": "يثق",
+      "synonym": "believe in",
+      "antonym": "",
+      "sentence": "I trust my team with difficult work.",
+      "emoji": "🤝"
+    },
+    {
+      "word": "respect",
+      "pos": "verb",
+      "meaning_ar": "يحترم",
+      "synonym": "value",
+      "antonym": "",
+      "sentence": "We respect every opinion in the team.",
+      "emoji": "🌟"
+    },
+    {
+      "word": "listen",
+      "pos": "verb",
+      "meaning_ar": "يستمع",
+      "synonym": "hear",
+      "antonym": "",
+      "sentence": "Please listen to the whole idea first.",
+      "emoji": "👂"
+    },
+    {
+      "word": "idea",
+      "pos": "noun",
+      "meaning_ar": "فكرة",
+      "synonym": "thought",
+      "antonym": "",
+      "sentence": "Her idea was simple and good.",
+      "emoji": "💡"
+    },
+    {
+      "word": "advice",
+      "pos": "noun",
+      "meaning_ar": "نصيحة",
+      "synonym": "suggestion",
+      "antonym": "",
+      "sentence": "He gave me good advice about the plan.",
+      "emoji": "📖"
+    },
+    {
+      "word": "honest",
+      "pos": "adjective",
+      "meaning_ar": "صادق",
+      "synonym": "truthful",
+      "antonym": "dishonest",
+      "sentence": "Be honest when you give feedback.",
+      "emoji": "😇"
+    },
+    {
+      "word": "kind",
+      "pos": "adjective",
+      "meaning_ar": "طيب",
+      "synonym": "friendly",
+      "antonym": "unkind",
+      "sentence": "Her feedback was kind but clear.",
+      "emoji": "💛"
+    },
+    {
+      "word": "careful",
+      "pos": "adjective",
+      "meaning_ar": "دقيق أو حريص",
+      "synonym": "attentive",
+      "antonym": "careless",
+      "sentence": "Be careful with the numbers.",
+      "emoji": "🔎"
+    },
+    {
+      "word": "positive",
+      "pos": "adjective",
+      "meaning_ar": "إيجابي",
+      "synonym": "good",
+      "antonym": "negative",
+      "sentence": "Start with a positive point.",
+      "emoji": "➕"
+    },
+    {
+      "word": "negative",
+      "pos": "adjective",
+      "meaning_ar": "سلبي",
+      "synonym": "bad",
+      "antonym": "positive",
+      "sentence": "Negative feedback is difficult to hear.",
+      "emoji": "➖"
+    },
+    {
+      "word": "solution",
+      "pos": "noun",
+      "meaning_ar": "حل",
+      "synonym": "answer",
+      "antonym": "problem",
+      "sentence": "We found a solution together.",
+      "emoji": "🔑"
+    },
+    {
+      "word": "problem",
+      "pos": "noun",
+      "meaning_ar": "مشكلة",
+      "synonym": "issue",
+      "antonym": "solution",
+      "sentence": "The problem was small but important.",
+      "emoji": "🧩"
+    },
+    {
+      "word": "skill",
+      "pos": "noun",
+      "meaning_ar": "مهارة",
+      "synonym": "ability",
+      "antonym": "",
+      "sentence": "Listening is an important skill at work.",
+      "emoji": "🎯"
+    },
+    {
+      "word": "progress",
+      "pos": "noun",
+      "meaning_ar": "تقدم",
+      "synonym": "improvement",
+      "antonym": "",
+      "sentence": "You can see the progress every week.",
+      "emoji": "📈"
+    },
+    {
+      "word": "success",
+      "pos": "noun",
+      "meaning_ar": "نجاح",
+      "synonym": "achievement",
+      "antonym": "failure",
+      "sentence": "The project was a success.",
+      "emoji": "🏆"
+    },
+    {
+      "word": "accept",
+      "pos": "verb",
+      "meaning_ar": "يقبل",
+      "synonym": "take",
+      "antonym": "refuse",
+      "sentence": "She accepted the advice and changed the plan.",
+      "emoji": "🤲"
+    },
+    {
+      "word": "change",
+      "pos": "verb",
+      "meaning_ar": "يغير",
+      "synonym": "alter",
+      "antonym": "keep",
+      "sentence": "We changed the plan after the feedback.",
+      "emoji": "🔄"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Could and Would for Polite Requests and Offers in Feedback",
+      "explanation": "Polite language helps when you give feedback or ask for a change. Use Could you ...? and Would you ...? to ask for a change: Could you check the numbers again? Use Would you mind and a verb in -ing for a very polite request: Would you mind checking this? Use Could I ...? to ask for permission, and Would you like me to ...? to offer help. Add please. A direct order can sound unfriendly, so a polite request is better at work.",
+      "examples": [
+        "Could you check the last page again, please?",
+        "Would you mind explaining this step to me?",
+        "Would you like me to help you with the list?",
+        "Could I ask you a question about the plan?",
+        "Would you send me your notes when you finish?"
+      ],
+      "exercises": [
+        {
+          "id": "U20-G1-E1",
+          "type": "multiple_choice",
+          "question": "___ you check the last page again, please?",
+          "options": [
+            "Could",
+            "Do",
+            "Are",
+            "Have"
+          ],
+          "answer": "Could"
+        },
+        {
+          "id": "U20-G1-E2",
+          "type": "multiple_choice",
+          "question": "Would you mind ___ me with the list?",
+          "options": [
+            "helping",
+            "help",
+            "helped",
+            "to help"
+          ],
+          "answer": "helping"
+        },
+        {
+          "id": "U20-G1-E3",
+          "type": "multiple_choice",
+          "question": "Would you like me ___ the notes for the call?",
+          "options": [
+            "to write",
+            "write",
+            "writing",
+            "wrote"
+          ],
+          "answer": "to write"
+        },
+        {
+          "id": "U20-G1-E4",
+          "type": "fill_blank",
+          "question": "___ you send me the new version? (Could / Are)",
+          "options": [],
+          "answer": "Could"
+        },
+        {
+          "id": "U20-G1-E5",
+          "type": "fill_blank",
+          "question": "Could I ___ a question about the plan? (ask / asking)",
+          "options": [],
+          "answer": "ask"
+        }
+      ]
+    },
+    {
+      "title": "The Passive Voice in the Past Simple",
+      "explanation": "Use was or were and a past participle to talk about something that happened to a person or a thing in the past: The mistake was found by the team. The files were checked twice. Add by and a person when the person matters. The negative is wasn't or weren't and a past participle: The problem wasn't solved. For a question, put was or were first: Was the feedback given? The passive is useful in feedback because it focuses on the action and not on the person: The number was written twice sounds softer than You wrote the number twice.",
+      "examples": [
+        "The mistake was found before the call.",
+        "The files were checked by two people.",
+        "The problem wasn't solved last week.",
+        "Was the feedback given to the team?",
+        "The notes were written by Sara."
+      ],
+      "exercises": [
+        {
+          "id": "U20-G2-E1",
+          "type": "multiple_choice",
+          "question": "The mistake ___ found before the call.",
+          "options": [
+            "was",
+            "were",
+            "is",
+            "are"
+          ],
+          "answer": "was"
+        },
+        {
+          "id": "U20-G2-E2",
+          "type": "multiple_choice",
+          "question": "The files ___ checked by two people.",
+          "options": [
+            "were",
+            "was",
+            "is",
+            "are"
+          ],
+          "answer": "were"
+        },
+        {
+          "id": "U20-G2-E3",
+          "type": "multiple_choice",
+          "question": "The problem ___ solved last week.",
+          "options": [
+            "wasn't",
+            "weren't",
+            "isn't",
+            "don't"
+          ],
+          "answer": "wasn't"
+        },
+        {
+          "id": "U20-G2-E4",
+          "type": "fill_blank",
+          "question": "The notes ___ written by Sara. (were / was)",
+          "options": [],
+          "answer": "were"
+        },
+        {
+          "id": "U20-G2-E5",
+          "type": "fill_blank",
+          "question": "___ the feedback given to the team? (Was / Did)",
+          "options": [],
+          "answer": "Was"
+        }
+      ]
+    },
+    {
+      "title": "Linking Words for Reason and Contrast in Teamwork",
+      "explanation": "Use because to give a reason and so to show a result: We worked together because the work was difficult. He listened to the advice, so he changed the plan. Use but in the middle of a sentence and however at the start of a new sentence to contrast: The team was small, but the work was finished on time. The idea was good. However, it was expensive. Use although with a subject and a verb: Although the mistake was small, we corrected it.",
+      "examples": [
+        "We worked together because the work was difficult.",
+        "He listened to the advice, so he changed the plan.",
+        "The team was small, but the work was finished on time.",
+        "The idea was good. However, it was expensive.",
+        "Although the mistake was small, we corrected it."
+      ],
+      "exercises": [
+        {
+          "id": "U20-G3-E1",
+          "type": "multiple_choice",
+          "question": "We worked together ___ the work was difficult.",
+          "options": [
+            "because",
+            "but",
+            "so",
+            "however"
+          ],
+          "answer": "because"
+        },
+        {
+          "id": "U20-G3-E2",
+          "type": "multiple_choice",
+          "question": "The team was small, ___ the work was finished on time.",
+          "options": [
+            "but",
+            "because",
+            "so",
+            "although"
+          ],
+          "answer": "but"
+        },
+        {
+          "id": "U20-G3-E3",
+          "type": "multiple_choice",
+          "question": "He listened to the advice, ___ he changed the plan.",
+          "options": [
+            "so",
+            "because",
+            "although",
+            "however"
+          ],
+          "answer": "so"
+        },
+        {
+          "id": "U20-G3-E4",
+          "type": "fill_blank",
+          "question": "___ the mistake was small, we corrected it. (Although / However)",
+          "options": [],
+          "answer": "Although"
+        },
+        {
+          "id": "U20-G3-E5",
+          "type": "fill_blank",
+          "question": "The idea was good. ___ , it was expensive. (However / Because)",
+          "options": [],
+          "answer": "However"
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "id": "U20-L1",
+      "title": "A Difficult Day",
+      "script": "Hassan: Sara, can we talk about the list you sent yesterday?\nSara: Of course. Was there a problem?\nHassan: Yes. Three numbers were wrong, and the total was too high.\nSara: I am sorry. I was very busy yesterday.\nHassan: I understand. Could you check the numbers again before you send the list?\nSara: Yes, of course. Would you like me to send it today?\nHassan: Tomorrow morning is fine. Thank you for listening.",
+      "questions": [
+        {
+          "id": "U20-L1-Q1",
+          "type": "multiple_choice",
+          "question": "What does Hassan want to talk about?",
+          "options": [
+            "The list Sara sent",
+            "The new plan",
+            "Sara's holiday",
+            "The customer's call"
+          ],
+          "answer": "The list Sara sent"
+        },
+        {
+          "id": "U20-L1-Q2",
+          "type": "multiple_choice",
+          "question": "What was wrong with the list?",
+          "options": [
+            "Three numbers were wrong",
+            "Two pages were missing",
+            "The address was wrong",
+            "The list was too short"
+          ],
+          "answer": "Three numbers were wrong"
+        },
+        {
+          "id": "U20-L1-Q3",
+          "type": "multiple_choice",
+          "question": "Why does Sara apologize?",
+          "options": [
+            "Sara was very busy yesterday",
+            "Sara was ill",
+            "The computer was broken",
+            "The list was too long"
+          ],
+          "answer": "Sara was very busy yesterday"
+        },
+        {
+          "id": "U20-L1-Q4",
+          "type": "multiple_choice",
+          "question": "What does Hassan ask Sara to do?",
+          "options": [
+            "Check the numbers again",
+            "Write a new list",
+            "Call the customer",
+            "Send the total"
+          ],
+          "answer": "Check the numbers again"
+        },
+        {
+          "id": "U20-L1-Q5",
+          "type": "multiple_choice",
+          "question": "When will Sara send the list?",
+          "options": [
+            "Tomorrow morning",
+            "This afternoon",
+            "Tonight",
+            "Next week"
+          ],
+          "answer": "Tomorrow morning"
+        }
+      ]
+    },
+    {
+      "id": "U20-L2",
+      "title": "Feedback for the Team",
+      "script": "Nadia: Good morning, Karim. Do you have five minutes?\nKarim: Yes, sure. Is something wrong?\nNadia: No, not wrong. I want to give you some feedback about the presentation. Your slides were clear and the audience liked the chart.\nKarim: Thank you.\nNadia: One small point: the last slide was very full, so people could not read it.\nKarim: I see. Would you mind showing me how to make it shorter?\nNadia: Of course. We can do it together this afternoon.\nKarim: That would be great. Thank you for your help.",
+      "questions": [
+        {
+          "id": "U20-L2-Q1",
+          "type": "multiple_choice",
+          "question": "What does Nadia want to give Karim?",
+          "options": [
+            "Some feedback",
+            "A new slide",
+            "A longer call",
+            "A list of names"
+          ],
+          "answer": "Some feedback"
+        },
+        {
+          "id": "U20-L2-Q2",
+          "type": "multiple_choice",
+          "question": "What did the audience like?",
+          "options": [
+            "The chart",
+            "The last slide",
+            "The room",
+            "The price"
+          ],
+          "answer": "The chart"
+        },
+        {
+          "id": "U20-L2-Q3",
+          "type": "multiple_choice",
+          "question": "What was the problem with the last slide?",
+          "options": [
+            "It was very full",
+            "It was too short",
+            "It had no chart",
+            "It was in English"
+          ],
+          "answer": "It was very full"
+        },
+        {
+          "id": "U20-L2-Q4",
+          "type": "multiple_choice",
+          "question": "What does Karim ask Nadia to do?",
+          "options": [
+            "Show him how to make the slide shorter",
+            "Write the next presentation",
+            "Call the audience",
+            "Change the chart"
+          ],
+          "answer": "Show him how to make the slide shorter"
+        },
+        {
+          "id": "U20-L2-Q5",
+          "type": "multiple_choice",
+          "question": "When will they work on it?",
+          "options": [
+            "This afternoon",
+            "Tomorrow morning",
+            "Next week",
+            "After the call"
+          ],
+          "answer": "This afternoon"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "U20-R1",
+      "title": "Feedback That Helps",
+      "text": "Nadia leads a small team in a call centre. Every Friday she gives each person short feedback about their week. She always starts with something positive, because people listen better when they hear a good point first. Then she explains one problem clearly, and she asks a question so the person can think about a solution. Last week she spoke to Karim. His calls were fast and polite, but two customers said he spoke too quickly. Karim was not happy at first. However, he listened, and he asked Nadia to help him practise. They worked together for twenty minutes, and his next call was much better. Nadia says feedback is not a negative thing. It is a kind of support, and it helps the whole team make progress. Honest words, she says, are better than silent problems.",
+      "questions": [
+        {
+          "id": "U20-R1-Q1",
+          "type": "multiple_choice",
+          "question": "What is Nadia's job?",
+          "options": [
+            "She leads a small team",
+            "She writes presentations",
+            "She checks numbers",
+            "She answers emails"
+          ],
+          "answer": "She leads a small team"
+        },
+        {
+          "id": "U20-R1-Q2",
+          "type": "multiple_choice",
+          "question": "When does she give feedback?",
+          "options": [
+            "Every Friday",
+            "Every Monday",
+            "Every month",
+            "Every morning"
+          ],
+          "answer": "Every Friday"
+        },
+        {
+          "id": "U20-R1-Q3",
+          "type": "multiple_choice",
+          "question": "Why does she start with a positive point?",
+          "options": [
+            "People listen better",
+            "It is faster",
+            "She has no time",
+            "The team asks for it"
+          ],
+          "answer": "People listen better"
+        },
+        {
+          "id": "U20-R1-Q4",
+          "type": "multiple_choice",
+          "question": "What did two customers say about Karim?",
+          "options": [
+            "He spoke too quickly",
+            "He was not polite",
+            "He was too slow",
+            "He was away"
+          ],
+          "answer": "He spoke too quickly"
+        },
+        {
+          "id": "U20-R1-Q5",
+          "type": "multiple_choice",
+          "question": "What did Karim ask Nadia to do?",
+          "options": [
+            "Help him practise",
+            "Change his schedule",
+            "Give him a new list",
+            "Speak to the customers"
+          ],
+          "answer": "Help him practise"
+        },
+        {
+          "id": "U20-R1-Q6",
+          "type": "multiple_choice",
+          "question": "How does Nadia describe feedback?",
+          "options": [
+            "A kind of support",
+            "A negative thing",
+            "A test",
+            "A problem"
+          ],
+          "answer": "A kind of support"
+        }
+      ]
+    }
+  ],
+  "speaking": [
+    {
+      "id": "U20-S1",
+      "prompt": "Give feedback to a teammate about a small mistake. Say one good thing first, explain the problem, ask for a change politely with could or would, and say why it matters. Finish with a thank you.",
+      "target_seconds": 60,
+      "key_phrases": [
+        "Good job on",
+        "I liked",
+        "One small point",
+        "Could you",
+        "Would you mind",
+        "Because",
+        "Thank you"
+      ]
+    },
+    {
+      "id": "U20-S2",
+      "prompt": "Talk about a time you worked in a team. Say what you did, what went well, what went wrong, and what you learned.",
+      "target_seconds": 50,
+      "key_phrases": [
+        "We worked together",
+        "My team",
+        "I helped",
+        "The problem was",
+        "We found a solution",
+        "I learned"
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "U20-W1",
+      "prompt": "Write a short message of feedback to a teammate (90-110 words). Start with one positive point, describe one problem, ask for a change politely with could or would, explain why it matters, and end politely.",
+      "min_words": 90
+    }
+  ],
+  "assessment": [
+    {
+      "id": "U20-A1",
+      "type": "multiple_choice",
+      "question": "Complete the polite request: ___ you help me with the list, please?",
+      "options": [
+        "Could",
+        "Do",
+        "Are",
+        "Have"
+      ],
+      "answer": "Could"
+    },
+    {
+      "id": "U20-A2",
+      "type": "multiple_choice",
+      "question": "Would you mind ___ the last slide?",
+      "options": [
+        "checking",
+        "check",
+        "checked",
+        "to check"
+      ],
+      "answer": "checking"
+    },
+    {
+      "id": "U20-A3",
+      "type": "multiple_choice",
+      "question": "The problem ___ solved after the call. Choose the correct form.",
+      "options": [
+        "was",
+        "were",
+        "is",
+        "are"
+      ],
+      "answer": "was"
+    },
+    {
+      "id": "U20-A4",
+      "type": "multiple_choice",
+      "question": "Fill the gap: The lists ___ checked by the team.",
+      "options": [
+        "were",
+        "was",
+        "is",
+        "are"
+      ],
+      "answer": "were"
+    },
+    {
+      "id": "U20-A5",
+      "type": "multiple_choice",
+      "question": "We worked together ___ the work was difficult.",
+      "options": [
+        "because",
+        "but",
+        "so",
+        "however"
+      ],
+      "answer": "because"
+    },
+    {
+      "id": "U20-A6",
+      "type": "multiple_choice",
+      "question": "Which word means 'ملاحظات أو تقييم'?",
+      "options": [
+        "Feedback",
+        "Advice",
+        "Progress",
+        "Skill"
+      ],
+      "answer": "Feedback"
+    },
+    {
+      "id": "U20-A7",
+      "type": "multiple_choice",
+      "question": "Which word means 'فريق'?",
+      "options": [
+        "Team",
+        "Teamwork",
+        "Support",
+        "Success"
+      ],
+      "answer": "Team"
+    },
+    {
+      "id": "U20-A8",
+      "type": "multiple_choice",
+      "question": "Which is the best first sentence when you give feedback?",
+      "options": [
+        "Your slides were clear and easy to read.",
+        "You always make mistakes.",
+        "This work is terrible.",
+        "I do not want to talk to you."
+      ],
+      "answer": "Your slides were clear and easy to read."
+    },
+    {
+      "id": "U20-A9",
+      "type": "multiple_choice",
+      "question": "Complete the sentence: She was tired, ___ she finished the work.",
+      "options": [
+        "but",
+        "because",
+        "so",
+        "although"
+      ],
+      "answer": "but"
+    },
+    {
+      "id": "U20-A10",
+      "type": "multiple_choice",
+      "question": "Which sentence uses the passive voice in the past simple?",
+      "options": [
+        "The problem was solved by the team.",
+        "The team solved the problem.",
+        "We solve problems together.",
+        "They are solving it now."
+      ],
+      "answer": "The problem was solved by the team."
+    }
+  ],
+  "scoring": {
+    "normalization": {
+      "trim_whitespace": true,
+      "case_insensitive": true,
+      "collapse_internal_whitespace": true,
+      "ignore_terminal_punctuation": true
+    },
+    "listening": [
+      {
+        "recording_id": "U20-L1",
+        "question_ids": [
+          "U20-L1-Q1",
+          "U20-L1-Q2",
+          "U20-L1-Q3",
+          "U20-L1-Q4",
+          "U20-L1-Q5"
+        ],
+        "correct_answers": {
+          "U20-L1-Q1": [
+            "The list Sara sent"
+          ],
+          "U20-L1-Q2": [
+            "Three numbers were wrong"
+          ],
+          "U20-L1-Q3": [
+            "Sara was very busy yesterday"
+          ],
+          "U20-L1-Q4": [
+            "Check the numbers again"
+          ],
+          "U20-L1-Q5": [
+            "Tomorrow morning"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "recording_id": "U20-L2",
+        "question_ids": [
+          "U20-L2-Q1",
+          "U20-L2-Q2",
+          "U20-L2-Q3",
+          "U20-L2-Q4",
+          "U20-L2-Q5"
+        ],
+        "correct_answers": {
+          "U20-L2-Q1": [
+            "Some feedback"
+          ],
+          "U20-L2-Q2": [
+            "The chart"
+          ],
+          "U20-L2-Q3": [
+            "It was very full"
+          ],
+          "U20-L2-Q4": [
+            "Show him how to make the slide shorter"
+          ],
+          "U20-L2-Q5": [
+            "This afternoon"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "exercise_ids": [
+          "U20-G1-E1",
+          "U20-G1-E2",
+          "U20-G1-E3",
+          "U20-G1-E4",
+          "U20-G1-E5"
+        ],
+        "correct_answers": {
+          "U20-G1-E1": [
+            "Could"
+          ],
+          "U20-G1-E2": [
+            "helping"
+          ],
+          "U20-G1-E3": [
+            "to write"
+          ],
+          "U20-G1-E4": [
+            "Could"
+          ],
+          "U20-G1-E5": [
+            "ask"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U20-G2-E1",
+          "U20-G2-E2",
+          "U20-G2-E3",
+          "U20-G2-E4",
+          "U20-G2-E5"
+        ],
+        "correct_answers": {
+          "U20-G2-E1": [
+            "was"
+          ],
+          "U20-G2-E2": [
+            "were"
+          ],
+          "U20-G2-E3": [
+            "wasn't"
+          ],
+          "U20-G2-E4": [
+            "were"
+          ],
+          "U20-G2-E5": [
+            "Was"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U20-G3-E1",
+          "U20-G3-E2",
+          "U20-G3-E3",
+          "U20-G3-E4",
+          "U20-G3-E5"
+        ],
+        "correct_answers": {
+          "U20-G3-E1": [
+            "because"
+          ],
+          "U20-G3-E2": [
+            "but"
+          ],
+          "U20-G3-E3": [
+            "so"
+          ],
+          "U20-G3-E4": [
+            "Although"
+          ],
+          "U20-G3-E5": [
+            "However"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "speaking": [
+      {
+        "prompt_id": "U20-S1",
+        "required_elements": [
+          {
+            "element": "positive_point",
+            "phrase_groups": [
+              [
+                "good job",
+                "i liked",
+                "well done",
+                "great",
+                "you did",
+                "your work",
+                "your slides"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "polite_request",
+            "phrase_groups": [
+              [
+                "could you",
+                "would you",
+                "would you mind"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "reason",
+            "phrase_groups": [
+              [
+                "because",
+                "so",
+                "that is why"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "closing",
+            "phrase_groups": [
+              [
+                "thank you",
+                "thanks",
+                "i appreciate"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 4,
+        "minimum_intelligible_words": 45,
+        "required_phrase_groups": [
+          {
+            "group_id": "positive_point",
+            "accepted_patterns": [
+              "good job",
+              "i liked",
+              "well done",
+              "great",
+              "you did",
+              "your work",
+              "your slides"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "polite_request",
+            "accepted_patterns": [
+              "could you",
+              "would you",
+              "would you mind"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "reason",
+            "accepted_patterns": [
+              "because",
+              "so",
+              "that is why"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "closing",
+            "accepted_patterns": [
+              "thank you",
+              "thanks",
+              "i appreciate"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 45 intelligible words.",
+          "No positive point is detected.",
+          "No polite request with could or would is detected.",
+          "No reason with because, so or that is why is detected.",
+          "No closing thank you is detected."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 45 AND detected_required_elements >= 4 AND positive_point_matches >= 1 AND polite_request_matches >= 1 AND reason_matches >= 1 AND closing_matches >= 1",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Tone and politeness",
+            "Whether the feedback is fair",
+            "Natural fluency"
+          ],
+          "closest_checkable_proxy": "Check the positive point, the polite request, the reason and the closing; human review is needed for tone."
+        }
+      },
+      {
+        "prompt_id": "U20-S2",
+        "required_elements": [
+          {
+            "element": "team_work",
+            "phrase_groups": [
+              [
+                "we worked",
+                "my team",
+                "with my team",
+                "together",
+                "our team"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "past_action",
+            "phrase_groups": [
+              [
+                "i helped",
+                "i checked",
+                "i finished",
+                "i worked",
+                "i wrote",
+                "i called"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "problem_or_result",
+            "phrase_groups": [
+              [
+                "the problem",
+                "the mistake",
+                "we solved",
+                "the result",
+                "it worked"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "lesson",
+            "phrase_groups": [
+              [
+                "i learned",
+                "next time",
+                "now i",
+                "i will"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 4,
+        "minimum_intelligible_words": 40,
+        "required_phrase_groups": [
+          {
+            "group_id": "team_work",
+            "accepted_patterns": [
+              "we worked",
+              "my team",
+              "with my team",
+              "together",
+              "our team"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "past_action",
+            "accepted_patterns": [
+              "i helped",
+              "i checked",
+              "i finished",
+              "i worked",
+              "i wrote",
+              "i called"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "problem_or_result",
+            "accepted_patterns": [
+              "the problem",
+              "the mistake",
+              "we solved",
+              "the result",
+              "it worked"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "lesson",
+            "accepted_patterns": [
+              "i learned",
+              "next time",
+              "now i",
+              "i will"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 40 intelligible words.",
+          "No reference to team work is detected.",
+          "No past action by the speaker is detected.",
+          "No problem or result is described.",
+          "No lesson or next step is detected."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 40 AND detected_required_elements >= 4 AND team_work_matches >= 1 AND past_action_matches >= 1 AND problem_or_result_matches >= 1 AND lesson_matches >= 1",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Natural fluency",
+            "Whether the story is accurate",
+            "Use of past tense forms"
+          ],
+          "closest_checkable_proxy": "Check the team reference, the past action, the problem or result and the lesson; do not treat keyword detection as a complete speaking assessment."
+        }
+      }
+    ],
+    "writing": [
+      {
+        "task_id": "U20-W1",
+        "minimum_words": 90,
+        "minimum_sentences": 8,
+        "maximum_identical_sentences": 1,
+        "required_elements": [
+          {
+            "element": "positive_point",
+            "phrase_groups": [
+              [
+                "good job",
+                "i liked",
+                "well done",
+                "thank you for",
+                "you did"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "polite_request",
+            "phrase_groups": [
+              [
+                "could you",
+                "would you",
+                "would you mind"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "reason",
+            "phrase_groups": [
+              [
+                "because",
+                "so",
+                "that is why"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "team_detail",
+            "phrase_groups": [
+              [
+                "team",
+                "together",
+                "help",
+                "support",
+                "feedback"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "closing",
+            "phrase_groups": [
+              [
+                "thank you",
+                "thanks",
+                "best regards",
+                "kind regards",
+                "regards"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 5,
+        "required_vocabulary": [
+          "team",
+          "teamwork",
+          "feedback",
+          "help",
+          "support",
+          "mistake",
+          "correct",
+          "thank",
+          "honest",
+          "positive"
+        ],
+        "minimum_required_vocabulary_count": 6,
+        "required_grammar_patterns": [
+          {
+            "pattern_id": "article",
+            "accepted_patterns": [
+              "a mistake",
+              "the mistake",
+              "the team",
+              "a problem",
+              "the problem",
+              "a solution",
+              "the feedback",
+              "a point"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "pattern_id": "plural_noun",
+            "accepted_patterns": [
+              "mistakes",
+              "problems",
+              "ideas",
+              "comments",
+              "people",
+              "skills",
+              "questions",
+              "numbers"
+            ],
+            "minimum_matches": 2
+          }
+        ],
+        "structure_checklist": [
+          {
+            "element": "positive_opening",
+            "required_elements": [
+              "positive_point"
+            ]
+          },
+          {
+            "element": "request_and_reason",
+            "required_elements": [
+              "polite_request",
+              "reason"
+            ]
+          },
+          {
+            "element": "team_context",
+            "required_elements": [
+              "team_detail"
+            ]
+          },
+          {
+            "element": "closing",
+            "required_elements": [
+              "closing"
+            ]
+          }
+        ],
+        "fail_conditions": [
+          "Text is empty or contains fewer than 90 words.",
+          "Text contains fewer than 8 detectable sentences.",
+          "Fewer than five required content elements are detected.",
+          "Fewer than six distinct required vocabulary items are detected.",
+          "Fewer than two accepted article patterns are detected.",
+          "Fewer than two plural noun patterns are detected.",
+          "Two or more sentences are identical after normalization.",
+          "More than 50 percent of the text is an exact continuous copy of the task prompt."
+        ],
+        "xp_rule": {
+          "award_xp_if": "word_count >= 90 AND sentence_count >= 8 AND detected_required_elements >= 5 AND distinct_required_vocabulary_count >= 6 AND article_matches >= 2 AND plural_noun_matches >= 2 AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Keyword and phrase matching, sentence-boundary counting, vocabulary counting, and duplicate-text detection.",
+          "not_automatically_assessed": [
+            "Full grammatical accuracy",
+            "Tone and politeness",
+            "Whether the feedback is fair"
+          ],
+          "closest_checkable_proxy": "Evaluate only the explicit checklist and patterns; do not label the whole message grammatically correct because the checklist is complete."
+        }
+      }
+    ],
+    "reading": [
+      {
+        "passage_id": "U20-R1",
+        "question_ids": [
+          "U20-R1-Q1",
+          "U20-R1-Q2",
+          "U20-R1-Q3",
+          "U20-R1-Q4",
+          "U20-R1-Q5",
+          "U20-R1-Q6"
+        ],
+        "correct_answers": {
+          "U20-R1-Q1": [
+            "She leads a small team"
+          ],
+          "U20-R1-Q2": [
+            "Every Friday"
+          ],
+          "U20-R1-Q3": [
+            "People listen better"
+          ],
+          "U20-R1-Q4": [
+            "He spoke too quickly"
+          ],
+          "U20-R1-Q5": [
+            "Help him practise"
+          ],
+          "U20-R1-Q6": [
+            "A kind of support"
+          ]
+        },
+        "min_correct": 5,
+        "total_questions": 6,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 5",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "assessment": {
+      "question_ids": [
+        "U20-A1",
+        "U20-A2",
+        "U20-A3",
+        "U20-A4",
+        "U20-A5",
+        "U20-A6",
+        "U20-A7",
+        "U20-A8",
+        "U20-A9",
+        "U20-A10"
+      ],
+      "correct_answers": {
+        "U20-A1": [
+          "Could"
+        ],
+        "U20-A2": [
+          "checking"
+        ],
+        "U20-A3": [
+          "was"
+        ],
+        "U20-A4": [
+          "were"
+        ],
+        "U20-A5": [
+          "because"
+        ],
+        "U20-A6": [
+          "Feedback"
+        ],
+        "U20-A7": [
+          "Team"
+        ],
+        "U20-A8": [
+          "Your slides were clear and easy to read."
+        ],
+        "U20-A9": [
+          "but"
+        ],
+        "U20-A10": [
+          "The problem was solved by the team."
+        ]
+      },
+      "min_correct": 8,
+      "total_questions": 10,
+      "xp_rule": {
+        "award_xp_if": "correct_count >= 8",
+        "xp": 30,
+        "no_xp_if_below_threshold": true
+      }
+    },
+    "unit_completion": {
+      "completion_rule": "Award unit completion only when both listening recordings, all three grammar sections, the reading passage, both speaking prompts, the writing task, and the final assessment meet their individual scoring thresholds."
+    }
+  }
+}

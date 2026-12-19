@@ -1,0 +1,1475 @@
+{
+  "unit": 18,
+  "title": "Meetings",
+  "objectives": [
+    "Name the parts of a meeting and the people in it.",
+    "Talk about a schedule and change it politely.",
+    "Say what someone said with reported speech in statements.",
+    "Report a question without do, does or did.",
+    "Ask for something and offer something politely with could and would.",
+    "Understand two short conversations about meetings.",
+    "Take part in a short meeting and write a summary of it."
+  ],
+  "words": [
+    {
+      "word": "agenda",
+      "pos": "noun",
+      "meaning_ar": "جدول الأعمال",
+      "synonym": "plan",
+      "antonym": "",
+      "sentence": "The agenda has five points for today.",
+      "emoji": "📋"
+    },
+    {
+      "word": "attend",
+      "pos": "verb",
+      "meaning_ar": "يحضر",
+      "synonym": "be present at",
+      "antonym": "miss",
+      "sentence": "Twelve people attended the call.",
+      "emoji": "🙋"
+    },
+    {
+      "word": "attendee",
+      "pos": "noun",
+      "meaning_ar": "حاضر",
+      "synonym": "participant",
+      "antonym": "",
+      "sentence": "Every attendee received the agenda by email.",
+      "emoji": "🧑‍🤝‍🧑"
+    },
+    {
+      "word": "join",
+      "pos": "verb",
+      "meaning_ar": "ينضم",
+      "synonym": "take part",
+      "antonym": "leave",
+      "sentence": "Could you join the call at ten?",
+      "emoji": "🔗"
+    },
+    {
+      "word": "schedule",
+      "pos": "noun",
+      "meaning_ar": "جدول المواعيد",
+      "synonym": "timetable",
+      "antonym": "",
+      "sentence": "The new schedule starts on Monday.",
+      "emoji": "🗓️"
+    },
+    {
+      "word": "reschedule",
+      "pos": "verb",
+      "meaning_ar": "يعيد الجدولة",
+      "synonym": "move",
+      "antonym": "",
+      "sentence": "We rescheduled the call for Thursday.",
+      "emoji": "🔁"
+    },
+    {
+      "word": "postpone",
+      "pos": "verb",
+      "meaning_ar": "يؤجل",
+      "synonym": "delay",
+      "antonym": "",
+      "sentence": "They postponed the discussion until next week.",
+      "emoji": "⏭️"
+    },
+    {
+      "word": "cancel",
+      "pos": "verb",
+      "meaning_ar": "يلغي",
+      "synonym": "call off",
+      "antonym": "confirm",
+      "sentence": "The meeting was cancelled because two people were ill.",
+      "emoji": "❌"
+    },
+    {
+      "word": "discuss",
+      "pos": "verb",
+      "meaning_ar": "يناقش",
+      "synonym": "talk about",
+      "antonym": "",
+      "sentence": "We discussed the new plan for twenty minutes.",
+      "emoji": "💭"
+    },
+    {
+      "word": "topic",
+      "pos": "noun",
+      "meaning_ar": "موضوع",
+      "synonym": "subject",
+      "antonym": "",
+      "sentence": "The topic today is the new schedule.",
+      "emoji": "📌"
+    },
+    {
+      "word": "opinion",
+      "pos": "noun",
+      "meaning_ar": "رأي",
+      "synonym": "view",
+      "antonym": "",
+      "sentence": "In my opinion, the plan is good.",
+      "emoji": "🗣️"
+    },
+    {
+      "word": "agree",
+      "pos": "verb",
+      "meaning_ar": "يوافق",
+      "synonym": "accept",
+      "antonym": "disagree",
+      "sentence": "We all agreed with the idea.",
+      "emoji": "👍"
+    },
+    {
+      "word": "disagree",
+      "pos": "verb",
+      "meaning_ar": "لا يوافق",
+      "synonym": "differ",
+      "antonym": "agree",
+      "sentence": "I disagree with that point.",
+      "emoji": "👎"
+    },
+    {
+      "word": "decide",
+      "pos": "verb",
+      "meaning_ar": "يقرر",
+      "synonym": "choose",
+      "antonym": "",
+      "sentence": "We decided to start earlier.",
+      "emoji": "⚖️"
+    },
+    {
+      "word": "decision",
+      "pos": "noun",
+      "meaning_ar": "قرار",
+      "synonym": "choice",
+      "antonym": "",
+      "sentence": "The decision was easy to explain.",
+      "emoji": "✅"
+    },
+    {
+      "word": "suggest",
+      "pos": "verb",
+      "meaning_ar": "يقترح",
+      "synonym": "propose",
+      "antonym": "",
+      "sentence": "She suggested a shorter call.",
+      "emoji": "💡"
+    },
+    {
+      "word": "suggestion",
+      "pos": "noun",
+      "meaning_ar": "اقتراح",
+      "synonym": "idea",
+      "antonym": "",
+      "sentence": "His suggestion was very useful.",
+      "emoji": "📝"
+    },
+    {
+      "word": "minutes",
+      "pos": "noun",
+      "meaning_ar": "محضر الاجتماع",
+      "synonym": "notes",
+      "antonym": "",
+      "sentence": "The minutes are sent to everyone after the call.",
+      "emoji": "🗒️"
+    },
+    {
+      "word": "point",
+      "pos": "noun",
+      "meaning_ar": "نقطة",
+      "synonym": "item",
+      "antonym": "",
+      "sentence": "I understand your point.",
+      "emoji": "🔹"
+    },
+    {
+      "word": "vote",
+      "pos": "verb",
+      "meaning_ar": "يصوّت",
+      "synonym": "choose",
+      "antonym": "",
+      "sentence": "We voted for the second plan.",
+      "emoji": "🗳️"
+    },
+    {
+      "word": "update",
+      "pos": "noun",
+      "meaning_ar": "تحديث",
+      "synonym": "news",
+      "antonym": "",
+      "sentence": "She gave a short update about the project.",
+      "emoji": "🔄"
+    },
+    {
+      "word": "follow up",
+      "pos": "phrasal verb",
+      "meaning_ar": "يتابع",
+      "synonym": "check back",
+      "antonym": "",
+      "sentence": "I will follow up with Rami tomorrow.",
+      "emoji": "📞"
+    },
+    {
+      "word": "note",
+      "pos": "noun",
+      "meaning_ar": "ملاحظة",
+      "synonym": "record",
+      "antonym": "",
+      "sentence": "I wrote a note about the last point.",
+      "emoji": "✏️"
+    },
+    {
+      "word": "summary",
+      "pos": "noun",
+      "meaning_ar": "ملخص",
+      "synonym": "short report",
+      "antonym": "",
+      "sentence": "The summary of the call is two pages long.",
+      "emoji": "📄"
+    },
+    {
+      "word": "ask",
+      "pos": "verb",
+      "meaning_ar": "يسأل",
+      "synonym": "question",
+      "antonym": "answer",
+      "sentence": "Could I ask a question about the plan?",
+      "emoji": "❓"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Reported Speech: Basic Statements",
+      "explanation": "When we report what someone said, the verb often moves one step back: am and is become was, are become were, want becomes wanted, will becomes would, can becomes could. Use said when you do not need to name the person: She said the call started at ten. We can leave out that. We do not use quotation marks. Time words can change too: today becomes that day, tomorrow becomes the next day, now becomes then.",
+      "examples": [
+        "Direct: The call starts at ten. Reported: She said the call started at ten.",
+        "Direct: I am busy. Reported: He said he was busy.",
+        "Direct: We want two more days. Reported: They said they wanted two more days.",
+        "Direct: I will send the agenda. Reported: She said she would send the agenda.",
+        "Direct: We can finish today. Reported: He said they could finish that day."
+      ],
+      "exercises": [
+        {
+          "id": "U18-G1-E1",
+          "type": "multiple_choice",
+          "question": "Direct: I am ready. Reported: He said he ___ ready.",
+          "options": [
+            "was",
+            "is",
+            "be",
+            "were"
+          ],
+          "answer": "was"
+        },
+        {
+          "id": "U18-G1-E2",
+          "type": "multiple_choice",
+          "question": "Direct: We want more time. Reported: They said they ___ more time.",
+          "options": [
+            "wanted",
+            "want",
+            "wants",
+            "wanting"
+          ],
+          "answer": "wanted"
+        },
+        {
+          "id": "U18-G1-E3",
+          "type": "multiple_choice",
+          "question": "Direct: I will call you. Reported: She said she ___ call me.",
+          "options": [
+            "would",
+            "will",
+            "can",
+            "is"
+          ],
+          "answer": "would"
+        },
+        {
+          "id": "U18-G1-E4",
+          "type": "fill_blank",
+          "question": "Direct: The room is free. Reported: He said the room ___ free. (was / is)",
+          "options": [],
+          "answer": "was"
+        },
+        {
+          "id": "U18-G1-E5",
+          "type": "fill_blank",
+          "question": "Direct: We can start now. Reported: They said they ___ start then. (could / can)",
+          "options": [],
+          "answer": "could"
+        }
+      ]
+    },
+    {
+      "title": "Reported Speech: Basic Questions",
+      "explanation": "When we report a question, we do not use do, does or did, and the word order is the same as a statement: Where is the agenda? becomes She asked where the agenda was. For a yes or no question, use if or whether: Do you have the list? becomes He asked if I had the list. For other questions, keep the question word: what, when, where, who, why, how. Do not use a question mark at the end. The verb moves back: is becomes was, have becomes had, does becomes did.",
+      "examples": [
+        "Direct: When does the call start? Reported: She asked when the call started.",
+        "Direct: Do you have the agenda? Reported: He asked if I had the agenda.",
+        "Direct: Who wrote the minutes? Reported: She asked who wrote the minutes.",
+        "Direct: Are you free at two? Reported: He asked whether I was free at two.",
+        "Direct: Why was the room closed? Reported: She asked why the room was closed."
+      ],
+      "exercises": [
+        {
+          "id": "U18-G2-E1",
+          "type": "multiple_choice",
+          "question": "Direct: Where is the list? Reported: She asked where the list ___.",
+          "options": [
+            "was",
+            "is",
+            "be",
+            "were"
+          ],
+          "answer": "was"
+        },
+        {
+          "id": "U18-G2-E2",
+          "type": "multiple_choice",
+          "question": "Direct: Do you have the agenda? Reported: He asked ___ I had the agenda.",
+          "options": [
+            "if",
+            "that",
+            "what",
+            "which"
+          ],
+          "answer": "if"
+        },
+        {
+          "id": "U18-G2-E3",
+          "type": "multiple_choice",
+          "question": "Direct: When does it start? Reported: She asked when it ___.",
+          "options": [
+            "started",
+            "starts",
+            "start",
+            "starting"
+          ],
+          "answer": "started"
+        },
+        {
+          "id": "U18-G2-E4",
+          "type": "fill_blank",
+          "question": "Direct: Are you free? Reported: He asked ___ I was free. (if / that)",
+          "options": [],
+          "answer": "if"
+        },
+        {
+          "id": "U18-G2-E5",
+          "type": "fill_blank",
+          "question": "Direct: What did she say? Reported: He asked what she ___ said. (had / has)",
+          "options": [],
+          "answer": "had"
+        }
+      ]
+    },
+    {
+      "title": "Could and Would for Polite Requests in Meetings",
+      "explanation": "In a call or a meeting we ask politely with Could you ...? and Would you ...?: Could you repeat that, please? Would you share the list? Use Could I ...? to ask for permission to speak or act: Could I say something? Use Would you like me to ...? to offer to do something: Would you like me to write the notes? Use Would you like ...? to offer something to a person: Would you like some water? Could and would take the base verb, and please makes the request softer.",
+      "examples": [
+        "Could you repeat the last point, please?",
+        "Would you send the agenda before Friday?",
+        "Could I ask a question?",
+        "Would you like me to take the notes?",
+        "Would you like some coffee before we start?"
+      ],
+      "exercises": [
+        {
+          "id": "U18-G3-E1",
+          "type": "multiple_choice",
+          "question": "___ you repeat that, please?",
+          "options": [
+            "Could",
+            "Do",
+            "Are",
+            "Have"
+          ],
+          "answer": "Could"
+        },
+        {
+          "id": "U18-G3-E2",
+          "type": "multiple_choice",
+          "question": "___ I ask a question about the plan?",
+          "options": [
+            "Could",
+            "Am",
+            "Do",
+            "Have"
+          ],
+          "answer": "Could"
+        },
+        {
+          "id": "U18-G3-E3",
+          "type": "multiple_choice",
+          "question": "Would you like me ___ the notes?",
+          "options": [
+            "to take",
+            "take",
+            "taking",
+            "took"
+          ],
+          "answer": "to take"
+        },
+        {
+          "id": "U18-G3-E4",
+          "type": "fill_blank",
+          "question": "___ you share the list with us? (Would / Are)",
+          "options": [],
+          "answer": "Would"
+        },
+        {
+          "id": "U18-G3-E5",
+          "type": "fill_blank",
+          "question": "___ you like some water? (Would / Could)",
+          "options": [],
+          "answer": "Would"
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "id": "U18-L1",
+      "title": "Changing the Time",
+      "script": "Layla: Samir, can we change the time of Thursday's call?\nSamir: Of course. What time is better for you?\nLayla: Two o'clock, because I have another call at ten.\nSamir: I will send the new time to everyone. Do we need a longer call?\nLayla: Yes, maybe one hour. Could you add the agenda too?\nSamir: Sure. I will write it this afternoon and send it before five.\nLayla: Thank you. And could you ask Rami to join? He has the numbers.\nSamir: Yes, I will ask him now.",
+      "questions": [
+        {
+          "id": "U18-L1-Q1",
+          "type": "multiple_choice",
+          "question": "What does Layla want to change?",
+          "options": [
+            "The time of Thursday's call",
+            "The agenda for Friday",
+            "The number of people",
+            "The length of the room"
+          ],
+          "answer": "The time of Thursday's call"
+        },
+        {
+          "id": "U18-L1-Q2",
+          "type": "multiple_choice",
+          "question": "Why does Layla want two o'clock?",
+          "options": [
+            "She has another call at ten",
+            "She is away in the morning",
+            "The room is free at two",
+            "Samir asked for two"
+          ],
+          "answer": "She has another call at ten"
+        },
+        {
+          "id": "U18-L1-Q3",
+          "type": "multiple_choice",
+          "question": "What will Samir send to everyone?",
+          "options": [
+            "The new time",
+            "The numbers",
+            "The summary",
+            "The minutes"
+          ],
+          "answer": "The new time"
+        },
+        {
+          "id": "U18-L1-Q4",
+          "type": "multiple_choice",
+          "question": "What does Layla ask Samir to add?",
+          "options": [
+            "The agenda",
+            "The numbers",
+            "A second call",
+            "A longer room"
+          ],
+          "answer": "The agenda"
+        },
+        {
+          "id": "U18-L1-Q5",
+          "type": "multiple_choice",
+          "question": "Who does Layla want to join the call?",
+          "options": [
+            "Rami",
+            "Samir's manager",
+            "The whole team",
+            "Nobody"
+          ],
+          "answer": "Rami"
+        }
+      ]
+    },
+    {
+      "id": "U18-L2",
+      "title": "After the Call",
+      "script": "Hana: How was the call with the managers?\nOmar: It was good. They said the plan was clear.\nHana: Did they agree with the new schedule?\nOmar: Yes, they agreed, but they asked if we could finish earlier.\nHana: What did you say?\nOmar: I said we would try. They also asked when the summary would be ready.\nHana: And what did you tell them?\nOmar: I told them it would be ready on Monday.",
+      "questions": [
+        {
+          "id": "U18-L2-Q1",
+          "type": "multiple_choice",
+          "question": "What did the managers say about the plan?",
+          "options": [
+            "It was clear",
+            "It was too long",
+            "It was late",
+            "It was expensive"
+          ],
+          "answer": "It was clear"
+        },
+        {
+          "id": "U18-L2-Q2",
+          "type": "multiple_choice",
+          "question": "What did the managers ask about the schedule?",
+          "options": [
+            "If they could finish earlier",
+            "If they could change the room",
+            "If they could add a point",
+            "If they could cancel it"
+          ],
+          "answer": "If they could finish earlier"
+        },
+        {
+          "id": "U18-L2-Q3",
+          "type": "multiple_choice",
+          "question": "What did Omar say the team would do?",
+          "options": [
+            "Try to finish earlier",
+            "Send a new plan",
+            "Ask for more people",
+            "Change the schedule"
+          ],
+          "answer": "Try to finish earlier"
+        },
+        {
+          "id": "U18-L2-Q4",
+          "type": "multiple_choice",
+          "question": "What else did the managers ask?",
+          "options": [
+            "When the summary would be ready",
+            "Who wrote the minutes",
+            "Where the call was",
+            "How many people attended"
+          ],
+          "answer": "When the summary would be ready"
+        },
+        {
+          "id": "U18-L2-Q5",
+          "type": "multiple_choice",
+          "question": "When will the summary be ready?",
+          "options": [
+            "On Monday",
+            "On Thursday",
+            "Today",
+            "Next month"
+          ],
+          "answer": "On Monday"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "U18-R1",
+      "title": "The Weekly Call",
+      "text": "Every Monday at ten o'clock, the small sales team has a call. Hana writes the agenda on Friday and sends it to all the attendees. There are usually four points, and the call takes about thirty minutes. At the start, everyone gives a short update about their work. Then the team discusses the main topic of the week. Last Monday the topic was a new customer in Alexandria. Rami said the customer wanted a lower price, and Sara suggested a smaller first order. Two people disagreed, so the team voted, and the new order was accepted. Hana wrote the minutes and sent them in the afternoon. She also wrote the next step at the end: Rami will call the customer on Tuesday. Hana says the agenda is important because it keeps the call short.",
+      "questions": [
+        {
+          "id": "U18-R1-Q1",
+          "type": "multiple_choice",
+          "question": "When does the team have its call?",
+          "options": [
+            "Every Monday at ten",
+            "Every Friday at ten",
+            "Every Tuesday at nine",
+            "Every Monday at twelve"
+          ],
+          "answer": "Every Monday at ten"
+        },
+        {
+          "id": "U18-R1-Q2",
+          "type": "multiple_choice",
+          "question": "Who writes the agenda?",
+          "options": [
+            "Hana",
+            "Rami",
+            "Sara",
+            "The customer"
+          ],
+          "answer": "Hana"
+        },
+        {
+          "id": "U18-R1-Q3",
+          "type": "multiple_choice",
+          "question": "How long does the call usually take?",
+          "options": [
+            "About thirty minutes",
+            "About ten minutes",
+            "About one hour",
+            "About two hours"
+          ],
+          "answer": "About thirty minutes"
+        },
+        {
+          "id": "U18-R1-Q4",
+          "type": "multiple_choice",
+          "question": "What did Sara suggest?",
+          "options": [
+            "A smaller first order",
+            "A lower price",
+            "A new customer",
+            "A shorter call"
+          ],
+          "answer": "A smaller first order"
+        },
+        {
+          "id": "U18-R1-Q5",
+          "type": "multiple_choice",
+          "question": "Why did the team vote?",
+          "options": [
+            "Two people disagreed",
+            "The customer asked for it",
+            "Hana was away",
+            "The agenda was late"
+          ],
+          "answer": "Two people disagreed"
+        },
+        {
+          "id": "U18-R1-Q6",
+          "type": "multiple_choice",
+          "question": "What is the next step?",
+          "options": [
+            "Rami will call the customer",
+            "Hana will write the agenda",
+            "Sara will send the minutes",
+            "The team will meet again on Friday"
+          ],
+          "answer": "Rami will call the customer"
+        }
+      ]
+    }
+  ],
+  "speaking": [
+    {
+      "id": "U18-S1",
+      "prompt": "You are in a short team call. Say what the topic is, give your opinion, suggest one change to the schedule, and ask a colleague politely for their opinion.",
+      "target_seconds": 60,
+      "key_phrases": [
+        "The topic today is",
+        "In my opinion",
+        "We could",
+        "Why don't we",
+        "Could you tell me",
+        "What do you think?"
+      ]
+    },
+    {
+      "id": "U18-S2",
+      "prompt": "Report what happened in a meeting you attended. Say what was decided, what one person said, and what the next step is.",
+      "target_seconds": 50,
+      "key_phrases": [
+        "We decided",
+        "She said",
+        "He asked if",
+        "The next step is",
+        "We agreed",
+        "After the call"
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "U18-W1",
+      "prompt": "Write a short summary of a team meeting (90-110 words). Say when it was and who attended, name the topic, explain one decision and what one person said, and finish with the next step.",
+      "min_words": 90
+    }
+  ],
+  "assessment": [
+    {
+      "id": "U18-A1",
+      "type": "multiple_choice",
+      "question": "Report the sentence: 'I am free at two.' She said she ___ free at two.",
+      "options": [
+        "was",
+        "is",
+        "be",
+        "were"
+      ],
+      "answer": "was"
+    },
+    {
+      "id": "U18-A2",
+      "type": "multiple_choice",
+      "question": "Report the sentence: 'We will send the agenda.' They said they ___ send the agenda.",
+      "options": [
+        "would",
+        "will",
+        "can",
+        "are"
+      ],
+      "answer": "would"
+    },
+    {
+      "id": "U18-A3",
+      "type": "multiple_choice",
+      "question": "Report the question: 'Do you have the list?' He asked ___ I had the list.",
+      "options": [
+        "if",
+        "that",
+        "what",
+        "who"
+      ],
+      "answer": "if"
+    },
+    {
+      "id": "U18-A4",
+      "type": "multiple_choice",
+      "question": "Report the question: 'Where is the room?' She asked where the room ___.",
+      "options": [
+        "was",
+        "is",
+        "be",
+        "were"
+      ],
+      "answer": "was"
+    },
+    {
+      "id": "U18-A5",
+      "type": "multiple_choice",
+      "question": "Ask politely: ___ you send the agenda before Friday?",
+      "options": [
+        "Would",
+        "Do",
+        "Are",
+        "Have"
+      ],
+      "answer": "Would"
+    },
+    {
+      "id": "U18-A6",
+      "type": "multiple_choice",
+      "question": "Offer to do something: Would you like me ___ the notes?",
+      "options": [
+        "to write",
+        "write",
+        "writing",
+        "wrote"
+      ],
+      "answer": "to write"
+    },
+    {
+      "id": "U18-A7",
+      "type": "multiple_choice",
+      "question": "Which word means 'جدول الأعمال'?",
+      "options": [
+        "Agenda",
+        "Minutes",
+        "Summary",
+        "Opinion"
+      ],
+      "answer": "Agenda"
+    },
+    {
+      "id": "U18-A8",
+      "type": "multiple_choice",
+      "question": "Which word means 'يؤجل'?",
+      "options": [
+        "Postpone",
+        "Attend",
+        "Join",
+        "Vote"
+      ],
+      "answer": "Postpone"
+    },
+    {
+      "id": "U18-A9",
+      "type": "multiple_choice",
+      "question": "What do we call the written notes of a meeting?",
+      "options": [
+        "The minutes",
+        "The agenda",
+        "The opinion",
+        "The update"
+      ],
+      "answer": "The minutes"
+    },
+    {
+      "id": "U18-A10",
+      "type": "multiple_choice",
+      "question": "You agree with a colleague's idea. What do you say?",
+      "options": [
+        "That is a good point. I agree.",
+        "I disagree with you.",
+        "Please cancel the call.",
+        "I have no opinion."
+      ],
+      "answer": "That is a good point. I agree."
+    }
+  ],
+  "scoring": {
+    "normalization": {
+      "trim_whitespace": true,
+      "case_insensitive": true,
+      "collapse_internal_whitespace": true,
+      "ignore_terminal_punctuation": true
+    },
+    "listening": [
+      {
+        "recording_id": "U18-L1",
+        "question_ids": [
+          "U18-L1-Q1",
+          "U18-L1-Q2",
+          "U18-L1-Q3",
+          "U18-L1-Q4",
+          "U18-L1-Q5"
+        ],
+        "correct_answers": {
+          "U18-L1-Q1": [
+            "The time of Thursday's call"
+          ],
+          "U18-L1-Q2": [
+            "She has another call at ten"
+          ],
+          "U18-L1-Q3": [
+            "The new time"
+          ],
+          "U18-L1-Q4": [
+            "The agenda"
+          ],
+          "U18-L1-Q5": [
+            "Rami"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "recording_id": "U18-L2",
+        "question_ids": [
+          "U18-L2-Q1",
+          "U18-L2-Q2",
+          "U18-L2-Q3",
+          "U18-L2-Q4",
+          "U18-L2-Q5"
+        ],
+        "correct_answers": {
+          "U18-L2-Q1": [
+            "It was clear"
+          ],
+          "U18-L2-Q2": [
+            "If they could finish earlier"
+          ],
+          "U18-L2-Q3": [
+            "Try to finish earlier"
+          ],
+          "U18-L2-Q4": [
+            "When the summary would be ready"
+          ],
+          "U18-L2-Q5": [
+            "On Monday"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "exercise_ids": [
+          "U18-G1-E1",
+          "U18-G1-E2",
+          "U18-G1-E3",
+          "U18-G1-E4",
+          "U18-G1-E5"
+        ],
+        "correct_answers": {
+          "U18-G1-E1": [
+            "was"
+          ],
+          "U18-G1-E2": [
+            "wanted"
+          ],
+          "U18-G1-E3": [
+            "would"
+          ],
+          "U18-G1-E4": [
+            "was"
+          ],
+          "U18-G1-E5": [
+            "could"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U18-G2-E1",
+          "U18-G2-E2",
+          "U18-G2-E3",
+          "U18-G2-E4",
+          "U18-G2-E5"
+        ],
+        "correct_answers": {
+          "U18-G2-E1": [
+            "was"
+          ],
+          "U18-G2-E2": [
+            "if"
+          ],
+          "U18-G2-E3": [
+            "started"
+          ],
+          "U18-G2-E4": [
+            "if"
+          ],
+          "U18-G2-E5": [
+            "had"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U18-G3-E1",
+          "U18-G3-E2",
+          "U18-G3-E3",
+          "U18-G3-E4",
+          "U18-G3-E5"
+        ],
+        "correct_answers": {
+          "U18-G3-E1": [
+            "Could"
+          ],
+          "U18-G3-E2": [
+            "Could"
+          ],
+          "U18-G3-E3": [
+            "to take"
+          ],
+          "U18-G3-E4": [
+            "Would"
+          ],
+          "U18-G3-E5": [
+            "Would"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "speaking": [
+      {
+        "prompt_id": "U18-S1",
+        "required_elements": [
+          {
+            "element": "topic",
+            "phrase_groups": [
+              [
+                "the topic",
+                "topic",
+                "today we",
+                "we are talking about",
+                "the main point"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "opinion",
+            "phrase_groups": [
+              [
+                "in my opinion",
+                "i think",
+                "i believe",
+                "for me"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "suggestion",
+            "phrase_groups": [
+              [
+                "we could",
+                "why don't we",
+                "i suggest",
+                "let's",
+                "let us"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "polite_question",
+            "phrase_groups": [
+              [
+                "could you",
+                "would you",
+                "what do you think",
+                "can i ask"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 4,
+        "minimum_intelligible_words": 45,
+        "required_phrase_groups": [
+          {
+            "group_id": "topic",
+            "accepted_patterns": [
+              "the topic",
+              "topic",
+              "today we",
+              "we are talking about",
+              "the main point"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "opinion",
+            "accepted_patterns": [
+              "in my opinion",
+              "i think",
+              "i believe",
+              "for me"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "suggestion",
+            "accepted_patterns": [
+              "we could",
+              "why don't we",
+              "i suggest",
+              "let's",
+              "let us"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "polite_question",
+            "accepted_patterns": [
+              "could you",
+              "would you",
+              "what do you think",
+              "can i ask"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 45 intelligible words.",
+          "No topic statement is detected.",
+          "No opinion phrase is detected.",
+          "No suggestion phrase is detected.",
+          "No polite question to a colleague is detected."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 45 AND detected_required_elements >= 4 AND topic_matches >= 1 AND opinion_matches >= 1 AND suggestion_matches >= 1 AND polite_question_matches >= 1",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Natural turn-taking",
+            "Politeness and tone",
+            "Whether the suggestion is realistic"
+          ],
+          "closest_checkable_proxy": "Check the topic, opinion, suggestion and polite question phrases; human review is needed for conversational quality."
+        }
+      },
+      {
+        "prompt_id": "U18-S2",
+        "required_elements": [
+          {
+            "element": "reported_speech",
+            "phrase_groups": [
+              [
+                "said",
+                "asked if",
+                "asked when",
+                "told us",
+                "told me"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "decision",
+            "phrase_groups": [
+              [
+                "we decided",
+                "decided",
+                "the decision",
+                "we agreed",
+                "we voted"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "next_step",
+            "phrase_groups": [
+              [
+                "next step",
+                "next week",
+                "will be sent",
+                "i will",
+                "after the call"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 3,
+        "minimum_intelligible_words": 40,
+        "required_phrase_groups": [
+          {
+            "group_id": "reported_speech",
+            "accepted_patterns": [
+              "said",
+              "asked if",
+              "asked when",
+              "told us",
+              "told me"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "decision",
+            "accepted_patterns": [
+              "we decided",
+              "decided",
+              "the decision",
+              "we agreed",
+              "we voted"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "next_step",
+            "accepted_patterns": [
+              "next step",
+              "next week",
+              "will be sent",
+              "i will",
+              "after the call"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 40 intelligible words.",
+          "No reported speech with said, asked or told is detected.",
+          "No decision phrase is detected.",
+          "No next step is detected."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 40 AND detected_required_elements >= 3 AND reported_speech_matches >= 1 AND decision_matches >= 1 AND next_step_matches >= 1",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Accuracy of the reported words",
+            "Natural fluency",
+            "Whether the meeting report is complete"
+          ],
+          "closest_checkable_proxy": "Check the reported speech, the decision and the next step; do not treat keyword detection as a complete speaking assessment."
+        }
+      }
+    ],
+    "writing": [
+      {
+        "task_id": "U18-W1",
+        "minimum_words": 90,
+        "minimum_sentences": 8,
+        "maximum_identical_sentences": 1,
+        "required_elements": [
+          {
+            "element": "time_and_people",
+            "phrase_groups": [
+              [
+                "on monday",
+                "at ten",
+                "attended",
+                "were there",
+                "joined"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "topic",
+            "phrase_groups": [
+              [
+                "the topic",
+                "we discussed",
+                "the agenda",
+                "the main point"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "decision",
+            "phrase_groups": [
+              [
+                "we decided",
+                "the decision",
+                "we agreed",
+                "we voted"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "reported_speech",
+            "phrase_groups": [
+              [
+                "she said",
+                "he said",
+                "they said",
+                "asked if",
+                "asked when"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "next_step",
+            "phrase_groups": [
+              [
+                "next step",
+                "next week",
+                "will be sent",
+                "i will",
+                "after the call"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 5,
+        "required_vocabulary": [
+          "agenda",
+          "attend",
+          "schedule",
+          "discuss",
+          "opinion",
+          "agree",
+          "decision",
+          "suggest",
+          "minutes",
+          "summary"
+        ],
+        "minimum_required_vocabulary_count": 6,
+        "required_grammar_patterns": [
+          {
+            "pattern_id": "article",
+            "accepted_patterns": [
+              "a call",
+              "the call",
+              "the agenda",
+              "a decision",
+              "the minutes",
+              "a suggestion",
+              "the summary",
+              "the topic"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "pattern_id": "plural_noun",
+            "accepted_patterns": [
+              "minutes",
+              "attendees",
+              "points",
+              "people",
+              "suggestions",
+              "decisions",
+              "calls",
+              "updates"
+            ],
+            "minimum_matches": 2
+          }
+        ],
+        "structure_checklist": [
+          {
+            "element": "when_and_who",
+            "required_elements": [
+              "time_and_people"
+            ]
+          },
+          {
+            "element": "topic",
+            "required_elements": [
+              "topic"
+            ]
+          },
+          {
+            "element": "decision_and_quote",
+            "required_elements": [
+              "decision",
+              "reported_speech"
+            ]
+          },
+          {
+            "element": "next_step",
+            "required_elements": [
+              "next_step"
+            ]
+          }
+        ],
+        "fail_conditions": [
+          "Text is empty or contains fewer than 90 words.",
+          "Text contains fewer than 8 detectable sentences.",
+          "Fewer than five required content elements are detected.",
+          "Fewer than six distinct required vocabulary items are detected.",
+          "Fewer than two accepted article patterns are detected.",
+          "Fewer than two plural noun patterns are detected.",
+          "Two or more sentences are identical after normalization.",
+          "More than 50 percent of the text is an exact continuous copy of the task prompt."
+        ],
+        "xp_rule": {
+          "award_xp_if": "word_count >= 90 AND sentence_count >= 8 AND detected_required_elements >= 5 AND distinct_required_vocabulary_count >= 6 AND article_matches >= 2 AND plural_noun_matches >= 2 AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Keyword and phrase matching, sentence-boundary counting, vocabulary counting, and duplicate-text detection.",
+          "not_automatically_assessed": [
+            "Full grammatical accuracy",
+            "Natural summary flow",
+            "Accuracy of the reported words"
+          ],
+          "closest_checkable_proxy": "Evaluate only the explicit checklist and patterns; do not label the whole summary grammatically correct because the checklist is complete."
+        }
+      }
+    ],
+    "reading": [
+      {
+        "passage_id": "U18-R1",
+        "question_ids": [
+          "U18-R1-Q1",
+          "U18-R1-Q2",
+          "U18-R1-Q3",
+          "U18-R1-Q4",
+          "U18-R1-Q5",
+          "U18-R1-Q6"
+        ],
+        "correct_answers": {
+          "U18-R1-Q1": [
+            "Every Monday at ten"
+          ],
+          "U18-R1-Q2": [
+            "Hana"
+          ],
+          "U18-R1-Q3": [
+            "About thirty minutes"
+          ],
+          "U18-R1-Q4": [
+            "A smaller first order"
+          ],
+          "U18-R1-Q5": [
+            "Two people disagreed"
+          ],
+          "U18-R1-Q6": [
+            "Rami will call the customer"
+          ]
+        },
+        "min_correct": 5,
+        "total_questions": 6,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 5",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "assessment": {
+      "question_ids": [
+        "U18-A1",
+        "U18-A2",
+        "U18-A3",
+        "U18-A4",
+        "U18-A5",
+        "U18-A6",
+        "U18-A7",
+        "U18-A8",
+        "U18-A9",
+        "U18-A10"
+      ],
+      "correct_answers": {
+        "U18-A1": [
+          "was"
+        ],
+        "U18-A2": [
+          "would"
+        ],
+        "U18-A3": [
+          "if"
+        ],
+        "U18-A4": [
+          "was"
+        ],
+        "U18-A5": [
+          "Would"
+        ],
+        "U18-A6": [
+          "to write"
+        ],
+        "U18-A7": [
+          "Agenda"
+        ],
+        "U18-A8": [
+          "Postpone"
+        ],
+        "U18-A9": [
+          "The minutes"
+        ],
+        "U18-A10": [
+          "That is a good point. I agree."
+        ]
+      },
+      "min_correct": 8,
+      "total_questions": 10,
+      "xp_rule": {
+        "award_xp_if": "correct_count >= 8",
+        "xp": 30,
+        "no_xp_if_below_threshold": true
+      }
+    },
+    "unit_completion": {
+      "completion_rule": "Award unit completion only when both listening recordings, all three grammar sections, the reading passage, both speaking prompts, the writing task, and the final assessment meet their individual scoring thresholds."
+    }
+  }
+}

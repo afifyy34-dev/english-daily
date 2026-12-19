@@ -1,0 +1,1573 @@
+{
+ "unit": 9,
+ "title": "Taking a Call",
+ "objectives": [
+  "Answer a phone call politely and greet the caller.",
+  "Ask for the caller's name and phone number.",
+  "Explain that a colleague is not available and offer to take a message.",
+  "Use the past simple with regular and irregular verbs to say what happened.",
+  "Use the past continuous to describe an action that was happening.",
+  "Understand short phone calls and note the important information.",
+  "Take a simple call in speech and write a short note about it."
+ ],
+ "words": [
+  {
+   "word": "call",
+   "pos": "noun",
+   "meaning_ar": "مكالمة",
+   "synonym": "phone call",
+   "antonym": "",
+   "sentence": "I answered the call after two rings.",
+   "emoji": "📞"
+  },
+  {
+   "word": "answer",
+   "pos": "verb",
+   "meaning_ar": "يرد على",
+   "synonym": "respond",
+   "antonym": "ignore",
+   "sentence": "Please answer the phone before the fourth ring.",
+   "emoji": "☎️"
+  },
+  {
+   "word": "caller",
+   "pos": "noun",
+   "meaning_ar": "المتصل",
+   "synonym": "the person calling",
+   "antonym": "",
+   "sentence": "The caller asked for the sales office.",
+   "emoji": "🗣️"
+  },
+  {
+   "word": "customer",
+   "pos": "noun",
+   "meaning_ar": "عميل",
+   "synonym": "client",
+   "antonym": "",
+   "sentence": "The customer wanted to change her order.",
+   "emoji": "🙋"
+  },
+  {
+   "word": "phone number",
+   "pos": "noun",
+   "meaning_ar": "رقم التليفون",
+   "synonym": "telephone number",
+   "antonym": "",
+   "sentence": "Can I have your phone number, please?",
+   "emoji": "🔢"
+  },
+  {
+   "word": "hold",
+   "pos": "verb",
+   "meaning_ar": "ينتظر على الخط",
+   "synonym": "wait on the line",
+   "antonym": "hang up",
+   "sentence": "Please hold for a moment.",
+   "emoji": "⏸️"
+  },
+  {
+   "word": "line",
+   "pos": "noun",
+   "meaning_ar": "الخط",
+   "synonym": "phone line",
+   "antonym": "",
+   "sentence": "The line is very bad today.",
+   "emoji": "📶"
+  },
+  {
+   "word": "connect",
+   "pos": "verb",
+   "meaning_ar": "يوصل المكالمة",
+   "synonym": "link",
+   "antonym": "disconnect",
+   "sentence": "I will connect you to the right office.",
+   "emoji": "🔗"
+  },
+  {
+   "word": "transfer",
+   "pos": "verb",
+   "meaning_ar": "يحوّل المكالمة",
+   "synonym": "pass on",
+   "antonym": "",
+   "sentence": "I transferred the call to my manager.",
+   "emoji": "➡️"
+  },
+  {
+   "word": "extension",
+   "pos": "noun",
+   "meaning_ar": "تحويلة",
+   "synonym": "internal number",
+   "antonym": "",
+   "sentence": "Her extension is two four one.",
+   "emoji": "🎛️"
+  },
+  {
+   "word": "dial",
+   "pos": "verb",
+   "meaning_ar": "يتصل بالرقم",
+   "synonym": "call a number",
+   "antonym": "",
+   "sentence": "He dialled the number again.",
+   "emoji": "🔢"
+  },
+  {
+   "word": "ring",
+   "pos": "verb",
+   "meaning_ar": "يرن",
+   "synonym": "sound",
+   "antonym": "",
+   "sentence": "The phone rang three times.",
+   "emoji": "🔔"
+  },
+  {
+   "word": "hang up",
+   "pos": "phrasal verb",
+   "meaning_ar": "يغلق الخط",
+   "synonym": "end the call",
+   "antonym": "pick up",
+   "sentence": "Please don't hang up.",
+   "emoji": "📴"
+  },
+  {
+   "word": "call back",
+   "pos": "phrasal verb",
+   "meaning_ar": "يعاود الاتصال",
+   "synonym": "phone again",
+   "antonym": "",
+   "sentence": "I will call you back in ten minutes.",
+   "emoji": "🔁"
+  },
+  {
+   "word": "voicemail",
+   "pos": "noun",
+   "meaning_ar": "بريد صوتي",
+   "synonym": "voice message",
+   "antonym": "",
+   "sentence": "The caller left a voicemail.",
+   "emoji": "🎙️"
+  },
+  {
+   "word": "message",
+   "pos": "noun",
+   "meaning_ar": "رسالة",
+   "synonym": "note",
+   "antonym": "",
+   "sentence": "Can I take a message?",
+   "emoji": "📝"
+  },
+  {
+   "word": "repeat",
+   "pos": "verb",
+   "meaning_ar": "يعيد",
+   "synonym": "say again",
+   "antonym": "",
+   "sentence": "Could you repeat the number, please?",
+   "emoji": "🔄"
+  },
+  {
+   "word": "clear",
+   "pos": "adjective",
+   "meaning_ar": "واضح",
+   "synonym": "easy to hear",
+   "antonym": "unclear",
+   "sentence": "Your voice is clear now.",
+   "emoji": "🔊"
+  },
+  {
+   "word": "connection",
+   "pos": "noun",
+   "meaning_ar": "اتصال",
+   "synonym": "signal",
+   "antonym": "",
+   "sentence": "The connection was bad, so I called again.",
+   "emoji": "📡"
+  },
+  {
+   "word": "background noise",
+   "pos": "noun",
+   "meaning_ar": "ضوضاء في الخلفية",
+   "synonym": "noise",
+   "antonym": "silence",
+   "sentence": "There was a lot of background noise on the line.",
+   "emoji": "🔉"
+  },
+  {
+   "word": "speak up",
+   "pos": "phrasal verb",
+   "meaning_ar": "يتكلم بصوت أعلى",
+   "synonym": "talk louder",
+   "antonym": "whisper",
+   "sentence": "Could you speak up a little, please?",
+   "emoji": "📢"
+  },
+  {
+   "word": "slow down",
+   "pos": "phrasal verb",
+   "meaning_ar": "يبطئ",
+   "synonym": "speak slowly",
+   "antonym": "speed up",
+   "sentence": "Please slow down; I am writing the address.",
+   "emoji": "🐢"
+  },
+  {
+   "word": "available",
+   "pos": "adjective",
+   "meaning_ar": "متاح",
+   "synonym": "free",
+   "antonym": "busy",
+   "sentence": "My manager is not available right now.",
+   "emoji": "✅"
+  },
+  {
+   "word": "busy",
+   "pos": "adjective",
+   "meaning_ar": "مشغول",
+   "synonym": "occupied",
+   "antonym": "free",
+   "sentence": "All the lines are busy.",
+   "emoji": "🔴"
+  },
+  {
+   "word": "operator",
+   "pos": "noun",
+   "meaning_ar": "عامل التحويل",
+   "synonym": "switchboard operator",
+   "antonym": "",
+   "sentence": "The operator connected me to the right office.",
+   "emoji": "🎧"
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Past Simple: Regular Verbs",
+   "explanation": "Use the past simple for a finished action in the past. With regular verbs, add -ed: call becomes called, ask becomes asked, wait becomes waited. When the verb ends in -e, add only -d: phone becomes phoned. When a short verb ends in one vowel and one consonant, double the consonant: stop becomes stopped, plan becomes planned. When the verb ends in a consonant and y, change the y to i and add -ed: try becomes tried. The form is the same for every person: I called, she called. The negative is didn't with the base verb: I didn't hear the caller. For questions, use did, then the subject, then the base verb: Did you call this morning?",
+   "examples": [
+    "I called the customer back at ten o'clock.",
+    "She asked for the order number.",
+    "We waited on the line for two minutes.",
+    "I didn't hear the caller's name.",
+    "Did you check the number?"
+   ],
+   "exercises": [
+    {
+     "id": "U9-G1-E1",
+     "type": "multiple_choice",
+     "question": "Yesterday I ___ the customer back at four o'clock.",
+     "options": [
+      "called",
+      "call",
+      "calling",
+      "calls"
+     ],
+     "answer": "called"
+    },
+    {
+     "id": "U9-G1-E2",
+     "type": "multiple_choice",
+     "question": "She ___ for the sales office, and the call transferred.",
+     "options": [
+      "asked",
+      "ask",
+      "asking",
+      "asks"
+     ],
+     "answer": "asked"
+    },
+    {
+     "id": "U9-G1-E3",
+     "type": "fill_blank",
+     "question": "The caller ___ on the line for three minutes. (wait)",
+     "options": [],
+     "answer": "waited"
+    },
+    {
+     "id": "U9-G1-E4",
+     "type": "fill_blank",
+     "question": "I ___ the number twice before I dialled. (check)",
+     "options": [],
+     "answer": "checked"
+    },
+    {
+     "id": "U9-G1-E5",
+     "type": "multiple_choice",
+     "question": "They ___ answer the phone yesterday.",
+     "options": [
+      "didn't",
+      "don't",
+      "doesn't",
+      "aren't"
+     ],
+     "answer": "didn't"
+    }
+   ]
+  },
+  {
+   "title": "Past Simple: Irregular Verbs",
+   "explanation": "Many common verbs do not add -ed in the past simple. They change: go becomes went, come becomes came, say becomes said, tell becomes told, hear becomes heard, speak becomes spoke, take becomes took, give becomes gave, have becomes had, do becomes did, get becomes got, make becomes made, find becomes found, ring becomes rang, hold becomes held, think becomes thought, bring becomes brought, send becomes sent. The negative and the question use did with the base verb, so the main verb goes back to its base form: I didn't hear the caller. Did she tell you her name? Never use two past forms together: not did you heard.",
+   "examples": [
+    "The phone rang at nine o'clock.",
+    "I spoke to the caller and took her number.",
+    "She said her name twice.",
+    "We didn't get the order number.",
+    "Did you speak to the customer?"
+   ],
+   "exercises": [
+    {
+     "id": "U9-G2-E1",
+     "type": "multiple_choice",
+     "question": "The phone ___ five times before I answered it.",
+     "options": [
+      "rang",
+      "ringed",
+      "rung",
+      "rings"
+     ],
+     "answer": "rang"
+    },
+    {
+     "id": "U9-G2-E2",
+     "type": "multiple_choice",
+     "question": "I ___ the caller's number on a small card.",
+     "options": [
+      "wrote",
+      "writed",
+      "write",
+      "written"
+     ],
+     "answer": "wrote"
+    },
+    {
+     "id": "U9-G2-E3",
+     "type": "fill_blank",
+     "question": "She ___ me her phone number. (tell)",
+     "options": [],
+     "answer": "told"
+    },
+    {
+     "id": "U9-G2-E4",
+     "type": "fill_blank",
+     "question": "He ___ the parcel on Monday morning. (get)",
+     "options": [],
+     "answer": "got"
+    },
+    {
+     "id": "U9-G2-E5",
+     "type": "multiple_choice",
+     "question": "___ you hear the caller's name?",
+     "options": [
+      "Did",
+      "Do",
+      "Does",
+      "Were"
+     ],
+     "answer": "Did"
+    }
+   ]
+  },
+  {
+   "title": "Past Continuous: Actions in Progress",
+   "explanation": "Use the past continuous for an action that was happening around a time in the past. Make it with was or were and the verb with -ing: I was checking the order. They were waiting on the line. Use was with I, he, she and it, and were with you, we and they. The negative is wasn't or weren't and the verb with -ing. For questions, put was or were before the subject: Were you listening? Use the past continuous for the longer action, and the past simple for a shorter action in the middle: I was checking the order when the phone rang.",
+   "examples": [
+    "I was answering another call at ten o'clock.",
+    "The caller was speaking very quietly.",
+    "We weren't working on Saturday.",
+    "Were you listening to the customer?",
+    "She was checking the number when the line went dead."
+   ],
+   "exercises": [
+    {
+     "id": "U9-G3-E1",
+     "type": "multiple_choice",
+     "question": "At nine o'clock I ___ to a customer.",
+     "options": [
+      "was talking",
+      "were talking",
+      "talk",
+      "talks"
+     ],
+     "answer": "was talking"
+    },
+    {
+     "id": "U9-G3-E2",
+     "type": "multiple_choice",
+     "question": "The other lines ___ ringing all morning.",
+     "options": [
+      "were",
+      "was",
+      "are",
+      "did"
+     ],
+     "answer": "were"
+    },
+    {
+     "id": "U9-G3-E3",
+     "type": "fill_blank",
+     "question": "The customers were ___ (wait) on the line when the system stopped.",
+     "options": [],
+     "answer": "waiting"
+    },
+    {
+     "id": "U9-G3-E4",
+     "type": "fill_blank",
+     "question": "She was ___ (write) the address when the line went dead.",
+     "options": [],
+     "answer": "writing"
+    },
+    {
+     "id": "U9-G3-E5",
+     "type": "multiple_choice",
+     "question": "___ you listening when the customer gave the address?",
+     "options": [
+      "Were",
+      "Was",
+      "Did",
+      "Are"
+     ],
+     "answer": "Were"
+    }
+   ]
+  }
+ ],
+ "listening": [
+  {
+   "id": "U9-L1",
+   "title": "A Call to the Right Office",
+   "script": "Nadia: Good morning, Al Noor Company. Nadia speaking. How can I help you?\nKarim: Good morning. This is Karim Adel. I called yesterday about my internet connection, but the line went dead.\nNadia: I am sorry about that. Can I have your phone number, please?\nKarim: Yes, it is 0100 555 2143.\nNadia: Thank you. Please hold for a moment. ... I am sorry, Mr Karim, the technical office is busy right now.\nKarim: That is fine. Can you ask them to call me back?\nNadia: Of course. I will take a message. What is a good time for you?\nKarim: After six in the evening. I was working all morning yesterday, so I missed your call.\nNadia: No problem. I wrote your name and your number. They will call you after six.\nKarim: Thank you very much.\nNadia: You are welcome. Have a good day.",
+   "questions": [
+    {
+     "id": "U9-L1-Q1",
+     "type": "multiple_choice",
+     "question": "Why did Karim call?",
+     "options": [
+      "To ask about his internet connection",
+      "To change his address",
+      "To pay a bill",
+      "To speak to Nadia's manager"
+     ],
+     "answer": "To ask about his internet connection"
+    },
+    {
+     "id": "U9-L1-Q2",
+     "type": "multiple_choice",
+     "question": "What happened to Karim's call yesterday?",
+     "options": [
+      "The line went dead",
+      "He spoke to the manager",
+      "He forgot the number",
+      "Nadia hung up"
+     ],
+     "answer": "The line went dead"
+    },
+    {
+     "id": "U9-L1-Q3",
+     "type": "multiple_choice",
+     "question": "Why can Nadia not connect him now?",
+     "options": [
+      "The technical office is busy",
+      "The office closed early",
+      "Karim's number is wrong",
+      "Nadia is on a break"
+     ],
+     "answer": "The technical office is busy"
+    },
+    {
+     "id": "U9-L1-Q4",
+     "type": "multiple_choice",
+     "question": "When will the office call Karim back?",
+     "options": [
+      "After six in the evening",
+      "Before nine in the morning",
+      "At lunchtime",
+      "Tomorrow morning"
+     ],
+     "answer": "After six in the evening"
+    },
+    {
+     "id": "U9-L1-Q5",
+     "type": "multiple_choice",
+     "question": "What did Nadia write down?",
+     "options": [
+      "Karim's name and phone number",
+      "Karim's address",
+      "The name of the office",
+      "The time of the call"
+     ],
+     "answer": "Karim's name and phone number"
+    }
+   ]
+  },
+  {
+   "id": "U9-L2",
+   "title": "A Missed Call",
+   "script": "Sara: Hello, customer service. Sara speaking.\nOmar: Hello. I am calling about a missed call from this number.\nSara: Can I have the number you are calling from, please?\nOmar: It is 0122 448 9075.\nSara: Thank you. I was checking the calls from this morning. A customer called at nine o'clock and asked for you.\nOmar: Oh, did he leave a message?\nSara: Yes, he did. He left his name and his order number. He wants to talk about a late delivery.\nOmar: I see. Was he angry?\nSara: He was a little upset, but he was polite. He asked for a call back today.\nOmar: OK. I will call him back before lunch.\nSara: Thank you. I wrote his number on your desk.",
+   "questions": [
+    {
+     "id": "U9-L2-Q1",
+     "type": "multiple_choice",
+     "question": "Why is Omar calling?",
+     "options": [
+      "He had a missed call from the office",
+      "He wants to buy something",
+      "He is looking for Sara",
+      "He wants a new phone number"
+     ],
+     "answer": "He had a missed call from the office"
+    },
+    {
+     "id": "U9-L2-Q2",
+     "type": "multiple_choice",
+     "question": "What time did the customer call?",
+     "options": [
+      "At nine o'clock",
+      "At ten o'clock",
+      "At eleven o'clock",
+      "At twelve o'clock"
+     ],
+     "answer": "At nine o'clock"
+    },
+    {
+     "id": "U9-L2-Q3",
+     "type": "multiple_choice",
+     "question": "What did the customer leave?",
+     "options": [
+      "His name and order number",
+      "His address and email",
+      "A voicemail only",
+      "Nothing"
+     ],
+     "answer": "His name and order number"
+    },
+    {
+     "id": "U9-L2-Q4",
+     "type": "multiple_choice",
+     "question": "How did the customer speak?",
+     "options": [
+      "He was upset but polite",
+      "He was very rude",
+      "He was quiet and slow",
+      "He was happy"
+     ],
+     "answer": "He was upset but polite"
+    },
+    {
+     "id": "U9-L2-Q5",
+     "type": "multiple_choice",
+     "question": "What will Omar do?",
+     "options": [
+      "Call the customer back before lunch",
+      "Send an email",
+      "Transfer the call to Sara",
+      "Wait until tomorrow"
+     ],
+     "answer": "Call the customer back before lunch"
+    }
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "id": "U9-R1",
+   "title": "My First Week on the Phones",
+   "text": "Last Monday Laila started her new job in a call centre in Cairo. On her first day she was very nervous. She answered eleven calls and she wrote a note for every caller. At ten o'clock a man called and complained about a late delivery. Laila listened and asked for his order number, but the line was bad and she did not hear it. She asked him to repeat the number slowly. Then she took his name, his phone number and a good time for a call back. Her supervisor, Mr Hany, was sitting next to her. He was listening to the call and he smiled at the end. After the call he told her one thing: always repeat the phone number before you hang up. Laila wrote that rule on a small card and put it next to her phone. On Friday she answered forty calls and only one caller was angry.",
+   "questions": [
+    {
+     "id": "U9-R1-Q1",
+     "type": "multiple_choice",
+     "question": "When did Laila start her new job?",
+     "options": [
+      "Last Monday",
+      "Last Friday",
+      "Two weeks ago",
+      "This morning"
+     ],
+     "answer": "Last Monday"
+    },
+    {
+     "id": "U9-R1-Q2",
+     "type": "multiple_choice",
+     "question": "How many calls did she answer on her first day?",
+     "options": [
+      "Eleven",
+      "Seven",
+      "Fourteen",
+      "Forty"
+     ],
+     "answer": "Eleven"
+    },
+    {
+     "id": "U9-R1-Q3",
+     "type": "multiple_choice",
+     "question": "What did the man complain about?",
+     "options": [
+      "A late delivery",
+      "A wrong invoice",
+      "A broken phone",
+      "A bad connection"
+     ],
+     "answer": "A late delivery"
+    },
+    {
+     "id": "U9-R1-Q4",
+     "type": "multiple_choice",
+     "question": "Why did Laila ask him to repeat the number?",
+     "options": [
+      "The line was bad",
+      "She was nervous",
+      "He spoke too fast",
+      "Her pen did not work"
+     ],
+     "answer": "The line was bad"
+    },
+    {
+     "id": "U9-R1-Q5",
+     "type": "multiple_choice",
+     "question": "What did Mr Hany tell her after the call?",
+     "options": [
+      "To repeat the phone number before hanging up",
+      "To speak slowly",
+      "To write shorter notes",
+      "To transfer every call"
+     ],
+     "answer": "To repeat the phone number before hanging up"
+    },
+    {
+     "id": "U9-R1-Q6",
+     "type": "multiple_choice",
+     "question": "How many angry callers did she have on Friday?",
+     "options": [
+      "One",
+      "Two",
+      "Three",
+      "None"
+     ],
+     "answer": "One"
+    }
+   ]
+  }
+ ],
+ "speaking": [
+  {
+   "id": "U9-S1",
+   "prompt": "A customer calls and asks for a colleague who is not at his desk. Take the call: greet the caller, ask for a name and a phone number, explain that your colleague is busy, and offer to take a message. Use the past simple to say when your colleague left the office.",
+   "target_seconds": 60,
+   "key_phrases": [
+    "Good morning",
+    "Can I have your name",
+    "Please hold",
+    "He is not available",
+    "Can I take a message",
+    "I will ask him to call you back"
+   ]
+  },
+  {
+   "id": "U9-S2",
+   "prompt": "Role-play a short call. The caller speaks too fast and you cannot hear the number. Ask the caller to slow down and to repeat the number, read the number back to check it, and say what you will do next. Use the past continuous to say what you were doing when the call came.",
+   "target_seconds": 45,
+   "key_phrases": [
+    "Could you repeat that",
+    "Please slow down",
+    "Let me check the number",
+    "I was writing",
+    "I will call you back"
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "U9-W1",
+   "prompt": "Write a short note about a phone call you took at work (90-110 words). Say who called and when, why they called, what problem there was, and what you promised to do next. Use the past simple for what happened and will or going to for the next step. Use at least six of the new words from this unit.",
+   "min_words": 90
+  }
+ ],
+ "assessment": [
+  {
+   "id": "U9-A1",
+   "type": "multiple_choice",
+   "question": "Fill in the gap: I ___ the caller's number on a small card.",
+   "options": [
+    "wrote",
+    "write",
+    "writed",
+    "written"
+   ],
+   "answer": "wrote"
+  },
+  {
+   "id": "U9-A2",
+   "type": "multiple_choice",
+   "question": "Which word completes the sentence? The phone ___ three times before I answered.",
+   "options": [
+    "rang",
+    "ringed",
+    "rung",
+    "rings"
+   ],
+   "answer": "rang"
+  },
+  {
+   "id": "U9-A3",
+   "type": "multiple_choice",
+   "question": "At nine o'clock I ___ to a customer in Alexandria.",
+   "options": [
+    "was talking",
+    "were talking",
+    "talk",
+    "talks"
+   ],
+   "answer": "was talking"
+  },
+  {
+   "id": "U9-A4",
+   "type": "multiple_choice",
+   "question": "Which sentence describes an action that was in progress?",
+   "options": [
+    "I was checking the order when the line went dead.",
+    "I checked the order this morning.",
+    "I check the order every day.",
+    "I will check the order now."
+   ],
+   "answer": "I was checking the order when the line went dead."
+  },
+  {
+   "id": "U9-A5",
+   "type": "multiple_choice",
+   "question": "Complete the question: ___ you hear the caller's name?",
+   "options": [
+    "Did",
+    "Do",
+    "Were",
+    "Was"
+   ],
+   "answer": "Did"
+  },
+  {
+   "id": "U9-A6",
+   "type": "multiple_choice",
+   "question": "The caller's number is not clear. What do you ask the caller to do?",
+   "options": [
+    "Repeat the number slowly",
+    "Hang up the phone",
+    "Transfer the call",
+    "Send an invoice"
+   ],
+   "answer": "Repeat the number slowly"
+  },
+  {
+   "id": "U9-A7",
+   "type": "multiple_choice",
+   "question": "Which word means 'الخط' in a phone call?",
+   "options": [
+    "Line",
+    "Message",
+    "Operator",
+    "Extension"
+   ],
+   "answer": "Line"
+  },
+  {
+   "id": "U9-A8",
+   "type": "multiple_choice",
+   "question": "Which word means 'تحويلة'?",
+   "options": [
+    "Extension",
+    "Connection",
+    "Voicemail",
+    "Customer"
+   ],
+   "answer": "Extension"
+  },
+  {
+   "id": "U9-A9",
+   "type": "multiple_choice",
+   "question": "You cannot hear the caller well. Which sentence should you say?",
+   "options": [
+    "Could you speak up a little, please?",
+    "Please hang up now.",
+    "The line is dead.",
+    "I am busy."
+   ],
+   "answer": "Could you speak up a little, please?"
+  },
+  {
+   "id": "U9-A10",
+   "type": "multiple_choice",
+   "question": "A caller asks for a colleague who is in a meeting. Which answer should you give?",
+   "options": [
+    "He is in a meeting. Can I take a message?",
+    "He is in a meeting. Goodbye.",
+    "You must call tomorrow.",
+    "I don't know him."
+   ],
+   "answer": "He is in a meeting. Can I take a message?"
+  }
+ ],
+ "scoring": {
+  "normalization": {
+   "trim_whitespace": true,
+   "case_insensitive": true,
+   "collapse_internal_whitespace": true,
+   "ignore_terminal_punctuation": true
+  },
+  "listening": [
+   {
+    "recording_id": "U9-L1",
+    "question_ids": [
+     "U9-L1-Q1",
+     "U9-L1-Q2",
+     "U9-L1-Q3",
+     "U9-L1-Q4",
+     "U9-L1-Q5"
+    ],
+    "correct_answers": {
+     "U9-L1-Q1": [
+      "To ask about his internet connection"
+     ],
+     "U9-L1-Q2": [
+      "The line went dead"
+     ],
+     "U9-L1-Q3": [
+      "The technical office is busy"
+     ],
+     "U9-L1-Q4": [
+      "After six in the evening"
+     ],
+     "U9-L1-Q5": [
+      "Karim's name and phone number"
+     ]
+    },
+    "min_correct": 4,
+    "total_questions": 5,
+    "xp_rule": {
+     "award_xp_if": "correct_count >= 4",
+     "xp": 20,
+     "no_xp_if_below_threshold": true
+    }
+   },
+   {
+    "recording_id": "U9-L2",
+    "question_ids": [
+     "U9-L2-Q1",
+     "U9-L2-Q2",
+     "U9-L2-Q3",
+     "U9-L2-Q4",
+     "U9-L2-Q5"
+    ],
+    "correct_answers": {
+     "U9-L2-Q1": [
+      "He had a missed call from the office"
+     ],
+     "U9-L2-Q2": [
+      "At nine o'clock"
+     ],
+     "U9-L2-Q3": [
+      "His name and order number"
+     ],
+     "U9-L2-Q4": [
+      "He was upset but polite"
+     ],
+     "U9-L2-Q5": [
+      "Call the customer back before lunch"
+     ]
+    },
+    "min_correct": 4,
+    "total_questions": 5,
+    "xp_rule": {
+     "award_xp_if": "correct_count >= 4",
+     "xp": 20,
+     "no_xp_if_below_threshold": true
+    }
+   }
+  ],
+  "grammar": [
+   {
+    "exercise_ids": [
+     "U9-G1-E1",
+     "U9-G1-E2",
+     "U9-G1-E3",
+     "U9-G1-E4",
+     "U9-G1-E5"
+    ],
+    "correct_answers": {
+     "U9-G1-E1": [
+      "called"
+     ],
+     "U9-G1-E2": [
+      "asked"
+     ],
+     "U9-G1-E3": [
+      "waited"
+     ],
+     "U9-G1-E4": [
+      "checked"
+     ],
+     "U9-G1-E5": [
+      "didn't"
+     ]
+    },
+    "min_correct": 4,
+    "total_questions": 5,
+    "xp_rule": {
+     "award_xp_if": "correct_count >= 4",
+     "xp": 15,
+     "no_xp_if_below_threshold": true
+    }
+   },
+   {
+    "exercise_ids": [
+     "U9-G2-E1",
+     "U9-G2-E2",
+     "U9-G2-E3",
+     "U9-G2-E4",
+     "U9-G2-E5"
+    ],
+    "correct_answers": {
+     "U9-G2-E1": [
+      "rang"
+     ],
+     "U9-G2-E2": [
+      "wrote"
+     ],
+     "U9-G2-E3": [
+      "told"
+     ],
+     "U9-G2-E4": [
+      "got"
+     ],
+     "U9-G2-E5": [
+      "Did"
+     ]
+    },
+    "min_correct": 4,
+    "total_questions": 5,
+    "xp_rule": {
+     "award_xp_if": "correct_count >= 4",
+     "xp": 15,
+     "no_xp_if_below_threshold": true
+    }
+   },
+   {
+    "exercise_ids": [
+     "U9-G3-E1",
+     "U9-G3-E2",
+     "U9-G3-E3",
+     "U9-G3-E4",
+     "U9-G3-E5"
+    ],
+    "correct_answers": {
+     "U9-G3-E1": [
+      "was talking"
+     ],
+     "U9-G3-E2": [
+      "were"
+     ],
+     "U9-G3-E3": [
+      "waiting"
+     ],
+     "U9-G3-E4": [
+      "writing"
+     ],
+     "U9-G3-E5": [
+      "Were"
+     ]
+    },
+    "min_correct": 4,
+    "total_questions": 5,
+    "xp_rule": {
+     "award_xp_if": "correct_count >= 4",
+     "xp": 15,
+     "no_xp_if_below_threshold": true
+    }
+   }
+  ],
+  "speaking": [
+   {
+    "prompt_id": "U9-S1",
+    "required_elements": [
+     {
+      "element": "greeting",
+      "phrase_groups": [
+       [
+        "good morning",
+        "good afternoon",
+        "hello",
+        "thank you for calling"
+       ]
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "element": "ask_name",
+      "phrase_groups": [
+       [
+        "can i have your name",
+        "your name please",
+        "who is calling",
+        "may i have your name"
+       ]
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "element": "ask_number",
+      "phrase_groups": [
+       [
+        "phone number",
+        "your number",
+        "number please",
+        "good number"
+       ]
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "element": "not_available",
+      "phrase_groups": [
+       [
+        "not available",
+        "is busy",
+        "not at his desk",
+        "is in a meeting",
+        "on another call"
+       ]
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "element": "offer_message",
+      "phrase_groups": [
+       [
+        "take a message",
+        "leave a message",
+        "call you back",
+        "call back"
+       ]
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "element": "past_simple",
+      "phrase_groups": [
+       [
+        "called",
+        "left",
+        "asked",
+        "said",
+        "was",
+        "went",
+        "rang",
+        "took",
+        "spoke",
+        "came"
+       ]
+      ],
+      "minimum_matches": 1
+     }
+    ],
+    "minimum_required_elements": 5,
+    "minimum_intelligible_words": 50,
+    "required_phrase_groups": [
+     {
+      "group_id": "greeting",
+      "accepted_patterns": [
+       "good morning",
+       "good afternoon",
+       "hello",
+       "thank you for calling"
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "group_id": "contact_details",
+      "accepted_patterns": [
+       "phone number",
+       "your number",
+       "name and number",
+       "can i have your name",
+       "who is calling"
+      ],
+      "minimum_matches": 2
+     },
+     {
+      "group_id": "availability",
+      "accepted_patterns": [
+       "not available",
+       "is busy",
+       "not at his desk",
+       "in a meeting",
+       "on another call"
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "group_id": "message_offer",
+      "accepted_patterns": [
+       "take a message",
+       "leave a message",
+       "call you back",
+       "call back",
+       "pass on your message"
+      ],
+      "minimum_matches": 1
+     }
+    ],
+    "fail_conditions": [
+     "Response is empty or contains fewer than 50 intelligible words.",
+     "No greeting phrase is detected.",
+     "Neither a name nor a phone number request is detected.",
+     "No phrase about the colleague's availability is detected.",
+     "No offer to take a message or call back is detected."
+    ],
+    "xp_rule": {
+     "award_xp_if": "intelligible_word_count >= 50 AND detected_required_elements >= 5 AND greeting_matches >= 1 AND contact_details_matches >= 2 AND availability_matches >= 1 AND message_offer_matches >= 1",
+     "xp": 25,
+     "no_xp_if_fail_condition": true
+    },
+    "assessment_limitations": {
+     "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+     "not_automatically_assessed": [
+      "Pronunciation quality",
+      "Natural fluency",
+      "Whether the message is taken down correctly"
+     ],
+     "closest_checkable_proxy": "Check the greeting, the contact details, the availability statement and the message offer; do not treat keyword detection as a complete speaking assessment."
+    }
+   },
+   {
+    "prompt_id": "U9-S2",
+    "required_elements": [
+     {
+      "element": "ask_repeat",
+      "phrase_groups": [
+       [
+        "could you repeat",
+        "can you repeat",
+        "say that again",
+        "repeat that"
+       ]
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "element": "slow_down",
+      "phrase_groups": [
+       [
+        "slow down",
+        "speak slowly",
+        "speak slowly",
+        "a little slower"
+       ]
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "element": "check_back",
+      "phrase_groups": [
+       [
+        "let me check",
+        "i wrote",
+        "is that correct",
+        "did you say",
+        "let me repeat"
+       ]
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "element": "next_step",
+      "phrase_groups": [
+       [
+        "i will",
+        "i'll",
+        "we will",
+        "we'll",
+        "going to"
+       ]
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "element": "past_continuous",
+      "phrase_groups": [
+       [
+        "was writing",
+        "was checking",
+        "was talking",
+        "was working",
+        "were talking",
+        "was answering"
+       ]
+      ],
+      "minimum_matches": 1
+     }
+    ],
+    "minimum_required_elements": 4,
+    "minimum_intelligible_words": 40,
+    "required_phrase_groups": [
+     {
+      "group_id": "repeat_request",
+      "accepted_patterns": [
+       "could you repeat",
+       "can you repeat",
+       "say that again",
+       "repeat that"
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "group_id": "slowing",
+      "accepted_patterns": [
+       "slow down",
+       "speak slowly",
+       "speak slowly",
+       "a little slower"
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "group_id": "confirmation",
+      "accepted_patterns": [
+       "is that correct",
+       "did you say",
+       "let me repeat",
+       "i wrote"
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "group_id": "future_step",
+      "accepted_patterns": [
+       "i will",
+       "i'll",
+       "we will",
+       "we'll",
+       "going to"
+      ],
+      "minimum_matches": 1
+     }
+    ],
+    "fail_conditions": [
+     "Response is empty or contains fewer than 40 intelligible words.",
+     "No request to repeat or slow down is detected.",
+     "No check-back phrase about the number is detected.",
+     "No statement about the next step is detected."
+    ],
+    "xp_rule": {
+     "award_xp_if": "intelligible_word_count >= 40 AND detected_required_elements >= 4 AND repeat_request_matches >= 1 AND slowing_matches >= 1 AND confirmation_matches >= 1 AND future_step_matches >= 1",
+     "xp": 20,
+     "no_xp_if_fail_condition": true
+    },
+    "assessment_limitations": {
+     "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+     "not_automatically_assessed": [
+      "Pronunciation quality",
+      "Natural turn-taking",
+      "Politeness and tone"
+     ],
+     "closest_checkable_proxy": "Check the repeat request, the slowing request, the number check and the next step; human review is needed for conversational quality."
+    }
+   }
+  ],
+  "writing": [
+   {
+    "task_id": "U9-W1",
+    "minimum_words": 90,
+    "minimum_sentences": 8,
+    "maximum_identical_sentences": 1,
+    "required_elements": [
+     {
+      "element": "who_called",
+      "phrase_groups": [
+       [
+        "a customer",
+        "the caller",
+        "a client",
+        "mr ",
+        "mrs ",
+        "ms "
+       ]
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "element": "time_of_call",
+      "phrase_groups": [
+       [
+        "at nine",
+        "at ten",
+        "at eleven",
+        "yesterday",
+        "this morning",
+        "last monday",
+        "last week",
+        "in the morning",
+        "in the afternoon"
+       ]
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "element": "reason_for_call",
+      "phrase_groups": [
+       [
+        "called about",
+        "asked about",
+        "wanted to",
+        "phoned about"
+       ]
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "element": "problem",
+      "phrase_groups": [
+       [
+        "problem",
+        "wrong",
+        "late",
+        "damaged",
+        "missing",
+        "broken",
+        "delay",
+        "error",
+        "fault"
+       ]
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "element": "next_step",
+      "phrase_groups": [
+       [
+        "i will",
+        "i'll",
+        "we will",
+        "we'll",
+        "going to",
+        "promised"
+       ]
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "element": "past_actions",
+      "phrase_groups": [
+       [
+        "called",
+        "asked",
+        "said",
+        "told",
+        "wrote",
+        "took",
+        "checked",
+        "listened",
+        "answered",
+        "rang",
+        "spoke",
+        "gave"
+       ]
+      ],
+      "minimum_matches": 2
+     }
+    ],
+    "minimum_required_elements": 5,
+    "required_vocabulary": [
+     "call",
+     "answer",
+     "caller",
+     "customer",
+     "phone number",
+     "message",
+     "hold",
+     "line",
+     "repeat",
+     "transfer"
+    ],
+    "minimum_required_vocabulary_count": 6,
+    "required_grammar_patterns": [
+     {
+      "pattern_id": "possessive",
+      "accepted_patterns": [
+       "customer's",
+       "caller's",
+       "client's",
+       "manager's",
+       "company's"
+      ],
+      "minimum_matches": 1
+     },
+     {
+      "pattern_id": "article",
+      "accepted_patterns": [
+       "a call",
+       "a message",
+       "the customer",
+       "the caller",
+       "the line",
+       "an order"
+      ],
+      "minimum_matches": 2
+     },
+     {
+      "pattern_id": "plural_noun",
+      "accepted_patterns": [
+       "calls",
+       "customers",
+       "messages",
+       "minutes",
+       "notes",
+       "problems",
+       "details",
+       "orders",
+       "questions",
+       "emails"
+      ],
+      "minimum_matches": 2
+     }
+    ],
+    "structure_checklist": [
+     {
+      "element": "the_call",
+      "required_elements": [
+       "who_called",
+       "time_of_call",
+       "reason_for_call"
+      ]
+     },
+     {
+      "element": "the_problem",
+      "required_elements": [
+       "problem"
+      ]
+     },
+     {
+      "element": "the_next_step",
+      "required_elements": [
+       "next_step"
+      ]
+     }
+    ],
+    "fail_conditions": [
+     "Text is empty or contains fewer than 90 words.",
+     "Text contains fewer than 8 detectable sentences.",
+     "Fewer than five required content elements are detected.",
+     "Fewer than six distinct required vocabulary items are detected.",
+     "No possessive 's pattern is detected.",
+     "Fewer than two accepted article patterns are detected.",
+     "Fewer than two plural noun patterns are detected.",
+     "Two or more sentences are identical after normalization.",
+     "More than 50 percent of the text is an exact continuous copy of the task prompt."
+    ],
+    "xp_rule": {
+     "award_xp_if": "word_count >= 90 AND sentence_count >= 8 AND detected_required_elements >= 5 AND distinct_required_vocabulary_count >= 6 AND grammar_possessive_matches >= 1 AND article_matches >= 2 AND plural_noun_matches >= 2 AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
+     "xp": 25,
+     "no_xp_if_fail_condition": true
+    },
+    "assessment_limitations": {
+     "automatic_proxy": "Keyword and phrase matching, sentence-boundary counting, vocabulary counting, and duplicate-text detection.",
+     "not_automatically_assessed": [
+      "Full grammatical accuracy",
+      "Natural paragraph flow",
+      "Factual accuracy of the note"
+     ],
+     "closest_checkable_proxy": "Evaluate only the explicit checklist and patterns; do not label the whole note grammatically correct because the checklist is complete."
+    }
+   }
+  ],
+  "reading": [
+   {
+    "passage_id": "U9-R1",
+    "question_ids": [
+     "U9-R1-Q1",
+     "U9-R1-Q2",
+     "U9-R1-Q3",
+     "U9-R1-Q4",
+     "U9-R1-Q5",
+     "U9-R1-Q6"
+    ],
+    "correct_answers": {
+     "U9-R1-Q1": [
+      "Last Monday"
+     ],
+     "U9-R1-Q2": [
+      "Eleven"
+     ],
+     "U9-R1-Q3": [
+      "A late delivery"
+     ],
+     "U9-R1-Q4": [
+      "The line was bad"
+     ],
+     "U9-R1-Q5": [
+      "To repeat the phone number before hanging up"
+     ],
+     "U9-R1-Q6": [
+      "One"
+     ]
+    },
+    "min_correct": 5,
+    "total_questions": 6,
+    "xp_rule": {
+     "award_xp_if": "correct_count >= 5",
+     "xp": 20,
+     "no_xp_if_below_threshold": true
+    }
+   }
+  ],
+  "assessment": {
+   "question_ids": [
+    "U9-A1",
+    "U9-A2",
+    "U9-A3",
+    "U9-A4",
+    "U9-A5",
+    "U9-A6",
+    "U9-A7",
+    "U9-A8",
+    "U9-A9",
+    "U9-A10"
+   ],
+   "correct_answers": {
+    "U9-A1": [
+     "wrote"
+    ],
+    "U9-A2": [
+     "rang"
+    ],
+    "U9-A3": [
+     "was talking"
+    ],
+    "U9-A4": [
+     "I was checking the order when the line went dead."
+    ],
+    "U9-A5": [
+     "Did"
+    ],
+    "U9-A6": [
+     "Repeat the number slowly"
+    ],
+    "U9-A7": [
+     "Line"
+    ],
+    "U9-A8": [
+     "Extension"
+    ],
+    "U9-A9": [
+     "Could you speak up a little, please?"
+    ],
+    "U9-A10": [
+     "He is in a meeting. Can I take a message?"
+    ]
+   },
+   "min_correct": 8,
+   "total_questions": 10,
+   "xp_rule": {
+    "award_xp_if": "correct_count >= 8",
+    "xp": 30,
+    "no_xp_if_below_threshold": true
+   }
+  },
+  "unit_completion": {
+   "completion_rule": "Award unit completion only when both listening recordings, all three grammar sections, the reading passage, both speaking prompts, the writing task, and the final assessment meet their individual scoring thresholds."
+  }
+ }
+}

@@ -1,0 +1,1470 @@
+{
+  "unit": 15,
+  "title": "Difficult Questions",
+  "objectives": [
+    "Answer difficult interview questions calmly and honestly.",
+    "Talk about a mistake and what you learned from it.",
+    "Use the present perfect with ever and never to answer Have you ever questions.",
+    "Use used to to show how you have changed.",
+    "Use the first conditional to say how you will handle a hard situation.",
+    "Understand a conversation about an angry customer.",
+    "Answer difficult questions in speech and in writing."
+  ],
+  "words": [
+    {
+      "word": "difficult",
+      "pos": "adjective",
+      "meaning_ar": "صعب",
+      "synonym": "hard",
+      "antonym": "easy",
+      "sentence": "The interviewer asked me a difficult question.",
+      "emoji": "😰"
+    },
+    {
+      "word": "challenge",
+      "pos": "noun",
+      "meaning_ar": "تحدٍ",
+      "synonym": "difficult task",
+      "antonym": "",
+      "sentence": "My biggest challenge was learning English.",
+      "emoji": "🧗"
+    },
+    {
+      "word": "challenging",
+      "pos": "adjective",
+      "meaning_ar": "مليء بالتحديات",
+      "synonym": "hard but interesting",
+      "antonym": "easy",
+      "sentence": "Call centre work can be challenging.",
+      "emoji": "🏔️"
+    },
+    {
+      "word": "mistake",
+      "pos": "noun",
+      "meaning_ar": "خطأ",
+      "synonym": "error",
+      "antonym": "",
+      "sentence": "I made a mistake on a customer account.",
+      "emoji": "❌"
+    },
+    {
+      "word": "stress",
+      "pos": "noun",
+      "meaning_ar": "توتر",
+      "synonym": "pressure",
+      "antonym": "calm",
+      "sentence": "I handle stress well.",
+      "emoji": "😵"
+    },
+    {
+      "word": "stressful",
+      "pos": "adjective",
+      "meaning_ar": "مرهق",
+      "synonym": "full of pressure",
+      "antonym": "relaxing",
+      "sentence": "The first month was stressful.",
+      "emoji": "🌪️"
+    },
+    {
+      "word": "pressure",
+      "pos": "noun",
+      "meaning_ar": "ضغط",
+      "synonym": "stress",
+      "antonym": "",
+      "sentence": "I work well under pressure.",
+      "emoji": "⏳"
+    },
+    {
+      "word": "calm",
+      "pos": "adjective",
+      "meaning_ar": "هادئ",
+      "synonym": "relaxed",
+      "antonym": "nervous",
+      "sentence": "I stay calm when a customer shouts.",
+      "emoji": "🧊"
+    },
+    {
+      "word": "angry",
+      "pos": "adjective",
+      "meaning_ar": "غاضب",
+      "synonym": "mad",
+      "antonym": "calm",
+      "sentence": "The customer was angry about the delay.",
+      "emoji": "😠"
+    },
+    {
+      "word": "upset",
+      "pos": "adjective",
+      "meaning_ar": "منزعج",
+      "synonym": "unhappy",
+      "antonym": "happy",
+      "sentence": "She was upset because her phone stopped working.",
+      "emoji": "😟"
+    },
+    {
+      "word": "complain",
+      "pos": "verb",
+      "meaning_ar": "يشتكي",
+      "synonym": "say you are unhappy",
+      "antonym": "praise",
+      "sentence": "The customer complained about the bill.",
+      "emoji": "📢"
+    },
+    {
+      "word": "complaint",
+      "pos": "noun",
+      "meaning_ar": "شكوى",
+      "synonym": "problem report",
+      "antonym": "praise",
+      "sentence": "I answered a complaint about a late delivery.",
+      "emoji": "📋"
+    },
+    {
+      "word": "solution",
+      "pos": "noun",
+      "meaning_ar": "حل",
+      "synonym": "answer",
+      "antonym": "problem",
+      "sentence": "I found a solution for the customer.",
+      "emoji": "💡"
+    },
+    {
+      "word": "situation",
+      "pos": "noun",
+      "meaning_ar": "موقف",
+      "synonym": "case",
+      "antonym": "",
+      "sentence": "It was a difficult situation.",
+      "emoji": "🎬"
+    },
+    {
+      "word": "explain",
+      "pos": "verb",
+      "meaning_ar": "يشرح",
+      "synonym": "make clear",
+      "antonym": "",
+      "sentence": "I explained the steps slowly.",
+      "emoji": "🗨️"
+    },
+    {
+      "word": "apologize",
+      "pos": "verb",
+      "meaning_ar": "يعتذر",
+      "synonym": "say sorry",
+      "antonym": "",
+      "sentence": "I apologized for the mistake.",
+      "emoji": "🙏"
+    },
+    {
+      "word": "admit",
+      "pos": "verb",
+      "meaning_ar": "يعترف",
+      "synonym": "agree that it is true",
+      "antonym": "deny",
+      "sentence": "I admitted that I was wrong.",
+      "emoji": "🫤"
+    },
+    {
+      "word": "feedback",
+      "pos": "noun",
+      "meaning_ar": "ملاحظات",
+      "synonym": "advice",
+      "antonym": "",
+      "sentence": "My manager gave me feedback after the call.",
+      "emoji": "📝"
+    },
+    {
+      "word": "nervous",
+      "pos": "adjective",
+      "meaning_ar": "متوتر",
+      "synonym": "worried",
+      "antonym": "calm",
+      "sentence": "I was nervous before the interview.",
+      "emoji": "😬"
+    },
+    {
+      "word": "respond",
+      "pos": "verb",
+      "meaning_ar": "يرد",
+      "synonym": "answer",
+      "antonym": "",
+      "sentence": "I responded to the email the same day.",
+      "emoji": "↩️"
+    },
+    {
+      "word": "learn",
+      "pos": "verb",
+      "meaning_ar": "يتعلم",
+      "synonym": "gain knowledge",
+      "antonym": "forget",
+      "sentence": "I learned a lot from that difficult call.",
+      "emoji": "📚"
+    },
+    {
+      "word": "deal",
+      "pos": "verb",
+      "meaning_ar": "يتعامل",
+      "synonym": "handle",
+      "antonym": "",
+      "sentence": "I deal with difficult calls every day.",
+      "emoji": "🛠️"
+    },
+    {
+      "word": "avoid",
+      "pos": "verb",
+      "meaning_ar": "يتجنب",
+      "synonym": "stay away from",
+      "antonym": "face",
+      "sentence": "Do not avoid the problem; solve it.",
+      "emoji": "🚫"
+    },
+    {
+      "word": "blame",
+      "pos": "verb",
+      "meaning_ar": "يلوم",
+      "synonym": "say someone is wrong",
+      "antonym": "praise",
+      "sentence": "I never blame the customer.",
+      "emoji": "👉"
+    },
+    {
+      "word": "patience",
+      "pos": "noun",
+      "meaning_ar": "صبر",
+      "synonym": "being calm",
+      "antonym": "anger",
+      "sentence": "Patience is important on difficult calls.",
+      "emoji": "🕰️"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Answering Have You Ever Questions",
+      "explanation": "This is the present perfect with ever and never. Interviewers use Have you ever...? to ask about your experience. Answer with Yes, I have or No, I have never, and then add one short example. Use have or has with the past participle. Never means not at any time. When you give the example, the past simple is usual, and you can add a time: I made a mistake with a bill last year. Keep the answer short and honest. If the answer is no, add what you will do in that situation.",
+      "examples": [
+        "Have you ever made a mistake at work?",
+        "Yes, I have. I made a mistake with a bill last year.",
+        "No, I have never missed a shift.",
+        "I have never lost my temper with a customer.",
+        "She has never worked under pressure before."
+      ],
+      "exercises": [
+        {
+          "id": "U15-G1-E1",
+          "type": "multiple_choice",
+          "question": "___ you ever made a mistake at work?",
+          "options": [
+            "Have",
+            "Has",
+            "Did",
+            "Do"
+          ],
+          "answer": "Have"
+        },
+        {
+          "id": "U15-G1-E2",
+          "type": "multiple_choice",
+          "question": "No, I have ___ missed a shift.",
+          "options": [
+            "never",
+            "ever",
+            "not",
+            "no"
+          ],
+          "answer": "never"
+        },
+        {
+          "id": "U15-G1-E3",
+          "type": "multiple_choice",
+          "question": "He has ___ lost his temper with a customer.",
+          "options": [
+            "never",
+            "ever",
+            "yet",
+            "for"
+          ],
+          "answer": "never"
+        },
+        {
+          "id": "U15-G1-E4",
+          "type": "fill_blank",
+          "question": "___ she ever worked under pressure? (Have / Has)",
+          "options": [],
+          "answer": "Has"
+        },
+        {
+          "id": "U15-G1-E5",
+          "type": "fill_blank",
+          "question": "I have ___ forgotten a customer's name. (never / ever)",
+          "options": [],
+          "answer": "never"
+        }
+      ]
+    },
+    {
+      "title": "Used To: Talking About Change",
+      "explanation": "Use used to plus the base verb for something that was true in the past but is different now. This is useful in an interview when you describe how you have changed: I used to be nervous on the phone, but now I am calm. The negative is didn't use to, and the question is Did you use to...? After did, write use to without d. Do not use used to for something that is still true today.",
+      "examples": [
+        "I used to be nervous on the phone.",
+        "I used to make mistakes with names.",
+        "She didn't use to speak English at work.",
+        "Did you use to work under pressure?",
+        "We used to use paper forms; now everything is on the computer."
+      ],
+      "exercises": [
+        {
+          "id": "U15-G2-E1",
+          "type": "multiple_choice",
+          "question": "I ___ be nervous on the phone, but now I am calm.",
+          "options": [
+            "used to",
+            "use to",
+            "am used to",
+            "used"
+          ],
+          "answer": "used to"
+        },
+        {
+          "id": "U15-G2-E2",
+          "type": "multiple_choice",
+          "question": "She ___ use to speak English at work.",
+          "options": [
+            "didn't",
+            "doesn't",
+            "don't",
+            "isn't"
+          ],
+          "answer": "didn't"
+        },
+        {
+          "id": "U15-G2-E3",
+          "type": "multiple_choice",
+          "question": "___ you use to work under pressure?",
+          "options": [
+            "Did",
+            "Do",
+            "Are",
+            "Were"
+          ],
+          "answer": "Did"
+        },
+        {
+          "id": "U15-G2-E4",
+          "type": "fill_blank",
+          "question": "I ___ to make mistakes with names. (used / use)",
+          "options": [],
+          "answer": "used"
+        },
+        {
+          "id": "U15-G2-E5",
+          "type": "fill_blank",
+          "question": "He didn't ___ to like night shifts. (use / used)",
+          "options": [],
+          "answer": "use"
+        }
+      ]
+    },
+    {
+      "title": "First Conditional for Difficult Situations",
+      "explanation": "Interviewers often ask What will you do if...? Answer with the first conditional: If plus the present simple, then will plus the base verb. If a customer shouts, I will stay calm. Never put will in the if part. You can put the if part second: I will apologize if I make a mistake. Use this pattern to show that you have a plan for a hard situation, and keep the answer short and practical.",
+      "examples": [
+        "If a customer shouts, I will stay calm.",
+        "If I do not know the answer, I will ask my supervisor.",
+        "If the system stops working, I will tell the customer and call IT.",
+        "I will apologize if I make a mistake.",
+        "If the customer is still angry, I will offer a solution."
+      ],
+      "exercises": [
+        {
+          "id": "U15-G3-E1",
+          "type": "multiple_choice",
+          "question": "If a customer shouts, I ___ stay calm.",
+          "options": [
+            "will",
+            "would",
+            "am",
+            "do"
+          ],
+          "answer": "will"
+        },
+        {
+          "id": "U15-G3-E2",
+          "type": "multiple_choice",
+          "question": "If I ___ know the answer, I will ask my supervisor.",
+          "options": [
+            "don't",
+            "doesn't",
+            "won't",
+            "am not"
+          ],
+          "answer": "don't"
+        },
+        {
+          "id": "U15-G3-E3",
+          "type": "multiple_choice",
+          "question": "I will apologize if I ___ a mistake.",
+          "options": [
+            "make",
+            "makes",
+            "will make",
+            "made"
+          ],
+          "answer": "make"
+        },
+        {
+          "id": "U15-G3-E4",
+          "type": "fill_blank",
+          "question": "If the system stops, I ___ call IT. (will / am)",
+          "options": [],
+          "answer": "will"
+        },
+        {
+          "id": "U15-G3-E5",
+          "type": "fill_blank",
+          "question": "If the customer ___ still angry, I will offer a solution. (is / will be)",
+          "options": [],
+          "answer": "is"
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "id": "U15-L1",
+      "title": "The Angry Customer",
+      "script": "Agent: Good morning, customer service. My name is Karim. How can I help you?\nCustomer: My internet has not worked since Friday, and nobody has called me back!\nAgent: I am sorry about that. I understand why you are upset. Can I take your number, please?\nCustomer: It is 0102 445 8891. I have called three times.\nAgent: Thank you. I can see the problem now. If the line is still down, I will send a technician tomorrow morning.\nCustomer: Tomorrow? I work tomorrow.\nAgent: In that case, I will book the technician for Saturday afternoon. Will that be OK?\nCustomer: Yes, that is better. Thank you.\nAgent: You are welcome. I am sorry for the delay.",
+      "questions": [
+        {
+          "id": "U15-L1-Q1",
+          "type": "multiple_choice",
+          "question": "What is the customer's problem?",
+          "options": [
+            "The internet has not worked since Friday",
+            "The phone is broken",
+            "The bill is wrong",
+            "The technician is late"
+          ],
+          "answer": "The internet has not worked since Friday"
+        },
+        {
+          "id": "U15-L1-Q2",
+          "type": "multiple_choice",
+          "question": "How many times has the customer called?",
+          "options": [
+            "Three times",
+            "Two times",
+            "One time",
+            "Four times"
+          ],
+          "answer": "Three times"
+        },
+        {
+          "id": "U15-L1-Q3",
+          "type": "multiple_choice",
+          "question": "What will the agent do if the line is still down?",
+          "options": [
+            "Send a technician",
+            "Send a new phone",
+            "Cancel the bill",
+            "Close the account"
+          ],
+          "answer": "Send a technician"
+        },
+        {
+          "id": "U15-L1-Q4",
+          "type": "multiple_choice",
+          "question": "Why doesn't the customer want a visit tomorrow?",
+          "options": [
+            "He works tomorrow",
+            "He is away",
+            "He is ill",
+            "The shop is closed"
+          ],
+          "answer": "He works tomorrow"
+        },
+        {
+          "id": "U15-L1-Q5",
+          "type": "multiple_choice",
+          "question": "When is the new appointment?",
+          "options": [
+            "Saturday afternoon",
+            "Saturday morning",
+            "Sunday afternoon",
+            "Friday evening"
+          ],
+          "answer": "Saturday afternoon"
+        }
+      ]
+    },
+    {
+      "id": "U15-L2",
+      "title": "After the Interview",
+      "script": "Mona: How was the interview?\nTarek: Hard. The interviewer asked me about a mistake I made at work.\nMona: What did you say?\nTarek: I told her about a bill I sent to the wrong customer. I apologized, and I fixed it the same day.\nMona: Did you use to be nervous in interviews?\nTarek: Yes, I used to be very nervous. Now I am calmer because I practise.\nMona: What will you do if they offer you the job?\nTarek: If they offer me the job, I will accept it immediately.\nMona: Good luck. Have you ever had a worse interview?\nTarek: Never. That was the most difficult one.",
+      "questions": [
+        {
+          "id": "U15-L2-Q1",
+          "type": "multiple_choice",
+          "question": "What did the interviewer ask Tarek about?",
+          "options": [
+            "A mistake he made at work",
+            "His family",
+            "His salary",
+            "His holiday"
+          ],
+          "answer": "A mistake he made at work"
+        },
+        {
+          "id": "U15-L2-Q2",
+          "type": "multiple_choice",
+          "question": "What was Tarek's mistake?",
+          "options": [
+            "He sent a bill to the wrong customer",
+            "He arrived late",
+            "He lost a document",
+            "He shouted at a customer"
+          ],
+          "answer": "He sent a bill to the wrong customer"
+        },
+        {
+          "id": "U15-L2-Q3",
+          "type": "multiple_choice",
+          "question": "What did he do after the mistake?",
+          "options": [
+            "He apologized and fixed it the same day",
+            "He hid it",
+            "He blamed a colleague",
+            "He left early"
+          ],
+          "answer": "He apologized and fixed it the same day"
+        },
+        {
+          "id": "U15-L2-Q4",
+          "type": "multiple_choice",
+          "question": "How does Tarek feel about interviews now?",
+          "options": [
+            "Calmer than before",
+            "More nervous than before",
+            "Angry",
+            "Bored"
+          ],
+          "answer": "Calmer than before"
+        },
+        {
+          "id": "U15-L2-Q5",
+          "type": "multiple_choice",
+          "question": "What will Tarek do if they offer him the job?",
+          "options": [
+            "Accept it immediately",
+            "Think for a week",
+            "Refuse it",
+            "Ask for more money"
+          ],
+          "answer": "Accept it immediately"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "U15-R1",
+      "title": "The Complaint",
+      "text": "Last Tuesday, a customer called the bank because his card stopped working. He was angry, and he spoke very loudly. The agent, Farida, stayed calm. She listened to the whole story, and then she apologized for the problem. She did not blame the customer, and she did not avoid the difficult questions. She explained the problem. The card had a security block, and she promised to remove it. The customer asked about the time. Farida said, 'If we remove the block today, you will have the card again by Thursday.' The customer was still upset, so she offered to send him a message when the card was ready. He thanked her before he ended the call. Farida has worked in the call centre for two years, and she says patience is the most important skill on a difficult call.",
+      "questions": [
+        {
+          "id": "U15-R1-Q1",
+          "type": "multiple_choice",
+          "question": "Why did the customer call the bank?",
+          "options": [
+            "His card had stopped working",
+            "His loan was late",
+            "He lost his phone",
+            "He wanted a new account"
+          ],
+          "answer": "His card had stopped working"
+        },
+        {
+          "id": "U15-R1-Q2",
+          "type": "multiple_choice",
+          "question": "How did the customer speak?",
+          "options": [
+            "Very loudly",
+            "Very quietly",
+            "Very slowly",
+            "Very politely"
+          ],
+          "answer": "Very loudly"
+        },
+        {
+          "id": "U15-R1-Q3",
+          "type": "multiple_choice",
+          "question": "What did Farida do first?",
+          "options": [
+            "She listened to the whole story",
+            "She ended the call",
+            "She blamed the customer",
+            "She called her manager"
+          ],
+          "answer": "She listened to the whole story"
+        },
+        {
+          "id": "U15-R1-Q4",
+          "type": "multiple_choice",
+          "question": "What was the problem with the card?",
+          "options": [
+            "It had a security block",
+            "It was very old",
+            "It was lost",
+            "It was stolen"
+          ],
+          "answer": "It had a security block"
+        },
+        {
+          "id": "U15-R1-Q5",
+          "type": "multiple_choice",
+          "question": "What will happen if the block is removed today?",
+          "options": [
+            "He will have the card by Thursday",
+            "He will get his money back",
+            "He will get a new account",
+            "Nothing will change"
+          ],
+          "answer": "He will have the card by Thursday"
+        },
+        {
+          "id": "U15-R1-Q6",
+          "type": "multiple_choice",
+          "question": "What does Farida say is the most important skill on a difficult call?",
+          "options": [
+            "Patience",
+            "Speed",
+            "English grammar",
+            "Typing"
+          ],
+          "answer": "Patience"
+        }
+      ]
+    }
+  ],
+  "speaking": [
+    {
+      "id": "U15-S1",
+      "prompt": "Answer this interview question: Tell me about a difficult situation at work and how you handled it. Say what happened, what you did, what you learned, and how you have changed.",
+      "target_seconds": 60,
+      "key_phrases": [
+        "One difficult situation was",
+        "I stayed calm",
+        "I apologized",
+        "I explained",
+        "I learned that",
+        "I used to"
+      ]
+    },
+    {
+      "id": "U15-S2",
+      "prompt": "The interviewer asks: Have you ever made a mistake at work? Answer honestly in about 45 seconds. Say what happened, what you did after it, and what you do differently now.",
+      "target_seconds": 50,
+      "key_phrases": [
+        "Yes, I have",
+        "I made a mistake",
+        "I apologized",
+        "I fixed it",
+        "Now I always"
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "U15-W1",
+      "prompt": "Write a short answer to the interview question: Tell me about a difficult customer and how you handled it (90-110 words). Say what the problem was, what you did step by step, what you said, and what you learned. Use the first conditional at least once.",
+      "min_words": 90
+    }
+  ],
+  "assessment": [
+    {
+      "id": "U15-A1",
+      "type": "multiple_choice",
+      "question": "___ you ever worked under pressure?",
+      "options": [
+        "Have",
+        "Has",
+        "Did",
+        "Do"
+      ],
+      "answer": "Have"
+    },
+    {
+      "id": "U15-A2",
+      "type": "multiple_choice",
+      "question": "I have ___ seen a customer so angry.",
+      "options": [
+        "never",
+        "ever",
+        "yet",
+        "since"
+      ],
+      "answer": "never"
+    },
+    {
+      "id": "U15-A3",
+      "type": "multiple_choice",
+      "question": "She ___ be shy at work, but now she speaks to everyone.",
+      "options": [
+        "used to",
+        "use to",
+        "am used",
+        "used"
+      ],
+      "answer": "used to"
+    },
+    {
+      "id": "U15-A4",
+      "type": "multiple_choice",
+      "question": "If the system stops working, I ___ tell the customer.",
+      "options": [
+        "will",
+        "would",
+        "am",
+        "do"
+      ],
+      "answer": "will"
+    },
+    {
+      "id": "U15-A5",
+      "type": "multiple_choice",
+      "question": "If the line is still down, I ___ send a technician.",
+      "options": [
+        "will",
+        "would",
+        "am",
+        "do"
+      ],
+      "answer": "will"
+    },
+    {
+      "id": "U15-A6",
+      "type": "multiple_choice",
+      "question": "Which sentence shows how you have changed?",
+      "options": [
+        "I used to be nervous, but now I am calm.",
+        "I am nervous yesterday.",
+        "I used to calm on the phone.",
+        "I was use to nervous."
+      ],
+      "answer": "I used to be nervous, but now I am calm."
+    },
+    {
+      "id": "U15-A7",
+      "type": "multiple_choice",
+      "question": "When a customer says they are not happy with the service, they make a ___.",
+      "options": [
+        "complaint",
+        "solution",
+        "feedback",
+        "mistake"
+      ],
+      "answer": "complaint"
+    },
+    {
+      "id": "U15-A8",
+      "type": "multiple_choice",
+      "question": "The customer was angry, so I ___ for the delay.",
+      "options": [
+        "apologized",
+        "admitted",
+        "avoided",
+        "blamed"
+      ],
+      "answer": "apologized"
+    },
+    {
+      "id": "U15-A9",
+      "type": "multiple_choice",
+      "question": "What should you do first when a customer complains?",
+      "options": [
+        "Listen to the whole story",
+        "End the call",
+        "Blame the customer",
+        "Send an email"
+      ],
+      "answer": "Listen to the whole story"
+    },
+    {
+      "id": "U15-A10",
+      "type": "multiple_choice",
+      "question": "We have never ___ a complaint like this.",
+      "options": [
+        "received",
+        "receive",
+        "receiving",
+        "receives"
+      ],
+      "answer": "received"
+    }
+  ],
+  "scoring": {
+    "normalization": {
+      "trim_whitespace": true,
+      "case_insensitive": true,
+      "collapse_internal_whitespace": true,
+      "ignore_terminal_punctuation": true
+    },
+    "listening": [
+      {
+        "recording_id": "U15-L1",
+        "question_ids": [
+          "U15-L1-Q1",
+          "U15-L1-Q2",
+          "U15-L1-Q3",
+          "U15-L1-Q4",
+          "U15-L1-Q5"
+        ],
+        "correct_answers": {
+          "U15-L1-Q1": [
+            "The internet has not worked since Friday"
+          ],
+          "U15-L1-Q2": [
+            "Three times"
+          ],
+          "U15-L1-Q3": [
+            "Send a technician"
+          ],
+          "U15-L1-Q4": [
+            "He works tomorrow"
+          ],
+          "U15-L1-Q5": [
+            "Saturday afternoon"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "recording_id": "U15-L2",
+        "question_ids": [
+          "U15-L2-Q1",
+          "U15-L2-Q2",
+          "U15-L2-Q3",
+          "U15-L2-Q4",
+          "U15-L2-Q5"
+        ],
+        "correct_answers": {
+          "U15-L2-Q1": [
+            "A mistake he made at work"
+          ],
+          "U15-L2-Q2": [
+            "He sent a bill to the wrong customer"
+          ],
+          "U15-L2-Q3": [
+            "He apologized and fixed it the same day"
+          ],
+          "U15-L2-Q4": [
+            "Calmer than before"
+          ],
+          "U15-L2-Q5": [
+            "Accept it immediately"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "exercise_ids": [
+          "U15-G1-E1",
+          "U15-G1-E2",
+          "U15-G1-E3",
+          "U15-G1-E4",
+          "U15-G1-E5"
+        ],
+        "correct_answers": {
+          "U15-G1-E1": [
+            "Have"
+          ],
+          "U15-G1-E2": [
+            "never"
+          ],
+          "U15-G1-E3": [
+            "never"
+          ],
+          "U15-G1-E4": [
+            "Has"
+          ],
+          "U15-G1-E5": [
+            "never"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U15-G2-E1",
+          "U15-G2-E2",
+          "U15-G2-E3",
+          "U15-G2-E4",
+          "U15-G2-E5"
+        ],
+        "correct_answers": {
+          "U15-G2-E1": [
+            "used to"
+          ],
+          "U15-G2-E2": [
+            "didn't"
+          ],
+          "U15-G2-E3": [
+            "Did"
+          ],
+          "U15-G2-E4": [
+            "used"
+          ],
+          "U15-G2-E5": [
+            "use"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U15-G3-E1",
+          "U15-G3-E2",
+          "U15-G3-E3",
+          "U15-G3-E4",
+          "U15-G3-E5"
+        ],
+        "correct_answers": {
+          "U15-G3-E1": [
+            "will"
+          ],
+          "U15-G3-E2": [
+            "don't"
+          ],
+          "U15-G3-E3": [
+            "make"
+          ],
+          "U15-G3-E4": [
+            "will"
+          ],
+          "U15-G3-E5": [
+            "is"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "speaking": [
+      {
+        "prompt_id": "U15-S1",
+        "required_elements": [
+          {
+            "element": "situation",
+            "phrase_groups": [
+              [
+                "one difficult situation",
+                "a difficult situation",
+                "last year",
+                "a customer",
+                "when i worked"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "action",
+            "phrase_groups": [
+              [
+                "i stayed calm",
+                "i listened",
+                "i explained",
+                "i apologized",
+                "i offered",
+                "i called"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "learning",
+            "phrase_groups": [
+              [
+                "i learned",
+                "i learnt",
+                "since then",
+                "now i"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "change",
+            "phrase_groups": [
+              [
+                "i used to",
+                "i am better",
+                "i am calmer",
+                "i have changed"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 3,
+        "minimum_intelligible_words": 50,
+        "required_phrase_groups": [
+          {
+            "group_id": "situation",
+            "accepted_patterns": [
+              "one difficult situation",
+              "a difficult situation",
+              "last year",
+              "a customer",
+              "when i worked"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "action",
+            "accepted_patterns": [
+              "i stayed calm",
+              "i listened",
+              "i explained",
+              "i apologized",
+              "i offered",
+              "i called",
+              "i asked"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "group_id": "learning",
+            "accepted_patterns": [
+              "i learned",
+              "i learnt",
+              "since then",
+              "now i"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 50 intelligible words.",
+          "No difficult situation is described.",
+          "Fewer than two actions are described.",
+          "No statement about what was learned is detected."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 50 AND detected_required_elements >= 3 AND situation_matches >= 1 AND action_matches >= 2 AND learning_matches >= 1",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Natural fluency",
+            "Whether the story is true"
+          ],
+          "closest_checkable_proxy": "Check the situation, the actions and the learning statement; do not treat keyword detection as a complete speaking assessment."
+        }
+      },
+      {
+        "prompt_id": "U15-S2",
+        "required_elements": [
+          {
+            "element": "admission",
+            "phrase_groups": [
+              [
+                "yes, i have",
+                "i made a mistake",
+                "i have made",
+                "once i"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "repair",
+            "phrase_groups": [
+              [
+                "i apologized",
+                "i fixed",
+                "i told my manager",
+                "i corrected"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "change_now",
+            "phrase_groups": [
+              [
+                "now i always",
+                "now i check",
+                "since then",
+                "i learned"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 3,
+        "minimum_intelligible_words": 40,
+        "required_phrase_groups": [
+          {
+            "group_id": "admission",
+            "accepted_patterns": [
+              "yes, i have",
+              "i made a mistake",
+              "i have made",
+              "once i"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "repair",
+            "accepted_patterns": [
+              "i apologized",
+              "i fixed",
+              "i told my manager",
+              "i corrected"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "change_now",
+            "accepted_patterns": [
+              "now i always",
+              "now i check",
+              "since then",
+              "i learned"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 40 intelligible words.",
+          "No mistake is admitted.",
+          "No repair action is described.",
+          "No statement about doing something differently now is detected."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 40 AND detected_required_elements >= 3 AND admission_matches >= 1 AND repair_matches >= 1 AND change_now_matches >= 1",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Natural fluency",
+            "Honesty of the answer"
+          ],
+          "closest_checkable_proxy": "Check the admission, the repair action and the change statement; human review is needed for tone."
+        }
+      }
+    ],
+    "writing": [
+      {
+        "task_id": "U15-W1",
+        "minimum_words": 90,
+        "minimum_sentences": 8,
+        "maximum_identical_sentences": 1,
+        "required_elements": [
+          {
+            "element": "problem",
+            "phrase_groups": [
+              [
+                "the problem",
+                "the customer was",
+                "he was angry",
+                "she was upset",
+                "complained"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "steps",
+            "phrase_groups": [
+              [
+                "first",
+                "then",
+                "after that",
+                "finally"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "what_you_said",
+            "phrase_groups": [
+              [
+                "i said",
+                "i told",
+                "i explained",
+                "i apologized"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "conditional",
+            "phrase_groups": [
+              [
+                "if the customer",
+                "if i",
+                "i will"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "learning",
+            "phrase_groups": [
+              [
+                "i learned",
+                "i learnt",
+                "now i"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 5,
+        "required_vocabulary": [
+          "difficult",
+          "challenge",
+          "challenging",
+          "mistake",
+          "stress",
+          "stressful",
+          "pressure",
+          "calm",
+          "angry",
+          "upset",
+          "complain",
+          "complaint",
+          "solution",
+          "situation",
+          "explain",
+          "apologize",
+          "admit",
+          "feedback",
+          "nervous",
+          "respond",
+          "learn",
+          "deal",
+          "avoid",
+          "blame",
+          "patience"
+        ],
+        "minimum_required_vocabulary_count": 6,
+        "required_grammar_patterns": [
+          {
+            "pattern_id": "article",
+            "accepted_patterns": [
+              "a customer",
+              "a mistake",
+              "the call",
+              "the problem",
+              "a solution",
+              "an apology"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "pattern_id": "plural_noun",
+            "accepted_patterns": [
+              "customers",
+              "calls",
+              "mistakes",
+              "questions",
+              "problems",
+              "steps"
+            ],
+            "minimum_matches": 2
+          }
+        ],
+        "structure_checklist": [
+          {
+            "element": "the_problem",
+            "required_elements": [
+              "problem"
+            ]
+          },
+          {
+            "element": "the_steps",
+            "required_elements": [
+              "steps"
+            ]
+          },
+          {
+            "element": "what_you_said",
+            "required_elements": [
+              "what_you_said"
+            ]
+          },
+          {
+            "element": "grammar_conditional",
+            "required_elements": [
+              "conditional"
+            ]
+          },
+          {
+            "element": "what_you_learned",
+            "required_elements": [
+              "learning"
+            ]
+          }
+        ],
+        "fail_conditions": [
+          "Text is empty or contains fewer than 90 words.",
+          "Text contains fewer than 8 detectable sentences.",
+          "Fewer than five required content elements are detected.",
+          "Fewer than six distinct required vocabulary items are detected.",
+          "Fewer than two accepted article patterns are detected.",
+          "Fewer than two plural noun patterns are detected.",
+          "Two or more sentences are identical after normalization.",
+          "More than 50 percent of the text is an exact continuous copy of the task prompt."
+        ],
+        "xp_rule": {
+          "award_xp_if": "word_count >= 90 AND sentence_count >= 8 AND detected_required_elements >= 5 AND distinct_required_vocabulary_count >= 6 AND article_matches >= 2 AND plural_noun_matches >= 2 AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Keyword and phrase matching, sentence-boundary counting, vocabulary counting, and duplicate-text detection.",
+          "not_automatically_assessed": [
+            "Full grammatical accuracy",
+            "Natural paragraph flow",
+            "Whether the story is true"
+          ],
+          "closest_checkable_proxy": "Evaluate only the explicit checklist and patterns; do not label the whole text grammatically correct because the checklist is complete."
+        }
+      }
+    ],
+    "reading": [
+      {
+        "passage_id": "U15-R1",
+        "question_ids": [
+          "U15-R1-Q1",
+          "U15-R1-Q2",
+          "U15-R1-Q3",
+          "U15-R1-Q4",
+          "U15-R1-Q5",
+          "U15-R1-Q6"
+        ],
+        "correct_answers": {
+          "U15-R1-Q1": [
+            "His card had stopped working"
+          ],
+          "U15-R1-Q2": [
+            "Very loudly"
+          ],
+          "U15-R1-Q3": [
+            "She listened to the whole story"
+          ],
+          "U15-R1-Q4": [
+            "It had a security block"
+          ],
+          "U15-R1-Q5": [
+            "He will have the card by Thursday"
+          ],
+          "U15-R1-Q6": [
+            "Patience"
+          ]
+        },
+        "min_correct": 5,
+        "total_questions": 6,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 5",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "assessment": {
+      "question_ids": [
+        "U15-A1",
+        "U15-A2",
+        "U15-A3",
+        "U15-A4",
+        "U15-A5",
+        "U15-A6",
+        "U15-A7",
+        "U15-A8",
+        "U15-A9",
+        "U15-A10"
+      ],
+      "correct_answers": {
+        "U15-A1": [
+          "Have"
+        ],
+        "U15-A2": [
+          "never"
+        ],
+        "U15-A3": [
+          "used to"
+        ],
+        "U15-A4": [
+          "will"
+        ],
+        "U15-A5": [
+          "will"
+        ],
+        "U15-A6": [
+          "I used to be nervous, but now I am calm."
+        ],
+        "U15-A7": [
+          "complaint"
+        ],
+        "U15-A8": [
+          "apologized"
+        ],
+        "U15-A9": [
+          "Listen to the whole story"
+        ],
+        "U15-A10": [
+          "received"
+        ]
+      },
+      "min_correct": 8,
+      "total_questions": 10,
+      "xp_rule": {
+        "award_xp_if": "correct_count >= 8",
+        "xp": 30,
+        "no_xp_if_below_threshold": true
+      }
+    },
+    "unit_completion": {
+      "completion_rule": "Award unit completion only when both listening recordings, all three grammar sections, the reading passage, both speaking prompts, the writing task, and the final assessment meet their individual scoring thresholds."
+    }
+  }
+}

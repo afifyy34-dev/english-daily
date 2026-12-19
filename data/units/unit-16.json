@@ -1,0 +1,1449 @@
+{
+  "unit": 16,
+  "title": "Asking Questions and Closing the Interview",
+  "objectives": [
+    "Ask clear questions at the end of an interview.",
+    "Ask about the team, the training, the schedule and the next step.",
+    "Use the present perfect with for and since in questions.",
+    "Use superlatives to ask about the best and most difficult parts of a job.",
+    "Use the first conditional to talk about what happens next.",
+    "Close an interview politely and thank the interviewer.",
+    "Ask questions and close an interview in speech and in writing."
+  ],
+  "words": [
+    {
+      "word": "question",
+      "pos": "noun",
+      "meaning_ar": "سؤال",
+      "synonym": "query",
+      "antonym": "answer",
+      "sentence": "I have a question about the training.",
+      "emoji": "❓"
+    },
+    {
+      "word": "wonder",
+      "pos": "verb",
+      "meaning_ar": "أتساءل",
+      "synonym": "want to know",
+      "antonym": "",
+      "sentence": "I wonder if you could tell me more about the team.",
+      "emoji": "🤔"
+    },
+    {
+      "word": "curious",
+      "pos": "adjective",
+      "meaning_ar": "مهتم بالمعرفة",
+      "synonym": "interested to know",
+      "antonym": "",
+      "sentence": "I am curious about the first week of training.",
+      "emoji": "🧐"
+    },
+    {
+      "word": "information",
+      "pos": "noun",
+      "meaning_ar": "معلومات",
+      "synonym": "facts",
+      "antonym": "",
+      "sentence": "Could you give me more information about the shifts?",
+      "emoji": "ℹ️"
+    },
+    {
+      "word": "opportunity",
+      "pos": "noun",
+      "meaning_ar": "فرصة",
+      "synonym": "chance",
+      "antonym": "",
+      "sentence": "Thank you for the opportunity to meet you.",
+      "emoji": "🚪"
+    },
+    {
+      "word": "chance",
+      "pos": "noun",
+      "meaning_ar": "فرصة",
+      "synonym": "opportunity",
+      "antonym": "",
+      "sentence": "This job is a great chance to learn.",
+      "emoji": "🎲"
+    },
+    {
+      "word": "offer",
+      "pos": "noun",
+      "meaning_ar": "عرض عمل",
+      "synonym": "job proposal",
+      "antonym": "",
+      "sentence": "I hope to receive an offer next week.",
+      "emoji": "📨"
+    },
+    {
+      "word": "interest",
+      "pos": "noun",
+      "meaning_ar": "اهتمام",
+      "synonym": "attention",
+      "antonym": "",
+      "sentence": "I have a strong interest in customer service.",
+      "emoji": "⭐"
+    },
+    {
+      "word": "interested",
+      "pos": "adjective",
+      "meaning_ar": "مهتم",
+      "synonym": "keen",
+      "antonym": "bored",
+      "sentence": "I am very interested in this role.",
+      "emoji": "🎯"
+    },
+    {
+      "word": "thank",
+      "pos": "verb",
+      "meaning_ar": "يشكر",
+      "synonym": "say thank you",
+      "antonym": "",
+      "sentence": "I want to thank you for your time.",
+      "emoji": "🙌"
+    },
+    {
+      "word": "grateful",
+      "pos": "adjective",
+      "meaning_ar": "ممتن",
+      "synonym": "thankful",
+      "antonym": "ungrateful",
+      "sentence": "I am grateful for the chance to interview.",
+      "emoji": "💐"
+    },
+    {
+      "word": "appreciate",
+      "pos": "verb",
+      "meaning_ar": "يقدّر",
+      "synonym": "value",
+      "antonym": "",
+      "sentence": "I appreciate your help today.",
+      "emoji": "🤍"
+    },
+    {
+      "word": "follow up",
+      "pos": "verb",
+      "meaning_ar": "يتابع",
+      "synonym": "check later",
+      "antonym": "",
+      "sentence": "I will follow up by email tomorrow.",
+      "emoji": "📧"
+    },
+    {
+      "word": "email",
+      "pos": "noun",
+      "meaning_ar": "بريد إلكتروني",
+      "synonym": "message",
+      "antonym": "",
+      "sentence": "You can contact me by email.",
+      "emoji": "✉️"
+    },
+    {
+      "word": "contact",
+      "pos": "verb",
+      "meaning_ar": "يتواصل مع",
+      "synonym": "get in touch with",
+      "antonym": "",
+      "sentence": "Please contact me if you need anything.",
+      "emoji": "📱"
+    },
+    {
+      "word": "available",
+      "pos": "adjective",
+      "meaning_ar": "متاح",
+      "synonym": "free",
+      "antonym": "busy",
+      "sentence": "I am available to start next week.",
+      "emoji": "📅"
+    },
+    {
+      "word": "notice",
+      "pos": "noun",
+      "meaning_ar": "إشعار",
+      "synonym": "warning",
+      "antonym": "",
+      "sentence": "I can start after one month notice.",
+      "emoji": "🗓️"
+    },
+    {
+      "word": "schedule",
+      "pos": "noun",
+      "meaning_ar": "جدول",
+      "synonym": "timetable",
+      "antonym": "",
+      "sentence": "What is the schedule for new agents?",
+      "emoji": "🗒️"
+    },
+    {
+      "word": "hours",
+      "pos": "noun",
+      "meaning_ar": "ساعات العمل",
+      "synonym": "working time",
+      "antonym": "",
+      "sentence": "Are the hours the same every week?",
+      "emoji": "⏲️"
+    },
+    {
+      "word": "benefit",
+      "pos": "noun",
+      "meaning_ar": "ميزة",
+      "synonym": "advantage",
+      "antonym": "drawback",
+      "sentence": "What benefits does the company offer?",
+      "emoji": "🎁"
+    },
+    {
+      "word": "team",
+      "pos": "noun",
+      "meaning_ar": "فريق",
+      "synonym": "group",
+      "antonym": "",
+      "sentence": "Could you tell me more about the team?",
+      "emoji": "🧑‍🤝‍🧑"
+    },
+    {
+      "word": "manager",
+      "pos": "noun",
+      "meaning_ar": "مدير",
+      "synonym": "boss",
+      "antonym": "",
+      "sentence": "Who will be my manager?",
+      "emoji": "👔"
+    },
+    {
+      "word": "confirm",
+      "pos": "verb",
+      "meaning_ar": "يؤكد",
+      "synonym": "make sure",
+      "antonym": "",
+      "sentence": "Can you confirm the start date?",
+      "emoji": "✔️"
+    },
+    {
+      "word": "decision",
+      "pos": "noun",
+      "meaning_ar": "قرار",
+      "synonym": "choice",
+      "antonym": "",
+      "sentence": "When will you make a decision?",
+      "emoji": "⚖️"
+    },
+    {
+      "word": "hear",
+      "pos": "verb",
+      "meaning_ar": "يسمع",
+      "synonym": "get news",
+      "antonym": "",
+      "sentence": "I hope to hear from you soon.",
+      "emoji": "📣"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Present Perfect with For and Since in Questions",
+      "explanation": "To ask how long something has continued, use How long have or has plus the subject and the past participle: How long have you worked here? Answer with for plus a length of time, or since plus the point when it started. Use for two weeks, for six months, for a long time. Use since January, since 2024, since I finished school. This question form is common at the end of an interview, when you ask about the training or about the team.",
+      "examples": [
+        "How long have you worked with this team?",
+        "How long has the training period been?",
+        "I have been here since January.",
+        "She has worked here for six months.",
+        "How long have you known about this role?"
+      ],
+      "exercises": [
+        {
+          "id": "U16-G1-E1",
+          "type": "multiple_choice",
+          "question": "How long ___ you worked with this team?",
+          "options": [
+            "have",
+            "has",
+            "do",
+            "are"
+          ],
+          "answer": "have"
+        },
+        {
+          "id": "U16-G1-E2",
+          "type": "multiple_choice",
+          "question": "How long ___ the training period been?",
+          "options": [
+            "has",
+            "have",
+            "is",
+            "does"
+          ],
+          "answer": "has"
+        },
+        {
+          "id": "U16-G1-E3",
+          "type": "multiple_choice",
+          "question": "I have been here ___ January.",
+          "options": [
+            "since",
+            "for",
+            "from",
+            "at"
+          ],
+          "answer": "since"
+        },
+        {
+          "id": "U16-G1-E4",
+          "type": "fill_blank",
+          "question": "How long have you ___ about this role? (know / known)",
+          "options": [],
+          "answer": "known"
+        },
+        {
+          "id": "U16-G1-E5",
+          "type": "fill_blank",
+          "question": "She has worked here ___ six months. (for / since)",
+          "options": [],
+          "answer": "for"
+        }
+      ]
+    },
+    {
+      "title": "Superlatives in Questions",
+      "explanation": "Use the superlative to ask about one thing inside a group. Put the before the adjective: What is the most difficult part of the job? For short adjectives add -est, and for longer adjectives use the most. These questions are polite and they show real interest. You can ask about the best thing, the busiest shift, the most important task, or the most experienced person on the team.",
+      "examples": [
+        "What is the most difficult part of the job?",
+        "What is the best thing about working here?",
+        "Which is the busiest shift in the week?",
+        "Who is the most experienced agent on the team?",
+        "What is the most important thing to learn first?"
+      ],
+      "exercises": [
+        {
+          "id": "U16-G2-E1",
+          "type": "multiple_choice",
+          "question": "What is the ___ difficult part of the job?",
+          "options": [
+            "most",
+            "more",
+            "much",
+            "best"
+          ],
+          "answer": "most"
+        },
+        {
+          "id": "U16-G2-E2",
+          "type": "multiple_choice",
+          "question": "Which is the ___ shift in the week?",
+          "options": [
+            "busiest",
+            "busier",
+            "busy",
+            "most busy"
+          ],
+          "answer": "busiest"
+        },
+        {
+          "id": "U16-G2-E3",
+          "type": "multiple_choice",
+          "question": "What is the ___ thing about working here?",
+          "options": [
+            "best",
+            "better",
+            "good",
+            "well"
+          ],
+          "answer": "best"
+        },
+        {
+          "id": "U16-G2-E4",
+          "type": "fill_blank",
+          "question": "Who is the ___ experienced agent on the team? (most / more)",
+          "options": [],
+          "answer": "most"
+        },
+        {
+          "id": "U16-G2-E5",
+          "type": "fill_blank",
+          "question": "What is the ___ important thing to learn first? (most / more)",
+          "options": [],
+          "answer": "most"
+        }
+      ]
+    },
+    {
+      "title": "First Conditional: What Happens Next",
+      "explanation": "Use the first conditional to ask and answer about the next step. The pattern is if plus the present simple, then will plus the base verb: If I get the job, when will I start? Use it for a real future possibility, and for a promise you make at the end of an interview: If you need more information, I will send an email. Do not use will in the if part. With please, you can also use the imperative: If you have any questions, please contact me.",
+      "examples": [
+        "If I get the job, when will I start?",
+        "If you need more information, I will send an email.",
+        "If the interview goes well, they will call me on Friday.",
+        "I will confirm the start date if they offer me the job.",
+        "If you have any questions, please contact me."
+      ],
+      "exercises": [
+        {
+          "id": "U16-G3-E1",
+          "type": "multiple_choice",
+          "question": "If I ___ the job, when will I start?",
+          "options": [
+            "get",
+            "gets",
+            "will get",
+            "got"
+          ],
+          "answer": "get"
+        },
+        {
+          "id": "U16-G3-E2",
+          "type": "multiple_choice",
+          "question": "If you need more information, I ___ send an email.",
+          "options": [
+            "will",
+            "would",
+            "am",
+            "do"
+          ],
+          "answer": "will"
+        },
+        {
+          "id": "U16-G3-E3",
+          "type": "multiple_choice",
+          "question": "They will call me on Friday if the interview ___ well.",
+          "options": [
+            "goes",
+            "go",
+            "will go",
+            "went"
+          ],
+          "answer": "goes"
+        },
+        {
+          "id": "U16-G3-E4",
+          "type": "fill_blank",
+          "question": "If you have any questions, please ___ me. (contact / will contact)",
+          "options": [],
+          "answer": "contact"
+        },
+        {
+          "id": "U16-G3-E5",
+          "type": "fill_blank",
+          "question": "I will confirm the date if they ___ me the job. (offer / will offer)",
+          "options": [],
+          "answer": "offer"
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "id": "U16-L1",
+      "title": "Your Questions for Us",
+      "script": "Nadia: Do you have any questions for us, Youssef?\nYoussef: Yes, thank you. How long has the training period been for new agents?\nNadia: It is three weeks, and you work with a coach for the first week.\nYoussef: What is the most difficult part of the job at the beginning?\nNadia: The system is difficult at first, but most people learn it in two weeks.\nYoussef: And what is the schedule? Are the hours the same every week?\nNadia: The hours change every month, but you will know the schedule two weeks before.\nYoussef: That is clear. When will you make a decision?\nNadia: We will call you on Thursday. If you have any questions, please email me.\nYoussef: Thank you very much for your time. I look forward to hearing from you.",
+      "questions": [
+        {
+          "id": "U16-L1-Q1",
+          "type": "multiple_choice",
+          "question": "How long is the training period?",
+          "options": [
+            "Three weeks",
+            "Two weeks",
+            "One month",
+            "One week"
+          ],
+          "answer": "Three weeks"
+        },
+        {
+          "id": "U16-L1-Q2",
+          "type": "multiple_choice",
+          "question": "What is difficult at the beginning?",
+          "options": [
+            "The system",
+            "The hours",
+            "The customers",
+            "The building"
+          ],
+          "answer": "The system"
+        },
+        {
+          "id": "U16-L1-Q3",
+          "type": "multiple_choice",
+          "question": "How often do the hours change?",
+          "options": [
+            "Every month",
+            "Every week",
+            "Every day",
+            "Every year"
+          ],
+          "answer": "Every month"
+        },
+        {
+          "id": "U16-L1-Q4",
+          "type": "multiple_choice",
+          "question": "When will they make a decision?",
+          "options": [
+            "On Thursday",
+            "On Friday",
+            "Next month",
+            "Tomorrow"
+          ],
+          "answer": "On Thursday"
+        },
+        {
+          "id": "U16-L1-Q5",
+          "type": "multiple_choice",
+          "question": "What should Youssef do if he has questions?",
+          "options": [
+            "Email Nadia",
+            "Call the office",
+            "Visit the building",
+            "Ask a friend"
+          ],
+          "answer": "Email Nadia"
+        }
+      ]
+    },
+    {
+      "id": "U16-L2",
+      "title": "The Follow-Up Email",
+      "script": "Rania: How did the interview end?\nHisham: I thanked the interviewer, and I asked two questions.\nRania: What did you ask?\nHisham: I asked how long the training period has been for new staff, and what the schedule is like.\nRania: Good. Did you send a follow-up email?\nHisham: Yes, I sent it this morning. I thanked her again, and I confirmed that I am available to start next week.\nRania: What will you do if they do not reply?\nHisham: If they do not reply by Monday, I will call the office once.\nRania: That sounds polite. I hope you hear from them soon.\nHisham: Thank you. I am grateful for your help.",
+      "questions": [
+        {
+          "id": "U16-L2-Q1",
+          "type": "multiple_choice",
+          "question": "What did Hisham do at the end of the interview?",
+          "options": [
+            "He thanked the interviewer and asked two questions",
+            "He left quickly",
+            "He asked about salary",
+            "He cancelled the interview"
+          ],
+          "answer": "He thanked the interviewer and asked two questions"
+        },
+        {
+          "id": "U16-L2-Q2",
+          "type": "multiple_choice",
+          "question": "What did he ask about?",
+          "options": [
+            "The training period and the schedule",
+            "The salary and the holidays",
+            "The manager and the team",
+            "The building and the parking"
+          ],
+          "answer": "The training period and the schedule"
+        },
+        {
+          "id": "U16-L2-Q3",
+          "type": "multiple_choice",
+          "question": "When did he send the follow-up email?",
+          "options": [
+            "This morning",
+            "Last night",
+            "Next week",
+            "On Monday"
+          ],
+          "answer": "This morning"
+        },
+        {
+          "id": "U16-L2-Q4",
+          "type": "multiple_choice",
+          "question": "What will he do if they do not reply by Monday?",
+          "options": [
+            "Call the office once",
+            "Send ten emails",
+            "Visit the office",
+            "Forget about it"
+          ],
+          "answer": "Call the office once"
+        },
+        {
+          "id": "U16-L2-Q5",
+          "type": "multiple_choice",
+          "question": "How does Hisham feel about Rania's help?",
+          "options": [
+            "Grateful",
+            "Angry",
+            "Bored",
+            "Worried"
+          ],
+          "answer": "Grateful"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "U16-R1",
+      "title": "The Last Five Minutes",
+      "text": "The last five minutes of an interview are important. When the interviewer asks, 'Do you have any questions for us?', you should always say yes. Prepare two or three questions before the interview. Ask about the team, the training period, the schedule, or the next step. Good questions show that you are interested in the job. Do not ask about salary in the first interview unless the interviewer speaks about it first. At the end, thank the interviewer, say that you are still interested, and ask when you will hear from them. If you have the interviewer's email, send a short follow-up the next day. In the email, thank them again, confirm that you are available, and keep it short. A polite closing leaves a good last impression, and it can make the difference between two similar candidates.",
+      "questions": [
+        {
+          "id": "U16-R1-Q1",
+          "type": "multiple_choice",
+          "question": "What should you say when the interviewer asks if you have questions?",
+          "options": [
+            "Always say yes",
+            "Always say no",
+            "Ask about salary",
+            "Say nothing"
+          ],
+          "answer": "Always say yes"
+        },
+        {
+          "id": "U16-R1-Q2",
+          "type": "multiple_choice",
+          "question": "How many questions should you prepare?",
+          "options": [
+            "Two or three",
+            "Only one",
+            "Five or six",
+            "Ten"
+          ],
+          "answer": "Two or three"
+        },
+        {
+          "id": "U16-R1-Q3",
+          "type": "multiple_choice",
+          "question": "What do good questions show?",
+          "options": [
+            "That you are interested in the job",
+            "That you are tired",
+            "That you know everything",
+            "That you want more money"
+          ],
+          "answer": "That you are interested in the job"
+        },
+        {
+          "id": "U16-R1-Q4",
+          "type": "multiple_choice",
+          "question": "What should you not ask about in the first interview?",
+          "options": [
+            "Salary",
+            "The team",
+            "The training",
+            "The schedule"
+          ],
+          "answer": "Salary"
+        },
+        {
+          "id": "U16-R1-Q5",
+          "type": "multiple_choice",
+          "question": "When should you send a follow-up email?",
+          "options": [
+            "The next day",
+            "After two weeks",
+            "Never",
+            "Before the interview"
+          ],
+          "answer": "The next day"
+        },
+        {
+          "id": "U16-R1-Q6",
+          "type": "multiple_choice",
+          "question": "What does a polite closing do?",
+          "options": [
+            "It leaves a good last impression",
+            "It makes the interview longer",
+            "It replaces your CV",
+            "It hides your mistakes"
+          ],
+          "answer": "It leaves a good last impression"
+        }
+      ]
+    }
+  ],
+  "speaking": [
+    {
+      "id": "U16-S1",
+      "prompt": "You are at the end of the interview. Ask the interviewer three questions about the job: the team, the training and the next step. Then thank the interviewer and say that you are still interested.",
+      "target_seconds": 55,
+      "key_phrases": [
+        "May I ask",
+        "How long has",
+        "What is the most",
+        "When will you",
+        "Thank you for your time",
+        "I look forward to hearing from you"
+      ]
+    },
+    {
+      "id": "U16-S2",
+      "prompt": "The interviewer says: What questions do you have for us? Ask about the training period and the schedule, then ask what happens next.",
+      "target_seconds": 45,
+      "key_phrases": [
+        "Could you tell me",
+        "How long",
+        "What is the schedule",
+        "What are the hours",
+        "What happens next",
+        "When will I hear"
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "U16-W1",
+      "prompt": "Write a short follow-up email after an interview (90-110 words). Thank the interviewer, say which part of the conversation interested you most, ask one question about the next step, and confirm that you are available. Use the present perfect with for or since once, and the first conditional once.",
+      "min_words": 90
+    }
+  ],
+  "assessment": [
+    {
+      "id": "U16-A1",
+      "type": "multiple_choice",
+      "question": "How long ___ you worked with this company?",
+      "options": [
+        "have",
+        "has",
+        "do",
+        "are"
+      ],
+      "answer": "have"
+    },
+    {
+      "id": "U16-A2",
+      "type": "multiple_choice",
+      "question": "How long ___ she worked in this department?",
+      "options": [
+        "has",
+        "have",
+        "is",
+        "does"
+      ],
+      "answer": "has"
+    },
+    {
+      "id": "U16-A3",
+      "type": "multiple_choice",
+      "question": "This is the ___ difficult call I have had.",
+      "options": [
+        "most",
+        "more",
+        "much",
+        "best"
+      ],
+      "answer": "most"
+    },
+    {
+      "id": "U16-A4",
+      "type": "multiple_choice",
+      "question": "It is the ___ job I have ever had.",
+      "options": [
+        "best",
+        "better",
+        "good",
+        "well"
+      ],
+      "answer": "best"
+    },
+    {
+      "id": "U16-A5",
+      "type": "multiple_choice",
+      "question": "___ I start next week, I will need the training first.",
+      "options": [
+        "If",
+        "Will",
+        "Do",
+        "Am"
+      ],
+      "answer": "If"
+    },
+    {
+      "id": "U16-A6",
+      "type": "multiple_choice",
+      "question": "If you have any questions, I ___ contact you.",
+      "options": [
+        "will",
+        "would",
+        "am",
+        "do"
+      ],
+      "answer": "will"
+    },
+    {
+      "id": "U16-A7",
+      "type": "multiple_choice",
+      "question": "At the end of an interview, what should you do?",
+      "options": [
+        "Thank the interviewer and ask one or two questions",
+        "Leave without speaking",
+        "Ask about salary first",
+        "Talk about your holiday"
+      ],
+      "answer": "Thank the interviewer and ask one or two questions"
+    },
+    {
+      "id": "U16-A8",
+      "type": "multiple_choice",
+      "question": "Which sentence asks politely for information?",
+      "options": [
+        "Could you tell me more about the training?",
+        "Tell me training now.",
+        "You tell me training?",
+        "Training what?"
+      ],
+      "answer": "Could you tell me more about the training?"
+    },
+    {
+      "id": "U16-A9",
+      "type": "multiple_choice",
+      "question": "I am ___ for your time today.",
+      "options": [
+        "grateful",
+        "curious",
+        "available",
+        "angry"
+      ],
+      "answer": "grateful"
+    },
+    {
+      "id": "U16-A10",
+      "type": "multiple_choice",
+      "question": "Which sentence closes an interview politely?",
+      "options": [
+        "Thank you for your time. I look forward to hearing from you.",
+        "I finish now.",
+        "Call me or not.",
+        "Give me the job."
+      ],
+      "answer": "Thank you for your time. I look forward to hearing from you."
+    }
+  ],
+  "scoring": {
+    "normalization": {
+      "trim_whitespace": true,
+      "case_insensitive": true,
+      "collapse_internal_whitespace": true,
+      "ignore_terminal_punctuation": true
+    },
+    "listening": [
+      {
+        "recording_id": "U16-L1",
+        "question_ids": [
+          "U16-L1-Q1",
+          "U16-L1-Q2",
+          "U16-L1-Q3",
+          "U16-L1-Q4",
+          "U16-L1-Q5"
+        ],
+        "correct_answers": {
+          "U16-L1-Q1": [
+            "Three weeks"
+          ],
+          "U16-L1-Q2": [
+            "The system"
+          ],
+          "U16-L1-Q3": [
+            "Every month"
+          ],
+          "U16-L1-Q4": [
+            "On Thursday"
+          ],
+          "U16-L1-Q5": [
+            "Email Nadia"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "recording_id": "U16-L2",
+        "question_ids": [
+          "U16-L2-Q1",
+          "U16-L2-Q2",
+          "U16-L2-Q3",
+          "U16-L2-Q4",
+          "U16-L2-Q5"
+        ],
+        "correct_answers": {
+          "U16-L2-Q1": [
+            "He thanked the interviewer and asked two questions"
+          ],
+          "U16-L2-Q2": [
+            "The training period and the schedule"
+          ],
+          "U16-L2-Q3": [
+            "This morning"
+          ],
+          "U16-L2-Q4": [
+            "Call the office once"
+          ],
+          "U16-L2-Q5": [
+            "Grateful"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "exercise_ids": [
+          "U16-G1-E1",
+          "U16-G1-E2",
+          "U16-G1-E3",
+          "U16-G1-E4",
+          "U16-G1-E5"
+        ],
+        "correct_answers": {
+          "U16-G1-E1": [
+            "have"
+          ],
+          "U16-G1-E2": [
+            "has"
+          ],
+          "U16-G1-E3": [
+            "since"
+          ],
+          "U16-G1-E4": [
+            "known"
+          ],
+          "U16-G1-E5": [
+            "for"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U16-G2-E1",
+          "U16-G2-E2",
+          "U16-G2-E3",
+          "U16-G2-E4",
+          "U16-G2-E5"
+        ],
+        "correct_answers": {
+          "U16-G2-E1": [
+            "most"
+          ],
+          "U16-G2-E2": [
+            "busiest"
+          ],
+          "U16-G2-E3": [
+            "best"
+          ],
+          "U16-G2-E4": [
+            "most"
+          ],
+          "U16-G2-E5": [
+            "most"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U16-G3-E1",
+          "U16-G3-E2",
+          "U16-G3-E3",
+          "U16-G3-E4",
+          "U16-G3-E5"
+        ],
+        "correct_answers": {
+          "U16-G3-E1": [
+            "get"
+          ],
+          "U16-G3-E2": [
+            "will"
+          ],
+          "U16-G3-E3": [
+            "goes"
+          ],
+          "U16-G3-E4": [
+            "contact"
+          ],
+          "U16-G3-E5": [
+            "offer"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "speaking": [
+      {
+        "prompt_id": "U16-S1",
+        "required_elements": [
+          {
+            "element": "questions_asked",
+            "phrase_groups": [
+              [
+                "may i ask",
+                "could you tell me",
+                "how long",
+                "what is the",
+                "when will",
+                "can you tell me"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "thanks",
+            "phrase_groups": [
+              [
+                "thank you for your time",
+                "thank you for seeing me",
+                "thank you for the opportunity"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "interest",
+            "phrase_groups": [
+              [
+                "i am still interested",
+                "i am very interested",
+                "i look forward to",
+                "i hope to hear"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 3,
+        "minimum_intelligible_words": 40,
+        "required_phrase_groups": [
+          {
+            "group_id": "questions",
+            "accepted_patterns": [
+              "may i ask",
+              "could you tell me",
+              "how long",
+              "what is the",
+              "when will",
+              "can you tell me"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "group_id": "thanks",
+            "accepted_patterns": [
+              "thank you for your time",
+              "thank you for seeing me",
+              "thank you for the opportunity"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "interest",
+            "accepted_patterns": [
+              "i am still interested",
+              "i am very interested",
+              "i look forward to",
+              "i hope to hear"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 40 intelligible words.",
+          "Fewer than two questions are asked.",
+          "No thank-you phrase is detected.",
+          "No statement of continued interest is detected."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 40 AND detected_required_elements >= 3 AND questions_matches >= 2 AND thanks_matches >= 1 AND interest_matches >= 1",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Natural fluency",
+            "Politeness and tone"
+          ],
+          "closest_checkable_proxy": "Check the question forms, the thank-you and the interest statement; human review is needed for tone."
+        }
+      },
+      {
+        "prompt_id": "U16-S2",
+        "required_elements": [
+          {
+            "element": "duration_question",
+            "phrase_groups": [
+              [
+                "how long",
+                "how many weeks",
+                "how many months"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "schedule_question",
+            "phrase_groups": [
+              [
+                "what is the schedule",
+                "are the hours",
+                "what are the hours",
+                "which days"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "next_step",
+            "phrase_groups": [
+              [
+                "what happens next",
+                "when will i hear",
+                "when will you decide",
+                "what is the next step"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 3,
+        "minimum_intelligible_words": 35,
+        "required_phrase_groups": [
+          {
+            "group_id": "duration_question",
+            "accepted_patterns": [
+              "how long",
+              "how many weeks",
+              "how many months"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "schedule_question",
+            "accepted_patterns": [
+              "what is the schedule",
+              "are the hours",
+              "what are the hours",
+              "which days"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "next_step",
+            "accepted_patterns": [
+              "what happens next",
+              "when will i hear",
+              "when will you decide",
+              "what is the next step"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 35 intelligible words.",
+          "No question about duration is asked.",
+          "No question about the schedule is asked.",
+          "No question about the next step is asked."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 35 AND detected_required_elements >= 3 AND duration_question_matches >= 1 AND schedule_question_matches >= 1 AND next_step_matches >= 1",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Natural fluency",
+            "Politeness and tone"
+          ],
+          "closest_checkable_proxy": "Check the three question types; human review is needed for intonation and tone."
+        }
+      }
+    ],
+    "writing": [
+      {
+        "task_id": "U16-W1",
+        "minimum_words": 90,
+        "minimum_sentences": 8,
+        "maximum_identical_sentences": 1,
+        "required_elements": [
+          {
+            "element": "thanks",
+            "phrase_groups": [
+              [
+                "thank you for your time",
+                "thank you for meeting",
+                "thank you for the interview"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "interest",
+            "phrase_groups": [
+              [
+                "i am very interested",
+                "i am still interested",
+                "i enjoyed"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "question",
+            "phrase_groups": [
+              [
+                "could you tell me",
+                "may i ask",
+                "when will",
+                "what is the next step"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "availability",
+            "phrase_groups": [
+              [
+                "i am available",
+                "i can start",
+                "i am free"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "conditional",
+            "phrase_groups": [
+              [
+                "if you need",
+                "if i",
+                "i will"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 5,
+        "required_vocabulary": [
+          "question",
+          "wonder",
+          "curious",
+          "information",
+          "opportunity",
+          "chance",
+          "offer",
+          "interest",
+          "interested",
+          "thank",
+          "grateful",
+          "appreciate",
+          "follow up",
+          "email",
+          "contact",
+          "available",
+          "notice",
+          "schedule",
+          "hours",
+          "benefit",
+          "team",
+          "manager",
+          "confirm",
+          "decision",
+          "hear"
+        ],
+        "minimum_required_vocabulary_count": 6,
+        "required_grammar_patterns": [
+          {
+            "pattern_id": "article",
+            "accepted_patterns": [
+              "the team",
+              "the training",
+              "a question",
+              "the interview",
+              "an email",
+              "the schedule"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "pattern_id": "plural_noun",
+            "accepted_patterns": [
+              "questions",
+              "hours",
+              "weeks",
+              "benefits",
+              "answers",
+              "candidates"
+            ],
+            "minimum_matches": 2
+          }
+        ],
+        "structure_checklist": [
+          {
+            "element": "thanks",
+            "required_elements": [
+              "thanks"
+            ]
+          },
+          {
+            "element": "interest",
+            "required_elements": [
+              "interest"
+            ]
+          },
+          {
+            "element": "one_question",
+            "required_elements": [
+              "question"
+            ]
+          },
+          {
+            "element": "availability",
+            "required_elements": [
+              "availability"
+            ]
+          },
+          {
+            "element": "grammar_conditional",
+            "required_elements": [
+              "conditional"
+            ]
+          }
+        ],
+        "fail_conditions": [
+          "Text is empty or contains fewer than 90 words.",
+          "Text contains fewer than 8 detectable sentences.",
+          "Fewer than five required content elements are detected.",
+          "Fewer than six distinct required vocabulary items are detected.",
+          "Fewer than two accepted article patterns are detected.",
+          "Fewer than two plural noun patterns are detected.",
+          "Two or more sentences are identical after normalization.",
+          "More than 50 percent of the text is an exact continuous copy of the task prompt."
+        ],
+        "xp_rule": {
+          "award_xp_if": "word_count >= 90 AND sentence_count >= 8 AND detected_required_elements >= 5 AND distinct_required_vocabulary_count >= 6 AND article_matches >= 2 AND plural_noun_matches >= 2 AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Keyword and phrase matching, sentence-boundary counting, vocabulary counting, and duplicate-text detection.",
+          "not_automatically_assessed": [
+            "Full grammatical accuracy",
+            "Natural email tone",
+            "Whether the details are true"
+          ],
+          "closest_checkable_proxy": "Evaluate only the explicit checklist and patterns; do not label the whole email grammatically correct because the checklist is complete."
+        }
+      }
+    ],
+    "reading": [
+      {
+        "passage_id": "U16-R1",
+        "question_ids": [
+          "U16-R1-Q1",
+          "U16-R1-Q2",
+          "U16-R1-Q3",
+          "U16-R1-Q4",
+          "U16-R1-Q5",
+          "U16-R1-Q6"
+        ],
+        "correct_answers": {
+          "U16-R1-Q1": [
+            "Always say yes"
+          ],
+          "U16-R1-Q2": [
+            "Two or three"
+          ],
+          "U16-R1-Q3": [
+            "That you are interested in the job"
+          ],
+          "U16-R1-Q4": [
+            "Salary"
+          ],
+          "U16-R1-Q5": [
+            "The next day"
+          ],
+          "U16-R1-Q6": [
+            "It leaves a good last impression"
+          ]
+        },
+        "min_correct": 5,
+        "total_questions": 6,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 5",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "assessment": {
+      "question_ids": [
+        "U16-A1",
+        "U16-A2",
+        "U16-A3",
+        "U16-A4",
+        "U16-A5",
+        "U16-A6",
+        "U16-A7",
+        "U16-A8",
+        "U16-A9",
+        "U16-A10"
+      ],
+      "correct_answers": {
+        "U16-A1": [
+          "have"
+        ],
+        "U16-A2": [
+          "has"
+        ],
+        "U16-A3": [
+          "most"
+        ],
+        "U16-A4": [
+          "best"
+        ],
+        "U16-A5": [
+          "If"
+        ],
+        "U16-A6": [
+          "will"
+        ],
+        "U16-A7": [
+          "Thank the interviewer and ask one or two questions"
+        ],
+        "U16-A8": [
+          "Could you tell me more about the training?"
+        ],
+        "U16-A9": [
+          "grateful"
+        ],
+        "U16-A10": [
+          "Thank you for your time. I look forward to hearing from you."
+        ]
+      },
+      "min_correct": 8,
+      "total_questions": 10,
+      "xp_rule": {
+        "award_xp_if": "correct_count >= 8",
+        "xp": 30,
+        "no_xp_if_below_threshold": true
+      }
+    },
+    "unit_completion": {
+      "completion_rule": "Award unit completion only when both listening recordings, all three grammar sections, the reading passage, both speaking prompts, the writing task, and the final assessment meet their individual scoring thresholds."
+    }
+  }
+}

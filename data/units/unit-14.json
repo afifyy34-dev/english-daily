@@ -1,0 +1,1479 @@
+{
+  "unit": 14,
+  "title": "Your Skills and Strengths",
+  "objectives": [
+    "Name your skills and strengths clearly in an interview.",
+    "Compare your skills with comparative adjectives.",
+    "Say what you are best at with superlative adjectives.",
+    "Say what you will do in the future with the first conditional.",
+    "Describe a weakness in an honest and positive way.",
+    "Understand interview talk about skills and strengths.",
+    "Present your strengths in speech and in writing."
+  ],
+  "words": [
+    {
+      "word": "skill",
+      "pos": "noun",
+      "meaning_ar": "مهارة",
+      "synonym": "ability",
+      "antonym": "",
+      "sentence": "My best skill is speaking to people on the phone.",
+      "emoji": "💡"
+    },
+    {
+      "word": "strength",
+      "pos": "noun",
+      "meaning_ar": "نقطة قوة",
+      "synonym": "strong point",
+      "antonym": "weakness",
+      "sentence": "My greatest strength is patience.",
+      "emoji": "💪"
+    },
+    {
+      "word": "weakness",
+      "pos": "noun",
+      "meaning_ar": "نقطة ضعف",
+      "synonym": "weak point",
+      "antonym": "strength",
+      "sentence": "My weakness is that I speak too quickly.",
+      "emoji": "🪫"
+    },
+    {
+      "word": "ability",
+      "pos": "noun",
+      "meaning_ar": "قدرة",
+      "synonym": "skill",
+      "antonym": "",
+      "sentence": "I have the ability to learn fast.",
+      "emoji": "🧠"
+    },
+    {
+      "word": "confident",
+      "pos": "adjective",
+      "meaning_ar": "واثق",
+      "synonym": "sure of yourself",
+      "antonym": "nervous",
+      "sentence": "I am confident when I speak to customers.",
+      "emoji": "😌"
+    },
+    {
+      "word": "confidence",
+      "pos": "noun",
+      "meaning_ar": "ثقة",
+      "synonym": "self-belief",
+      "antonym": "fear",
+      "sentence": "This course has given me more confidence.",
+      "emoji": "🌟"
+    },
+    {
+      "word": "communicate",
+      "pos": "verb",
+      "meaning_ar": "يتواصل",
+      "synonym": "talk",
+      "antonym": "",
+      "sentence": "I can communicate clearly in English.",
+      "emoji": "💬"
+    },
+    {
+      "word": "communication",
+      "pos": "noun",
+      "meaning_ar": "تواصل",
+      "synonym": "contact",
+      "antonym": "",
+      "sentence": "Good communication is important in a call centre.",
+      "emoji": "📞"
+    },
+    {
+      "word": "solve",
+      "pos": "verb",
+      "meaning_ar": "يحل",
+      "synonym": "fix",
+      "antonym": "",
+      "sentence": "I can solve simple problems quickly.",
+      "emoji": "🔧"
+    },
+    {
+      "word": "problem",
+      "pos": "noun",
+      "meaning_ar": "مشكلة",
+      "synonym": "difficulty",
+      "antonym": "solution",
+      "sentence": "I stay calm when there is a problem.",
+      "emoji": "⚠️"
+    },
+    {
+      "word": "patient",
+      "pos": "adjective",
+      "meaning_ar": "صبور",
+      "synonym": "calm",
+      "antonym": "impatient",
+      "sentence": "A good agent must be patient with customers.",
+      "emoji": "🧘"
+    },
+    {
+      "word": "reliable",
+      "pos": "adjective",
+      "meaning_ar": "موثوق",
+      "synonym": "dependable",
+      "antonym": "unreliable",
+      "sentence": "My manager says I am reliable.",
+      "emoji": "🧱"
+    },
+    {
+      "word": "organized",
+      "pos": "adjective",
+      "meaning_ar": "منظم",
+      "synonym": "tidy",
+      "antonym": "messy",
+      "sentence": "I am organized and I plan my day.",
+      "emoji": "🗂️"
+    },
+    {
+      "word": "detail",
+      "pos": "noun",
+      "meaning_ar": "تفصيل",
+      "synonym": "small fact",
+      "antonym": "",
+      "sentence": "I check every detail before I answer.",
+      "emoji": "🔍"
+    },
+    {
+      "word": "flexible",
+      "pos": "adjective",
+      "meaning_ar": "مرن",
+      "synonym": "able to change",
+      "antonym": "rigid",
+      "sentence": "I am flexible about working hours.",
+      "emoji": "🔄"
+    },
+    {
+      "word": "adapt",
+      "pos": "verb",
+      "meaning_ar": "يتكيف",
+      "synonym": "get used to",
+      "antonym": "",
+      "sentence": "I adapt quickly to a new team.",
+      "emoji": "🌱"
+    },
+    {
+      "word": "teamwork",
+      "pos": "noun",
+      "meaning_ar": "عمل جماعي",
+      "synonym": "working together",
+      "antonym": "",
+      "sentence": "Teamwork makes the shift easier.",
+      "emoji": "🧩"
+    },
+    {
+      "word": "independent",
+      "pos": "adjective",
+      "meaning_ar": "مستقل",
+      "synonym": "able to work alone",
+      "antonym": "dependent",
+      "sentence": "I can work independently and in a team.",
+      "emoji": "🧍"
+    },
+    {
+      "word": "attitude",
+      "pos": "noun",
+      "meaning_ar": "سلوك",
+      "synonym": "way of thinking",
+      "antonym": "",
+      "sentence": "I have a positive attitude at work.",
+      "emoji": "🙂"
+    },
+    {
+      "word": "positive",
+      "pos": "adjective",
+      "meaning_ar": "إيجابي",
+      "synonym": "hopeful",
+      "antonym": "negative",
+      "sentence": "I try to stay positive on difficult calls.",
+      "emoji": "➕"
+    },
+    {
+      "word": "honest",
+      "pos": "adjective",
+      "meaning_ar": "صادق",
+      "synonym": "truthful",
+      "antonym": "dishonest",
+      "sentence": "I am honest with my manager about mistakes.",
+      "emoji": "🫱"
+    },
+    {
+      "word": "punctual",
+      "pos": "adjective",
+      "meaning_ar": "ملتزم بالمواعيد",
+      "synonym": "on time",
+      "antonym": "late",
+      "sentence": "I am always punctual for my shift.",
+      "emoji": "⏰"
+    },
+    {
+      "word": "creative",
+      "pos": "adjective",
+      "meaning_ar": "مبدع",
+      "synonym": "imaginative",
+      "antonym": "",
+      "sentence": "I am creative when I need a new idea.",
+      "emoji": "🎨"
+    },
+    {
+      "word": "leadership",
+      "pos": "noun",
+      "meaning_ar": "قيادة",
+      "synonym": "leading a team",
+      "antonym": "",
+      "sentence": "I learned leadership from my last job.",
+      "emoji": "🧑‍✈️"
+    },
+    {
+      "word": "listener",
+      "pos": "noun",
+      "meaning_ar": "مستمع جيد",
+      "synonym": "person who listens",
+      "antonym": "",
+      "sentence": "A good agent is also a good listener.",
+      "emoji": "👂"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Comparative Adjectives",
+      "explanation": "Use the comparative to compare two things. For short adjectives, add -er and then than: cheaper than, friendlier than, easier than. For longer adjectives, use more before the adjective: more interesting than, more confident than. Some adjectives are irregular: good becomes better, bad becomes worse, far becomes further. Do not use more with a short adjective that already takes -er. In an interview, comparatives help you say how you are different from other candidates.",
+      "examples": [
+        "I am better at listening than at speaking.",
+        "This job is more interesting than my last job.",
+        "Speaking English is easier than I thought.",
+        "My new team is friendlier than the old one.",
+        "Customer service is harder than people think."
+      ],
+      "exercises": [
+        {
+          "id": "U14-G1-E1",
+          "type": "multiple_choice",
+          "question": "I am ___ at listening than at speaking.",
+          "options": [
+            "better",
+            "good",
+            "best",
+            "more good"
+          ],
+          "answer": "better"
+        },
+        {
+          "id": "U14-G1-E2",
+          "type": "multiple_choice",
+          "question": "This job is ___ than my last job.",
+          "options": [
+            "more interesting",
+            "most interesting",
+            "interesting more",
+            "interestinger"
+          ],
+          "answer": "more interesting"
+        },
+        {
+          "id": "U14-G1-E3",
+          "type": "multiple_choice",
+          "question": "Speaking English is ___ than I thought.",
+          "options": [
+            "easier",
+            "easy",
+            "more easy",
+            "easiest"
+          ],
+          "answer": "easier"
+        },
+        {
+          "id": "U14-G1-E4",
+          "type": "fill_blank",
+          "question": "This phone is ___ than that one. (cheaper / cheap)",
+          "options": [],
+          "answer": "cheaper"
+        },
+        {
+          "id": "U14-G1-E5",
+          "type": "fill_blank",
+          "question": "Customer service is ___ than people think. (harder / hard)",
+          "options": [],
+          "answer": "harder"
+        }
+      ]
+    },
+    {
+      "title": "Superlative Adjectives",
+      "explanation": "Use the superlative to compare one thing with all the others in a group. For short adjectives, add the and -est: the strongest, the hardest, the fastest. For longer adjectives, use the most: the most important, the most difficult. Good becomes the best and bad becomes the worst. Always use the before a superlative. In an interview, use superlatives to say which skill matters most: Listening is the most important skill in this job.",
+      "examples": [
+        "Listening is my strongest skill.",
+        "This is the most difficult question in the interview.",
+        "She is the best team leader in the company.",
+        "My first day was the hardest day of the year.",
+        "What is the most important skill for this job?"
+      ],
+      "exercises": [
+        {
+          "id": "U14-G2-E1",
+          "type": "multiple_choice",
+          "question": "Listening is my ___ skill.",
+          "options": [
+            "strongest",
+            "stronger",
+            "strong",
+            "most strong"
+          ],
+          "answer": "strongest"
+        },
+        {
+          "id": "U14-G2-E2",
+          "type": "multiple_choice",
+          "question": "This is the ___ difficult question in the interview.",
+          "options": [
+            "most",
+            "more",
+            "much",
+            "best"
+          ],
+          "answer": "most"
+        },
+        {
+          "id": "U14-G2-E3",
+          "type": "multiple_choice",
+          "question": "She is the ___ team leader in the company.",
+          "options": [
+            "best",
+            "better",
+            "good",
+            "well"
+          ],
+          "answer": "best"
+        },
+        {
+          "id": "U14-G2-E4",
+          "type": "fill_blank",
+          "question": "My first day was the ___ day of the year. (hardest / harder)",
+          "options": [],
+          "answer": "hardest"
+        },
+        {
+          "id": "U14-G2-E5",
+          "type": "fill_blank",
+          "question": "What is the ___ important skill for this job? (most / more)",
+          "options": [],
+          "answer": "most"
+        }
+      ]
+    },
+    {
+      "title": "First Conditional: If I Get the Job",
+      "explanation": "Use the first conditional for a real possibility in the future. The pattern is If plus the present simple, then will plus the base verb: If I get the job, I will start on Sunday. You can also put the if part second: I will call you if I have a question. Do not use will in the if part. Use the first conditional in interviews to make promises about your future work, and to answer questions like What will you do if a customer is angry?",
+      "examples": [
+        "If I get the job, I will start on Sunday.",
+        "If a customer is angry, I will listen first.",
+        "If you give me a chance, I will work hard.",
+        "I will call you if I have a question.",
+        "If it rains, we will work from home."
+      ],
+      "exercises": [
+        {
+          "id": "U14-G3-E1",
+          "type": "multiple_choice",
+          "question": "If I ___ the job, I will start on Sunday.",
+          "options": [
+            "get",
+            "gets",
+            "will get",
+            "got"
+          ],
+          "answer": "get"
+        },
+        {
+          "id": "U14-G3-E2",
+          "type": "multiple_choice",
+          "question": "If a customer is angry, I ___ listen first.",
+          "options": [
+            "will",
+            "would",
+            "am",
+            "do"
+          ],
+          "answer": "will"
+        },
+        {
+          "id": "U14-G3-E3",
+          "type": "multiple_choice",
+          "question": "I will call you if I ___ a question.",
+          "options": [
+            "have",
+            "will have",
+            "has",
+            "had"
+          ],
+          "answer": "have"
+        },
+        {
+          "id": "U14-G3-E4",
+          "type": "fill_blank",
+          "question": "If you give me a chance, I ___ work hard. (will / am)",
+          "options": [],
+          "answer": "will"
+        },
+        {
+          "id": "U14-G3-E5",
+          "type": "fill_blank",
+          "question": "If it ___ tomorrow, we will work from home. (rains / will rain)",
+          "options": [],
+          "answer": "rains"
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "id": "U14-L1",
+      "title": "What Are Your Strengths?",
+      "script": "Nadia: Salma, what are your main strengths?\nSalma: I am patient and reliable, and I am good at listening to people.\nNadia: Which skill is the most important in this job?\nSalma: I think listening is the most important skill, because customers want to feel understood.\nNadia: And what is your weakness?\nSalma: I speak too quickly sometimes, but I am working on it. I practise slower sentences every day.\nNadia: If we hire you, what will you do in your first month?\nSalma: If you hire me, I will learn the system quickly, and I will ask for feedback.\nNadia: Thank you, Salma. We will call you next week.",
+      "questions": [
+        {
+          "id": "U14-L1-Q1",
+          "type": "multiple_choice",
+          "question": "Which two qualities does Salma name first?",
+          "options": [
+            "Patient and reliable",
+            "Creative and funny",
+            "Quick and quiet",
+            "Shy and careful"
+          ],
+          "answer": "Patient and reliable"
+        },
+        {
+          "id": "U14-L1-Q2",
+          "type": "multiple_choice",
+          "question": "Which skill does Salma say is the most important?",
+          "options": [
+            "Listening",
+            "Typing",
+            "Selling",
+            "Driving"
+          ],
+          "answer": "Listening"
+        },
+        {
+          "id": "U14-L1-Q3",
+          "type": "multiple_choice",
+          "question": "Why does she say that skill is important?",
+          "options": [
+            "Customers want to feel understood",
+            "It is easy to learn",
+            "Managers like it",
+            "It saves time"
+          ],
+          "answer": "Customers want to feel understood"
+        },
+        {
+          "id": "U14-L1-Q4",
+          "type": "multiple_choice",
+          "question": "What is Salma's weakness?",
+          "options": [
+            "She speaks too quickly",
+            "She is often late",
+            "She cannot type",
+            "She is not friendly"
+          ],
+          "answer": "She speaks too quickly"
+        },
+        {
+          "id": "U14-L1-Q5",
+          "type": "multiple_choice",
+          "question": "What will she do if they hire her?",
+          "options": [
+            "Learn the system quickly",
+            "Ask for a new manager",
+            "Work at night",
+            "Change teams"
+          ],
+          "answer": "Learn the system quickly"
+        }
+      ]
+    },
+    {
+      "id": "U14-L2",
+      "title": "A Better Team",
+      "script": "Omar: How is your new team, Dina?\nDina: It is much better than my old one. The people are friendlier.\nOmar: Is the work harder?\nDina: A little, but the training was the best part. My supervisor is the most patient person in the building.\nOmar: What will you do if you have a problem?\nDina: If I have a problem, I will ask her first. She always explains everything.\nOmar: Do you think I should apply?\nDina: Yes. If you apply this week, they will call you for an interview.\nOmar: Good. I am more confident now than last month.\nDina: You are also the fastest learner I know.",
+      "questions": [
+        {
+          "id": "U14-L2-Q1",
+          "type": "multiple_choice",
+          "question": "How does Dina describe her new team?",
+          "options": [
+            "Better than her old one",
+            "Worse than her old one",
+            "Smaller than her old one",
+            "Slower than her old one"
+          ],
+          "answer": "Better than her old one"
+        },
+        {
+          "id": "U14-L2-Q2",
+          "type": "multiple_choice",
+          "question": "What was the best part for Dina?",
+          "options": [
+            "The training",
+            "The salary",
+            "The building",
+            "The hours"
+          ],
+          "answer": "The training"
+        },
+        {
+          "id": "U14-L2-Q3",
+          "type": "multiple_choice",
+          "question": "Who is the most patient person in the building?",
+          "options": [
+            "Her supervisor",
+            "Omar",
+            "The trainer",
+            "A customer"
+          ],
+          "answer": "Her supervisor"
+        },
+        {
+          "id": "U14-L2-Q4",
+          "type": "multiple_choice",
+          "question": "What will Dina do if she has a problem?",
+          "options": [
+            "Ask her supervisor",
+            "Leave the team",
+            "Call a customer",
+            "Wait for help"
+          ],
+          "answer": "Ask her supervisor"
+        },
+        {
+          "id": "U14-L2-Q5",
+          "type": "multiple_choice",
+          "question": "What will happen if Omar applies this week?",
+          "options": [
+            "They will call him for an interview",
+            "He will start work",
+            "He will fail the test",
+            "Nothing will happen"
+          ],
+          "answer": "They will call him for an interview"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "U14-R1",
+      "title": "Nour's First Interview",
+      "text": "Nour applied for a job at a call centre last month. Before the interview, she wrote a list of her skills. She is patient, she is organized, and she is a good listener. Her biggest weakness is that she is shy, but she is working on it. On the day of the interview, the interviewer asked her which skill was the most important for the job. Nour said that listening was the most important, because angry customers need to feel understood. The interviewer also asked, 'What will you do if a customer shouts at you?' Nour answered, 'If a customer shouts, I will stay calm and I will listen. Then I will explain what I can do.' The interviewer smiled and said that her answer was the best one that day. Nour felt more confident than before, and she got the job.",
+      "questions": [
+        {
+          "id": "U14-R1-Q1",
+          "type": "multiple_choice",
+          "question": "What did Nour write before the interview?",
+          "options": [
+            "A list of her skills",
+            "A long letter",
+            "A report",
+            "A story"
+          ],
+          "answer": "A list of her skills"
+        },
+        {
+          "id": "U14-R1-Q2",
+          "type": "multiple_choice",
+          "question": "Which of these is one of Nour's skills?",
+          "options": [
+            "She is organized",
+            "She is funny",
+            "She is very fast",
+            "She is tall"
+          ],
+          "answer": "She is organized"
+        },
+        {
+          "id": "U14-R1-Q3",
+          "type": "multiple_choice",
+          "question": "What is her biggest weakness?",
+          "options": [
+            "She is shy",
+            "She is often late",
+            "She is rude",
+            "She is slow"
+          ],
+          "answer": "She is shy"
+        },
+        {
+          "id": "U14-R1-Q4",
+          "type": "multiple_choice",
+          "question": "Which skill did Nour say was the most important?",
+          "options": [
+            "Listening",
+            "Typing",
+            "Grammar",
+            "Selling"
+          ],
+          "answer": "Listening"
+        },
+        {
+          "id": "U14-R1-Q5",
+          "type": "multiple_choice",
+          "question": "What will Nour do if a customer shouts?",
+          "options": [
+            "Stay calm and listen",
+            "Shout back",
+            "End the call",
+            "Call the manager"
+          ],
+          "answer": "Stay calm and listen"
+        },
+        {
+          "id": "U14-R1-Q6",
+          "type": "multiple_choice",
+          "question": "How did Nour feel after the interview?",
+          "options": [
+            "More confident than before",
+            "More tired than before",
+            "Angry",
+            "Sad"
+          ],
+          "answer": "More confident than before"
+        }
+      ]
+    }
+  ],
+  "speaking": [
+    {
+      "id": "U14-S1",
+      "prompt": "Talk about your skills and strengths for an interview. Name three strengths, say which one is the most important for this job and why, compare yourself with other candidates, and say what you will do if you get the job.",
+      "target_seconds": 60,
+      "key_phrases": [
+        "My main strength is",
+        "I am good at",
+        "The most important",
+        "better than",
+        "If I get the job, I will",
+        "I am also"
+      ]
+    },
+    {
+      "id": "U14-S2",
+      "prompt": "The interviewer asks: What is your weakness? Answer in about 45 seconds. Name one real weakness, say what you are doing to improve it, and finish with a strength. Use a comparative or a superlative.",
+      "target_seconds": 50,
+      "key_phrases": [
+        "My weakness is",
+        "I am working on it",
+        "I practise",
+        "Now I am better",
+        "My strongest skill is"
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "U14-W1",
+      "prompt": "Write a short paragraph about your skills and strengths for a job application (90-110 words). Name three skills, say which one is the most important for the job and why, compare yourself with a typical candidate, and say what you will do if you get the job.",
+      "min_words": 90
+    }
+  ],
+  "assessment": [
+    {
+      "id": "U14-A1",
+      "type": "multiple_choice",
+      "question": "If the phone ___ working, I will call IT.",
+      "options": [
+        "stops",
+        "stop",
+        "will stop",
+        "stopped"
+      ],
+      "answer": "stops"
+    },
+    {
+      "id": "U14-A2",
+      "type": "multiple_choice",
+      "question": "If we ___ the training early, we will start work sooner.",
+      "options": [
+        "finish",
+        "finishes",
+        "will finish",
+        "finished"
+      ],
+      "answer": "finish"
+    },
+    {
+      "id": "U14-A3",
+      "type": "multiple_choice",
+      "question": "Customer service is the ___ difficult job I have had.",
+      "options": [
+        "most",
+        "more",
+        "much",
+        "best"
+      ],
+      "answer": "most"
+    },
+    {
+      "id": "U14-A4",
+      "type": "multiple_choice",
+      "question": "My English is ___ than last year.",
+      "options": [
+        "better",
+        "more good",
+        "good",
+        "best"
+      ],
+      "answer": "better"
+    },
+    {
+      "id": "U14-A5",
+      "type": "multiple_choice",
+      "question": "Which sentence compares two jobs correctly?",
+      "options": [
+        "My new job is easier than my old job.",
+        "My new job is more easy than my old job.",
+        "My new job is easiest than my old job.",
+        "My new job is easy than my old job."
+      ],
+      "answer": "My new job is easier than my old job."
+    },
+    {
+      "id": "U14-A6",
+      "type": "multiple_choice",
+      "question": "What is the ___ important skill in a call centre?",
+      "options": [
+        "most",
+        "more",
+        "much",
+        "better"
+      ],
+      "answer": "most"
+    },
+    {
+      "id": "U14-A7",
+      "type": "multiple_choice",
+      "question": "A person who is not strong in one area has a ___.",
+      "options": [
+        "weakness",
+        "strength",
+        "skill",
+        "ability"
+      ],
+      "answer": "weakness"
+    },
+    {
+      "id": "U14-A8",
+      "type": "multiple_choice",
+      "question": "Which sentence says what you will do in the future?",
+      "options": [
+        "If I get the job, I will work hard.",
+        "I worked hard last year.",
+        "I work hard every day.",
+        "I am working now."
+      ],
+      "answer": "If I get the job, I will work hard."
+    },
+    {
+      "id": "U14-A9",
+      "type": "multiple_choice",
+      "question": "My manager says I am ___ because I am always on time.",
+      "options": [
+        "punctual",
+        "creative",
+        "patient",
+        "flexible"
+      ],
+      "answer": "punctual"
+    },
+    {
+      "id": "U14-A10",
+      "type": "multiple_choice",
+      "question": "A person who listens carefully to customers is a good ___.",
+      "options": [
+        "listener",
+        "leadership",
+        "attitude",
+        "detail"
+      ],
+      "answer": "listener"
+    }
+  ],
+  "scoring": {
+    "normalization": {
+      "trim_whitespace": true,
+      "case_insensitive": true,
+      "collapse_internal_whitespace": true,
+      "ignore_terminal_punctuation": true
+    },
+    "listening": [
+      {
+        "recording_id": "U14-L1",
+        "question_ids": [
+          "U14-L1-Q1",
+          "U14-L1-Q2",
+          "U14-L1-Q3",
+          "U14-L1-Q4",
+          "U14-L1-Q5"
+        ],
+        "correct_answers": {
+          "U14-L1-Q1": [
+            "Patient and reliable"
+          ],
+          "U14-L1-Q2": [
+            "Listening"
+          ],
+          "U14-L1-Q3": [
+            "Customers want to feel understood"
+          ],
+          "U14-L1-Q4": [
+            "She speaks too quickly"
+          ],
+          "U14-L1-Q5": [
+            "Learn the system quickly"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "recording_id": "U14-L2",
+        "question_ids": [
+          "U14-L2-Q1",
+          "U14-L2-Q2",
+          "U14-L2-Q3",
+          "U14-L2-Q4",
+          "U14-L2-Q5"
+        ],
+        "correct_answers": {
+          "U14-L2-Q1": [
+            "Better than her old one"
+          ],
+          "U14-L2-Q2": [
+            "The training"
+          ],
+          "U14-L2-Q3": [
+            "Her supervisor"
+          ],
+          "U14-L2-Q4": [
+            "Ask her supervisor"
+          ],
+          "U14-L2-Q5": [
+            "They will call him for an interview"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "exercise_ids": [
+          "U14-G1-E1",
+          "U14-G1-E2",
+          "U14-G1-E3",
+          "U14-G1-E4",
+          "U14-G1-E5"
+        ],
+        "correct_answers": {
+          "U14-G1-E1": [
+            "better"
+          ],
+          "U14-G1-E2": [
+            "more interesting"
+          ],
+          "U14-G1-E3": [
+            "easier"
+          ],
+          "U14-G1-E4": [
+            "cheaper"
+          ],
+          "U14-G1-E5": [
+            "harder"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U14-G2-E1",
+          "U14-G2-E2",
+          "U14-G2-E3",
+          "U14-G2-E4",
+          "U14-G2-E5"
+        ],
+        "correct_answers": {
+          "U14-G2-E1": [
+            "strongest"
+          ],
+          "U14-G2-E2": [
+            "most"
+          ],
+          "U14-G2-E3": [
+            "best"
+          ],
+          "U14-G2-E4": [
+            "hardest"
+          ],
+          "U14-G2-E5": [
+            "most"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U14-G3-E1",
+          "U14-G3-E2",
+          "U14-G3-E3",
+          "U14-G3-E4",
+          "U14-G3-E5"
+        ],
+        "correct_answers": {
+          "U14-G3-E1": [
+            "get"
+          ],
+          "U14-G3-E2": [
+            "will"
+          ],
+          "U14-G3-E3": [
+            "have"
+          ],
+          "U14-G3-E4": [
+            "will"
+          ],
+          "U14-G3-E5": [
+            "rains"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "speaking": [
+      {
+        "prompt_id": "U14-S1",
+        "required_elements": [
+          {
+            "element": "strengths",
+            "phrase_groups": [
+              [
+                "my main strength",
+                "my strength",
+                "i am good at",
+                "i am patient",
+                "i am reliable",
+                "i am organized"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "superlative",
+            "phrase_groups": [
+              [
+                "the most important",
+                "the best",
+                "the strongest",
+                "the most difficult"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "comparison",
+            "phrase_groups": [
+              [
+                "better than",
+                "more confident",
+                "stronger than",
+                "more than"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "first_conditional",
+            "phrase_groups": [
+              [
+                "if i get the job",
+                "if i get",
+                "if you hire me",
+                "i will"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 3,
+        "minimum_intelligible_words": 45,
+        "required_phrase_groups": [
+          {
+            "group_id": "strengths",
+            "accepted_patterns": [
+              "my main strength",
+              "my strength",
+              "i am good at",
+              "i am patient",
+              "i am reliable",
+              "i am organized"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "group_id": "superlative",
+            "accepted_patterns": [
+              "the most important",
+              "the best",
+              "the strongest",
+              "the most difficult"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "comparison",
+            "accepted_patterns": [
+              "better than",
+              "more confident",
+              "stronger than"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "conditional",
+            "accepted_patterns": [
+              "if i get the job",
+              "if i get",
+              "if you hire me",
+              "if i start",
+              "i will"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 45 intelligible words.",
+          "Fewer than two strengths are named.",
+          "No superlative phrase is detected.",
+          "No comparison with other people is detected.",
+          "No first conditional promise about the job is detected."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 45 AND detected_required_elements >= 3 AND strengths_matches >= 2 AND superlative_matches >= 1 AND comparison_matches >= 1 AND conditional_matches >= 1",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Natural fluency",
+            "Whether the skills described are true"
+          ],
+          "closest_checkable_proxy": "Check the strengths, superlative, comparison and conditional phrases; do not treat keyword detection as a complete speaking assessment."
+        }
+      },
+      {
+        "prompt_id": "U14-S2",
+        "required_elements": [
+          {
+            "element": "weakness",
+            "phrase_groups": [
+              [
+                "my weakness",
+                "my biggest weakness",
+                "i am not good at",
+                "i sometimes"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "improvement",
+            "phrase_groups": [
+              [
+                "i am working on",
+                "i practise",
+                "i practice",
+                "i am trying",
+                "i have started"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "positive_end",
+            "phrase_groups": [
+              [
+                "but i am",
+                "my strongest",
+                "i am better",
+                "now i am"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 3,
+        "minimum_intelligible_words": 40,
+        "required_phrase_groups": [
+          {
+            "group_id": "weakness",
+            "accepted_patterns": [
+              "my weakness",
+              "my biggest weakness",
+              "i am not good at",
+              "i sometimes"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "improvement",
+            "accepted_patterns": [
+              "i am working on",
+              "i practise",
+              "i practice",
+              "i am trying",
+              "i have started"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "positive",
+            "accepted_patterns": [
+              "but i am",
+              "my strongest",
+              "i am better",
+              "now i am"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 40 intelligible words.",
+          "No weakness is named.",
+          "No statement about improving the weakness is detected.",
+          "No positive statement at the end is detected."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 40 AND detected_required_elements >= 3 AND weakness_matches >= 1 AND improvement_matches >= 1 AND positive_matches >= 1",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Natural fluency",
+            "Honesty of the answer"
+          ],
+          "closest_checkable_proxy": "Check the weakness, the improvement and the positive ending; human review is needed for tone."
+        }
+      }
+    ],
+    "writing": [
+      {
+        "task_id": "U14-W1",
+        "minimum_words": 90,
+        "minimum_sentences": 8,
+        "maximum_identical_sentences": 1,
+        "required_elements": [
+          {
+            "element": "skills",
+            "phrase_groups": [
+              [
+                "my skills",
+                "i am good at",
+                "my strength",
+                "i am patient",
+                "i am reliable",
+                "i can"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "superlative",
+            "phrase_groups": [
+              [
+                "the most important",
+                "the best",
+                "the strongest"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "comparison",
+            "phrase_groups": [
+              [
+                "better than",
+                "more confident",
+                "stronger than"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "conditional",
+            "phrase_groups": [
+              [
+                "if i get the job",
+                "if i get",
+                "if you hire me",
+                "i will"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "reason",
+            "phrase_groups": [
+              [
+                "because",
+                "so that"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 5,
+        "required_vocabulary": [
+          "skill",
+          "strength",
+          "weakness",
+          "ability",
+          "confident",
+          "confidence",
+          "communicate",
+          "communication",
+          "solve",
+          "problem",
+          "patient",
+          "reliable",
+          "organized",
+          "detail",
+          "flexible",
+          "adapt",
+          "teamwork",
+          "independent",
+          "positive",
+          "honest",
+          "punctual",
+          "creative",
+          "leadership",
+          "listener",
+          "attitude"
+        ],
+        "minimum_required_vocabulary_count": 6,
+        "required_grammar_patterns": [
+          {
+            "pattern_id": "article",
+            "accepted_patterns": [
+              "a skill",
+              "a team",
+              "a customer",
+              "the job",
+              "the company",
+              "an interview"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "pattern_id": "plural_noun",
+            "accepted_patterns": [
+              "skills",
+              "strengths",
+              "customers",
+              "problems",
+              "calls",
+              "people"
+            ],
+            "minimum_matches": 2
+          }
+        ],
+        "structure_checklist": [
+          {
+            "element": "skills_named",
+            "required_elements": [
+              "skills"
+            ]
+          },
+          {
+            "element": "most_important_skill",
+            "required_elements": [
+              "superlative"
+            ]
+          },
+          {
+            "element": "comparison_with_others",
+            "required_elements": [
+              "comparison"
+            ]
+          },
+          {
+            "element": "future_action",
+            "required_elements": [
+              "conditional"
+            ]
+          },
+          {
+            "element": "reason",
+            "required_elements": [
+              "reason"
+            ]
+          }
+        ],
+        "fail_conditions": [
+          "Text is empty or contains fewer than 90 words.",
+          "Text contains fewer than 8 detectable sentences.",
+          "Fewer than five required content elements are detected.",
+          "Fewer than six distinct required vocabulary items are detected.",
+          "Fewer than two accepted article patterns are detected.",
+          "Fewer than two plural noun patterns are detected.",
+          "Two or more sentences are identical after normalization.",
+          "More than 50 percent of the text is an exact continuous copy of the task prompt."
+        ],
+        "xp_rule": {
+          "award_xp_if": "word_count >= 90 AND sentence_count >= 8 AND detected_required_elements >= 5 AND distinct_required_vocabulary_count >= 6 AND article_matches >= 2 AND plural_noun_matches >= 2 AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Keyword and phrase matching, sentence-boundary counting, vocabulary counting, and duplicate-text detection.",
+          "not_automatically_assessed": [
+            "Full grammatical accuracy",
+            "Natural paragraph flow",
+            "Whether the skills described are true"
+          ],
+          "closest_checkable_proxy": "Evaluate only the explicit checklist and patterns; do not label the whole text grammatically correct because the checklist is complete."
+        }
+      }
+    ],
+    "reading": [
+      {
+        "passage_id": "U14-R1",
+        "question_ids": [
+          "U14-R1-Q1",
+          "U14-R1-Q2",
+          "U14-R1-Q3",
+          "U14-R1-Q4",
+          "U14-R1-Q5",
+          "U14-R1-Q6"
+        ],
+        "correct_answers": {
+          "U14-R1-Q1": [
+            "A list of her skills"
+          ],
+          "U14-R1-Q2": [
+            "She is organized"
+          ],
+          "U14-R1-Q3": [
+            "She is shy"
+          ],
+          "U14-R1-Q4": [
+            "Listening"
+          ],
+          "U14-R1-Q5": [
+            "Stay calm and listen"
+          ],
+          "U14-R1-Q6": [
+            "More confident than before"
+          ]
+        },
+        "min_correct": 5,
+        "total_questions": 6,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 5",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "assessment": {
+      "question_ids": [
+        "U14-A1",
+        "U14-A2",
+        "U14-A3",
+        "U14-A4",
+        "U14-A5",
+        "U14-A6",
+        "U14-A7",
+        "U14-A8",
+        "U14-A9",
+        "U14-A10"
+      ],
+      "correct_answers": {
+        "U14-A1": [
+          "stops"
+        ],
+        "U14-A2": [
+          "finish"
+        ],
+        "U14-A3": [
+          "most"
+        ],
+        "U14-A4": [
+          "better"
+        ],
+        "U14-A5": [
+          "My new job is easier than my old job."
+        ],
+        "U14-A6": [
+          "most"
+        ],
+        "U14-A7": [
+          "weakness"
+        ],
+        "U14-A8": [
+          "If I get the job, I will work hard."
+        ],
+        "U14-A9": [
+          "punctual"
+        ],
+        "U14-A10": [
+          "listener"
+        ]
+      },
+      "min_correct": 8,
+      "total_questions": 10,
+      "xp_rule": {
+        "award_xp_if": "correct_count >= 8",
+        "xp": 30,
+        "no_xp_if_below_threshold": true
+      }
+    },
+    "unit_completion": {
+      "completion_rule": "Award unit completion only when both listening recordings, all three grammar sections, the reading passage, both speaking prompts, the writing task, and the final assessment meet their individual scoring thresholds."
+    }
+  }
+}

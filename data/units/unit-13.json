@@ -1,0 +1,1502 @@
+{
+  "unit": 13,
+  "title": "Talking About Your Experience",
+  "objectives": [
+    "Talk about your work history in clear, simple sentences.",
+    "Name your last job, your duties and your main achievements.",
+    "Use the present perfect with ever and never to talk about experience.",
+    "Use the present perfect with for and since to say how long.",
+    "Use used to to talk about past jobs and habits.",
+    "Understand interview questions about work experience and answer them.",
+    "Describe your work experience in speech and in writing."
+  ],
+  "words": [
+    {
+      "word": "interview",
+      "pos": "noun",
+      "meaning_ar": "مقابلة",
+      "synonym": "job meeting",
+      "antonym": "",
+      "sentence": "I have an interview for a call centre job on Sunday.",
+      "emoji": "🗣️"
+    },
+    {
+      "word": "interviewer",
+      "pos": "noun",
+      "meaning_ar": "الشخص الذي يجري المقابلة",
+      "synonym": "the person who asks the questions",
+      "antonym": "",
+      "sentence": "The interviewer asked me about my last job.",
+      "emoji": "🧑‍💼"
+    },
+    {
+      "word": "candidate",
+      "pos": "noun",
+      "meaning_ar": "المتقدم للوظيفة",
+      "synonym": "applicant",
+      "antonym": "",
+      "sentence": "There are six candidates for this position.",
+      "emoji": "🙋"
+    },
+    {
+      "word": "apply",
+      "pos": "verb",
+      "meaning_ar": "يتقدم بطلب",
+      "synonym": "ask for a job",
+      "antonym": "",
+      "sentence": "I applied for a job at a phone company.",
+      "emoji": "📝"
+    },
+    {
+      "word": "application",
+      "pos": "noun",
+      "meaning_ar": "طلب التقديم",
+      "synonym": "job request form",
+      "antonym": "",
+      "sentence": "I sent my application last week.",
+      "emoji": "📄"
+    },
+    {
+      "word": "CV",
+      "pos": "noun",
+      "meaning_ar": "السيرة الذاتية",
+      "synonym": "resume",
+      "antonym": "",
+      "sentence": "My CV shows two years of work.",
+      "emoji": "📑"
+    },
+    {
+      "word": "position",
+      "pos": "noun",
+      "meaning_ar": "وظيفة",
+      "synonym": "job",
+      "antonym": "",
+      "sentence": "I am interested in the customer service position.",
+      "emoji": "💼"
+    },
+    {
+      "word": "role",
+      "pos": "noun",
+      "meaning_ar": "دور",
+      "synonym": "job",
+      "antonym": "",
+      "sentence": "My role was to answer customer calls.",
+      "emoji": "🎯"
+    },
+    {
+      "word": "previous",
+      "pos": "adjective",
+      "meaning_ar": "سابق",
+      "synonym": "last",
+      "antonym": "next",
+      "sentence": "My previous job was in a supermarket.",
+      "emoji": "⏮️"
+    },
+    {
+      "word": "employer",
+      "pos": "noun",
+      "meaning_ar": "صاحب العمل",
+      "synonym": "boss",
+      "antonym": "employee",
+      "sentence": "My employer gave me a good reference.",
+      "emoji": "🏢"
+    },
+    {
+      "word": "employee",
+      "pos": "noun",
+      "meaning_ar": "موظف",
+      "synonym": "worker",
+      "antonym": "employer",
+      "sentence": "The company has fifty employees.",
+      "emoji": "👷"
+    },
+    {
+      "word": "staff",
+      "pos": "noun",
+      "meaning_ar": "الموظفون",
+      "synonym": "team",
+      "antonym": "",
+      "sentence": "The staff are friendly and helpful.",
+      "emoji": "👥"
+    },
+    {
+      "word": "responsibility",
+      "pos": "noun",
+      "meaning_ar": "مسؤولية",
+      "synonym": "duty",
+      "antonym": "",
+      "sentence": "My main responsibility was to help customers.",
+      "emoji": "✅"
+    },
+    {
+      "word": "achieve",
+      "pos": "verb",
+      "meaning_ar": "يحقق",
+      "synonym": "reach",
+      "antonym": "fail",
+      "sentence": "I achieved my sales target every month.",
+      "emoji": "🏆"
+    },
+    {
+      "word": "achievement",
+      "pos": "noun",
+      "meaning_ar": "إنجاز",
+      "synonym": "success",
+      "antonym": "failure",
+      "sentence": "My best achievement was training new staff.",
+      "emoji": "🥇"
+    },
+    {
+      "word": "handle",
+      "pos": "verb",
+      "meaning_ar": "يتعامل مع",
+      "synonym": "deal with",
+      "antonym": "",
+      "sentence": "I handled about forty calls a day.",
+      "emoji": "☎️"
+    },
+    {
+      "word": "customer",
+      "pos": "noun",
+      "meaning_ar": "عميل",
+      "synonym": "client",
+      "antonym": "",
+      "sentence": "I helped a customer with a broken phone.",
+      "emoji": "🛎️"
+    },
+    {
+      "word": "service",
+      "pos": "noun",
+      "meaning_ar": "خدمة",
+      "synonym": "help",
+      "antonym": "",
+      "sentence": "I worked in customer service for one year.",
+      "emoji": "🤝"
+    },
+    {
+      "word": "part-time",
+      "pos": "adjective",
+      "meaning_ar": "دوام جزئي",
+      "synonym": "fewer hours",
+      "antonym": "full-time",
+      "sentence": "I had a part-time job in a shop.",
+      "emoji": "🕐"
+    },
+    {
+      "word": "full-time",
+      "pos": "adjective",
+      "meaning_ar": "دوام كامل",
+      "synonym": "all week",
+      "antonym": "part-time",
+      "sentence": "Now I want a full-time job.",
+      "emoji": "🕘"
+    },
+    {
+      "word": "volunteer",
+      "pos": "verb",
+      "meaning_ar": "يتطوع",
+      "synonym": "work without pay",
+      "antonym": "",
+      "sentence": "I volunteered at a sports club for six months.",
+      "emoji": "🤲"
+    },
+    {
+      "word": "manage",
+      "pos": "verb",
+      "meaning_ar": "يدير",
+      "synonym": "be in charge of",
+      "antonym": "",
+      "sentence": "I managed a small team of three people.",
+      "emoji": "🧭"
+    },
+    {
+      "word": "sales",
+      "pos": "noun",
+      "meaning_ar": "مبيعات",
+      "synonym": "selling",
+      "antonym": "",
+      "sentence": "I worked in sales for two years.",
+      "emoji": "📈"
+    },
+    {
+      "word": "retail",
+      "pos": "noun",
+      "meaning_ar": "بيع بالتجزئة",
+      "synonym": "shop work",
+      "antonym": "",
+      "sentence": "My retail job taught me how to speak to people.",
+      "emoji": "🏬"
+    },
+    {
+      "word": "hire",
+      "pos": "verb",
+      "meaning_ar": "يوظف",
+      "synonym": "employ",
+      "antonym": "fire",
+      "sentence": "The company wants to hire two people this month.",
+      "emoji": "🪪"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Present Perfect with Ever and Never",
+      "explanation": "Use have or has plus the past participle to talk about experience at any time before now. The exact time is not important. Put ever in questions to mean at any time in your life: Have you ever worked with customers? Put never in positive sentences to mean not at any time: I have never worked at night. Short forms are common: I've, he's, haven't, hasn't. Do not use ever in a simple positive statement: say I have worked with customers, not I have ever worked with customers. Use the past simple when you say exactly when something happened.",
+      "examples": [
+        "Have you ever spoken to a customer in English?",
+        "I have never worked in a call centre.",
+        "Nobody has ever complained about my work.",
+        "He hasn't ever been late for an interview.",
+        "This is the best team I have ever worked with."
+      ],
+      "exercises": [
+        {
+          "id": "U13-G1-E1",
+          "type": "multiple_choice",
+          "question": "___ you ever worked in a call centre?",
+          "options": [
+            "Have",
+            "Has",
+            "Did",
+            "Are"
+          ],
+          "answer": "Have"
+        },
+        {
+          "id": "U13-G1-E2",
+          "type": "multiple_choice",
+          "question": "She has ___ spoken to a customer in English.",
+          "options": [
+            "ever",
+            "never",
+            "yet",
+            "since"
+          ],
+          "answer": "never"
+        },
+        {
+          "id": "U13-G1-E3",
+          "type": "multiple_choice",
+          "question": "This is the best team I have ___ worked with.",
+          "options": [
+            "ever",
+            "never",
+            "since",
+            "for"
+          ],
+          "answer": "ever"
+        },
+        {
+          "id": "U13-G1-E4",
+          "type": "fill_blank",
+          "question": "___ you ever handled money in a shop? (Have / Has)",
+          "options": [],
+          "answer": "Have"
+        },
+        {
+          "id": "U13-G1-E5",
+          "type": "fill_blank",
+          "question": "He has ___ worked in an office. (never / ever)",
+          "options": [],
+          "answer": "never"
+        }
+      ]
+    },
+    {
+      "title": "Present Perfect with For and Since",
+      "explanation": "Use for and since with the present perfect to say how long something has continued until now. Use for with a length of time: for two years, for six months, for a long time. Use since with the point when it started: since 2023, since last June, since I finished school. The action is still true now, so do not use the past simple here. For a question, ask How long have you worked there? Answer with I have worked there for one year.",
+      "examples": [
+        "I have worked in sales for two years.",
+        "She has been a team leader since 2023.",
+        "We have known each other for six months.",
+        "He has lived in Cairo since he was ten.",
+        "How long have you had this job?"
+      ],
+      "exercises": [
+        {
+          "id": "U13-G2-E1",
+          "type": "multiple_choice",
+          "question": "I have worked here ___ two years.",
+          "options": [
+            "for",
+            "since",
+            "from",
+            "at"
+          ],
+          "answer": "for"
+        },
+        {
+          "id": "U13-G2-E2",
+          "type": "multiple_choice",
+          "question": "She has been a team leader ___ 2023.",
+          "options": [
+            "since",
+            "for",
+            "in",
+            "at"
+          ],
+          "answer": "since"
+        },
+        {
+          "id": "U13-G2-E3",
+          "type": "multiple_choice",
+          "question": "He has lived in Cairo ___ he was ten.",
+          "options": [
+            "since",
+            "for",
+            "from",
+            "ago"
+          ],
+          "answer": "since"
+        },
+        {
+          "id": "U13-G2-E4",
+          "type": "fill_blank",
+          "question": "I have had this job ___ last June. (for / since)",
+          "options": [],
+          "answer": "since"
+        },
+        {
+          "id": "U13-G2-E5",
+          "type": "fill_blank",
+          "question": "They have been married ___ ten years. (for / since)",
+          "options": [],
+          "answer": "for"
+        }
+      ]
+    },
+    {
+      "title": "Used To: Past Jobs and Habits",
+      "explanation": "Use used to plus the base verb for something that was true in the past but is not true now: I used to work in a restaurant. The negative is didn't use to: I didn't use to speak English at work. The question is Did you use to work at night? After did, write use to, not used to. Use used to for repeated actions and for past states, but not for one single event. For one event in the past, use the past simple.",
+      "examples": [
+        "I used to work in a restaurant before this job.",
+        "She used to be very shy at work.",
+        "We didn't use to have a computer.",
+        "Did you use to work at night?",
+        "My father used to drive a taxi in Ismailia."
+      ],
+      "exercises": [
+        {
+          "id": "U13-G3-E1",
+          "type": "multiple_choice",
+          "question": "I ___ work in a factory, but now I work in an office.",
+          "options": [
+            "used to",
+            "use to",
+            "am used to",
+            "was used"
+          ],
+          "answer": "used to"
+        },
+        {
+          "id": "U13-G3-E2",
+          "type": "multiple_choice",
+          "question": "She ___ like coffee, but now she drinks it every day.",
+          "options": [
+            "didn't use to",
+            "doesn't used to",
+            "not use to",
+            "didn't used"
+          ],
+          "answer": "didn't use to"
+        },
+        {
+          "id": "U13-G3-E3",
+          "type": "multiple_choice",
+          "question": "___ you use to work at the weekend?",
+          "options": [
+            "Did",
+            "Do",
+            "Are",
+            "Were"
+          ],
+          "answer": "Did"
+        },
+        {
+          "id": "U13-G3-E4",
+          "type": "fill_blank",
+          "question": "He ___ to play football every Friday. (used / use)",
+          "options": [],
+          "answer": "used"
+        },
+        {
+          "id": "U13-G3-E5",
+          "type": "fill_blank",
+          "question": "They didn't ___ to have a car. (use / used)",
+          "options": [],
+          "answer": "use"
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "id": "U13-L1",
+      "title": "The Interview",
+      "script": "Nadia: Good morning, Youssef. Please sit down. Have you ever worked in a call centre?\nYoussef: Good morning. No, I have never worked in a call centre, but I worked in a phone shop for two years.\nNadia: What did you do there?\nYoussef: I used to help customers with new phones, and I handled about thirty calls a day.\nNadia: Have you ever dealt with an angry customer?\nYoussef: Yes, I have. I always listen first, and then I find a solution.\nNadia: Good. Why do you want this job?\nYoussef: I want to improve my English, and I enjoy speaking to people.\nNadia: We will call you on Thursday. Thank you for coming.",
+      "questions": [
+        {
+          "id": "U13-L1-Q1",
+          "type": "multiple_choice",
+          "question": "What has Youssef never done?",
+          "options": [
+            "Worked in a call centre",
+            "Worked in a phone shop",
+            "Handled calls",
+            "Helped customers"
+          ],
+          "answer": "Worked in a call centre"
+        },
+        {
+          "id": "U13-L1-Q2",
+          "type": "multiple_choice",
+          "question": "Where did Youssef work for two years?",
+          "options": [
+            "A phone shop",
+            "A supermarket",
+            "A bank",
+            "A restaurant"
+          ],
+          "answer": "A phone shop"
+        },
+        {
+          "id": "U13-L1-Q3",
+          "type": "multiple_choice",
+          "question": "How many calls did he handle a day?",
+          "options": [
+            "Twenty",
+            "Thirty",
+            "Forty",
+            "Fifty"
+          ],
+          "answer": "Thirty"
+        },
+        {
+          "id": "U13-L1-Q4",
+          "type": "multiple_choice",
+          "question": "What does he do first with an angry customer?",
+          "options": [
+            "He listens",
+            "He shouts",
+            "He ends the call",
+            "He calls a manager"
+          ],
+          "answer": "He listens"
+        },
+        {
+          "id": "U13-L1-Q5",
+          "type": "multiple_choice",
+          "question": "When will the interviewer call him?",
+          "options": [
+            "On Thursday",
+            "On Tuesday",
+            "On Sunday",
+            "On Monday"
+          ],
+          "answer": "On Thursday"
+        }
+      ]
+    },
+    {
+      "id": "U13-L2",
+      "title": "Two Years in Retail",
+      "script": "Hala: How long have you worked here, Karim?\nKarim: I have worked here since 2023. Before that, I was in retail for two years.\nHala: What did you use to do?\nKarim: I used to open the shop at nine, and I used to work every Saturday.\nHala: Have you ever worked at night?\nKarim: Never. I have always worked in the day.\nHala: And what is your best achievement here?\nKarim: I trained six new employees last year.\nHala: That is great. Do you want to manage a team one day?\nKarim: Yes, I do. I have wanted that for a long time.",
+      "questions": [
+        {
+          "id": "U13-L2-Q1",
+          "type": "multiple_choice",
+          "question": "How long has Karim worked in his current job?",
+          "options": [
+            "Since 2023",
+            "For two years",
+            "Since 2020",
+            "For six months"
+          ],
+          "answer": "Since 2023"
+        },
+        {
+          "id": "U13-L2-Q2",
+          "type": "multiple_choice",
+          "question": "What time did he use to open the shop?",
+          "options": [
+            "At nine",
+            "At eight",
+            "At ten",
+            "At seven"
+          ],
+          "answer": "At nine"
+        },
+        {
+          "id": "U13-L2-Q3",
+          "type": "multiple_choice",
+          "question": "Has Karim ever worked at night?",
+          "options": [
+            "No, never",
+            "Yes, often",
+            "Yes, last year",
+            "Only on Saturdays"
+          ],
+          "answer": "No, never"
+        },
+        {
+          "id": "U13-L2-Q4",
+          "type": "multiple_choice",
+          "question": "What was his best achievement?",
+          "options": [
+            "Training six new employees",
+            "Opening the shop",
+            "Working on Saturdays",
+            "Managing a team"
+          ],
+          "answer": "Training six new employees"
+        },
+        {
+          "id": "U13-L2-Q5",
+          "type": "multiple_choice",
+          "question": "What does Karim want to do one day?",
+          "options": [
+            "Manage a team",
+            "Leave the company",
+            "Work at night",
+            "Open a shop"
+          ],
+          "answer": "Manage a team"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "U13-R1",
+      "title": "From a Shop to a Call Centre",
+      "text": "Mariam has worked in customer service for three years. She started in a small phone shop in Ismailia, where she used to sell phones and help customers every day. At first she was shy, and she didn't use to speak much English. Then she took a part-time English course and practised with the staff at work. In 2024 she applied for a job at a call centre, and the interviewer asked her many questions about her experience. She has never worked at night, so she was happy that the new job was full-time in the day. Her best achievement was helping a very angry customer who later thanked her. She has worked in the call centre since March 2024, and now she wants to become a team leader.",
+      "questions": [
+        {
+          "id": "U13-R1-Q1",
+          "type": "multiple_choice",
+          "question": "How long has Mariam worked in customer service?",
+          "options": [
+            "Three years",
+            "Two years",
+            "One year",
+            "Six months"
+          ],
+          "answer": "Three years"
+        },
+        {
+          "id": "U13-R1-Q2",
+          "type": "multiple_choice",
+          "question": "What did she use to do in the phone shop?",
+          "options": [
+            "Sell phones and help customers",
+            "Repair computers",
+            "Drive a taxi",
+            "Teach English"
+          ],
+          "answer": "Sell phones and help customers"
+        },
+        {
+          "id": "U13-R1-Q3",
+          "type": "multiple_choice",
+          "question": "What was Mariam like at first?",
+          "options": [
+            "Shy",
+            "Angry",
+            "Late",
+            "Lazy"
+          ],
+          "answer": "Shy"
+        },
+        {
+          "id": "U13-R1-Q4",
+          "type": "multiple_choice",
+          "question": "When did she apply for the call centre job?",
+          "options": [
+            "In 2024",
+            "In 2020",
+            "In 2023",
+            "In 2025"
+          ],
+          "answer": "In 2024"
+        },
+        {
+          "id": "U13-R1-Q5",
+          "type": "multiple_choice",
+          "question": "What was her best achievement?",
+          "options": [
+            "Helping an angry customer",
+            "Selling a phone",
+            "Finishing a course",
+            "Becoming a team leader"
+          ],
+          "answer": "Helping an angry customer"
+        },
+        {
+          "id": "U13-R1-Q6",
+          "type": "multiple_choice",
+          "question": "What does Mariam want to do now?",
+          "options": [
+            "Become a team leader",
+            "Open a shop",
+            "Work at night",
+            "Study medicine"
+          ],
+          "answer": "Become a team leader"
+        }
+      ]
+    }
+  ],
+  "speaking": [
+    {
+      "id": "U13-S1",
+      "prompt": "Tell the interviewer about your work experience. Say where you have worked, how long you stayed in each job, what you used to do there, and one thing you achieved. Use the present perfect with for or since and used to.",
+      "target_seconds": 60,
+      "key_phrases": [
+        "I have worked",
+        "for two years",
+        "since 2023",
+        "I used to",
+        "My main responsibility was",
+        "My best achievement was"
+      ]
+    },
+    {
+      "id": "U13-S2",
+      "prompt": "The interviewer asks: Have you ever dealt with a difficult customer? Answer the question. Say yes or no clearly, give one short example from your work, and say what you learned from it.",
+      "target_seconds": 50,
+      "key_phrases": [
+        "Yes, I have",
+        "No, I have never",
+        "For example",
+        "I used to",
+        "I learned that",
+        "Now I always"
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "U13-W1",
+      "prompt": "Write a short text about your work experience for a job application (90-110 words). Say which jobs you have had, how long you stayed in each one, what you used to do, and one achievement. Use the present perfect with for or since at least once, and used to at least once.",
+      "min_words": 90
+    }
+  ],
+  "assessment": [
+    {
+      "id": "U13-A1",
+      "type": "multiple_choice",
+      "question": "Complete the question: ___ you ever worked at night?",
+      "options": [
+        "Have",
+        "Has",
+        "Did",
+        "Are"
+      ],
+      "answer": "Have"
+    },
+    {
+      "id": "U13-A2",
+      "type": "multiple_choice",
+      "question": "She has ___ worked in an office, so this is her first office job.",
+      "options": [
+        "never",
+        "ever",
+        "yet",
+        "since"
+      ],
+      "answer": "never"
+    },
+    {
+      "id": "U13-A3",
+      "type": "multiple_choice",
+      "question": "I have worked in retail ___ two years.",
+      "options": [
+        "for",
+        "since",
+        "from",
+        "during"
+      ],
+      "answer": "for"
+    },
+    {
+      "id": "U13-A4",
+      "type": "multiple_choice",
+      "question": "He has been a team leader ___ January.",
+      "options": [
+        "since",
+        "for",
+        "in",
+        "at"
+      ],
+      "answer": "since"
+    },
+    {
+      "id": "U13-A5",
+      "type": "multiple_choice",
+      "question": "Which sentence about a past job is correct?",
+      "options": [
+        "I used to work in a bank.",
+        "I use to worked in a bank.",
+        "I used work in a bank.",
+        "I am used to work in a bank."
+      ],
+      "answer": "I used to work in a bank."
+    },
+    {
+      "id": "U13-A6",
+      "type": "multiple_choice",
+      "question": "___ she use to work at the weekend?",
+      "options": [
+        "Did",
+        "Does",
+        "Is",
+        "Was"
+      ],
+      "answer": "Did"
+    },
+    {
+      "id": "U13-A7",
+      "type": "multiple_choice",
+      "question": "A success at work, for example finishing a difficult project, is called an ___.",
+      "options": [
+        "achievement",
+        "application",
+        "employer",
+        "interview"
+      ],
+      "answer": "achievement"
+    },
+    {
+      "id": "U13-A8",
+      "type": "multiple_choice",
+      "question": "Which person asks the questions in an interview?",
+      "options": [
+        "The interviewer",
+        "The candidate",
+        "The customer",
+        "The employee"
+      ],
+      "answer": "The interviewer"
+    },
+    {
+      "id": "U13-A9",
+      "type": "multiple_choice",
+      "question": "Which sentence tells you how long someone has done something?",
+      "options": [
+        "I have worked here for three years.",
+        "I worked here in 2023.",
+        "I work here every day.",
+        "I will work here next year."
+      ],
+      "answer": "I have worked here for three years."
+    },
+    {
+      "id": "U13-A10",
+      "type": "multiple_choice",
+      "question": "My previous job was in a shop, so I ___ a lot of customers every day.",
+      "options": [
+        "handled",
+        "handle",
+        "handling",
+        "have handle"
+      ],
+      "answer": "handled"
+    }
+  ],
+  "scoring": {
+    "normalization": {
+      "trim_whitespace": true,
+      "case_insensitive": true,
+      "collapse_internal_whitespace": true,
+      "ignore_terminal_punctuation": true
+    },
+    "listening": [
+      {
+        "recording_id": "U13-L1",
+        "question_ids": [
+          "U13-L1-Q1",
+          "U13-L1-Q2",
+          "U13-L1-Q3",
+          "U13-L1-Q4",
+          "U13-L1-Q5"
+        ],
+        "correct_answers": {
+          "U13-L1-Q1": [
+            "Worked in a call centre"
+          ],
+          "U13-L1-Q2": [
+            "A phone shop"
+          ],
+          "U13-L1-Q3": [
+            "Thirty"
+          ],
+          "U13-L1-Q4": [
+            "He listens"
+          ],
+          "U13-L1-Q5": [
+            "On Thursday"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "recording_id": "U13-L2",
+        "question_ids": [
+          "U13-L2-Q1",
+          "U13-L2-Q2",
+          "U13-L2-Q3",
+          "U13-L2-Q4",
+          "U13-L2-Q5"
+        ],
+        "correct_answers": {
+          "U13-L2-Q1": [
+            "Since 2023"
+          ],
+          "U13-L2-Q2": [
+            "At nine"
+          ],
+          "U13-L2-Q3": [
+            "No, never"
+          ],
+          "U13-L2-Q4": [
+            "Training six new employees"
+          ],
+          "U13-L2-Q5": [
+            "Manage a team"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "exercise_ids": [
+          "U13-G1-E1",
+          "U13-G1-E2",
+          "U13-G1-E3",
+          "U13-G1-E4",
+          "U13-G1-E5"
+        ],
+        "correct_answers": {
+          "U13-G1-E1": [
+            "Have"
+          ],
+          "U13-G1-E2": [
+            "never"
+          ],
+          "U13-G1-E3": [
+            "ever"
+          ],
+          "U13-G1-E4": [
+            "Have"
+          ],
+          "U13-G1-E5": [
+            "never"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U13-G2-E1",
+          "U13-G2-E2",
+          "U13-G2-E3",
+          "U13-G2-E4",
+          "U13-G2-E5"
+        ],
+        "correct_answers": {
+          "U13-G2-E1": [
+            "for"
+          ],
+          "U13-G2-E2": [
+            "since"
+          ],
+          "U13-G2-E3": [
+            "since"
+          ],
+          "U13-G2-E4": [
+            "since"
+          ],
+          "U13-G2-E5": [
+            "for"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U13-G3-E1",
+          "U13-G3-E2",
+          "U13-G3-E3",
+          "U13-G3-E4",
+          "U13-G3-E5"
+        ],
+        "correct_answers": {
+          "U13-G3-E1": [
+            "used to"
+          ],
+          "U13-G3-E2": [
+            "didn't use to"
+          ],
+          "U13-G3-E3": [
+            "Did"
+          ],
+          "U13-G3-E4": [
+            "used"
+          ],
+          "U13-G3-E5": [
+            "use"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "speaking": [
+      {
+        "prompt_id": "U13-S1",
+        "required_elements": [
+          {
+            "element": "work_history",
+            "phrase_groups": [
+              [
+                "i have worked",
+                "i've worked",
+                "i worked in",
+                "i worked as",
+                "i have had"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "duration",
+            "phrase_groups": [
+              [
+                "for two years",
+                "for three years",
+                "for one year",
+                "for six months",
+                "since 2023",
+                "since 2024",
+                "since last year"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "past_duties",
+            "phrase_groups": [
+              [
+                "i used to",
+                "my responsibility was",
+                "i was responsible for",
+                "i handled",
+                "i helped customers"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "achievement",
+            "phrase_groups": [
+              [
+                "my best achievement",
+                "i achieved",
+                "i trained",
+                "i improved",
+                "i was proud"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 3,
+        "minimum_intelligible_words": 45,
+        "required_phrase_groups": [
+          {
+            "group_id": "experience",
+            "accepted_patterns": [
+              "i have worked",
+              "i've worked",
+              "i worked in",
+              "i worked as",
+              "i have had"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "duration",
+            "accepted_patterns": [
+              "for two years",
+              "for three years",
+              "for one year",
+              "for six months",
+              "since 2023",
+              "since 2024",
+              "since last year"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "past_habit",
+            "accepted_patterns": [
+              "i used to",
+              "didn't use to",
+              "did not use to"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "achievement",
+            "accepted_patterns": [
+              "my best achievement",
+              "i achieved",
+              "i trained",
+              "i improved",
+              "i was responsible for"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 45 intelligible words.",
+          "No statement about past work is detected.",
+          "No for or since duration phrase is detected.",
+          "No used to phrase about a past duty is detected.",
+          "No achievement phrase is detected."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 45 AND detected_required_elements >= 3 AND experience_matches >= 1 AND duration_matches >= 1 AND past_habit_matches >= 1 AND achievement_matches >= 1",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Natural fluency",
+            "Whether the work history is true"
+          ],
+          "closest_checkable_proxy": "Check the work history, duration, used to and achievement phrases; do not treat keyword detection as a complete speaking assessment."
+        }
+      },
+      {
+        "prompt_id": "U13-S2",
+        "required_elements": [
+          {
+            "element": "direct_answer",
+            "phrase_groups": [
+              [
+                "yes, i have",
+                "no, i have never",
+                "i have never",
+                "i haven't",
+                "i have"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "example",
+            "phrase_groups": [
+              [
+                "for example",
+                "for instance",
+                "one time",
+                "last year",
+                "in my last job",
+                "when i worked"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "lesson",
+            "phrase_groups": [
+              [
+                "i learned",
+                "i learnt",
+                "now i",
+                "since then",
+                "i always"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 3,
+        "minimum_intelligible_words": 40,
+        "required_phrase_groups": [
+          {
+            "group_id": "direct_answer",
+            "accepted_patterns": [
+              "yes, i have",
+              "no, i have never",
+              "i have never",
+              "i haven't",
+              "i have"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "example",
+            "accepted_patterns": [
+              "for example",
+              "for instance",
+              "one time",
+              "last year",
+              "in my last job",
+              "when i worked"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "learning",
+            "accepted_patterns": [
+              "i learned",
+              "i learnt",
+              "now i",
+              "since then",
+              "i always"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 40 intelligible words.",
+          "No clear yes or no answer with the present perfect is detected.",
+          "No example from work is detected.",
+          "No statement about what was learned is detected."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 40 AND detected_required_elements >= 3 AND direct_answer_matches >= 1 AND example_matches >= 1 AND learning_matches >= 1",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Natural fluency",
+            "Politeness and tone"
+          ],
+          "closest_checkable_proxy": "Check the direct answer, the example and the learning statement; human review is needed for tone."
+        }
+      }
+    ],
+    "writing": [
+      {
+        "task_id": "U13-W1",
+        "minimum_words": 90,
+        "minimum_sentences": 8,
+        "maximum_identical_sentences": 1,
+        "required_elements": [
+          {
+            "element": "job_history",
+            "phrase_groups": [
+              [
+                "i have worked",
+                "i worked",
+                "my last job",
+                "my previous job",
+                "i have had"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "duration",
+            "phrase_groups": [
+              [
+                "for two years",
+                "for three years",
+                "for one year",
+                "for six months",
+                "since 2023",
+                "since 2024",
+                "since last year"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "duties",
+            "phrase_groups": [
+              [
+                "i used to",
+                "my responsibility",
+                "i was responsible",
+                "i handled",
+                "i helped"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "achievement",
+            "phrase_groups": [
+              [
+                "my best achievement",
+                "i achieved",
+                "i trained",
+                "i improved"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "present_perfect",
+            "phrase_groups": [
+              [
+                "have worked",
+                "has worked",
+                "have been",
+                "have had",
+                "have never",
+                "have ever"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "used_to",
+            "phrase_groups": [
+              [
+                "used to"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 5,
+        "required_vocabulary": [
+          "interview",
+          "apply",
+          "position",
+          "role",
+          "previous",
+          "employer",
+          "responsibility",
+          "achieve",
+          "achievement",
+          "handle",
+          "customer",
+          "service",
+          "part-time",
+          "full-time",
+          "volunteer",
+          "manage",
+          "sales",
+          "retail",
+          "hire",
+          "staff"
+        ],
+        "minimum_required_vocabulary_count": 6,
+        "required_grammar_patterns": [
+          {
+            "pattern_id": "article",
+            "accepted_patterns": [
+              "a job",
+              "a team",
+              "a customer",
+              "an interview",
+              "the company",
+              "the shop"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "pattern_id": "plural_noun",
+            "accepted_patterns": [
+              "customers",
+              "calls",
+              "years",
+              "months",
+              "employees",
+              "jobs",
+              "people"
+            ],
+            "minimum_matches": 2
+          }
+        ],
+        "structure_checklist": [
+          {
+            "element": "work_history",
+            "required_elements": [
+              "job_history"
+            ]
+          },
+          {
+            "element": "time_and_duties",
+            "required_elements": [
+              "duration",
+              "duties"
+            ]
+          },
+          {
+            "element": "result",
+            "required_elements": [
+              "achievement"
+            ]
+          },
+          {
+            "element": "grammar_present_perfect_and_used_to",
+            "required_elements": [
+              "present_perfect",
+              "used_to"
+            ]
+          }
+        ],
+        "fail_conditions": [
+          "Text is empty or contains fewer than 90 words.",
+          "Text contains fewer than 8 detectable sentences.",
+          "Fewer than five required content elements are detected.",
+          "Fewer than six distinct required vocabulary items are detected.",
+          "Fewer than two accepted article patterns are detected.",
+          "Fewer than two plural noun patterns are detected.",
+          "Two or more sentences are identical after normalization.",
+          "More than 50 percent of the text is an exact continuous copy of the task prompt."
+        ],
+        "xp_rule": {
+          "award_xp_if": "word_count >= 90 AND sentence_count >= 8 AND detected_required_elements >= 5 AND distinct_required_vocabulary_count >= 6 AND article_matches >= 2 AND plural_noun_matches >= 2 AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Keyword and phrase matching, sentence-boundary counting, vocabulary counting, and duplicate-text detection.",
+          "not_automatically_assessed": [
+            "Full grammatical accuracy",
+            "Natural paragraph flow",
+            "Whether the work history is true"
+          ],
+          "closest_checkable_proxy": "Evaluate only the explicit checklist and patterns; do not label the whole text grammatically correct because the checklist is complete."
+        }
+      }
+    ],
+    "reading": [
+      {
+        "passage_id": "U13-R1",
+        "question_ids": [
+          "U13-R1-Q1",
+          "U13-R1-Q2",
+          "U13-R1-Q3",
+          "U13-R1-Q4",
+          "U13-R1-Q5",
+          "U13-R1-Q6"
+        ],
+        "correct_answers": {
+          "U13-R1-Q1": [
+            "Three years"
+          ],
+          "U13-R1-Q2": [
+            "Sell phones and help customers"
+          ],
+          "U13-R1-Q3": [
+            "Shy"
+          ],
+          "U13-R1-Q4": [
+            "In 2024"
+          ],
+          "U13-R1-Q5": [
+            "Helping an angry customer"
+          ],
+          "U13-R1-Q6": [
+            "Become a team leader"
+          ]
+        },
+        "min_correct": 5,
+        "total_questions": 6,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 5",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "assessment": {
+      "question_ids": [
+        "U13-A1",
+        "U13-A2",
+        "U13-A3",
+        "U13-A4",
+        "U13-A5",
+        "U13-A6",
+        "U13-A7",
+        "U13-A8",
+        "U13-A9",
+        "U13-A10"
+      ],
+      "correct_answers": {
+        "U13-A1": [
+          "Have"
+        ],
+        "U13-A2": [
+          "never"
+        ],
+        "U13-A3": [
+          "for"
+        ],
+        "U13-A4": [
+          "since"
+        ],
+        "U13-A5": [
+          "I used to work in a bank."
+        ],
+        "U13-A6": [
+          "Did"
+        ],
+        "U13-A7": [
+          "achievement"
+        ],
+        "U13-A8": [
+          "The interviewer"
+        ],
+        "U13-A9": [
+          "I have worked here for three years."
+        ],
+        "U13-A10": [
+          "handled"
+        ]
+      },
+      "min_correct": 8,
+      "total_questions": 10,
+      "xp_rule": {
+        "award_xp_if": "correct_count >= 8",
+        "xp": 30,
+        "no_xp_if_below_threshold": true
+      }
+    },
+    "unit_completion": {
+      "completion_rule": "Award unit completion only when both listening recordings, all three grammar sections, the reading passage, both speaking prompts, the writing task, and the final assessment meet their individual scoring thresholds."
+    }
+  }
+}

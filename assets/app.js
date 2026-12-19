@@ -59,19 +59,22 @@
   var EXAM_XP = 5;              // XP per exam question
   var UNITS_PER_EXAM = 4;   // one cumulative exam per four units, built from the units that exist
   function exams() {
-    var n = (window.UNITS && UNITS.count) ? UNITS.count() : 0;
-    var chapters = Math.ceil(n / UNITS_PER_EXAM), list = [];
-    for (var c = 1; c <= chapters; c++) {
-      var us = [], u;
-      for (u = (c - 1) * UNITS_PER_EXAM + 1; u <= Math.min(c * UNITS_PER_EXAM, n); u++) us.push(u);
-      var first = us[0], last = us[us.length - 1];
-      list.push({
+    var nums = (window.UNITS && UNITS.order) ? UNITS.order() : [];
+    var byCh = {}, chs = [];
+    nums.forEach(function (u) {
+      var c = Math.ceil(u / UNITS_PER_EXAM);
+      if (!byCh[c]) { byCh[c] = []; chs.push(c); }
+      byCh[c].push(u);
+    });
+    chs.sort(function (a, b) { return a - b; });
+    return chs.map(function (c, i) {
+      var us = byCh[c], first = us[0], last = us[us.length - 1];
+      return {
         id: 'e' + c, chapter: c, units: us,
-        title: (c === chapters ? 'Final exam' : 'Cumulative exam ' + c),
+        title: (i === chs.length - 1 ? 'Final exam' : 'Cumulative exam ' + c),
         covers: (last > first ? 'Units ' + first + ' to ' + last : 'Unit ' + first)
-      });
-    }
-    return list;
+      };
+    });
   }
   function examById(id) { var l = exams(); for (var i = 0; i < l.length; i++) if (l[i].id === id) return l[i]; return null; }
   function examState(id) { return S.exams[id] || null; }
@@ -94,7 +97,9 @@
   function examGateFor(unit) {         // the exam that must be passed to enter this unit
     if (!(window.UNITS && UNITS.isUnit(unit))) return null;
     var ch = Math.ceil(unit / UNITS_PER_EXAM);
-    return ch > 1 ? 'e' + (ch - 1) : null;
+    if (ch <= 1) return null;
+    var id = 'e' + (ch - 1);
+    return examById(id) ? id : null;      // a chapter that has not landed yet gates nothing
   }
   function isAdmin() { return !!(window.IS_ADMIN); }
   function unlocked(n) {
