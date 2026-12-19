@@ -227,8 +227,8 @@
     h += '<button class="btn" id="go">' + (MODE === 'signup' ? 'Create account' : 'Sign in') + '</button>';
     h += '<button class="gswitch" data-gmode="' + (MODE === 'signup' ? 'signin' : 'signup') + '">' + (MODE === 'signup' ? 'I already have an account' : 'New here? Create an account') + '</button>';
     h += '</div>';
-    if (!seenBefore()) h += '<button class="gskip" id="gskip">Continue as guest, this first time only</button>';
-    else h += '<p class="gskip2">Sign in to continue. Your progress is on your account.</p>';
+    h += '<button class="gskip" id="gskip">Continue as guest</button>';
+    h += '<p class="gskip2">As a guest your work is saved in this browser only. If you sign in or create an account later on this phone, what you did as a guest is added to that account.</p>';
     return h;
   }
   function paintGate() {

@@ -77,6 +77,17 @@
     });
   }
   function examById(id) { var l = exams(); for (var i = 0; i < l.length; i++) if (l[i].id === id) return l[i]; return null; }
+  function examLockedBy(ex) {                 // the first unit of this exam that is not passed yet
+    if (!ex || isAdmin()) return null;
+    for (var i = 0; i < ex.units.length; i++) {
+      var n = ex.units[i];
+      if (window.UNITS && UNITS.isUnit(n) && !UNITS.passed(n)) return n;
+    }
+    return null;
+  }
+  function examLockText(ex, n) {
+    return 'Finish Unit ' + n + ' first: this exam opens when ' + (ex.units.length > 1 ? 'Units ' + ex.units[0] + ' to ' + ex.units[ex.units.length - 1] + ' are' : 'that unit is') + ' complete.';
+  }
   function examState(id) { return S.exams[id] || null; }
   function examPassed(id) { var e = examState(id); return !!(e && e.passed); }
   function unitMaxXp(units) {
@@ -199,6 +210,15 @@
   // ---------- exam screens ----------
   function viewExamIntro(id) {
     var ex = examById(id), st = examState(id);
+    var lockN = examLockedBy(ex);
+    if (lockN) {
+      var lh = '<button class="back" data-go="home">‹ Journey</button>';
+      lh += '<h1 class="pt">' + esc(ex.title) + '</h1>';
+      lh += '<p class="sub">' + esc(ex.covers) + '</p>';
+      lh += '<div class="card"><p class="msg" style="margin:0">' + esc(examLockText(ex, lockN)) + '</p></div>';
+      lh += '<button class="btn" data-go="home">Back to the journey</button>';
+      return lh;
+    }
     var h = '<button class="back" data-go="home">‹ Journey</button>';
     h += '<h1 class="pt">' + esc(ex.title) + '</h1>';
     var qn = examQuestions(ex).length;
@@ -301,10 +321,11 @@
     return DATA_LESSONS.length;
   }
   function examCard(ex) {
-    var st = examState(ex.id), ok = examPassed(ex.id);
-    var h = '<div class="chap" style="border-color:' + (ok ? '#2f7d6d' : 'var(--line)') + '"><div class="hd" style="background:transparent"><div class="no" style="background:' + (ok ? '#0e7c6b' : '#8a9691') + '">★</div><b>' + esc(ex.title) + '</b></div>';
-    h += '<div class="les" style="cursor:default"><span class="ttl" style="font-size:13px">' + esc(ex.covers) + '<small>' + (ok ? 'Passed ✓ · ' + st.score + '/' + st.total : st ? 'Last try ' + st.score + '/' + st.total + ' · pass mark ' + EXAM_PASS_PCT + '%' : '20 questions · ' + (20 * EXAM_XP) + ' XP · pass mark ' + EXAM_PASS_PCT + '%') + '</small></span>';
-    h += '<button class="iconbtn" data-go="exam" data-exam="' + ex.id + '">' + (ok ? 'Retake' : 'Take exam') + '</button></div></div>';
+    var st = examState(ex.id), ok = examPassed(ex.id), lockN = examLockedBy(ex);
+    var h = '<div class="chap' + (lockN ? ' locked' : '') + '" style="border-color:' + (ok ? '#2f7d6d' : 'var(--line)') + '"><div class="hd" style="background:transparent"><div class="no" style="background:' + (ok ? '#0e7c6b' : lockN ? '#c3bdb1' : '#8a9691') + '">★</div><b>' + esc(ex.title) + '</b></div>';
+    h += '<div class="les" style="cursor:default"><span class="ttl" style="font-size:13px">' + esc(ex.covers) + '<small>' + (lockN ? esc(examLockText(ex, lockN)) : (ok ? 'Passed ✓ · ' + st.score + '/' + st.total : st ? 'Last try ' + st.score + '/' + st.total + ' · pass mark ' + EXAM_PASS_PCT + '%' : '20 questions · ' + (20 * EXAM_XP) + ' XP · pass mark ' + EXAM_PASS_PCT + '%')) + '</small></span>';
+    h += lockN ? '<span class="lock" style="font-size:12px;color:#c3bdb1">Locked</span>' : '<button class="iconbtn" data-go="exam" data-exam="' + ex.id + '">' + (ok ? 'Retake' : 'Take exam') + '</button>';
+    h += '</div></div>';
     return h;
   }
   function viewHome() {
@@ -836,6 +857,8 @@
     m.querySelectorAll('[data-exstart]').forEach(function (b) {
       b.onclick = function () {
         VIEW.tab = 'exam'; VIEW.exam = b.getAttribute('data-exstart');
+        var lockN = examLockedBy(examById(VIEW.exam));
+        if (lockN) { toast(examLockText(examById(VIEW.exam), lockN)); return; }
         var qs = examQuestions(examById(VIEW.exam));
         if (!qs.length) { toast('This exam has no questions yet'); return; }
         EXAMRUN = { id: VIEW.exam, qs: qs, ans: {}, i: 0 };
@@ -1120,6 +1143,39 @@
       if (num(re.score) > num(me.score)) me.score = re.score;
       me.total = Math.max(num(me.total), num(re.total));
     }
+    S.units = S.units || {};
+    for (k in (r.units || {})) {
+      var ru = r.units[k] || {}, mu = S.units[k];
+      if (!mu) { S.units[k] = ru; continue; }
+      mu.done = mergeFlags(mu.done, ru.done);
+      ['grammar', 'reading', 'listening', 'assessment'].forEach(function (part) {
+        var rp = ru[part]; if (!rp) return;
+        mu[part] = mu[part] || {};
+        for (var key in rp) {
+          var rsec = rp[key] || {}, msec = mu[part][key];
+          if (!msec) { mu[part][key] = rsec; continue; }
+          msec.answers = msec.answers || {};
+          for (var q in (rsec.answers || {})) if (msec.answers[q] == null) msec.answers[q] = rsec.answers[q];
+        }
+      });
+      if (ru.writing && ru.writing.text && (!mu.writing || String(ru.writing.text).length > String(mu.writing.text || '').length)) mu.writing = ru.writing;
+      if (ru.speaking) {
+        mu.speaking = mu.speaking || {};
+        for (var sk in ru.speaking) {
+          var rs2 = ru.speaking[sk] || {}, ms2 = mu.speaking[sk];
+          if (!ms2) { mu.speaking[sk] = rs2; continue; }
+          ms2.sec = Math.max(num(ms2.sec), num(rs2.sec));
+          if (!ms2.typed && rs2.typed) ms2.typed = rs2.typed;
+          if (!ms2.text && rs2.text) ms2.text = rs2.text;
+          if (!ms2.path && rs2.path) ms2.path = rs2.path;
+          if (rs2.passed) ms2.passed = true;
+        }
+      }
+    }
+    S.review = S.review || [];
+    var seenK = {};
+    S.review.forEach(function (it) { if (it && it.k) seenK[it.k] = 1; });
+    (r.review || []).forEach(function (it) { if (it && it.k && !seenK[it.k]) { seenK[it.k] = 1; S.review.push(it); } });
     if (r.start && (!S.start || r.start < S.start)) S.start = r.start;
     save(); paintXp();
     return true;
