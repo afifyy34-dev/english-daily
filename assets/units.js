@@ -421,6 +421,11 @@
     return { correct: m.correct_count, total: (questions || []).length, wrongIds: wrongIds };
   }
 
+  function videoLink(url) {
+    var u = String(url || '').trim();
+    if (!/^https?:\/\/[^\s]+$/i.test(u)) return '';   // no link: no button, no empty box
+    return '<a class="btn ghost" href="' + esc(u) + '" target="_blank" rel="noopener noreferrer" style="text-align:center;text-decoration:none">▶ Watch the video</a>';
+  }
   function partGrammar(n, u) {
     var h = '<h1 class="pt">Grammar</h1><p class="sub">' + u.grammar.length + ' sections. Each section counts when you get ' + (u.scoring.grammar[0].min_correct) + ' of ' + (u.grammar[0].exercises.length) + ' right.</p>';
     var s = st(n); s.grammar = s.grammar || {};
@@ -433,7 +438,9 @@
       var complete = Object.keys(answers).length >= g.exercises.length;
       h += '<h1 class="pt" style="font-size:16px;margin-top:16px">' + esc(g.title) + '</h1>';
       h += '<div class="card"><p style="margin:0 0 8px;font-size:14.5px">' + esc(g.explanation) + '</p>';
-      if (g.examples && g.examples.length) h += '<ul style="margin:0;padding-inline-start:18px;font-size:13.5px;color:#3c4a58">' + g.examples.map(function (e) { return '<li dir="ltr" style="text-align:left">' + esc(e) + '</li>'; }).join('') + '</ul>';
+      if (g.explanation_ar) h += '<p class="ar" dir="rtl" lang="ar" style="margin:8px 0 0;font-size:15px;line-height:1.8;text-align:right">' + esc(g.explanation_ar) + '</p>';
+      if (g.examples && g.examples.length) h += '<ul style="margin:8px 0 0;padding-inline-start:18px;font-size:13.5px;color:#3c4a58">' + g.examples.map(function (e) { return '<li dir="ltr" style="text-align:left">' + esc(e) + '</li>'; }).join('') + '</ul>';
+      h += videoLink(g.video_url);
       h += '</div>';
       g.exercises.forEach(function (q, qi) {
         var picked = answers[q.id];

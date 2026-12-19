@@ -241,6 +241,8 @@
     {
       "title": "Articles: A, An, and The",
       "explanation": "Use a before a singular countable noun that begins with a consonant sound: a colleague, a uniform. Use an before a singular countable noun that begins with a vowel sound: an applicant, an appointment. Use the when the listener knows which person or thing you mean, or when it is specific: the supervisor, the printer near the door. Do not use a or an with plural nouns.",
+      "explanation_ar": "a قبل الكلمة اللي بتبدأ بصوت ساكن، و an قبل اللي بتبدأ بصوت متحرك، والاتنين للمفرد المعدود بس. the بنستخدمها لما تكون بتتكلم عن حاجة معروفة للسامع أو محددة. والجمع مبياخدش a أو an.",
+      "video_url": "",
       "examples": [
         "Nora is a receptionist.",
         "We need an applicant for this position.",
@@ -304,6 +306,8 @@
     {
       "title": "Countable Nouns: Singular and Plural Forms",
       "explanation": "Countable nouns can be singular or plural. Most nouns form the plural with -s: report/reports. Add -es to many nouns ending in -s, -sh, -ch, -x, or -z: branch/branches. For a consonant + y, change y to -ies: company/companies. Some nouns have irregular plural forms, such as person/people and man/men. Use a number or words such as many with plural nouns.",
+      "explanation_ar": "الاسم المعدود ليه مفرد وجمع. أغلب الجمع بنزود عليه s، وفيه كلمات بنزود عليها es، واللي بيخلص بحرف ساكن و y بنحوّل الـ y لـ ies. وفيه جمع شاذ بيتحفظ: person/people، man/men.",
+      "video_url": "",
       "examples": [
         "One colleague works here; four colleagues work upstairs.",
         "Our company has two branches.",
@@ -367,6 +371,8 @@
     {
       "title": "Can and Can't: Ability and Permission",
       "explanation": "Use can + the base form of a verb to describe ability or ask for/give permission. Use can't + the base form for inability or something not permitted. Do not add -s after can with he or she. Questions are formed by putting can before the subject: Can you help? Short answers are Yes, I can and No, I can't.",
+      "explanation_ar": "can + الفعل الأصلي معناها إنك تقدر تعمل الحاجة أو مسموح لك. can't معناها مش قادر أو مش مسموح. ومبنزودش s بعد can مع he/she، والسؤال بتبدأ بـ Can: Can you help?",
+      "video_url": "",
       "examples": [
         "Mina can operate the printer.",
         "New employees can attend the training.",

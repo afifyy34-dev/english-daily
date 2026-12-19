@@ -241,6 +241,8 @@
     {
       "title": "Past Simple: Regular Verbs",
       "explanation": "Use the past simple for a finished action in the past. With regular verbs, add -ed: call becomes called, ask becomes asked, wait becomes waited. When the verb ends in -e, add only -d: phone becomes phoned. When a short verb ends in one vowel and one consonant, double the consonant: stop becomes stopped, plan becomes planned. When the verb ends in a consonant and y, change the y to i and add -ed: try becomes tried. The form is the same for every person: I called, she called. The negative is didn't with the base verb: I didn't hear the caller. For questions, use did, then the subject, then the base verb: Did you call this morning?",
+      "explanation_ar": "الماضي البسيط لحاجة خلصت. الأفعال العادية بنزود عليها ed، واللي بيخلص بـ e بنزود d بس، والأفعال القصيرة بنضاعف الحرف الأخير، واللي بيخلص بحرف ساكن و y بنحوّل الـ y لـ i. والنفي didn't + الفعل الأصلي، والسؤال Did + الفاعل + الفعل الأصلي.",
+      "video_url": "",
       "examples": [
         "I called the caller back at ten o'clock.",
         "She asked for the order number.",
@@ -304,6 +306,8 @@
     {
       "title": "Past Simple: Irregular Verbs",
       "explanation": "Many common verbs do not add -ed in the past simple. They change: go becomes went, come becomes came, say becomes said, tell becomes told, hear becomes heard, speak becomes spoke, take becomes took, give becomes gave, have becomes had, do becomes did, get becomes got, make becomes made, find becomes found, ring becomes rang, hold becomes held, think becomes thought, bring becomes brought, send becomes sent. The negative and the question use did with the base verb, so the main verb goes back to its base form: I didn't hear the caller. Did she tell you her name? Never use two past forms together: not did you heard.",
+      "explanation_ar": "فيه أفعال كتير مش بتاخد ed في الماضي، شكلها بيتغير وبتتحفظ: go/went، say/said، have/had. والنفي والسؤال فيهم بـ did + الفعل الأصلي، ومبنستخدمش صيغتين ماضي مع بعض.",
+      "video_url": "https://www.youtube.com/watch?v=VFEj8mXzmnQ",
       "examples": [
         "The phone rang at nine o'clock.",
         "I spoke to the caller and took her number.",
@@ -367,6 +371,8 @@
     {
       "title": "Past Continuous: Actions in Progress",
       "explanation": "Use the past continuous for an action that was happening around a time in the past. Make it with was or were and the verb with -ing: I was checking the order. They were waiting on the line. Use was with I, he, she and it, and were with you, we and they. The negative is wasn't or weren't and the verb with -ing. For questions, put was or were before the subject: Were you listening? Use the past continuous for the longer action, and the past simple for a shorter action in the middle: I was checking the order when the phone rang.",
+      "explanation_ar": "الماضي المستمر لحاجة كانت بتحصل في وقت معين في الماضي: was/were + الفعل + ing. was مع I/he/she/it، و were مع you/we/they. والنفي wasn't/weren't، والسؤال بتقدّم was/were. وبنستخدمه للحاجة الطويلة اللي حصلت في وسطها حاجة قصيرة.",
+      "video_url": "https://www.youtube.com/watch?v=PD139TfiN-c",
       "examples": [
         "I was answering another call at ten o'clock.",
         "The caller was speaking very quietly.",

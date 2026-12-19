@@ -241,6 +241,8 @@
     {
       "title": "Must, Have To and Should: Choosing the Right One",
       "explanation": "Use must for a strong rule or something you tell the customer to do: You must keep the receipt. Use have to for something that is necessary because of a rule or a system: I have to send the form before five. Use should for advice: You should call us when the light is red again. Mustn't means it is not allowed, and don't have to means it is not necessary. At the end of a call, use must and have to for duties and should for a helpful suggestion.",
+      "explanation_ar": "must لقاعدة قوية أو حاجة بتقولها للعميل، و have to لحاجة لازم تحصل بسبب نظام أو قاعدة، و should لنصيحة. و mustn't ممنوع، و don't have to مش لازم. وآخر المكالمة: must و have to للواجبات، و should للاقتراح المفيد.",
+      "video_url": "",
       "examples": [
         "You must give the parcel to the driver.",
         "I have to close the ticket at six o'clock.",
@@ -309,6 +311,8 @@
     {
       "title": "Going To for Next Steps You Have Agreed",
       "explanation": "At the end of a call, use going to for the steps you and the customer agreed. These steps are already decided, so they are plans, not quick promises: I am going to send the summary by email. We are going to call you on Thursday at ten. Use will for a promise you make in the moment, and going to for a plan that is now fixed. Remember the form: am, is or are, then going to, then the base verb. For queries, put am, is or are before the subject: Are you going to keep the receipt?",
+      "explanation_ar": "آخر المكالمة، الخطوات اللي اتفقت عليها مع العميل بنقولها بـ going to، لأنها بقت خطة ثابتة: I am going to send the summary. و will للوعد اللي بتقوله في اللحظة. والشكل: am/is/are + going to + الفعل الأصلي.",
+      "video_url": "",
       "examples": [
         "I am going to send you the summary today.",
         "We are going to call you on Thursday.",
@@ -372,6 +376,8 @@
     {
       "title": "Past Simple: Summarising What Happened",
       "explanation": "At the end of a call, use the past simple to summarise the finished actions: The customer called at nine. I checked the order and I found a problem with the address. Use time words to make the order clear: first, then, after that. Regular verbs add -ed (checked, called) and irregular verbs change (found, said, took, gave). Keep the summary short: one sentence for the problem, one for what you did, and one for the result.",
+      "explanation_ar": "عشان تلخص اللي حصل، استخدم الماضي البسيط: العميل اتصل، أنا شيكت، لقيت مشكلة. ورتّب الكلام بـ first، then، after that. والأفعال العادية بتاخد ed، والشاذة بتتغير. وخلّي الملخص قصير: سطر للمشكلة، وسطر للي عملته، وسطر للنتيجة.",
+      "video_url": "",
       "examples": [
         "The customer called about a broken table.",
         "I checked the order and found a wrong address.",

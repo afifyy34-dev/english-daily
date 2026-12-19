@@ -241,6 +241,8 @@
     {
       "title": "Should and Shouldn't: Giving Advice",
       "explanation": "Use should and the base verb to give advice: You should restart the router. Use shouldn't for advice about something that is a bad idea: You shouldn't turn off the phone during an install. Should is the same for every person: he should, they should. For questions, put should before the subject: Should I send the email now? Do not use to after should: not you should to restart it. Use should when the choice belongs to the customer, and must or have to when it is a rule.",
+      "explanation_ar": "should + الفعل الأصلي لما تدي نصيحة، و shouldn't لما تنصح بترك حاجة وحشة. و should واحدة مع كل الضماير. والسؤال بتبدأ بـ Should: Should I send it now? ومبنحطش to بعد should.",
+      "video_url": "",
       "examples": [
         "You should write the password on paper, not in your phone.",
         "She should check the cable first.",
@@ -304,6 +306,8 @@
     {
       "title": "Will and Going To: Quick Decisions and Plans",
       "explanation": "Use will for a decision you make at the moment you speak, often during the call: OK, I will open a new case. Use going to for a plan you made before the call: I am going to send the engineer on Thursday. In a call centre, will is common for quick offers and promises, and going to is common for steps that are already in the system. The negative of will is won't. The negative of going to is am not, is not or are not going to. For questions, use Will you...? or Are you going to...?",
+      "explanation_ar": "will للقرار اللي بتاخده في اللحظة أثناء المكالمة، و going to لخطة موجودة قبل المكالمة. والنفي won't / am not going to. والسؤال Will you...? أو Are you going to...?",
+      "video_url": "",
       "examples": [
         "I will check that for you now.",
         "I'm going to send you a new password.",
@@ -367,6 +371,8 @@
     {
       "title": "Past Simple Questions and Negatives",
       "explanation": "For past simple questions, use did, then the subject, then the base verb: Did you check the cable? Did the app work? Do not use the past form after did: not did you checked. For negatives, use didn't and the base verb: I didn't see the error message. The verb be is different. Use was or were, not did: Were you at home? I wasn't at home. Short answers are Yes, I did and No, she didn't.",
+      "explanation_ar": "سؤال الماضي: Did + الفاعل + الفعل الأصلي، ومبنستخدمش صيغة الماضي بعد did. والنفي didn't + الفعل الأصلي. لكن الفعل be مختلف: بنستخدم was/were مش did. والرد القصير: Yes, I did / No, she didn't.",
+      "video_url": "https://www.youtube.com/watch?v=-lh65PUsDY4",
       "examples": [
         "Did you restart the phone?",
         "When did the problem start?",

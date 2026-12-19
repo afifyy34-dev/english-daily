@@ -241,6 +241,8 @@
     {
       "title": "Reported Speech: Basic Statements",
       "explanation": "When we report what someone said, the verb often moves one step back: am and is become was, are become were, want becomes wanted, will becomes would, can becomes could. Use said when you do not need to name the person: She said the call started at ten. We can leave out that. We do not use quotation marks. Time words can change too: today becomes that day, tomorrow becomes the next day, now becomes then.",
+      "explanation_ar": "لما تنقل كلام حد، الفعل بيرجع خطوة للماضي: is بتبقى was، و will بتبقى would، و can بتبقى could. وبنستخدم said من غير ما نذكر الشخص، ومبنحتاجش علامات تنصيص. وكلمات الوقت بتتغير: today بتبقى that day.",
+      "video_url": "",
       "examples": [
         "Direct: The call starts at ten. Reported: She said the call started at ten.",
         "Direct: I am busy. Reported: He said he was busy.",
@@ -304,6 +306,8 @@
     {
       "title": "Reported Speech: Basic Questions",
       "explanation": "When we report a question, we do not use do, does or did, and the word order is the same as a statement: Where is the agenda? becomes She asked where the agenda was. For a yes or no question, use if or whether: Do you have the list? becomes He asked if I had the list. For other questions, keep the question word: what, when, where, who, why, how. Do not use a question mark at the end. The verb moves back: is becomes was, have becomes had, does becomes did.",
+      "explanation_ar": "لما تنقل سؤال، مبنستخدمش do/does/did، وترتيب الكلام زي الجملة العادية. وسؤال الجواب فيه نعم أو لا بننقله بـ if أو whether. وبنشيل علامة الاستفهام، والفعل بيرجع للماضي.",
+      "video_url": "",
       "examples": [
         "Direct: When does the call start? Reported: She asked when the call started.",
         "Direct: Do you have the agenda? Reported: He asked if I had the agenda.",
@@ -367,6 +371,8 @@
     {
       "title": "Could and Would for Polite Requests in Meetings",
       "explanation": "In a call or a meeting we ask politely with Could you ...? and Would you ...?: Could you repeat that, please? Would you share the list? Use Could I ...? to ask for permission to speak or act: Could I say something? Use Would you like me to ...? to offer to do something: Would you like me to write the notes? Use Would you like ...? to offer something to a person: Would you like some water? Could and would take the base verb, and please makes the request softer.",
+      "explanation_ar": "في المكالمة أو الاجتماع بنطلب بأدب بـ Could you...? و Would you...?. و Could I...? للاستئذان إنك تتكلم. و Would you like me to...? عرض مساعدة. وبعدهم الفعل الأصلي، و please بتخفف الطلب.",
+      "video_url": "",
       "examples": [
         "Could you repeat the last point, please?",
         "Would you send the agenda before Friday?",
