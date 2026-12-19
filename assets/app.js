@@ -58,8 +58,8 @@
   function passed(n) { if (window.UNITS && UNITS.isUnit(n)) return UNITS.passed(n); return lessonXp(n) >= passMark(n); }
   var EXAM_XP = 5;              // XP per exam question
   var EXAMS = [
-    { id: 'e1', units: [1, 2], title: 'Cumulative exam 1', covers: 'Workplace Environment and Personal Management' },
-    { id: 'e2', units: [3, 4], title: 'Cumulative exam 2', covers: 'Workplace Communications and Clients and Customers' },
+    { id: 'e1', units: [1, 2], title: 'Cumulative exam 1', covers: 'Unit 1 Introducing Yourself and Unit 2 Daily Routines & Time' },
+    { id: 'e2', units: [3, 4], title: 'Cumulative exam 2', covers: 'Unit 3 People & Workplace and Unit 4 Family & Home' },
     { id: 'e3', units: [5], title: 'Final exam', covers: 'Career Management' }
   ];
   function examById(id) { for (var i = 0; i < EXAMS.length; i++) if (EXAMS[i].id === id) return EXAMS[i]; return null; }
@@ -88,6 +88,8 @@
   function unlocked(n) {
     if (n === 1) return true;
     if (window.UNITS && UNITS.isUnit(n)) {
+      var g0 = examGateFor(n);
+      if (g0 && !examPassed(g0)) return false;
       if (UNITS.isUnit(n - 1)) return UNITS.passed(n - 1);
       return passed(n - 1);
     }
@@ -180,9 +182,10 @@
     var ex = examById(id), st = examState(id);
     var h = '<button class="back" data-go="home">‹ Journey</button>';
     h += '<h1 class="pt">' + esc(ex.title) + '</h1>';
-    h += '<p class="sub">Covers ' + esc(ex.covers) + ' · 20 questions · ' + (20 * EXAM_XP) + ' XP · pass mark ' + EXAM_PASS_PCT + '%</p>';
+    var qn = examQuestions(ex).length;
+    h += '<p class="sub">Covers ' + esc(ex.covers) + ' · ' + qn + ' questions · ' + (qn * EXAM_XP) + ' XP · pass mark ' + EXAM_PASS_PCT + '%</p>';
     if (st) h += '<p class="msg ' + (st.passed ? 'ok' : '') + '">Last attempt: ' + st.score + ' of ' + st.total + ' (' + Math.round(st.score * 100 / st.total) + '%)</p>';
-    h += '<div class="card"><p class="muted" style="margin:0">Answer all 20 questions. You need 70% to pass. Passing opens the next unit and adds the XP to your total.</p></div>';
+    h += '<div class="card"><p class="muted" style="margin:0">Answer all ' + qn + ' questions. You need 70% to pass. Passing opens the next unit and adds the XP to your total.</p></div>';
     h += '<button class="btn" data-exstart="' + id + '">' + (st ? 'Take it again' : 'Start the exam') + '</button>';
     return h;
   }
@@ -193,7 +196,8 @@
     var h = '<button class="back" data-go="home">‹ Journey</button>';
     h += '<h1 class="pt">' + esc(examById(id).title) + '</h1>';
     h += '<p class="sub">Question ' + (E.i + 1) + ' of ' + E.qs.length + ' · ' + (E.qs.length * EXAM_XP) + ' XP</p>';
-    h += '<div class="qbox"><div class="muted" style="margin-bottom:6px">' + (q.kind === 'word' ? 'Choose the English word that means:' : 'Complete the sentence:') + '</div>';
+    var lead = q.kind === 'reading' ? 'From the unit reading:' : q.kind === 'listening' ? 'From the unit listening:' : q.kind === 'grammar' ? 'Complete the sentence:' : 'Choose the correct answer:';
+    h += '<div class="qbox"><div class="muted" style="margin-bottom:6px">' + lead + '</div>';
     h += '<div class="qt" dir="ltr" style="text-align:left">' + esc(q.q) + '</div>';
     q.o.forEach(function (o) {
       var cls = E.ans[E.i] === o ? ' ok' : '';
@@ -228,28 +232,42 @@
 
   // ---------- exams ----------
   function examQuestions(ex) {
-    var words = [], gram = [];
-    DATA_LESSONS.forEach(function (L) {
-      if (ex.units.indexOf(L.ch) < 0) return;
-      words = words.concat(wordItems(L.n).filter(function (it) { return it.ar; }));
-      var g = DATA_GRAMMAR[L.grammar];
-      if (g) g.q.forEach(function (q) { gram.push(q); });
-    });
-    words = shuffle(words).slice(0, 12);
-    gram = shuffle(gram).slice(0, 8);
-    var qs = [];
-    words.forEach(function (it) {
-      var opts = [it.w], guard = 0;
-      var local = words.filter(function (x) { return x.w !== it.w; }).map(function (x) { return x.w; });
-      while (opts.length < 4 && guard++ < 300) {
-        var src = (local.length && guard < 150) ? local : DATA_WORDS.map(function (r) { return r[0]; });
-        var c = src[Math.floor(Math.random() * src.length)];
-        if (opts.indexOf(c) === -1) opts.push(c);
+    var out = [];
+    (ex.units || []).forEach(function (n) {
+      var u = (window.UNITS && UNITS.get(n)) || null;
+      if (!u) return;
+      var sc = u.scoring || {}, answers = {};
+      function collect(groups) {
+        (groups || []).forEach(function (g) {
+          var m = g.correct_answers || {};
+          Object.keys(m).forEach(function (k) { if (m[k] && m[k].length) answers[k] = m[k][0]; });
+        });
       }
-      qs.push({ q: it.ar, o: shuffle(opts), a: it.w, kind: 'word' });
+      collect(sc.grammar); collect(sc.reading); collect(sc.listening);
+      var own = {};
+      (u.assessment || []).forEach(function (q) { if (q && q.id) own[q.id] = 1; });
+      var picked = [];
+      function take(list, limit, kind) {
+        var items = [];
+        (list || []).forEach(function (q) {
+          if (!q || !q.options || !q.options.length) return;   // a typed blank cannot be offered as choices
+          if (own[q.id]) return;                               // never repeat a question from the unit's own assessment
+          var a = answers[q.id] || q.answer;
+          if (!a || q.options.indexOf(a) < 0) return;
+          items.push({ q: q.question, o: shuffle(q.options.slice()), a: a, kind: kind });
+        });
+        picked = picked.concat(shuffle(items).slice(0, limit));
+      }
+      var gq = [], rq = [], lq = [];
+      (u.grammar || []).forEach(function (sec) { gq = gq.concat(sec.exercises || []); });
+      (u.reading || []).forEach(function (sec) { rq = rq.concat(sec.questions || []); });
+      (u.listening || []).forEach(function (sec) { lq = lq.concat(sec.questions || []); });
+      take(gq, 5, 'grammar');
+      take(rq, 3, 'reading');
+      take(lq, 2, 'listening');
+      out = out.concat(picked);
     });
-    gram.forEach(function (q) { qs.push({ q: q.q, o: q.o.slice(), a: q.a, kind: 'gram' }); });
-    return qs;
+    return shuffle(out);
   }
 
   // ---------- home ----------
@@ -791,7 +809,13 @@
       };
     });
     m.querySelectorAll('[data-exstart]').forEach(function (b) {
-      b.onclick = function () { EXAMRUN = null; VIEW.tab = 'exam'; VIEW.exam = b.getAttribute('data-exstart'); syncHash(); render(); };
+      b.onclick = function () {
+        VIEW.tab = 'exam'; VIEW.exam = b.getAttribute('data-exstart');
+        var qs = examQuestions(examById(VIEW.exam));
+        if (!qs.length) { toast('This exam has no questions yet'); return; }
+        EXAMRUN = { id: VIEW.exam, qs: qs, ans: {}, i: 0 };
+        syncHash(); render(); window.scrollTo(0, 0);
+      };
     });
     m.querySelectorAll('[data-exopt]').forEach(function (b) {
       b.onclick = function () { EXAMRUN.ans[+b.getAttribute('data-exopt')] = b.getAttribute('data-val'); render(); };
