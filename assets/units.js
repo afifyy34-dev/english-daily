@@ -107,10 +107,14 @@
   }
 
   // ---------- metrics ----------
+  function sameAnswer(given, expected) {
+    if (given == null || expected == null) return false;
+    return stripEnd(norm(given)).replace(/\s+/g, ' ') === stripEnd(norm(expected)).replace(/\s+/g, ' ');
+  }
   function mcMetrics(answers, key, total) {
     var correct = 0, wrong = [];
     (key || []).forEach(function (k) {
-      if (answers[k.q] === k.a) correct++;
+      if (sameAnswer(answers[k.q], k.a)) correct++;
       else wrong.push(k);
     });
     return { correct_count: correct, total_questions: (key || []).length || total, wrong: wrong };
@@ -335,6 +339,13 @@
 
   function questionBlock(q, picked, prefix) {
     var h = '<div class="qbox"><div class="qt" dir="ltr" style="text-align:left">' + esc(q.question) + '</div>';
+    if (!q.options || !q.options.length) {
+      var done = picked != null;
+      h += '<div style="display:flex;gap:8px;margin-top:8px"><input id="fin-' + esc(q.id) + '" type="text" dir="ltr" autocomplete="off" value="' + esc(done ? picked : '') + '"' + (done ? ' disabled' : '') + ' style="flex:1;padding:11px 12px;border:1px solid var(--line);border-radius:12px;font:inherit;background:var(--card);color:var(--ink)">';
+      if (!done) h += '<button class="btn" style="width:auto;padding:0 16px" data-fq="' + esc(q.id) + '">Check</button>';
+      h += '</div></div>';
+      return h;
+    }
     (q.options || []).forEach(function (o) {
       var cls = picked == null ? '' : (norm(o) === norm(q.answer) ? ' ok' : (o === picked ? ' no' : ''));
       h += '<button class="opt' + cls + '" data-' + prefix + '="' + esc(q.id) + '" data-val="' + esc(o) + '">' + esc(o) + '</button>';
@@ -566,6 +577,22 @@
       });
     }
     answer('gq', 'grammar');
+    m.querySelectorAll('[data-fq]').forEach(function (b) {
+      b.onclick = function () {
+        var id = b.getAttribute('data-fq');
+        var inp = document.getElementById('fin-' + id);
+        var val = ((inp && inp.value) || '').trim();
+        if (!val) { APP.toast('Type an answer first'); return; }
+        var where = sectionOf(u, id, 'grammar');
+        if (!where) return;
+        var key = 'grammar' + (where.i + 1);
+        d.grammar = d.grammar || {};
+        d.grammar[key] = d.grammar[key] || { answers: {} };
+        if (d.grammar[key].answers[id] != null) return;
+        d.grammar[key].answers[id] = val;
+        saveState(); recomputeXp(n); APP.render();
+      };
+    });
     answer('rq', 'reading');
     answer('lq', 'listening');
     answer('aq', 'assessment');
