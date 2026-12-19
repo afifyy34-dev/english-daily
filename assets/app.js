@@ -86,10 +86,10 @@
     return null;
   }
   function isAdmin() { return !!(window.IS_ADMIN); }
-  function admUnlocked(n) { return !!(S && S.unlocks && S.unlocks[n]); }
   function unlocked(n) {
     if (n === 1) return true;
-    if (admUnlocked(n)) return true;         // admin override: opens the unit, changes no score
+    // the admin can open any unit to review it; this only changes what he can reach, never a score
+    if (isAdmin() && window.UNITS && UNITS.isUnit(n)) return true;
     if (window.UNITS && UNITS.isUnit(n)) {
       var g0 = examGateFor(n);
       if (g0 && !examPassed(g0)) return false;
@@ -282,16 +282,6 @@
     for (var i = 1; i <= DATA_LESSONS.length; i++) if (!passed(i)) return i;
     return DATA_LESSONS.length;
   }
-  function adminUnlockPanel(UN) {
-    var rows = '';
-    for (var i = 1; i <= UN; i++) {
-      if (window.UNITS && UNITS.passed(i)) continue;
-      if (admUnlocked(i)) rows += '<button class="btn small ghost" data-adm-lock="' + i + '">Close Unit ' + i + ' again</button>';
-      else if (!unlocked(i)) rows += '<button class="btn small ghost" data-adm-unlock="' + i + '">Open Unit ' + i + ' (admin)</button>';
-    }
-    if (!rows) return '';
-    return '<div class="card" style="margin-top:10px"><div class="muted" style="font-size:12.5px;margin-bottom:8px">Admin only. Opens a unit without changing any score: no XP is added and no part is marked passed.</div>' + rows + '</div>';
-  }
   function viewHome() {
     var cur = currentLesson(), passedN = 0;
     for (var i = 1; i <= DATA_LESSONS.length; i++) if (passed(i)) passedN++;
@@ -320,7 +310,6 @@
         h += '</a>';
       }
       h += '</div>';
-      if (isAdmin()) h += adminUnlockPanel(UN);
     }
     DATA_LESSONS.forEach(function (L) { if (L.n <= UN) return; if (!chapters[L.ch]) { chapters[L.ch] = []; order.push(L.ch); } chapters[L.ch].push(L); });
     order.forEach(function (c) {
@@ -809,27 +798,6 @@
   var Q = null, EXAMRUN = null;
   function wire() {
     var m = el('main');
-    m.querySelectorAll('[data-adm-unlock]').forEach(function (b) {
-      b.onclick = function (e) {
-        e.preventDefault();
-        if (!isAdmin()) return;
-        var n = +b.getAttribute('data-adm-unlock');
-        S.unlocks = S.unlocks || {};
-        S.unlocks[n] = 1;
-        save(); render();
-        if (APP.toast) APP.toast('Unit ' + n + ' opened. No XP was added.');
-      };
-    });
-    m.querySelectorAll('[data-adm-lock]').forEach(function (b) {
-      b.onclick = function (e) {
-        e.preventDefault();
-        if (!isAdmin()) return;
-        var n = +b.getAttribute('data-adm-lock');
-        if (S.unlocks) delete S.unlocks[n];
-        save(); render();
-        if (APP.toast) APP.toast('Unit ' + n + ' closed again.');
-      };
-    });
     m.querySelectorAll('[data-go]').forEach(function (b) {
       b.onclick = function (e) {
         e.preventDefault();
