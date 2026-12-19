@@ -1,0 +1,1468 @@
+{
+  "unit": 4,
+  "title": "Family & Home",
+  "objectives": [
+    "Name the people in a family and talk about them.",
+    "Identify the rooms in a home and the furniture in each room.",
+    "Describe where you live and what you have got.",
+    "Use have got and has got in positive, negative and question forms.",
+    "Use there is and there are with prepositions of place.",
+    "Use the possessive 's and this, that, these and those correctly.",
+    "Understand short conversations about homes and describe your own home in speech and writing."
+  ],
+  "words": [
+    {
+      "word": "family",
+      "pos": "noun",
+      "meaning_ar": "عائلة",
+      "synonym": "household",
+      "antonym": "",
+      "sentence": "My family has got five people.",
+      "emoji": "👨‍👩‍👧"
+    },
+    {
+      "word": "parents",
+      "pos": "noun",
+      "meaning_ar": "الوالدان",
+      "synonym": "mother and father",
+      "antonym": "children",
+      "sentence": "My parents live in a small flat.",
+      "emoji": "👫"
+    },
+    {
+      "word": "brother",
+      "pos": "noun",
+      "meaning_ar": "أخ",
+      "synonym": "sibling",
+      "antonym": "sister",
+      "sentence": "My brother's bedroom is next to mine.",
+      "emoji": "👦"
+    },
+    {
+      "word": "sister",
+      "pos": "noun",
+      "meaning_ar": "أخت",
+      "synonym": "sibling",
+      "antonym": "brother",
+      "sentence": "I share a room with my sister.",
+      "emoji": "👧"
+    },
+    {
+      "word": "grandmother",
+      "pos": "noun",
+      "meaning_ar": "جدة",
+      "synonym": "grandma",
+      "antonym": "grandfather",
+      "sentence": "My grandmother visits us every Friday.",
+      "emoji": "👵"
+    },
+    {
+      "word": "cousin",
+      "pos": "noun",
+      "meaning_ar": "ابن أو بنت العم أو الخال",
+      "synonym": "relative",
+      "antonym": "",
+      "sentence": "My cousin has got a new house in Alexandria.",
+      "emoji": "🧑‍🤝‍🧑"
+    },
+    {
+      "word": "neighbour",
+      "pos": "noun",
+      "meaning_ar": "جار",
+      "synonym": "neighbor",
+      "antonym": "",
+      "sentence": "Our neighbour has got a very quiet dog.",
+      "emoji": "🏘️"
+    },
+    {
+      "word": "flat",
+      "pos": "noun",
+      "meaning_ar": "شقة",
+      "synonym": "apartment",
+      "antonym": "house",
+      "sentence": "We rent a flat on the second floor.",
+      "emoji": "🏢"
+    },
+    {
+      "word": "house",
+      "pos": "noun",
+      "meaning_ar": "منزل",
+      "synonym": "home",
+      "antonym": "flat",
+      "sentence": "Their house has got a big garden.",
+      "emoji": "🏠"
+    },
+    {
+      "word": "garden",
+      "pos": "noun",
+      "meaning_ar": "حديقة",
+      "synonym": "yard",
+      "antonym": "",
+      "sentence": "There are two trees in the garden.",
+      "emoji": "🌳"
+    },
+    {
+      "word": "balcony",
+      "pos": "noun",
+      "meaning_ar": "شرفة",
+      "synonym": "terrace",
+      "antonym": "",
+      "sentence": "There is a small balcony next to the kitchen.",
+      "emoji": "🌇"
+    },
+    {
+      "word": "bedroom",
+      "pos": "noun",
+      "meaning_ar": "غرفة نوم",
+      "synonym": "sleeping room",
+      "antonym": "",
+      "sentence": "My bedroom has got one window and a small bed.",
+      "emoji": "🛏️"
+    },
+    {
+      "word": "kitchen",
+      "pos": "noun",
+      "meaning_ar": "مطبخ",
+      "synonym": "cooking area",
+      "antonym": "",
+      "sentence": "The kitchen is small, but it has got a new fridge.",
+      "emoji": "🍳"
+    },
+    {
+      "word": "bathroom",
+      "pos": "noun",
+      "meaning_ar": "حمام",
+      "synonym": "washroom",
+      "antonym": "",
+      "sentence": "The bathroom is upstairs, opposite my room.",
+      "emoji": "🚿"
+    },
+    {
+      "word": "living room",
+      "pos": "noun",
+      "meaning_ar": "غرفة المعيشة",
+      "synonym": "lounge",
+      "antonym": "",
+      "sentence": "There is an old sofa in the living room.",
+      "emoji": "📺"
+    },
+    {
+      "word": "furniture",
+      "pos": "noun",
+      "meaning_ar": "أثاث",
+      "synonym": "furnishings",
+      "antonym": "",
+      "sentence": "The furniture in my room is very simple.",
+      "emoji": "🪑"
+    },
+    {
+      "word": "sofa",
+      "pos": "noun",
+      "meaning_ar": "أريكة",
+      "synonym": "couch",
+      "antonym": "",
+      "sentence": "This sofa is very old, but it is comfortable.",
+      "emoji": "🛋️"
+    },
+    {
+      "word": "bed",
+      "pos": "noun",
+      "meaning_ar": "سرير",
+      "synonym": "cot",
+      "antonym": "",
+      "sentence": "My bed is under the window.",
+      "emoji": "🛌"
+    },
+    {
+      "word": "fridge",
+      "pos": "noun",
+      "meaning_ar": "ثلاجة",
+      "synonym": "refrigerator",
+      "antonym": "",
+      "sentence": "There isn't much food in the fridge.",
+      "emoji": "🧊"
+    },
+    {
+      "word": "cupboard",
+      "pos": "noun",
+      "meaning_ar": "خزانة",
+      "synonym": "cabinet",
+      "antonym": "",
+      "sentence": "The cups are in the cupboard next to the fridge.",
+      "emoji": "🗄️"
+    },
+    {
+      "word": "chair",
+      "pos": "noun",
+      "meaning_ar": "كرسي",
+      "synonym": "seat",
+      "antonym": "",
+      "sentence": "That chair is my father's.",
+      "emoji": "💺"
+    },
+    {
+      "word": "key",
+      "pos": "noun",
+      "meaning_ar": "مفتاح",
+      "synonym": "door key",
+      "antonym": "",
+      "sentence": "I haven't got a key to the front door.",
+      "emoji": "🔑"
+    },
+    {
+      "word": "rent",
+      "pos": "verb",
+      "meaning_ar": "يستأجر",
+      "synonym": "lease",
+      "antonym": "own",
+      "sentence": "They rent a small flat near the market.",
+      "emoji": "💰"
+    },
+    {
+      "word": "own",
+      "pos": "verb",
+      "meaning_ar": "يملك",
+      "synonym": "possess",
+      "antonym": "rent",
+      "sentence": "My parents own a house in the village.",
+      "emoji": "📜"
+    },
+    {
+      "word": "share",
+      "pos": "verb",
+      "meaning_ar": "يشارك",
+      "synonym": "divide",
+      "antonym": "keep",
+      "sentence": "I share my bedroom with my brother.",
+      "emoji": "🤲"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Have Got and Has Got: Possession",
+      "explanation": "Use have got to say what you own or what is in your home. Use have got with I, you, we and they, and has got with he, she and it. In speaking we shorten them to I've got and she's got. The negative is haven't got or hasn't got: I haven't got a garden. To make a question, put have or has before the subject: Have you got a balcony? Short answers are Yes, I have or No, I haven't. Do not use do or does with have got.",
+      "examples": [
+        "We have got a small flat near the station.",
+        "My sister has got two children.",
+        "I haven't got a balcony.",
+        "Has your brother got a car?",
+        "Yes, he has. No, she hasn't."
+      ],
+      "exercises": [
+        {
+          "id": "U4-G1-E1",
+          "type": "multiple_choice",
+          "question": "My parents ___ got a house in Ismailia.",
+          "options": [
+            "have",
+            "has",
+            "is",
+            "are"
+          ],
+          "answer": "have"
+        },
+        {
+          "id": "U4-G1-E2",
+          "type": "multiple_choice",
+          "question": "Our flat ___ got three bedrooms.",
+          "options": [
+            "have",
+            "has",
+            "are",
+            "do"
+          ],
+          "answer": "has"
+        },
+        {
+          "id": "U4-G1-E3",
+          "type": "multiple_choice",
+          "question": "___ you got a garden?",
+          "options": [
+            "Do",
+            "Have",
+            "Has",
+            "Are"
+          ],
+          "answer": "Have"
+        },
+        {
+          "id": "U4-G1-E4",
+          "type": "fill_blank",
+          "question": "She ___ got a big kitchen. (has / have)",
+          "options": [],
+          "answer": "has"
+        },
+        {
+          "id": "U4-G1-E5",
+          "type": "fill_blank",
+          "question": "They haven't ___ a car. (got / get)",
+          "options": [],
+          "answer": "got"
+        }
+      ]
+    },
+    {
+      "title": "There Is and There Are with Prepositions of Place",
+      "explanation": "Use there is with one thing and there are with two or more things: There is a sofa in the living room. There are two beds in the bedroom. The negative is there isn't or there aren't. For questions, put is or are before there: Is there a garden? Are there any chairs? Prepositions of place say where something is: in, on, under, next to, behind, in front of, between and opposite.",
+      "examples": [
+        "There is a small table next to the window.",
+        "There are three chairs in the kitchen.",
+        "There isn't a lift in our building.",
+        "Are there any pictures on the wall?",
+        "The keys are on the table."
+      ],
+      "exercises": [
+        {
+          "id": "U4-G2-E1",
+          "type": "multiple_choice",
+          "question": "___ a fridge in the kitchen.",
+          "options": [
+            "There is",
+            "There are",
+            "There have",
+            "It is"
+          ],
+          "answer": "There is"
+        },
+        {
+          "id": "U4-G2-E2",
+          "type": "multiple_choice",
+          "question": "___ two bedrooms upstairs.",
+          "options": [
+            "There is",
+            "There are",
+            "There be",
+            "It are"
+          ],
+          "answer": "There are"
+        },
+        {
+          "id": "U4-G2-E3",
+          "type": "multiple_choice",
+          "question": "The cat is ___ the table.",
+          "options": [
+            "on",
+            "at",
+            "to",
+            "of"
+          ],
+          "answer": "on"
+        },
+        {
+          "id": "U4-G2-E4",
+          "type": "fill_blank",
+          "question": "There ___ a big mirror in the bathroom. (is / are)",
+          "options": [],
+          "answer": "is"
+        },
+        {
+          "id": "U4-G2-E5",
+          "type": "fill_blank",
+          "question": "The sofa is ___ to the window. (next / near)",
+          "options": [],
+          "answer": "next"
+        }
+      ]
+    },
+    {
+      "title": "Possessive 's and This, That, These, Those",
+      "explanation": "Add 's to a person to show that something belongs to them: my brother's room, my sister's keys. When the noun is plural and ends in -s, add only the apostrophe: my parents' house. Use this and that with singular nouns, and these and those with plural nouns. This and these are for things near you; that and those are for things further away. To ask about the owner, use whose: Whose key is this? It's my father's.",
+      "examples": [
+        "This is my sister's bedroom.",
+        "My parents' flat is on the third floor.",
+        "These keys are my father's.",
+        "That sofa is very old.",
+        "Whose book is this?"
+      ],
+      "exercises": [
+        {
+          "id": "U4-G3-E1",
+          "type": "multiple_choice",
+          "question": "This is my ___ room.",
+          "options": [
+            "brother's",
+            "brothers",
+            "brother is",
+            "brother"
+          ],
+          "answer": "brother's"
+        },
+        {
+          "id": "U4-G3-E2",
+          "type": "multiple_choice",
+          "question": "___ are my keys.",
+          "options": [
+            "This",
+            "That",
+            "These",
+            "It"
+          ],
+          "answer": "These"
+        },
+        {
+          "id": "U4-G3-E3",
+          "type": "multiple_choice",
+          "question": "___ bag is this? It is my sister's.",
+          "options": [
+            "Whose",
+            "Who",
+            "Who's",
+            "Which"
+          ],
+          "answer": "Whose"
+        },
+        {
+          "id": "U4-G3-E4",
+          "type": "fill_blank",
+          "question": "That is my ___ bedroom. (sister)",
+          "options": [],
+          "answer": "sister's"
+        },
+        {
+          "id": "U4-G3-E5",
+          "type": "fill_blank",
+          "question": "___ chairs are in the kitchen. (This / These)",
+          "options": [],
+          "answer": "These"
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "id": "U4-L1",
+      "title": "Looking for a Flat",
+      "script": "Hala: Good afternoon. I am calling about the flat in Abbas El Akkad Street.\nTarek: Good afternoon. Yes, it is still free. It has got two bedrooms and a small balcony.\nHala: Is there a garden?\nTarek: There is a small garden behind the building, and there are two parking spaces.\nHala: How much is the rent?\nTarek: Four thousand pounds a month. The kitchen has got a new fridge.\nHala: Are there any shops near the flat?\nTarek: Yes, there is a supermarket next to the building.\nHala: Good. Can I visit it on Thursday?\nTarek: Of course. Come at five in the evening.",
+      "questions": [
+        {
+          "id": "U4-L1-Q1",
+          "type": "multiple_choice",
+          "question": "Which flat is Hala calling about?",
+          "options": [
+            "The one in Abbas El Akkad Street",
+            "The one near the school",
+            "The one in the city centre",
+            "The one next to her office"
+          ],
+          "answer": "The one in Abbas El Akkad Street"
+        },
+        {
+          "id": "U4-L1-Q2",
+          "type": "multiple_choice",
+          "question": "How many bedrooms has the flat got?",
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four"
+          ],
+          "answer": "Two"
+        },
+        {
+          "id": "U4-L1-Q3",
+          "type": "multiple_choice",
+          "question": "Where is the garden?",
+          "options": [
+            "In front of the building",
+            "Behind the building",
+            "On the roof",
+            "Next to the kitchen"
+          ],
+          "answer": "Behind the building"
+        },
+        {
+          "id": "U4-L1-Q4",
+          "type": "multiple_choice",
+          "question": "How much is the rent?",
+          "options": [
+            "Two thousand pounds",
+            "Three thousand pounds",
+            "Four thousand pounds",
+            "Five thousand pounds"
+          ],
+          "answer": "Four thousand pounds"
+        },
+        {
+          "id": "U4-L1-Q5",
+          "type": "multiple_choice",
+          "question": "What is next to the building?",
+          "options": [
+            "A school",
+            "A supermarket",
+            "A hospital",
+            "A park"
+          ],
+          "answer": "A supermarket"
+        }
+      ]
+    },
+    {
+      "id": "U4-L2",
+      "title": "A New Home",
+      "script": "Nour: Welcome to our new flat, Youssef!\nYoussef: Thank you. It is much bigger than the old one.\nNour: Yes, we have got three bedrooms now. This is the living room.\nYoussef: I like the sofa. Is there a balcony?\nNour: There is a small one, but we haven't got a garden.\nYoussef: Whose room is this?\nNour: It is my sister's room. She has got the biggest bedroom.\nYoussef: And where is your room?\nNour: Upstairs, next to the bathroom.",
+      "questions": [
+        {
+          "id": "U4-L2-Q1",
+          "type": "multiple_choice",
+          "question": "How does Youssef describe the new flat?",
+          "options": [
+            "Smaller than the old one",
+            "Bigger than the old one",
+            "Colder than the old one",
+            "Older than the old one"
+          ],
+          "answer": "Bigger than the old one"
+        },
+        {
+          "id": "U4-L2-Q2",
+          "type": "multiple_choice",
+          "question": "How many bedrooms have they got now?",
+          "options": [
+            "Two",
+            "Three",
+            "Four",
+            "Five"
+          ],
+          "answer": "Three"
+        },
+        {
+          "id": "U4-L2-Q3",
+          "type": "multiple_choice",
+          "question": "What have they not got?",
+          "options": [
+            "A balcony",
+            "A garden",
+            "A sofa",
+            "A living room"
+          ],
+          "answer": "A garden"
+        },
+        {
+          "id": "U4-L2-Q4",
+          "type": "multiple_choice",
+          "question": "Who has got the biggest bedroom?",
+          "options": [
+            "Youssef's sister",
+            "Nour's sister",
+            "Nour's brother",
+            "Youssef's mother"
+          ],
+          "answer": "Nour's sister"
+        },
+        {
+          "id": "U4-L2-Q5",
+          "type": "multiple_choice",
+          "question": "Where is Nour's room?",
+          "options": [
+            "Upstairs, next to the bathroom",
+            "Downstairs, next to the kitchen",
+            "In the garden",
+            "Opposite the living room"
+          ],
+          "answer": "Upstairs, next to the bathroom"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "U4-R1",
+      "title": "Sara's Family Home",
+      "text": "Sara and her family live in a flat on the second floor of a small building in Ismailia. The flat has got three bedrooms, a kitchen, a bathroom and a living room. Sara's parents have got the big bedroom, and Sara shares a room with her younger sister. There is a balcony next to the kitchen, and Sara's mother grows small plants there. In the living room there is an old sofa, a table and a cupboard full of photographs. The family hasn't got a garden, but there is a quiet park behind the building. Every Friday, Sara's grandmother visits them and cooks lunch. Sara's father's chair is next to the window, and nobody sits there when he reads the newspaper. Sara likes her room because the mirror on the wall makes it look bigger. Next year the family wants to move to a house with a garden.",
+      "questions": [
+        {
+          "id": "U4-R1-Q1",
+          "type": "multiple_choice",
+          "question": "Where is Sara's flat?",
+          "options": [
+            "On the first floor",
+            "On the second floor",
+            "On the third floor",
+            "On the ground floor"
+          ],
+          "answer": "On the second floor"
+        },
+        {
+          "id": "U4-R1-Q2",
+          "type": "multiple_choice",
+          "question": "Who has got the big bedroom?",
+          "options": [
+            "Sara",
+            "Sara's sister",
+            "Sara's parents",
+            "Sara's grandmother"
+          ],
+          "answer": "Sara's parents"
+        },
+        {
+          "id": "U4-R1-Q3",
+          "type": "multiple_choice",
+          "question": "What is on the balcony?",
+          "options": [
+            "A small table",
+            "Small plants",
+            "Two chairs",
+            "A cupboard"
+          ],
+          "answer": "Small plants"
+        },
+        {
+          "id": "U4-R1-Q4",
+          "type": "multiple_choice",
+          "question": "What has the family not got?",
+          "options": [
+            "A balcony",
+            "A garden",
+            "A living room",
+            "A kitchen"
+          ],
+          "answer": "A garden"
+        },
+        {
+          "id": "U4-R1-Q5",
+          "type": "multiple_choice",
+          "question": "When does Sara's grandmother visit?",
+          "options": [
+            "Every Monday",
+            "Every Thursday",
+            "Every Friday",
+            "Every Sunday"
+          ],
+          "answer": "Every Friday"
+        },
+        {
+          "id": "U4-R1-Q6",
+          "type": "multiple_choice",
+          "question": "Why does Sara like her room?",
+          "options": [
+            "It has got a big window",
+            "The mirror makes it look bigger",
+            "It is next to the kitchen",
+            "It has got a new bed"
+          ],
+          "answer": "The mirror makes it look bigger"
+        }
+      ]
+    }
+  ],
+  "speaking": [
+    {
+      "id": "U4-S1",
+      "prompt": "Describe your home, or the home you would like to have. Say which rooms there are, name at least three pieces of furniture, and explain where two things are in the home. Use there is and there are.",
+      "target_seconds": 60,
+      "key_phrases": [
+        "I live in",
+        "There is",
+        "There are",
+        "In my bedroom",
+        "Next to the window",
+        "My favourite room is"
+      ]
+    },
+    {
+      "id": "U4-S2",
+      "prompt": "Role-play showing a friend around your home. Welcome them at the door, tell them what you have got in two rooms, and explain where one thing is. Then ask them one question about their own home.",
+      "target_seconds": 50,
+      "key_phrases": [
+        "Welcome to my home",
+        "Come in",
+        "We have got",
+        "This is my room",
+        "It is next to",
+        "Have you got a garden?"
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "U4-W1",
+      "prompt": "Write a short description of your home and family (90-110 words). Say where you live, name at least three rooms, describe three pieces of furniture or things you own, and explain where two things are. Use have got, there is and there are, and the possessive 's.",
+      "min_words": 90
+    }
+  ],
+  "assessment": [
+    {
+      "id": "U4-A1",
+      "type": "multiple_choice",
+      "question": "Complete the question: ___ your sister got a car?",
+      "options": [
+        "Has",
+        "Have",
+        "Does",
+        "Is"
+      ],
+      "answer": "Has"
+    },
+    {
+      "id": "U4-A2",
+      "type": "multiple_choice",
+      "question": "Fill in the gap: My brother ___ got a key to the flat; he lost it.",
+      "options": [
+        "hasn't",
+        "haven't",
+        "doesn't",
+        "isn't"
+      ],
+      "answer": "hasn't"
+    },
+    {
+      "id": "U4-A3",
+      "type": "multiple_choice",
+      "question": "Complete: ___ four chairs around the table.",
+      "options": [
+        "There is",
+        "There are",
+        "There have",
+        "It is"
+      ],
+      "answer": "There are"
+    },
+    {
+      "id": "U4-A4",
+      "type": "multiple_choice",
+      "question": "Where is the fridge? It is ___ the kitchen.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "of"
+      ],
+      "answer": "in"
+    },
+    {
+      "id": "U4-A5",
+      "type": "multiple_choice",
+      "question": "My ___ flat is on the first floor.",
+      "options": [
+        "parents'",
+        "parents",
+        "parent's'",
+        "parents is"
+      ],
+      "answer": "parents'"
+    },
+    {
+      "id": "U4-A6",
+      "type": "multiple_choice",
+      "question": "___ sofa is very old.",
+      "options": [
+        "This",
+        "These",
+        "Those are",
+        "They"
+      ],
+      "answer": "This"
+    },
+    {
+      "id": "U4-A7",
+      "type": "multiple_choice",
+      "question": "Which word means 'أثاث'?",
+      "options": [
+        "Furniture",
+        "Kitchen",
+        "Garden",
+        "Key"
+      ],
+      "answer": "Furniture"
+    },
+    {
+      "id": "U4-A8",
+      "type": "multiple_choice",
+      "question": "Which room do you usually cook in?",
+      "options": [
+        "The bedroom",
+        "The kitchen",
+        "The bathroom",
+        "The balcony"
+      ],
+      "answer": "The kitchen"
+    },
+    {
+      "id": "U4-A9",
+      "type": "multiple_choice",
+      "question": "Which word describes a person who lives next to you?",
+      "options": [
+        "Neighbour",
+        "Cousin",
+        "Brother",
+        "Parent"
+      ],
+      "answer": "Neighbour"
+    },
+    {
+      "id": "U4-A10",
+      "type": "multiple_choice",
+      "question": "Which sentence tells you where something is?",
+      "options": [
+        "There are two beds upstairs.",
+        "We have got a new fridge.",
+        "My sister is a teacher.",
+        "They rent a flat."
+      ],
+      "answer": "There are two beds upstairs."
+    }
+  ],
+  "scoring": {
+    "normalization": {
+      "trim_whitespace": true,
+      "case_insensitive": true,
+      "collapse_internal_whitespace": true,
+      "ignore_terminal_punctuation": true
+    },
+    "listening": [
+      {
+        "recording_id": "U4-L1",
+        "question_ids": [
+          "U4-L1-Q1",
+          "U4-L1-Q2",
+          "U4-L1-Q3",
+          "U4-L1-Q4",
+          "U4-L1-Q5"
+        ],
+        "correct_answers": {
+          "U4-L1-Q1": [
+            "The one in Abbas El Akkad Street"
+          ],
+          "U4-L1-Q2": [
+            "Two"
+          ],
+          "U4-L1-Q3": [
+            "Behind the building"
+          ],
+          "U4-L1-Q4": [
+            "Four thousand pounds"
+          ],
+          "U4-L1-Q5": [
+            "A supermarket"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "recording_id": "U4-L2",
+        "question_ids": [
+          "U4-L2-Q1",
+          "U4-L2-Q2",
+          "U4-L2-Q3",
+          "U4-L2-Q4",
+          "U4-L2-Q5"
+        ],
+        "correct_answers": {
+          "U4-L2-Q1": [
+            "Bigger than the old one"
+          ],
+          "U4-L2-Q2": [
+            "Three"
+          ],
+          "U4-L2-Q3": [
+            "A garden"
+          ],
+          "U4-L2-Q4": [
+            "Nour's sister"
+          ],
+          "U4-L2-Q5": [
+            "Upstairs, next to the bathroom"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "exercise_ids": [
+          "U4-G1-E1",
+          "U4-G1-E2",
+          "U4-G1-E3",
+          "U4-G1-E4",
+          "U4-G1-E5"
+        ],
+        "correct_answers": {
+          "U4-G1-E1": [
+            "have"
+          ],
+          "U4-G1-E2": [
+            "has"
+          ],
+          "U4-G1-E3": [
+            "Have"
+          ],
+          "U4-G1-E4": [
+            "has"
+          ],
+          "U4-G1-E5": [
+            "got"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U4-G2-E1",
+          "U4-G2-E2",
+          "U4-G2-E3",
+          "U4-G2-E4",
+          "U4-G2-E5"
+        ],
+        "correct_answers": {
+          "U4-G2-E1": [
+            "There is"
+          ],
+          "U4-G2-E2": [
+            "There are"
+          ],
+          "U4-G2-E3": [
+            "on"
+          ],
+          "U4-G2-E4": [
+            "is"
+          ],
+          "U4-G2-E5": [
+            "next"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U4-G3-E1",
+          "U4-G3-E2",
+          "U4-G3-E3",
+          "U4-G3-E4",
+          "U4-G3-E5"
+        ],
+        "correct_answers": {
+          "U4-G3-E1": [
+            "brother's"
+          ],
+          "U4-G3-E2": [
+            "These"
+          ],
+          "U4-G3-E3": [
+            "Whose"
+          ],
+          "U4-G3-E4": [
+            "sister's"
+          ],
+          "U4-G3-E5": [
+            "These"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "speaking": [
+      {
+        "prompt_id": "U4-S1",
+        "required_elements": [
+          {
+            "element": "rooms_in_the_home",
+            "phrase_groups": [
+              [
+                "bedroom",
+                "kitchen",
+                "bathroom",
+                "living room",
+                "balcony",
+                "garden"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "furniture_in_the_home",
+            "phrase_groups": [
+              [
+                "sofa",
+                "bed",
+                "table",
+                "chair",
+                "cupboard",
+                "fridge",
+                "desk"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "there_is_there_are",
+            "phrase_groups": [
+              [
+                "there is",
+                "there are",
+                "there's"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 3,
+        "minimum_intelligible_words": 45,
+        "required_phrase_groups": [
+          {
+            "group_id": "rooms",
+            "accepted_patterns": [
+              "bedroom",
+              "kitchen",
+              "bathroom",
+              "living room",
+              "balcony",
+              "garden"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "group_id": "furniture",
+            "accepted_patterns": [
+              "sofa",
+              "bed",
+              "table",
+              "chair",
+              "cupboard",
+              "fridge",
+              "desk"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "group_id": "there_is",
+            "accepted_patterns": [
+              "there is",
+              "there are",
+              "there's"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 45 intelligible words.",
+          "Fewer than two rooms are named.",
+          "Fewer than two pieces of furniture are named.",
+          "No there is or there are phrase is detected."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 45 AND detected_required_elements >= 3 AND rooms_matches >= 2 AND furniture_matches >= 2 AND there_is_matches >= 1",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Natural fluency",
+            "Whether the description of the home is accurate"
+          ],
+          "closest_checkable_proxy": "Check the rooms, furniture and there is or there are phrases; do not treat keyword detection as a complete speaking assessment."
+        }
+      },
+      {
+        "prompt_id": "U4-S2",
+        "required_elements": [
+          {
+            "element": "welcome_the_friend",
+            "phrase_groups": [
+              [
+                "welcome to my home",
+                "come in",
+                "make yourself at home"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "what_you_have_got",
+            "phrase_groups": [
+              [
+                "we have got",
+                "i have got",
+                "we've got",
+                "we have"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "where_something_is",
+            "phrase_groups": [
+              [
+                "next to",
+                "in front of",
+                "behind",
+                "on the left",
+                "on the right",
+                "upstairs",
+                "downstairs"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 3,
+        "minimum_intelligible_words": 40,
+        "required_phrase_groups": [
+          {
+            "group_id": "welcoming",
+            "accepted_patterns": [
+              "welcome to my home",
+              "come in",
+              "make yourself at home"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "possession",
+            "accepted_patterns": [
+              "we have got",
+              "i have got",
+              "we've got",
+              "we have"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "location",
+            "accepted_patterns": [
+              "next to",
+              "in front of",
+              "behind",
+              "on the left",
+              "on the right",
+              "upstairs",
+              "downstairs"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 40 intelligible words.",
+          "No welcome phrase is detected.",
+          "No have got statement about the home is detected.",
+          "No phrase that says where something is is detected."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 40 AND detected_required_elements >= 3 AND welcoming_matches >= 1 AND possession_matches >= 1 AND location_matches >= 1",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Natural turn-taking",
+            "Politeness and tone"
+          ],
+          "closest_checkable_proxy": "Check the welcome, possession and location phrases; human review is needed for conversational quality."
+        }
+      }
+    ],
+    "writing": [
+      {
+        "task_id": "U4-W1",
+        "minimum_words": 90,
+        "minimum_sentences": 8,
+        "maximum_identical_sentences": 1,
+        "required_elements": [
+          {
+            "element": "home_and_place",
+            "phrase_groups": [
+              [
+                "i live",
+                "we live",
+                "my flat",
+                "my house",
+                "my home",
+                "our flat",
+                "our house"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "rooms",
+            "phrase_groups": [
+              [
+                "bedroom",
+                "kitchen",
+                "bathroom",
+                "living room",
+                "balcony",
+                "garden"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "furniture_or_things_you_own",
+            "phrase_groups": [
+              [
+                "sofa",
+                "bed",
+                "table",
+                "chair",
+                "cupboard",
+                "fridge",
+                "desk",
+                "key",
+                "mirror"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "there_is_there_are",
+            "phrase_groups": [
+              [
+                "there is",
+                "there are",
+                "there's"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "have_got",
+            "phrase_groups": [
+              [
+                "have got",
+                "has got",
+                "haven't got",
+                "hasn't got"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 5,
+        "required_vocabulary": [
+          "family",
+          "parents",
+          "brother",
+          "sister",
+          "flat",
+          "house",
+          "bedroom",
+          "kitchen",
+          "furniture",
+          "sofa"
+        ],
+        "minimum_required_vocabulary_count": 6,
+        "required_grammar_patterns": [
+          {
+            "pattern_id": "possessive",
+            "accepted_patterns": [
+              "my brother's",
+              "my sister's",
+              "my father's",
+              "my mother's",
+              "my parents'",
+              "my grandmother's"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "pattern_id": "article",
+            "accepted_patterns": [
+              "a flat",
+              "a house",
+              "a bedroom",
+              "the kitchen",
+              "the living room",
+              "the sofa"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "pattern_id": "plural_noun",
+            "accepted_patterns": [
+              "bedrooms",
+              "rooms",
+              "chairs",
+              "keys",
+              "pictures",
+              "windows",
+              "parents"
+            ],
+            "minimum_matches": 2
+          }
+        ],
+        "structure_checklist": [
+          {
+            "element": "home",
+            "required_elements": [
+              "home_and_place"
+            ]
+          },
+          {
+            "element": "rooms_and_furniture",
+            "required_elements": [
+              "rooms",
+              "furniture_or_things_you_own"
+            ]
+          },
+          {
+            "element": "grammar_have_got",
+            "required_elements": [
+              "have_got"
+            ]
+          },
+          {
+            "element": "describing_position",
+            "required_elements": [
+              "there_is_there_are"
+            ]
+          }
+        ],
+        "fail_conditions": [
+          "Text is empty or contains fewer than 90 words.",
+          "Text contains fewer than 8 detectable sentences.",
+          "Fewer than five required content elements are detected.",
+          "Fewer than six distinct required vocabulary items are detected.",
+          "No possessive 's pattern is detected.",
+          "Fewer than two accepted article patterns are detected.",
+          "Fewer than two plural noun patterns are detected.",
+          "Two or more sentences are identical after normalization.",
+          "More than 50 percent of the text is an exact continuous copy of the task prompt."
+        ],
+        "xp_rule": {
+          "award_xp_if": "word_count >= 90 AND sentence_count >= 8 AND detected_required_elements >= 5 AND distinct_required_vocabulary_count >= 6 AND grammar_possessive_matches >= 1 AND article_matches >= 2 AND plural_noun_matches >= 2 AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Keyword and phrase matching, sentence-boundary counting, vocabulary counting, and duplicate-text detection.",
+          "not_automatically_assessed": [
+            "Full grammatical accuracy",
+            "Natural paragraph flow",
+            "Factual accuracy of the description of the home"
+          ],
+          "closest_checkable_proxy": "Evaluate only the explicit checklist and patterns; do not label the whole paragraph grammatically correct because the checklist is complete."
+        }
+      }
+    ],
+    "reading": [
+      {
+        "passage_id": "U4-R1",
+        "question_ids": [
+          "U4-R1-Q1",
+          "U4-R1-Q2",
+          "U4-R1-Q3",
+          "U4-R1-Q4",
+          "U4-R1-Q5",
+          "U4-R1-Q6"
+        ],
+        "correct_answers": {
+          "U4-R1-Q1": [
+            "On the second floor"
+          ],
+          "U4-R1-Q2": [
+            "Sara's parents"
+          ],
+          "U4-R1-Q3": [
+            "Small plants"
+          ],
+          "U4-R1-Q4": [
+            "A garden"
+          ],
+          "U4-R1-Q5": [
+            "Every Friday"
+          ],
+          "U4-R1-Q6": [
+            "The mirror makes it look bigger"
+          ]
+        },
+        "min_correct": 5,
+        "total_questions": 6,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 5",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "assessment": {
+      "question_ids": [
+        "U4-A1",
+        "U4-A2",
+        "U4-A3",
+        "U4-A4",
+        "U4-A5",
+        "U4-A6",
+        "U4-A7",
+        "U4-A8",
+        "U4-A9",
+        "U4-A10"
+      ],
+      "correct_answers": {
+        "U4-A1": [
+          "Has"
+        ],
+        "U4-A2": [
+          "hasn't"
+        ],
+        "U4-A3": [
+          "There are"
+        ],
+        "U4-A4": [
+          "in"
+        ],
+        "U4-A5": [
+          "parents'"
+        ],
+        "U4-A6": [
+          "This"
+        ],
+        "U4-A7": [
+          "Furniture"
+        ],
+        "U4-A8": [
+          "The kitchen"
+        ],
+        "U4-A9": [
+          "Neighbour"
+        ],
+        "U4-A10": [
+          "There are two beds upstairs."
+        ]
+      },
+      "min_correct": 8,
+      "total_questions": 10,
+      "xp_rule": {
+        "award_xp_if": "correct_count >= 8",
+        "xp": 30,
+        "no_xp_if_below_threshold": true
+      }
+    },
+    "unit_completion": {
+      "completion_rule": "Award unit completion only when both listening recordings, all three grammar sections, the reading passage, both speaking prompts, the writing task, and the final assessment meet their individual scoring thresholds."
+    }
+  }
+}

@@ -52,16 +52,35 @@
       return { id: g.group_id || g.pattern_id || null, patterns: g.accepted_patterns || g.patterns || [], min: g.minimum_matches || 1 };
     });
   }
+  function singular(name) {
+    var parts = String(name).split('_'), last = parts[parts.length - 1];
+    if (last.length > 3 && /s$/.test(last) && !/ss$/.test(last)) parts[parts.length - 1] = last.slice(0, -1);
+    return parts.join('_');
+  }
+  function registerMetric(m, id, n) {
+    if (!id) return;
+    [String(id), singular(id)].forEach(function (base) {
+      var parts = base.split('_');
+      for (var k = parts.length; k >= 1; k--) {
+        var name = parts.slice(0, k).join('_');
+        if (m[name + '_matches'] === undefined) m[name + '_matches'] = n;
+        if (m['grammar_' + name + '_matches'] === undefined) m['grammar_' + name + '_matches'] = n;
+      }
+    });
+  }
   function elementKey(el) { return (typeof el === 'string') ? el : (el.element || el.id || 'element'); }
   function elementLabel(el) {
     var n = elementKey(el);
     return String(n).replace(/_/g, ' ');
   }
-  function detectElements(text, elements) {
+  function detectElements(text, elements, groups) {
     var hit = [];
+    var gl = listOfGroups(groups || []);
     (elements || []).forEach(function (el) {
       if (typeof el === 'string') {
-        // bare element name: look for the words of the name itself
+        // a bare name may be a group id, or contain one ("at_least_four_workplace_roles")
+        var g = gl.filter(function (x) { return x.id && (el === x.id || el.indexOf(x.id) > -1); })[0];
+        if (g) { if (countPatterns(text, g.patterns) >= g.min) hit.push(el); return; }
         var words = el.replace(/_/g, ' ');
         if (patternHit(text, words)) hit.push(el);
         return;
@@ -151,13 +170,13 @@
       word_count: w.length,
       intelligible_word_count: w.length,
       repetition_ratio: repetitionRatio(t),
-      detected_required_elements: detectElements(t, spec.required_elements).length
+      detected_required_elements: detectElements(t, spec.required_elements, spec.required_phrase_groups).length
     };
     var groups = listOfGroups(spec.required_phrase_groups);
     var all = groups.length > 0;
     groups.forEach(function (g) {
       var n = countPatterns(t, g.patterns);
-      if (g.id) m[g.id + '_matches'] = n;
+      registerMetric(m, g.id, n);
       if (n < g.min) all = false;
     });
     m.required_phrase_groups_all_matched = all;
@@ -173,7 +192,7 @@
     var m = {
       word_count: w.length,
       sentence_count: sentenceList(t).length,
-      detected_required_elements: detectElements(t, spec.required_elements).length,
+      detected_required_elements: detectElements(t, spec.required_elements, spec.required_grammar_patterns).length,
       duplicate_sentence_count: duplicateSentences(t),
       copied_prompt_ratio: copiedRatio(t, spec.prompt || ''),
       opening_detected: openingDetected(t) ? 1 : 0,
@@ -185,14 +204,9 @@
     listOfGroups(spec.required_grammar_patterns).forEach(function (g) {
       var n = countOccurrences(t, g.patterns);
       if (!g.id) return;
-      // a rule may name a pattern by a shorter form (present_simple_matches for
-      // present_simple_first_person), so register every prefix of the id
-      var parts = String(g.id).split('_');
-      for (var k = parts.length; k >= 1; k--) {
-        var name = parts.slice(0, k).join('_');
-        if (m[name + '_matches'] === undefined) m[name + '_matches'] = n;
-        if (m['grammar_' + name + '_matches'] === undefined) m['grammar_' + name + '_matches'] = n;
-      }
+      // a rule may name a pattern by a shorter or singular form (present_simple_matches
+      // for present_simple_first_person, article_matches for articles)
+      registerMetric(m, g.id, n);
     });
     m.present_simple_matches = m.present_simple_matches || countAny(t, ['i ', 'you ', 'we ', 'they ', 'he ', 'she ', 'do ', 'does ', 'don\'t ', 'doesn\'t ']);
     m.frequency_adverb_matches = m.frequency_adverb_matches || countAny(t, FREQ_WORDS);
