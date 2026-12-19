@@ -1,0 +1,1567 @@
+{
+  "unit": 1,
+  "title": "Introducing Yourself",
+  "objectives": [
+    "Introduce yourself using simple, complete sentences.",
+    "Give your name, age, nationality, city, education, work experience, hobbies, and goals.",
+    "Ask and answer basic personal-information questions.",
+    "Use am, is, and are in positive, negative, and question forms.",
+    "Use subject pronouns and possessive adjectives correctly.",
+    "Understand short spoken and written introductions.",
+    "Speak for 30–45 seconds about yourself."
+  ],
+  "words": [
+    {
+      "word": "introduce",
+      "pos": "verb",
+      "meaning_ar": "يعرّف أو يقدّم شخصًا",
+      "synonym": "present",
+      "antonym": "hide",
+      "sentence": "Let me introduce myself. My name is Ahmed.",
+      "emoji": "👋"
+    },
+    {
+      "word": "name",
+      "pos": "noun",
+      "meaning_ar": "اسم",
+      "synonym": "first name",
+      "antonym": "",
+      "sentence": "My name is Ahmed Hassan.",
+      "emoji": "🪪"
+    },
+    {
+      "word": "surname",
+      "pos": "noun",
+      "meaning_ar": "اسم العائلة",
+      "synonym": "last name",
+      "antonym": "",
+      "sentence": "My surname is Hassan.",
+      "emoji": "📛"
+    },
+    {
+      "word": "age",
+      "pos": "noun",
+      "meaning_ar": "العمر أو السن",
+      "synonym": "years",
+      "antonym": "",
+      "sentence": "My age is twenty-three.",
+      "emoji": "🎂"
+    },
+    {
+      "word": "country",
+      "pos": "noun",
+      "meaning_ar": "دولة أو بلد",
+      "synonym": "nation",
+      "antonym": "",
+      "sentence": "Egypt is my country.",
+      "emoji": "🌍"
+    },
+    {
+      "word": "city",
+      "pos": "noun",
+      "meaning_ar": "مدينة",
+      "synonym": "town",
+      "antonym": "",
+      "sentence": "I live in a busy city.",
+      "emoji": "🏙️"
+    },
+    {
+      "word": "live",
+      "pos": "verb",
+      "meaning_ar": "يعيش أو يسكن",
+      "synonym": "reside",
+      "antonym": "die",
+      "sentence": "I live in Cairo.",
+      "emoji": "🏠"
+    },
+    {
+      "word": "nationality",
+      "pos": "noun",
+      "meaning_ar": "الجنسية",
+      "synonym": "citizenship",
+      "antonym": "",
+      "sentence": "My nationality is Egyptian.",
+      "emoji": "🛂"
+    },
+    {
+      "word": "student",
+      "pos": "noun",
+      "meaning_ar": "طالب",
+      "synonym": "learner",
+      "antonym": "teacher",
+      "sentence": "I am a university student.",
+      "emoji": "🎓"
+    },
+    {
+      "word": "graduate",
+      "pos": "noun",
+      "meaning_ar": "خريج",
+      "synonym": "degree holder",
+      "antonym": "undergraduate",
+      "sentence": "I am a recent graduate.",
+      "emoji": "🎓"
+    },
+    {
+      "word": "university",
+      "pos": "noun",
+      "meaning_ar": "جامعة",
+      "synonym": "college",
+      "antonym": "",
+      "sentence": "I studied commerce at university.",
+      "emoji": "🏫"
+    },
+    {
+      "word": "study",
+      "pos": "verb",
+      "meaning_ar": "يدرس",
+      "synonym": "learn",
+      "antonym": "ignore",
+      "sentence": "I study English every evening.",
+      "emoji": "📚"
+    },
+    {
+      "word": "work",
+      "pos": "verb",
+      "meaning_ar": "يعمل",
+      "synonym": "be employed",
+      "antonym": "rest",
+      "sentence": "I work in customer service.",
+      "emoji": "💼"
+    },
+    {
+      "word": "job",
+      "pos": "noun",
+      "meaning_ar": "وظيفة",
+      "synonym": "position",
+      "antonym": "unemployment",
+      "sentence": "I am looking for a new job.",
+      "emoji": "💼"
+    },
+    {
+      "word": "experience",
+      "pos": "noun",
+      "meaning_ar": "خبرة أو تجربة",
+      "synonym": "background",
+      "antonym": "inexperience",
+      "sentence": "I have experience in customer service.",
+      "emoji": "🧠"
+    },
+    {
+      "word": "company",
+      "pos": "noun",
+      "meaning_ar": "شركة",
+      "synonym": "business",
+      "antonym": "",
+      "sentence": "I work for a large company.",
+      "emoji": "🏢"
+    },
+    {
+      "word": "hobby",
+      "pos": "noun",
+      "meaning_ar": "هواية",
+      "synonym": "interest",
+      "antonym": "",
+      "sentence": "My favorite hobby is playing football.",
+      "emoji": "⚽"
+    },
+    {
+      "word": "favorite",
+      "pos": "adjective",
+      "meaning_ar": "مفضّل",
+      "synonym": "preferred",
+      "antonym": "least favorite",
+      "sentence": "My favorite sport is football.",
+      "emoji": "❤️"
+    },
+    {
+      "word": "friendly",
+      "pos": "adjective",
+      "meaning_ar": "ودود",
+      "synonym": "kind",
+      "antonym": "unfriendly",
+      "sentence": "I am a friendly and helpful person.",
+      "emoji": "😊"
+    },
+    {
+      "word": "hardworking",
+      "pos": "adjective",
+      "meaning_ar": "مجتهد",
+      "synonym": "diligent",
+      "antonym": "lazy",
+      "sentence": "I am hardworking and responsible.",
+      "emoji": "💪"
+    },
+    {
+      "word": "responsible",
+      "pos": "adjective",
+      "meaning_ar": "مسؤول",
+      "synonym": "reliable",
+      "antonym": "irresponsible",
+      "sentence": "I am responsible and always try to do my best.",
+      "emoji": "✅"
+    },
+    {
+      "word": "goal",
+      "pos": "noun",
+      "meaning_ar": "هدف",
+      "synonym": "aim",
+      "antonym": "",
+      "sentence": "My goal is to improve my English.",
+      "emoji": "🎯"
+    },
+    {
+      "word": "improve",
+      "pos": "verb",
+      "meaning_ar": "يطوّر أو يحسّن",
+      "synonym": "develop",
+      "antonym": "worsen",
+      "sentence": "I want to improve my speaking skills.",
+      "emoji": "📈"
+    },
+    {
+      "word": "language",
+      "pos": "noun",
+      "meaning_ar": "لغة",
+      "synonym": "tongue",
+      "antonym": "",
+      "sentence": "English is an important language for my career.",
+      "emoji": "🗣️"
+    },
+    {
+      "word": "career",
+      "pos": "noun",
+      "meaning_ar": "مسار مهني أو حياة مهنية",
+      "synonym": "profession",
+      "antonym": "",
+      "sentence": "I want to build a successful career.",
+      "emoji": "🚀"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "The Verb To Be: Am, Is, Are",
+      "explanation": "Use am with I, is with he/she/it, and are with you/we/they. Use these forms to give personal information and describe people. Negative: add not. Questions: put am/is/are before the subject. Contractions such as I'm, he's, she's, we're, and they're are common.",
+      "examples": [
+        "I am twenty-three years old.",
+        "She is from Egypt.",
+        "We are university graduates.",
+        "He is not a manager.",
+        "Are you a student? Yes, I am.",
+        "Is he Egyptian? No, he isn't."
+      ],
+      "exercises": [
+        {
+          "id": "U1-G1-E1",
+          "type": "multiple_choice",
+          "question": "I ___ from Egypt.",
+          "options": [
+            "am",
+            "is",
+            "are",
+            "be"
+          ],
+          "answer": "am"
+        },
+        {
+          "id": "U1-G1-E2",
+          "type": "multiple_choice",
+          "question": "My brother ___ a university student.",
+          "options": [
+            "am",
+            "is",
+            "are",
+            "be"
+          ],
+          "answer": "is"
+        },
+        {
+          "id": "U1-G1-E3",
+          "type": "multiple_choice",
+          "question": "They ___ friendly and hardworking.",
+          "options": [
+            "am",
+            "is",
+            "are",
+            "be"
+          ],
+          "answer": "are"
+        },
+        {
+          "id": "U1-G1-E4",
+          "type": "fill_blank",
+          "question": "She ___ not a manager.",
+          "options": [],
+          "answer": "is"
+        },
+        {
+          "id": "U1-G1-E5",
+          "type": "fill_blank",
+          "question": "___ you from Cairo?",
+          "options": [],
+          "answer": "Are"
+        }
+      ]
+    },
+    {
+      "title": "Subject Pronouns and Possessive Adjectives",
+      "explanation": "Subject pronouns replace names and nouns: I, you, he, she, it, we, they. Possessive adjectives show who something belongs to: my, your, his, her, its, our, their. Use a subject pronoun before a verb and a possessive adjective before a noun.",
+      "examples": [
+        "Ahmed is Egyptian. He is from Cairo.",
+        "Mona is a student. Her university is in Cairo.",
+        "I have a brother. His name is Ali.",
+        "We are graduates. Our university is in New Cairo.",
+        "They are my friends. Their hobbies are football and reading.",
+        "My name is Ahmed. What is your name?"
+      ],
+      "exercises": [
+        {
+          "id": "U1-G2-E1",
+          "type": "multiple_choice",
+          "question": "Mona is my friend. ___ is very friendly.",
+          "options": [
+            "He",
+            "She",
+            "They",
+            "We"
+          ],
+          "answer": "She"
+        },
+        {
+          "id": "U1-G2-E2",
+          "type": "multiple_choice",
+          "question": "I live with my family. ___ family is very kind.",
+          "options": [
+            "My",
+            "His",
+            "Their",
+            "Her"
+          ],
+          "answer": "My"
+        },
+        {
+          "id": "U1-G2-E3",
+          "type": "multiple_choice",
+          "question": "Ahmed has a new job. ___ job is in Cairo.",
+          "options": [
+            "Her",
+            "Their",
+            "His",
+            "Our"
+          ],
+          "answer": "His"
+        },
+        {
+          "id": "U1-G2-E4",
+          "type": "fill_blank",
+          "question": "We are students. ___ university is in New Cairo.",
+          "options": [],
+          "answer": "Our"
+        },
+        {
+          "id": "U1-G2-E5",
+          "type": "fill_blank",
+          "question": "Sara and Mona are friends. ___ are from Egypt.",
+          "options": [],
+          "answer": "They"
+        }
+      ]
+    },
+    {
+      "title": "Basic Personal Information Questions",
+      "explanation": "Use What is your name? for a name, How old are you? for age, Where are you from? for origin, Where do you live? for residence, What do you do? for work or study, and What are your hobbies? for interests. Questions with to be use question word + am/is/are + subject.",
+      "examples": [
+        "What is your name? My name is Ahmed.",
+        "How old are you? I am twenty-three years old.",
+        "Where are you from? I am from Egypt.",
+        "Where do you live? I live in Cairo.",
+        "What do you do? I work in customer service.",
+        "What are your hobbies? I enjoy playing football."
+      ],
+      "exercises": [
+        {
+          "id": "U1-G3-E1",
+          "type": "multiple_choice",
+          "question": "Choose the correct question to ask about someone's age.",
+          "options": [
+            "Where are you?",
+            "How old are you?",
+            "What is your job?",
+            "Who are you?"
+          ],
+          "answer": "How old are you?"
+        },
+        {
+          "id": "U1-G3-E2",
+          "type": "multiple_choice",
+          "question": "Choose the correct question to ask about someone's city.",
+          "options": [
+            "Where do you live?",
+            "How are you old?",
+            "What your city?",
+            "Who do you live?"
+          ],
+          "answer": "Where do you live?"
+        },
+        {
+          "id": "U1-G3-E3",
+          "type": "multiple_choice",
+          "question": "Choose the best answer to: What do you do?",
+          "options": [
+            "I am twenty-three.",
+            "I am from Egypt.",
+            "I work in customer service.",
+            "My name is Ahmed."
+          ],
+          "answer": "I work in customer service."
+        },
+        {
+          "id": "U1-G3-E4",
+          "type": "fill_blank",
+          "question": "Where ___ you from?",
+          "options": [],
+          "answer": "are"
+        },
+        {
+          "id": "U1-G3-E5",
+          "type": "fill_blank",
+          "question": "What ___ your name?",
+          "options": [],
+          "answer": "is"
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "id": "U1-L1",
+      "title": "Meeting a New Colleague",
+      "script": "Receptionist: Good morning! Welcome to Bright Call. Is this your first day here?\nAhmed: Good morning! Yes, it is. My name is Ahmed Hassan.\nReceptionist: Nice to meet you, Ahmed. Where are you from?\nAhmed: I'm from Egypt, and I live in Cairo.\nReceptionist: Great. Are you a university student?\nAhmed: No, I'm a recent graduate. I studied commerce.\nReceptionist: Do you have any work experience?\nAhmed: Yes. I have experience in customer service and restaurant work.\nReceptionist: That's good. What are your goals?\nAhmed: I want to improve my English and build a successful career in customer service.\nReceptionist: Excellent. Welcome to the team!",
+      "questions": [
+        {
+          "id": "U1-L1-Q1",
+          "type": "multiple_choice",
+          "question": "What is the new colleague's first name?",
+          "options": [
+            "Ali",
+            "Ahmed",
+            "Omar",
+            "Hassan"
+          ],
+          "answer": "Ahmed"
+        },
+        {
+          "id": "U1-L1-Q2",
+          "type": "multiple_choice",
+          "question": "Where does Ahmed live?",
+          "options": [
+            "Alexandria",
+            "Giza",
+            "Cairo",
+            "London"
+          ],
+          "answer": "Cairo"
+        },
+        {
+          "id": "U1-L1-Q3",
+          "type": "multiple_choice",
+          "question": "What did Ahmed study?",
+          "options": [
+            "Medicine",
+            "Engineering",
+            "Commerce",
+            "Languages"
+          ],
+          "answer": "Commerce"
+        },
+        {
+          "id": "U1-L1-Q4",
+          "type": "multiple_choice",
+          "question": "Which experience does Ahmed mention?",
+          "options": [
+            "Teaching and translation",
+            "Customer service and restaurant work",
+            "Driving and delivery",
+            "Programming and design"
+          ],
+          "answer": "Customer service and restaurant work"
+        },
+        {
+          "id": "U1-L1-Q5",
+          "type": "multiple_choice",
+          "question": "What is one of Ahmed's goals?",
+          "options": [
+            "Move to another country",
+            "Open a restaurant tomorrow",
+            "Improve his English",
+            "Stop working"
+          ],
+          "answer": "Improve his English"
+        }
+      ]
+    },
+    {
+      "id": "U1-L2",
+      "title": "A Short Personal Introduction",
+      "script": "Hello! My name is Sara Mahmoud. I am twenty-two years old, and I am Egyptian. I live in Giza with my family. I am a university graduate. I studied business administration. I am friendly, hardworking, and responsible. I enjoy reading and listening to music in my free time. At the moment, I am improving my English because I want to work for an international company. My goal is to build a good career and learn new skills.",
+      "questions": [
+        {
+          "id": "U1-L2-Q1",
+          "type": "multiple_choice",
+          "question": "How old is Sara?",
+          "options": [
+            "Twenty",
+            "Twenty-one",
+            "Twenty-two",
+            "Twenty-three"
+          ],
+          "answer": "Twenty-two"
+        },
+        {
+          "id": "U1-L2-Q2",
+          "type": "multiple_choice",
+          "question": "Where does Sara live?",
+          "options": [
+            "Cairo",
+            "Giza",
+            "Alexandria",
+            "Aswan"
+          ],
+          "answer": "Giza"
+        },
+        {
+          "id": "U1-L2-Q3",
+          "type": "multiple_choice",
+          "question": "What did Sara study?",
+          "options": [
+            "Business administration",
+            "Medicine",
+            "Computer science",
+            "Law"
+          ],
+          "answer": "Business administration"
+        },
+        {
+          "id": "U1-L2-Q4",
+          "type": "multiple_choice",
+          "question": "What does Sara enjoy doing?",
+          "options": [
+            "Cooking and swimming",
+            "Reading and listening to music",
+            "Football and running",
+            "Drawing and travelling"
+          ],
+          "answer": "Reading and listening to music"
+        },
+        {
+          "id": "U1-L2-Q5",
+          "type": "multiple_choice",
+          "question": "Why is Sara improving her English?",
+          "options": [
+            "She wants to teach children.",
+            "She wants to work for an international company.",
+            "She wants to study medicine.",
+            "She wants to travel tomorrow."
+          ],
+          "answer": "She wants to work for an international company."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "U1-R1",
+      "title": "About Me",
+      "text": "Hello! My name is Karim Adel. I am twenty-four years old, and I am from Egypt. I live in Shubra El Kheima with my family. I am a commerce graduate. After university, I worked as a cashier in a restaurant. Later, I worked in customer service. These jobs helped me develop communication skills and learn how to deal with different people. I am a friendly and hardworking person. In my free time, I enjoy playing football and watching films. I am also learning English because I want to work for an international company. My main goal is to improve my English, gain more experience, and build a successful career.",
+      "questions": [
+        {
+          "id": "U1-R1-Q1",
+          "type": "multiple_choice",
+          "question": "How old is Karim?",
+          "options": [
+            "Twenty-two",
+            "Twenty-three",
+            "Twenty-four",
+            "Twenty-five"
+          ],
+          "answer": "Twenty-four"
+        },
+        {
+          "id": "U1-R1-Q2",
+          "type": "multiple_choice",
+          "question": "What did Karim study?",
+          "options": [
+            "Engineering",
+            "Commerce",
+            "Medicine",
+            "Law"
+          ],
+          "answer": "Commerce"
+        },
+        {
+          "id": "U1-R1-Q3",
+          "type": "multiple_choice",
+          "question": "What was Karim's first job mentioned in the text?",
+          "options": [
+            "Teacher",
+            "Cashier",
+            "Manager",
+            "Driver"
+          ],
+          "answer": "Cashier"
+        },
+        {
+          "id": "U1-R1-Q4",
+          "type": "multiple_choice",
+          "question": "Which skills did Karim develop through his jobs?",
+          "options": [
+            "Cooking skills",
+            "Communication skills",
+            "Driving skills",
+            "Drawing skills"
+          ],
+          "answer": "Communication skills"
+        },
+        {
+          "id": "U1-R1-Q5",
+          "type": "multiple_choice",
+          "question": "What is Karim's main goal?",
+          "options": [
+            "To stop learning",
+            "To move to another city",
+            "To improve his English, gain experience, and build a career",
+            "To become a football player"
+          ],
+          "answer": "To improve his English, gain experience, and build a career"
+        }
+      ]
+    }
+  ],
+  "speaking": [
+    {
+      "id": "U1-S1",
+      "prompt": "Introduce yourself to a new colleague. Talk about your name, age, nationality, city, education, work or study experience, personality, hobbies, and one future goal. Speak naturally in complete sentences. Do not simply read a memorized list.",
+      "target_seconds": 45,
+      "key_phrases": [
+        "My name is",
+        "I am ... years old",
+        "I am from Egypt",
+        "I live in",
+        "I studied",
+        "I have experience in",
+        "I would describe myself as",
+        "In my free time",
+        "My goal is to",
+        "I want to improve"
+      ]
+    },
+    {
+      "id": "U1-S2",
+      "prompt": "Answer these questions as if you are meeting someone for the first time: What is your name? Where are you from? What do you do? What are your hobbies? What are your goals for the future?",
+      "target_seconds": 40,
+      "key_phrases": [
+        "My name is",
+        "I am from",
+        "I work as",
+        "I am a student",
+        "I enjoy",
+        "My future goal is",
+        "I want to"
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "U1-W1",
+      "prompt": "Write a short personal introduction for a new colleague or an English-language job application. Include your name, age, nationality, city, education, work experience or current study, two personal qualities, one hobby, and one future goal. Use complete sentences and organize your ideas in a clear paragraph.",
+      "min_words": 70
+    }
+  ],
+  "assessment": [
+    {
+      "id": "U1-A1",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "I is from Egypt.",
+        "I am from Egypt.",
+        "I are from Egypt.",
+        "I be from Egypt."
+      ],
+      "answer": "I am from Egypt."
+    },
+    {
+      "id": "U1-A2",
+      "question": "Mona is my sister. ___ is twenty years old.",
+      "options": [
+        "He",
+        "She",
+        "They",
+        "We"
+      ],
+      "answer": "She"
+    },
+    {
+      "id": "U1-A3",
+      "question": "Ahmed has a job. ___ job is in Cairo.",
+      "options": [
+        "Her",
+        "Their",
+        "His",
+        "Our"
+      ],
+      "answer": "His"
+    },
+    {
+      "id": "U1-A4",
+      "question": "Choose the correct question about someone's nationality.",
+      "options": [
+        "Where are you nationality?",
+        "What is your nationality?",
+        "How nationality are you?",
+        "Who nationality you?"
+      ],
+      "answer": "What is your nationality?"
+    },
+    {
+      "id": "U1-A5",
+      "question": "Choose the correct answer to: Where do you live?",
+      "options": [
+        "I am twenty-three.",
+        "I live in Cairo.",
+        "I am Egyptian.",
+        "My name is Ali."
+      ],
+      "answer": "I live in Cairo."
+    },
+    {
+      "id": "U1-A6",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "She are friendly.",
+        "She am friendly.",
+        "She is friendly.",
+        "She be friendly."
+      ],
+      "answer": "She is friendly."
+    },
+    {
+      "id": "U1-A7",
+      "question": "What does the word hardworking mean?",
+      "options": [
+        "Lazy",
+        "Diligent",
+        "Unfriendly",
+        "Careless"
+      ],
+      "answer": "Diligent"
+    },
+    {
+      "id": "U1-A8",
+      "question": "Choose the correct sentence about a personal goal.",
+      "options": [
+        "My goal are improve English.",
+        "My goal is to improve my English.",
+        "My goal am improving English.",
+        "My goal be English."
+      ],
+      "answer": "My goal is to improve my English."
+    },
+    {
+      "id": "U1-A9",
+      "question": "Choose the correct question.",
+      "options": [
+        "Are you from Egypt?",
+        "You are from Egypt?",
+        "From Egypt are you?",
+        "Is you from Egypt?"
+      ],
+      "answer": "Are you from Egypt?"
+    },
+    {
+      "id": "U1-A10",
+      "question": "Which sentence describes work experience?",
+      "options": [
+        "I have experience in customer service.",
+        "I am twenty-four years old.",
+        "My hobby is football.",
+        "I live with my family."
+      ],
+      "answer": "I have experience in customer service."
+    }
+  ],
+  "scoring": {
+    "normalization": {
+      "text_answers": {
+        "trim_whitespace": true,
+        "lowercase": true,
+        "collapse_repeated_whitespace": true,
+        "remove_terminal_punctuation": true,
+        "normalize_apostrophes": true,
+        "ignore_case": true,
+        "accepted_answers_are_explicit_only": true,
+        "fuzzy_matching": false
+      },
+      "multiple_choice": {
+        "comparison": "exact_option_value_after_trim_and_case_normalization"
+      },
+      "word_count": {
+        "method": "split_on_whitespace_after_removing_standalone_punctuation",
+        "ignore_tokens": [
+          "um",
+          "uh",
+          "erm",
+          "ah"
+        ]
+      }
+    },
+    "listening": [
+      {
+        "recording_id": "U1-L1",
+        "question_ids": [
+          "U1-L1-Q1",
+          "U1-L1-Q2",
+          "U1-L1-Q3",
+          "U1-L1-Q4",
+          "U1-L1-Q5"
+        ],
+        "correct_answers": {
+          "U1-L1-Q1": [
+            "Ahmed"
+          ],
+          "U1-L1-Q2": [
+            "Cairo"
+          ],
+          "U1-L1-Q3": [
+            "Commerce"
+          ],
+          "U1-L1-Q4": [
+            "Customer service and restaurant work"
+          ],
+          "U1-L1-Q5": [
+            "Improve his English"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "recording_id": "U1-L2",
+        "question_ids": [
+          "U1-L2-Q1",
+          "U1-L2-Q2",
+          "U1-L2-Q3",
+          "U1-L2-Q4",
+          "U1-L2-Q5"
+        ],
+        "correct_answers": {
+          "U1-L2-Q1": [
+            "Twenty-two"
+          ],
+          "U1-L2-Q2": [
+            "Giza"
+          ],
+          "U1-L2-Q3": [
+            "Business administration"
+          ],
+          "U1-L2-Q4": [
+            "Reading and listening to music"
+          ],
+          "U1-L2-Q5": [
+            "She wants to work for an international company."
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "exercise_ids": [
+          "U1-G1-E1",
+          "U1-G1-E2",
+          "U1-G1-E3",
+          "U1-G1-E4",
+          "U1-G1-E5"
+        ],
+        "correct_answers": {
+          "U1-G1-E1": [
+            "am"
+          ],
+          "U1-G1-E2": [
+            "is"
+          ],
+          "U1-G1-E3": [
+            "are"
+          ],
+          "U1-G1-E4": [
+            "is"
+          ],
+          "U1-G1-E5": [
+            "Are",
+            "are"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U1-G2-E1",
+          "U1-G2-E2",
+          "U1-G2-E3",
+          "U1-G2-E4",
+          "U1-G2-E5"
+        ],
+        "correct_answers": {
+          "U1-G2-E1": [
+            "She"
+          ],
+          "U1-G2-E2": [
+            "My"
+          ],
+          "U1-G2-E3": [
+            "His"
+          ],
+          "U1-G2-E4": [
+            "Our"
+          ],
+          "U1-G2-E5": [
+            "They"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U1-G3-E1",
+          "U1-G3-E2",
+          "U1-G3-E3",
+          "U1-G3-E4",
+          "U1-G3-E5"
+        ],
+        "correct_answers": {
+          "U1-G3-E1": [
+            "How old are you?"
+          ],
+          "U1-G3-E2": [
+            "Where do you live?"
+          ],
+          "U1-G3-E3": [
+            "I work in customer service."
+          ],
+          "U1-G3-E4": [
+            "are"
+          ],
+          "U1-G3-E5": [
+            "is"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "speaking": [
+      {
+        "prompt_id": "U1-S1",
+        "required_elements": [
+          {
+            "element": "name",
+            "phrase_groups": [
+              [
+                "my name is",
+                "i am",
+                "i'm"
+              ]
+            ]
+          },
+          {
+            "element": "age",
+            "phrase_groups": [
+              [
+                "years old",
+                "my age is"
+              ]
+            ]
+          },
+          {
+            "element": "nationality_or_origin",
+            "phrase_groups": [
+              [
+                "i am from",
+                "i'm from",
+                "my nationality is",
+                "i am egyptian",
+                "i'm egyptian"
+              ]
+            ]
+          },
+          {
+            "element": "city",
+            "phrase_groups": [
+              [
+                "i live in",
+                "i am living in",
+                "i'm living in"
+              ]
+            ]
+          },
+          {
+            "element": "education",
+            "phrase_groups": [
+              [
+                "i studied",
+                "i graduated",
+                "i am a graduate",
+                "i'm a graduate",
+                "i am a student",
+                "i'm a student"
+              ]
+            ]
+          },
+          {
+            "element": "work_or_study_experience",
+            "phrase_groups": [
+              [
+                "i have experience",
+                "i worked as",
+                "i work as",
+                "i work in",
+                "i am working",
+                "i'm working"
+              ]
+            ]
+          },
+          {
+            "element": "personality",
+            "phrase_groups": [
+              [
+                "friendly",
+                "hardworking",
+                "responsible",
+                "helpful",
+                "patient"
+              ]
+            ]
+          },
+          {
+            "element": "hobby",
+            "phrase_groups": [
+              [
+                "my hobby",
+                "in my free time",
+                "i enjoy",
+                "i like"
+              ]
+            ]
+          },
+          {
+            "element": "future_goal",
+            "phrase_groups": [
+              [
+                "my goal is",
+                "i want to",
+                "i would like to",
+                "i hope to"
+              ]
+            ]
+          }
+        ],
+        "minimum_required_elements": 7,
+        "minimum_intelligible_words": 45,
+        "required_phrase_groups": [
+          [
+            "my name is",
+            "i am",
+            "i'm"
+          ],
+          [
+            "i want to",
+            "my goal is",
+            "i would like to",
+            "i hope to"
+          ]
+        ],
+        "fail_conditions": [
+          "ASR transcript is empty or contains fewer than 45 intelligible words.",
+          "Fewer than 7 of the 9 required information elements are detected.",
+          "Neither a name-introduction phrase nor a future-goal phrase is detected.",
+          "More than 50 percent of transcript tokens are repetitions of the same single content word.",
+          "The transcript consists only of isolated words without any detected target phrase group."
+        ],
+        "xp_rule": {
+          "award_xp_if": "word_count >= 45 AND detected_required_elements >= 7 AND required_phrase_groups_all_matched AND repetition_ratio <= 0.5",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech-to-text transcript checks word count and required information phrases.",
+          "not_automatically_assessed": [
+            "Actual pronunciation quality",
+            "Accent quality",
+            "Natural fluency",
+            "Whether every transcribed word was pronounced clearly"
+          ],
+          "closest_checkable_proxy": "Use speech recognition output and recording duration. If ASR confidence is available, require mean confidence >= 0.65. If confidence is unavailable, do not treat transcript matching as proof of pronunciation or intelligibility."
+        }
+      },
+      {
+        "prompt_id": "U1-S2",
+        "required_elements": [
+          {
+            "element": "name",
+            "phrase_groups": [
+              [
+                "my name is",
+                "i am",
+                "i'm"
+              ]
+            ]
+          },
+          {
+            "element": "origin",
+            "phrase_groups": [
+              [
+                "i am from",
+                "i'm from",
+                "i am egyptian",
+                "i'm egyptian"
+              ]
+            ]
+          },
+          {
+            "element": "work_or_study",
+            "phrase_groups": [
+              [
+                "i work",
+                "i am a student",
+                "i'm a student",
+                "i studied",
+                "i am a graduate",
+                "i'm a graduate"
+              ]
+            ]
+          },
+          {
+            "element": "hobby",
+            "phrase_groups": [
+              [
+                "my hobby",
+                "i enjoy",
+                "i like",
+                "in my free time"
+              ]
+            ]
+          },
+          {
+            "element": "future_goal",
+            "phrase_groups": [
+              [
+                "my goal",
+                "i want to",
+                "i would like to",
+                "i hope to"
+              ]
+            ]
+          }
+        ],
+        "minimum_required_elements": 4,
+        "minimum_intelligible_words": 30,
+        "required_phrase_groups": [
+          [
+            "my name is",
+            "i am",
+            "i'm"
+          ],
+          [
+            "my goal",
+            "i want to",
+            "i would like to",
+            "i hope to"
+          ]
+        ],
+        "fail_conditions": [
+          "ASR transcript is empty or contains fewer than 30 intelligible words.",
+          "Fewer than 4 of the 5 required information elements are detected.",
+          "Either the name phrase group or future-goal phrase group is missing.",
+          "More than 50 percent of transcript tokens are repetitions of the same single content word."
+        ],
+        "xp_rule": {
+          "award_xp_if": "word_count >= 30 AND detected_required_elements >= 4 AND required_phrase_groups_all_matched AND repetition_ratio <= 0.5",
+          "xp": 20,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech-to-text transcript checks word count and required information phrases.",
+          "not_automatically_assessed": [
+            "Actual pronunciation quality",
+            "Accent quality",
+            "Natural fluency",
+            "Grammatical accuracy beyond explicitly checked phrase patterns"
+          ],
+          "closest_checkable_proxy": "Use speech recognition output and recording duration. If ASR confidence is available, require mean confidence >= 0.65. If confidence is unavailable, do not treat transcript matching as proof of pronunciation or intelligibility."
+        }
+      }
+    ],
+    "writing": [
+      {
+        "task_id": "U1-W1",
+        "minimum_words": 70,
+        "minimum_sentences": 7,
+        "required_elements": [
+          {
+            "element": "name",
+            "phrase_groups": [
+              [
+                "my name is",
+                "i am",
+                "i'm"
+              ]
+            ]
+          },
+          {
+            "element": "age",
+            "phrase_groups": [
+              [
+                "years old",
+                "my age is"
+              ]
+            ]
+          },
+          {
+            "element": "nationality_or_origin",
+            "phrase_groups": [
+              [
+                "i am from",
+                "i'm from",
+                "i am egyptian",
+                "i'm egyptian",
+                "my nationality is"
+              ]
+            ]
+          },
+          {
+            "element": "city",
+            "phrase_groups": [
+              [
+                "i live in",
+                "i am living in",
+                "i'm living in"
+              ]
+            ]
+          },
+          {
+            "element": "education",
+            "phrase_groups": [
+              [
+                "i studied",
+                "i graduated",
+                "i am a graduate",
+                "i'm a graduate",
+                "i am a student",
+                "i'm a student"
+              ]
+            ]
+          },
+          {
+            "element": "work_or_study_experience",
+            "phrase_groups": [
+              [
+                "i have experience",
+                "i worked as",
+                "i work as",
+                "i work in",
+                "i am working",
+                "i'm working"
+              ]
+            ]
+          },
+          {
+            "element": "personal_qualities",
+            "phrase_groups": [
+              [
+                "friendly",
+                "hardworking",
+                "responsible",
+                "helpful",
+                "patient"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "hobby",
+            "phrase_groups": [
+              [
+                "my hobby",
+                "i enjoy",
+                "i like",
+                "in my free time"
+              ]
+            ]
+          },
+          {
+            "element": "future_goal",
+            "phrase_groups": [
+              [
+                "my goal is",
+                "i want to",
+                "i would like to",
+                "i hope to"
+              ]
+            ]
+          }
+        ],
+        "minimum_required_elements": 9,
+        "required_vocabulary": [
+          "introduce",
+          "name",
+          "age",
+          "city",
+          "live",
+          "student",
+          "graduate",
+          "study",
+          "work",
+          "experience",
+          "hobby",
+          "friendly",
+          "hardworking",
+          "responsible",
+          "goal",
+          "improve",
+          "career"
+        ],
+        "minimum_required_vocabulary_count": 5,
+        "required_grammar_patterns": [
+          {
+            "pattern_id": "present_be",
+            "accepted_patterns": [
+              "i am",
+              "i'm",
+              "he is",
+              "he's",
+              "she is",
+              "she's",
+              "we are",
+              "we're",
+              "they are",
+              "they're"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "pattern_id": "possessive_adjective",
+            "accepted_patterns": [
+              "my name",
+              "my age",
+              "my goal",
+              "my hobby",
+              "my family",
+              "my university",
+              "his name",
+              "her name",
+              "our family",
+              "their family"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "structure_checklist": [
+          {
+            "element": "opening",
+            "accepted_patterns": [
+              "hello",
+              "hi",
+              "let me introduce myself",
+              "my name is"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "personal_details",
+            "required_elements": [
+              "age",
+              "origin",
+              "city"
+            ]
+          },
+          {
+            "element": "education_and_experience",
+            "required_elements": [
+              "education",
+              "work_or_study_experience"
+            ]
+          },
+          {
+            "element": "personal_interests_and_goal",
+            "required_elements": [
+              "personal_qualities",
+              "hobby",
+              "future_goal"
+            ]
+          }
+        ],
+        "fail_conditions": [
+          "Text is empty or contains fewer than 70 words.",
+          "Text contains fewer than 7 detectable sentences.",
+          "Fewer than 9 required information elements are detected.",
+          "Fewer than 5 distinct required vocabulary words are detected.",
+          "Required present-be pattern occurs fewer than 2 times.",
+          "Required possessive-adjective pattern occurs zero times.",
+          "Opening phrase group is missing.",
+          "Two or more sentences are identical after normalization.",
+          "More than 50 percent of the text is an exact continuous copy of the task prompt."
+        ],
+        "xp_rule": {
+          "award_xp_if": "word_count >= 70 AND sentence_count >= 7 AND detected_required_elements >= 9 AND distinct_required_vocabulary_count >= 5 AND grammar_present_be_matches >= 2 AND grammar_possessive_matches >= 1 AND opening_detected AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Keyword and phrase-group matching, sentence-boundary counting, vocabulary counting, and duplicate-text detection.",
+          "not_automatically_assessed": [
+            "Overall writing quality",
+            "Full grammatical accuracy",
+            "Natural organization beyond the defined structure checks",
+            "Truthfulness of personal information"
+          ],
+          "closest_checkable_proxy": "Check the required phrase patterns and structure checklist. Do not label the writing fully correct based only on checklist completion."
+        }
+      }
+    ],
+    "reading": [
+      {
+        "passage_id": "U1-R1",
+        "question_ids": [
+          "U1-R1-Q1",
+          "U1-R1-Q2",
+          "U1-R1-Q3",
+          "U1-R1-Q4",
+          "U1-R1-Q5"
+        ],
+        "correct_answers": {
+          "U1-R1-Q1": [
+            "Twenty-four"
+          ],
+          "U1-R1-Q2": [
+            "Commerce"
+          ],
+          "U1-R1-Q3": [
+            "Cashier"
+          ],
+          "U1-R1-Q4": [
+            "Communication skills"
+          ],
+          "U1-R1-Q5": [
+            "To improve his English, gain experience, and build a career"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "assessment": {
+      "question_ids": [
+        "U1-A1",
+        "U1-A2",
+        "U1-A3",
+        "U1-A4",
+        "U1-A5",
+        "U1-A6",
+        "U1-A7",
+        "U1-A8",
+        "U1-A9",
+        "U1-A10"
+      ],
+      "correct_answers": {
+        "U1-A1": [
+          "I am from Egypt."
+        ],
+        "U1-A2": [
+          "She"
+        ],
+        "U1-A3": [
+          "His"
+        ],
+        "U1-A4": [
+          "What is your nationality?"
+        ],
+        "U1-A5": [
+          "I live in Cairo."
+        ],
+        "U1-A6": [
+          "She is friendly."
+        ],
+        "U1-A7": [
+          "Diligent"
+        ],
+        "U1-A8": [
+          "My goal is to improve my English."
+        ],
+        "U1-A9": [
+          "Are you from Egypt?"
+        ],
+        "U1-A10": [
+          "I have experience in customer service."
+        ]
+      },
+      "min_correct": 8,
+      "total_questions": 10,
+      "xp_rule": {
+        "award_xp_if": "correct_count >= 8",
+        "xp": 30,
+        "no_xp_if_below_threshold": true
+      }
+    },
+    "unit_completion": {
+      "required_activity_thresholds": {
+        "listening_recordings_passed": 2,
+        "grammar_sections_passed": 3,
+        "reading_passed": true,
+        "speaking_prompts_passed": 2,
+        "writing_tasks_passed": 1,
+        "final_assessment_passed": true
+      },
+      "completion_rule": "Award unit completion only when both listening recordings, all three grammar sections, the reading passage, both speaking prompts, the writing task, and the final assessment meet their individual scoring thresholds.",
+      "xp_policy": {
+        "award_xp_only_after_threshold": true,
+        "no_xp_for_opening_or_viewing_content": true,
+        "no_xp_for_submitting_blank_answers": true,
+        "no_xp_for_failed_attempts": true,
+        "track_attempts_separately": true,
+        "track_each_skill_separately": true,
+        "xp_does_not_equal_cefr_proficiency": true
+      }
+    }
+  }
+}

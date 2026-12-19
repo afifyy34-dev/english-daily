@@ -1,0 +1,1609 @@
+{
+  "unit": 2,
+  "title": "Daily Routines & Time",
+  "objectives": [
+    "Describe a typical weekday and weekend routine using the present simple.",
+    "Talk about daily activities and the times they happen.",
+    "Ask and answer questions about routines using do and does.",
+    "Use time expressions, days of the week, and frequency adverbs.",
+    "Understand short conversations about schedules and daily habits.",
+    "Read a short text about someone's daily routine and identify key details.",
+    "Speak for 45–60 seconds about a typical day and write a connected paragraph."
+  ],
+  "words": [
+    {
+      "word": "routine",
+      "pos": "noun",
+      "meaning_ar": "روتين أو نظام يومي",
+      "synonym": "daily schedule",
+      "antonym": "",
+      "sentence": "My morning routine starts at seven.",
+      "emoji": "🔁"
+    },
+    {
+      "word": "wake up",
+      "pos": "phrasal verb",
+      "meaning_ar": "يستيقظ",
+      "synonym": "get up",
+      "antonym": "go to sleep",
+      "sentence": "I wake up at seven every morning.",
+      "emoji": "⏰"
+    },
+    {
+      "word": "get up",
+      "pos": "phrasal verb",
+      "meaning_ar": "ينهض من السرير",
+      "synonym": "rise",
+      "antonym": "lie down",
+      "sentence": "I get up ten minutes after I wake up.",
+      "emoji": "🛏️"
+    },
+    {
+      "word": "brush",
+      "pos": "verb",
+      "meaning_ar": "ينظف بالفرشاة",
+      "synonym": "clean",
+      "antonym": "",
+      "sentence": "I brush my teeth after breakfast.",
+      "emoji": "🪥"
+    },
+    {
+      "word": "shower",
+      "pos": "noun/verb",
+      "meaning_ar": "دُش أو يستحم",
+      "synonym": "wash",
+      "antonym": "",
+      "sentence": "I take a shower before work.",
+      "emoji": "🚿"
+    },
+    {
+      "word": "get dressed",
+      "pos": "phrasal verb",
+      "meaning_ar": "يرتدي ملابسه",
+      "synonym": "put on clothes",
+      "antonym": "get undressed",
+      "sentence": "I get dressed before I leave home.",
+      "emoji": "👕"
+    },
+    {
+      "word": "breakfast",
+      "pos": "noun",
+      "meaning_ar": "وجبة الإفطار",
+      "synonym": "morning meal",
+      "antonym": "",
+      "sentence": "I have breakfast at eight o'clock.",
+      "emoji": "🍳"
+    },
+    {
+      "word": "leave",
+      "pos": "verb",
+      "meaning_ar": "يغادر أو يترك",
+      "synonym": "depart",
+      "antonym": "arrive",
+      "sentence": "I leave home at eight thirty.",
+      "emoji": "🚪"
+    },
+    {
+      "word": "commute",
+      "pos": "verb",
+      "meaning_ar": "يتنقل يوميًا بين البيت والعمل",
+      "synonym": "travel to work",
+      "antonym": "work from home",
+      "sentence": "I commute to work by bus.",
+      "emoji": "🚌"
+    },
+    {
+      "word": "arrive",
+      "pos": "verb",
+      "meaning_ar": "يصل",
+      "synonym": "reach",
+      "antonym": "leave",
+      "sentence": "I arrive at work at nine.",
+      "emoji": "📍"
+    },
+    {
+      "word": "start",
+      "pos": "verb",
+      "meaning_ar": "يبدأ",
+      "synonym": "begin",
+      "antonym": "finish",
+      "sentence": "My shift starts at nine in the morning.",
+      "emoji": "▶️"
+    },
+    {
+      "word": "finish",
+      "pos": "verb",
+      "meaning_ar": "ينتهي أو يُنهي",
+      "synonym": "end",
+      "antonym": "start",
+      "sentence": "I finish work at five.",
+      "emoji": "🏁"
+    },
+    {
+      "word": "shift",
+      "pos": "noun",
+      "meaning_ar": "وردية عمل",
+      "synonym": "work period",
+      "antonym": "",
+      "sentence": "I have an evening shift today.",
+      "emoji": "🕒"
+    },
+    {
+      "word": "break",
+      "pos": "noun",
+      "meaning_ar": "استراحة",
+      "synonym": "rest",
+      "antonym": "work",
+      "sentence": "I take a short break at noon.",
+      "emoji": "☕"
+    },
+    {
+      "word": "lunch",
+      "pos": "noun",
+      "meaning_ar": "وجبة الغداء",
+      "synonym": "midday meal",
+      "antonym": "",
+      "sentence": "I usually have lunch at two.",
+      "emoji": "🥗"
+    },
+    {
+      "word": "return",
+      "pos": "verb",
+      "meaning_ar": "يعود",
+      "synonym": "come back",
+      "antonym": "leave",
+      "sentence": "I return home after work.",
+      "emoji": "↩️"
+    },
+    {
+      "word": "relax",
+      "pos": "verb",
+      "meaning_ar": "يسترخي",
+      "synonym": "rest",
+      "antonym": "work",
+      "sentence": "I relax for an hour in the evening.",
+      "emoji": "🛋️"
+    },
+    {
+      "word": "exercise",
+      "pos": "verb/noun",
+      "meaning_ar": "يمارس الرياضة أو تمرين",
+      "synonym": "work out",
+      "antonym": "rest",
+      "sentence": "I exercise three times a week.",
+      "emoji": "🏃"
+    },
+    {
+      "word": "usually",
+      "pos": "adverb",
+      "meaning_ar": "عادةً",
+      "synonym": "normally",
+      "antonym": "rarely",
+      "sentence": "I usually drink coffee in the morning.",
+      "emoji": "🔄"
+    },
+    {
+      "word": "sometimes",
+      "pos": "adverb",
+      "meaning_ar": "أحيانًا",
+      "synonym": "occasionally",
+      "antonym": "always",
+      "sentence": "I sometimes walk to work.",
+      "emoji": "🎲"
+    },
+    {
+      "word": "never",
+      "pos": "adverb",
+      "meaning_ar": "أبدًا",
+      "synonym": "not ever",
+      "antonym": "always",
+      "sentence": "I never go to bed very late on weekdays.",
+      "emoji": "🚫"
+    },
+    {
+      "word": "early",
+      "pos": "adverb/adjective",
+      "meaning_ar": "مبكرًا أو مبكر",
+      "synonym": "before time",
+      "antonym": "late",
+      "sentence": "I get up early on workdays.",
+      "emoji": "🌅"
+    },
+    {
+      "word": "late",
+      "pos": "adverb/adjective",
+      "meaning_ar": "متأخرًا أو متأخر",
+      "synonym": "behind time",
+      "antonym": "early",
+      "sentence": "I do not like arriving late.",
+      "emoji": "⌛"
+    },
+    {
+      "word": "weekday",
+      "pos": "noun",
+      "meaning_ar": "يوم من أيام العمل",
+      "synonym": "working day",
+      "antonym": "weekend",
+      "sentence": "I work five days a week on weekdays.",
+      "emoji": "📅"
+    },
+    {
+      "word": "weekend",
+      "pos": "noun",
+      "meaning_ar": "عطلة نهاية الأسبوع",
+      "synonym": "days off",
+      "antonym": "weekday",
+      "sentence": "I visit my friends at the weekend.",
+      "emoji": "🎉"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Present Simple: Positive and Negative",
+      "explanation": "Use the present simple for routines and habits. With I, you, we, and they, use the base verb: I work. With he, she, and it, usually add -s or -es: She works; he watches. For negatives, use do not (don't) with I, you, we, and they, and does not (doesn't) with he, she, and it. After doesn't, use the base verb: He doesn't work, not He doesn't works.",
+      "examples": [
+        "I wake up at seven every day.",
+        "She starts work at nine.",
+        "We don't have lunch at home.",
+        "He doesn't work on Fridays.",
+        "They usually take the bus."
+      ],
+      "exercises": [
+        {
+          "id": "U2-G1-E1",
+          "type": "multiple_choice",
+          "question": "I ___ up at seven every morning.",
+          "options": [
+            "wake",
+            "wakes",
+            "waking",
+            "am wake"
+          ],
+          "answer": "wake"
+        },
+        {
+          "id": "U2-G1-E2",
+          "type": "multiple_choice",
+          "question": "Mona ___ breakfast at eight.",
+          "options": [
+            "have",
+            "haves",
+            "has",
+            "having"
+          ],
+          "answer": "has"
+        },
+        {
+          "id": "U2-G1-E3",
+          "type": "multiple_choice",
+          "question": "He ___ work on Sundays.",
+          "options": [
+            "don't",
+            "doesn't",
+            "isn't",
+            "aren't"
+          ],
+          "answer": "doesn't"
+        },
+        {
+          "id": "U2-G1-E4",
+          "type": "fill_blank",
+          "question": "They ___ (finish) work at five.",
+          "options": [],
+          "answer": "finish"
+        },
+        {
+          "id": "U2-G1-E5",
+          "type": "fill_blank",
+          "question": "My brother doesn't ___ (drink) coffee at night.",
+          "options": [],
+          "answer": "drink"
+        }
+      ]
+    },
+    {
+      "title": "Present Simple Questions: Do and Does",
+      "explanation": "Use do or does to ask about routines. Use do with I, you, we, and they; use does with he, she, and it. Put do/does before the subject, followed by the base verb: Do you work? Does she study? Short answers are Yes, I do / No, I don't and Yes, she does / No, she doesn't. Do not add -s to the main verb after does.",
+      "examples": [
+        "Do you work every day?",
+        "Does he get up early?",
+        "What time do you start work?",
+        "Where does she have lunch?",
+        "Do they exercise at the weekend?"
+      ],
+      "exercises": [
+        {
+          "id": "U2-G2-E1",
+          "type": "multiple_choice",
+          "question": "___ you work on Saturdays?",
+          "options": [
+            "Do",
+            "Does",
+            "Are",
+            "Is"
+          ],
+          "answer": "Do"
+        },
+        {
+          "id": "U2-G2-E2",
+          "type": "multiple_choice",
+          "question": "What time ___ your shift start?",
+          "options": [
+            "do",
+            "does",
+            "is",
+            "are"
+          ],
+          "answer": "does"
+        },
+        {
+          "id": "U2-G2-E3",
+          "type": "multiple_choice",
+          "question": "Does Ali ___ coffee in the morning?",
+          "options": [
+            "drinks",
+            "drinking",
+            "drink",
+            "to drink"
+          ],
+          "answer": "drink"
+        },
+        {
+          "id": "U2-G2-E4",
+          "type": "fill_blank",
+          "question": "___ she take the bus to work?",
+          "options": [],
+          "answer": "Does"
+        },
+        {
+          "id": "U2-G2-E5",
+          "type": "fill_blank",
+          "question": "Where ___ they have lunch?",
+          "options": [],
+          "answer": "do"
+        }
+      ]
+    },
+    {
+      "title": "Time Expressions and Frequency Adverbs",
+      "explanation": "Use at with clock times: at seven, at 8:30. Use in with parts of the day: in the morning, in the afternoon, in the evening. Use on with days: on Monday, on weekdays. Frequency adverbs describe how often something happens. Usually, often, sometimes, and never normally come before the main verb: I usually walk. With the verb be, they come after be: He is usually early.",
+      "examples": [
+        "I start work at nine.",
+        "She studies in the evening.",
+        "We relax on Fridays.",
+        "I usually have breakfast at home.",
+        "He is sometimes late."
+      ],
+      "exercises": [
+        {
+          "id": "U2-G3-E1",
+          "type": "multiple_choice",
+          "question": "I get up ___ 6:30.",
+          "options": [
+            "in",
+            "on",
+            "at",
+            "to"
+          ],
+          "answer": "at"
+        },
+        {
+          "id": "U2-G3-E2",
+          "type": "multiple_choice",
+          "question": "She exercises ___ the evening.",
+          "options": [
+            "at",
+            "in",
+            "on",
+            "for"
+          ],
+          "answer": "in"
+        },
+        {
+          "id": "U2-G3-E3",
+          "type": "multiple_choice",
+          "question": "We visit our family ___ Fridays.",
+          "options": [
+            "at",
+            "in",
+            "on",
+            "by"
+          ],
+          "answer": "on"
+        },
+        {
+          "id": "U2-G3-E4",
+          "type": "fill_blank",
+          "question": "I ___ (usually) drink tea after lunch. Put the adverb in the correct place: I ___ drink tea after lunch.",
+          "options": [],
+          "answer": "usually"
+        },
+        {
+          "id": "U2-G3-E5",
+          "type": "multiple_choice",
+          "question": "Choose the correct sentence.",
+          "options": [
+            "He is never late.",
+            "He never is late.",
+            "Never he is late.",
+            "He late is never."
+          ],
+          "answer": "He is never late."
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "id": "U2-L1",
+      "title": "A Busy Workday",
+      "script": "Mariam: What time do you usually wake up, Omar?\nOmar: I usually wake up at six thirty. I get up, take a shower, and have breakfast.\nMariam: What time do you leave home?\nOmar: I leave at eight and take the bus. I arrive at work at eight forty-five.\nMariam: When does your shift start?\nOmar: It starts at nine. I have a short break at eleven, and I have lunch at two.\nMariam: What time do you finish?\nOmar: I finish at five thirty. I return home at about six thirty and relax in the evening.",
+      "questions": [
+        {
+          "id": "U2-L1-Q1",
+          "type": "multiple_choice",
+          "question": "What time does Omar usually wake up?",
+          "options": [
+            "6:00",
+            "6:30",
+            "7:00",
+            "7:30"
+          ],
+          "answer": "6:30"
+        },
+        {
+          "id": "U2-L1-Q2",
+          "type": "multiple_choice",
+          "question": "How does Omar travel to work?",
+          "options": [
+            "By car",
+            "By train",
+            "By bus",
+            "On foot"
+          ],
+          "answer": "By bus"
+        },
+        {
+          "id": "U2-L1-Q3",
+          "type": "multiple_choice",
+          "question": "What time does his shift start?",
+          "options": [
+            "8:45",
+            "9:00",
+            "9:30",
+            "10:00"
+          ],
+          "answer": "9:00"
+        },
+        {
+          "id": "U2-L1-Q4",
+          "type": "multiple_choice",
+          "question": "When does Omar have lunch?",
+          "options": [
+            "At eleven",
+            "At twelve",
+            "At one",
+            "At two"
+          ],
+          "answer": "At two"
+        },
+        {
+          "id": "U2-L1-Q5",
+          "type": "multiple_choice",
+          "question": "What time does Omar finish work?",
+          "options": [
+            "4:30",
+            "5:00",
+            "5:30",
+            "6:30"
+          ],
+          "answer": "5:30"
+        }
+      ]
+    },
+    {
+      "id": "U2-L2",
+      "title": "Weekday and Weekend Habits",
+      "script": "Nadia: Do you have the same routine every day, Samir?\nSamir: No, my weekdays are different from my weekends. On weekdays, I get up early and go to work.\nNadia: What do you do after work?\nSamir: I usually return home, have dinner, and study English for thirty minutes. I sometimes exercise, too.\nNadia: What about the weekend?\nSamir: I don't work on Friday. I usually wake up later, visit my parents, and meet my friends. I never study late at night because I like to sleep early.\nNadia: That sounds like a good balance!",
+      "questions": [
+        {
+          "id": "U2-L2-Q1",
+          "type": "multiple_choice",
+          "question": "Are Samir's weekday and weekend routines the same?",
+          "options": [
+            "Yes, they are.",
+            "No, they are different.",
+            "He has no routine.",
+            "The conversation doesn't say."
+          ],
+          "answer": "No, they are different."
+        },
+        {
+          "id": "U2-L2-Q2",
+          "type": "multiple_choice",
+          "question": "What does Samir usually do after work?",
+          "options": [
+            "He goes shopping.",
+            "He returns home, has dinner, and studies English.",
+            "He visits his parents.",
+            "He watches football at a café."
+          ],
+          "answer": "He returns home, has dinner, and studies English."
+        },
+        {
+          "id": "U2-L2-Q3",
+          "type": "multiple_choice",
+          "question": "How long does Samir study English?",
+          "options": [
+            "Fifteen minutes",
+            "Thirty minutes",
+            "One hour",
+            "Two hours"
+          ],
+          "answer": "Thirty minutes"
+        },
+        {
+          "id": "U2-L2-Q4",
+          "type": "multiple_choice",
+          "question": "Which day does Samir not work?",
+          "options": [
+            "Monday",
+            "Wednesday",
+            "Friday",
+            "Sunday"
+          ],
+          "answer": "Friday"
+        },
+        {
+          "id": "U2-L2-Q5",
+          "type": "multiple_choice",
+          "question": "Why does Samir never study late at night?",
+          "options": [
+            "He has no books.",
+            "He likes to sleep early.",
+            "He works at night.",
+            "He studies in the morning only."
+          ],
+          "answer": "He likes to sleep early."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "U2-R1",
+      "title": "A Typical Day for Youssef",
+      "text": "My name is Youssef, and I work in customer service. On weekdays, I usually wake up at seven in the morning. I get up, brush my teeth, take a shower, and get dressed. I have breakfast at seven thirty, and I leave home at eight fifteen. I commute to work by bus and arrive at eight forty-five. My shift starts at nine. I take a short break at eleven thirty and have lunch at two o'clock. I finish work at five and return home at six. In the evening, I relax, have dinner with my family, and study English for one hour. I sometimes watch a film before bed. I usually go to sleep at eleven. At the weekend, I don't work. I wake up later, exercise, and visit my friends. I enjoy having a different routine on my days off.",
+      "questions": [
+        {
+          "id": "U2-R1-Q1",
+          "type": "multiple_choice",
+          "question": "What is Youssef's job?",
+          "options": [
+            "Teacher",
+            "Customer service worker",
+            "Doctor",
+            "Bus driver"
+          ],
+          "answer": "Customer service worker"
+        },
+        {
+          "id": "U2-R1-Q2",
+          "type": "multiple_choice",
+          "question": "What time does Youssef usually wake up on weekdays?",
+          "options": [
+            "6:00",
+            "6:30",
+            "7:00",
+            "7:30"
+          ],
+          "answer": "7:00"
+        },
+        {
+          "id": "U2-R1-Q3",
+          "type": "multiple_choice",
+          "question": "How does Youssef commute to work?",
+          "options": [
+            "By bus",
+            "By car",
+            "By train",
+            "On foot"
+          ],
+          "answer": "By bus"
+        },
+        {
+          "id": "U2-R1-Q4",
+          "type": "multiple_choice",
+          "question": "What time does his shift start?",
+          "options": [
+            "8:15",
+            "8:45",
+            "9:00",
+            "9:30"
+          ],
+          "answer": "9:00"
+        },
+        {
+          "id": "U2-R1-Q5",
+          "type": "multiple_choice",
+          "question": "What does Youssef do in the evening?",
+          "options": [
+            "He studies English for one hour.",
+            "He goes to university.",
+            "He works another shift.",
+            "He visits his friends every evening."
+          ],
+          "answer": "He studies English for one hour."
+        },
+        {
+          "id": "U2-R1-Q6",
+          "type": "multiple_choice",
+          "question": "What does Youssef do at the weekend?",
+          "options": [
+            "He works every day.",
+            "He wakes up later and visits friends.",
+            "He starts work at nine.",
+            "He never exercises."
+          ],
+          "answer": "He wakes up later and visits friends."
+        }
+      ]
+    }
+  ],
+  "speaking": [
+    {
+      "id": "U2-S1",
+      "prompt": "Describe your typical weekday from the time you wake up until you go to sleep. Include at least six activities, the times they happen, your work or study schedule, and one evening activity. Speak in complete sentences.",
+      "target_seconds": 60,
+      "key_phrases": [
+        "I usually wake up at",
+        "I get up",
+        "I have breakfast",
+        "I leave home at",
+        "I arrive at",
+        "My shift starts at",
+        "I finish work at",
+        "In the evening",
+        "I go to bed at"
+      ]
+    },
+    {
+      "id": "U2-S2",
+      "prompt": "Compare your weekday routine with your weekend routine. Explain at least two things you do on weekdays and two things you do at the weekend. Use frequency adverbs such as usually, sometimes, and never.",
+      "target_seconds": 50,
+      "key_phrases": [
+        "On weekdays",
+        "At the weekend",
+        "I usually",
+        "I sometimes",
+        "I never",
+        "I don't work",
+        "My routine is different"
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "U2-W1",
+      "prompt": "Write a paragraph about your daily routine. Describe your morning, work or study day, evening, and bedtime. Include at least six daily activities, at least three specific times, and how often you do at least two activities. Use the present simple and time expressions.",
+      "min_words": 80
+    }
+  ],
+  "assessment": [
+    {
+      "id": "U2-A1",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "She wake up at six.",
+        "She wakes up at six.",
+        "She waking up at six.",
+        "She is wake up at six."
+      ],
+      "answer": "She wakes up at six."
+    },
+    {
+      "id": "U2-A2",
+      "question": "My parents ___ work on Fridays.",
+      "options": [
+        "doesn't",
+        "isn't",
+        "don't",
+        "aren't"
+      ],
+      "answer": "don't"
+    },
+    {
+      "id": "U2-A3",
+      "question": "___ your brother exercise every day?",
+      "options": [
+        "Do",
+        "Does",
+        "Is",
+        "Are"
+      ],
+      "answer": "Does"
+    },
+    {
+      "id": "U2-A4",
+      "question": "I start work ___ 8:30.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "for"
+      ],
+      "answer": "at"
+    },
+    {
+      "id": "U2-A5",
+      "question": "We usually have dinner ___ the evening.",
+      "options": [
+        "at",
+        "in",
+        "on",
+        "to"
+      ],
+      "answer": "in"
+    },
+    {
+      "id": "U2-A6",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "He doesn't drinks coffee.",
+        "He don't drink coffee.",
+        "He doesn't drink coffee.",
+        "He not drink coffee."
+      ],
+      "answer": "He doesn't drink coffee."
+    },
+    {
+      "id": "U2-A7",
+      "question": "Which word means 'أحيانًا'?",
+      "options": [
+        "Always",
+        "Never",
+        "Sometimes",
+        "Usually"
+      ],
+      "answer": "Sometimes"
+    },
+    {
+      "id": "U2-A8",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "I usually get up early.",
+        "I get usually up early.",
+        "Usually I am get up early.",
+        "I get up usually early every."
+      ],
+      "answer": "I usually get up early."
+    },
+    {
+      "id": "U2-A9",
+      "question": "Which expression is correct?",
+      "options": [
+        "on the morning",
+        "at the morning",
+        "in the morning",
+        "to the morning"
+      ],
+      "answer": "in the morning"
+    },
+    {
+      "id": "U2-A10",
+      "question": "Choose the correct question about a daily routine.",
+      "options": [
+        "What time does she start work?",
+        "What time she does start work?",
+        "What time do she starts work?",
+        "What time is she start work?"
+      ],
+      "answer": "What time does she start work?"
+    }
+  ],
+  "scoring": {
+    "normalization": {
+      "text_answers": {
+        "trim_whitespace": true,
+        "lowercase": true,
+        "collapse_repeated_whitespace": true,
+        "remove_terminal_punctuation": true,
+        "normalize_apostrophes": true,
+        "ignore_case": true,
+        "accepted_answers_are_explicit_only": true,
+        "fuzzy_matching": false
+      },
+      "multiple_choice": {
+        "comparison": "exact_option_value_after_trim_and_case_normalization"
+      },
+      "word_count": {
+        "method": "split_on_whitespace_after_removing_standalone_punctuation",
+        "ignore_tokens": [
+          "um",
+          "uh",
+          "erm",
+          "ah"
+        ]
+      }
+    },
+    "listening": [
+      {
+        "recording_id": "U2-L1",
+        "question_ids": [
+          "U2-L1-Q1",
+          "U2-L1-Q2",
+          "U2-L1-Q3",
+          "U2-L1-Q4",
+          "U2-L1-Q5"
+        ],
+        "correct_answers": {
+          "U2-L1-Q1": [
+            "6:30"
+          ],
+          "U2-L1-Q2": [
+            "By bus"
+          ],
+          "U2-L1-Q3": [
+            "9:00"
+          ],
+          "U2-L1-Q4": [
+            "At two"
+          ],
+          "U2-L1-Q5": [
+            "5:30"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "recording_id": "U2-L2",
+        "question_ids": [
+          "U2-L2-Q1",
+          "U2-L2-Q2",
+          "U2-L2-Q3",
+          "U2-L2-Q4",
+          "U2-L2-Q5"
+        ],
+        "correct_answers": {
+          "U2-L2-Q1": [
+            "No, they are different."
+          ],
+          "U2-L2-Q2": [
+            "He returns home, has dinner, and studies English."
+          ],
+          "U2-L2-Q3": [
+            "Thirty minutes"
+          ],
+          "U2-L2-Q4": [
+            "Friday"
+          ],
+          "U2-L2-Q5": [
+            "He likes to sleep early."
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "exercise_ids": [
+          "U2-G1-E1",
+          "U2-G1-E2",
+          "U2-G1-E3",
+          "U2-G1-E4",
+          "U2-G1-E5"
+        ],
+        "correct_answers": {
+          "U2-G1-E1": [
+            "wake"
+          ],
+          "U2-G1-E2": [
+            "has"
+          ],
+          "U2-G1-E3": [
+            "doesn't"
+          ],
+          "U2-G1-E4": [
+            "finish"
+          ],
+          "U2-G1-E5": [
+            "drink"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U2-G2-E1",
+          "U2-G2-E2",
+          "U2-G2-E3",
+          "U2-G2-E4",
+          "U2-G2-E5"
+        ],
+        "correct_answers": {
+          "U2-G2-E1": [
+            "Do"
+          ],
+          "U2-G2-E2": [
+            "does"
+          ],
+          "U2-G2-E3": [
+            "drink"
+          ],
+          "U2-G2-E4": [
+            "Does"
+          ],
+          "U2-G2-E5": [
+            "do"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U2-G3-E1",
+          "U2-G3-E2",
+          "U2-G3-E3",
+          "U2-G3-E4",
+          "U2-G3-E5"
+        ],
+        "correct_answers": {
+          "U2-G3-E1": [
+            "at"
+          ],
+          "U2-G3-E2": [
+            "in"
+          ],
+          "U2-G3-E3": [
+            "on"
+          ],
+          "U2-G3-E4": [
+            "usually"
+          ],
+          "U2-G3-E5": [
+            "He is never late."
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "speaking": [
+      {
+        "prompt_id": "U2-S1",
+        "required_elements": [
+          {
+            "element": "morning_routine",
+            "phrase_groups": [
+              [
+                "wake up",
+                "get up"
+              ],
+              [
+                "brush my teeth",
+                "take a shower",
+                "get dressed",
+                "have breakfast"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "departure_or_commute",
+            "phrase_groups": [
+              [
+                "leave home",
+                "leave for work",
+                "commute to work",
+                "go to work"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "work_or_study_schedule",
+            "phrase_groups": [
+              [
+                "start work",
+                "shift starts",
+                "start studying",
+                "classes start"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "finishing_time",
+            "phrase_groups": [
+              [
+                "finish work",
+                "finish studying",
+                "get home",
+                "return home"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "evening_activity",
+            "phrase_groups": [
+              [
+                "in the evening",
+                "after work",
+                "have dinner",
+                "study English",
+                "relax",
+                "watch tv",
+                "watch a film"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "time_details",
+            "phrase_groups": [
+              [
+                "at six",
+                "at seven",
+                "at eight",
+                "at nine",
+                "at ten",
+                "at eleven",
+                "at twelve",
+                "at one",
+                "at two",
+                "at three",
+                "at four",
+                "at five",
+                "at six thirty",
+                "at seven thirty",
+                "at eight thirty",
+                "at nine thirty",
+                "at 6:00",
+                "at 7:00",
+                "at 8:00",
+                "at 9:00",
+                "at 10:00"
+              ]
+            ],
+            "minimum_matches": 3
+          }
+        ],
+        "minimum_required_elements": 6,
+        "minimum_intelligible_words": 55,
+        "required_phrase_groups": [
+          [
+            "i usually",
+            "i often",
+            "i sometimes",
+            "i always"
+          ],
+          [
+            "at"
+          ]
+        ],
+        "fail_conditions": [
+          "ASR transcript is empty or contains fewer than 55 intelligible words.",
+          "Fewer than 6 required elements are detected.",
+          "Fewer than 3 time expressions are detected.",
+          "No frequency adverb is detected.",
+          "More than 50 percent of transcript tokens are repetitions of the same single content word."
+        ],
+        "xp_rule": {
+          "award_xp_if": "word_count >= 55 AND detected_required_elements >= 6 AND time_expression_count >= 3 AND frequency_adverb_detected AND repetition_ratio <= 0.5",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech-to-text phrase detection, word count, and time-expression count.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Accent",
+            "Natural fluency",
+            "Full grammatical accuracy"
+          ],
+          "closest_checkable_proxy": "Use ASR transcript and recording duration. If ASR confidence exists, require mean confidence >= 0.65; otherwise transcript matching is not proof of pronunciation."
+        }
+      },
+      {
+        "prompt_id": "U2-S2",
+        "required_elements": [
+          {
+            "element": "weekday_routine",
+            "phrase_groups": [
+              [
+                "on weekdays",
+                "during the week",
+                "from sunday to thursday"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "weekend_routine",
+            "phrase_groups": [
+              [
+                "at the weekend",
+                "on the weekend",
+                "on fridays",
+                "on friday"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "weekday_activity",
+            "phrase_groups": [
+              [
+                "go to work",
+                "start work",
+                "study",
+                "have classes",
+                "commute to work"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "weekend_activity",
+            "phrase_groups": [
+              [
+                "visit my family",
+                "visit my friends",
+                "meet my friends",
+                "relax",
+                "exercise",
+                "wake up later"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "frequency_adverbs",
+            "phrase_groups": [
+              [
+                "usually",
+                "sometimes",
+                "never",
+                "often",
+                "always"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "contrast",
+            "phrase_groups": [
+              [
+                "different",
+                "but",
+                "while",
+                "whereas"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 5,
+        "minimum_intelligible_words": 45,
+        "required_phrase_groups": [
+          [
+            "on weekdays",
+            "during the week"
+          ],
+          [
+            "at the weekend",
+            "on the weekend",
+            "on friday",
+            "on fridays"
+          ],
+          [
+            "usually",
+            "sometimes",
+            "never",
+            "often",
+            "always"
+          ]
+        ],
+        "fail_conditions": [
+          "ASR transcript is empty or contains fewer than 45 intelligible words.",
+          "Fewer than 5 required elements are detected.",
+          "Either weekday or weekend phrase group is missing.",
+          "Fewer than 2 frequency adverbs are detected.",
+          "More than 50 percent of transcript tokens are repetitions of the same single content word."
+        ],
+        "xp_rule": {
+          "award_xp_if": "word_count >= 45 AND detected_required_elements >= 5 AND weekday_weekend_groups_matched AND frequency_adverb_count >= 2 AND repetition_ratio <= 0.5",
+          "xp": 20,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech-to-text phrase detection and word count.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Accent",
+            "Natural fluency"
+          ],
+          "closest_checkable_proxy": "Use ASR transcript and recording duration. If ASR confidence exists, require mean confidence >= 0.65; otherwise transcript matching is not proof of pronunciation."
+        }
+      }
+    ],
+    "writing": [
+      {
+        "task_id": "U2-W1",
+        "minimum_words": 80,
+        "minimum_sentences": 8,
+        "maximum_identical_sentences": 1,
+        "required_elements": [
+          {
+            "element": "morning_routine",
+            "phrase_groups": [
+              [
+                "wake up",
+                "get up"
+              ],
+              [
+                "have breakfast",
+                "take a shower",
+                "brush my teeth",
+                "get dressed"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "work_or_study",
+            "phrase_groups": [
+              [
+                "go to work",
+                "work",
+                "study",
+                "go to university",
+                "attend classes"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "time_details",
+            "phrase_groups": [
+              [
+                "at six",
+                "at seven",
+                "at eight",
+                "at nine",
+                "at ten",
+                "at eleven",
+                "at twelve",
+                "at one",
+                "at two",
+                "at three",
+                "at four",
+                "at five",
+                "at six thirty",
+                "at seven thirty",
+                "at eight thirty",
+                "at nine thirty",
+                "at 6:00",
+                "at 7:00",
+                "at 8:00",
+                "at 9:00",
+                "at 10:00"
+              ]
+            ],
+            "minimum_matches": 3
+          },
+          {
+            "element": "evening_routine",
+            "phrase_groups": [
+              [
+                "in the evening",
+                "after work",
+                "have dinner",
+                "relax",
+                "study English",
+                "watch a film"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "bedtime",
+            "phrase_groups": [
+              [
+                "go to bed",
+                "go to sleep",
+                "before bed"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "frequency",
+            "phrase_groups": [
+              [
+                "usually",
+                "sometimes",
+                "often",
+                "never",
+                "always"
+              ]
+            ],
+            "minimum_matches": 2
+          }
+        ],
+        "minimum_required_elements": 6,
+        "required_vocabulary": [
+          "routine",
+          "wake up",
+          "get up",
+          "breakfast",
+          "leave",
+          "commute",
+          "arrive",
+          "start",
+          "finish",
+          "shift",
+          "break",
+          "lunch",
+          "return",
+          "relax",
+          "exercise",
+          "usually",
+          "sometimes",
+          "never",
+          "early",
+          "late",
+          "weekday",
+          "weekend"
+        ],
+        "minimum_required_vocabulary_count": 6,
+        "required_grammar_patterns": [
+          {
+            "pattern_id": "present_simple_first_person",
+            "accepted_patterns": [
+              "i wake",
+              "i get",
+              "i have",
+              "i leave",
+              "i go",
+              "i start",
+              "i finish",
+              "i return",
+              "i relax",
+              "i study",
+              "i work"
+            ],
+            "minimum_matches": 4
+          },
+          {
+            "pattern_id": "frequency_adverb",
+            "accepted_patterns": [
+              "i usually",
+              "i sometimes",
+              "i often",
+              "i never",
+              "i always"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "pattern_id": "time_preposition",
+            "accepted_patterns": [
+              "at 6",
+              "at 7",
+              "at 8",
+              "at 9",
+              "at 10",
+              "at 11",
+              "at 12",
+              "in the morning",
+              "in the afternoon",
+              "in the evening",
+              "at night",
+              "on monday",
+              "on friday",
+              "on weekdays",
+              "at the weekend"
+            ],
+            "minimum_matches": 3
+          }
+        ],
+        "structure_checklist": [
+          {
+            "element": "opening",
+            "accepted_patterns": [
+              "my name is",
+              "my daily routine",
+              "on weekdays"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "morning",
+            "required_element": "morning_routine"
+          },
+          {
+            "element": "daytime",
+            "required_element": "work_or_study"
+          },
+          {
+            "element": "evening_and_bedtime",
+            "required_elements": [
+              "evening_routine",
+              "bedtime"
+            ]
+          }
+        ],
+        "fail_conditions": [
+          "Text is empty or contains fewer than 80 words.",
+          "Text contains fewer than 8 detectable sentences.",
+          "Fewer than 6 required elements are detected.",
+          "Fewer than 6 distinct required vocabulary items are detected.",
+          "Fewer than 4 present-simple first-person patterns are detected.",
+          "Fewer than 2 frequency-adverb patterns are detected.",
+          "Fewer than 3 time-expression patterns are detected.",
+          "Opening phrase group is missing.",
+          "Two or more sentences are identical after normalization.",
+          "More than 50 percent of the text is an exact continuous copy of the task prompt."
+        ],
+        "xp_rule": {
+          "award_xp_if": "word_count >= 80 AND sentence_count >= 8 AND detected_required_elements >= 6 AND distinct_required_vocabulary_count >= 6 AND present_simple_matches >= 4 AND frequency_adverb_matches >= 2 AND time_expression_matches >= 3 AND opening_detected AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Keyword and phrase matching, sentence-boundary counting, and vocabulary counting.",
+          "not_automatically_assessed": [
+            "Full grammatical accuracy",
+            "Natural paragraph flow",
+            "Factual accuracy of the routine"
+          ],
+          "closest_checkable_proxy": "Evaluate only the explicit checklist and patterns; do not label the entire paragraph grammatically correct based on checklist completion."
+        }
+      }
+    ],
+    "reading": [
+      {
+        "passage_id": "U2-R1",
+        "question_ids": [
+          "U2-R1-Q1",
+          "U2-R1-Q2",
+          "U2-R1-Q3",
+          "U2-R1-Q4",
+          "U2-R1-Q5",
+          "U2-R1-Q6"
+        ],
+        "correct_answers": {
+          "U2-R1-Q1": [
+            "Customer service worker"
+          ],
+          "U2-R1-Q2": [
+            "7:00"
+          ],
+          "U2-R1-Q3": [
+            "By bus"
+          ],
+          "U2-R1-Q4": [
+            "9:00"
+          ],
+          "U2-R1-Q5": [
+            "He studies English for one hour."
+          ],
+          "U2-R1-Q6": [
+            "He wakes up later and visits friends."
+          ]
+        },
+        "min_correct": 5,
+        "total_questions": 6,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 5",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "assessment": {
+      "question_ids": [
+        "U2-A1",
+        "U2-A2",
+        "U2-A3",
+        "U2-A4",
+        "U2-A5",
+        "U2-A6",
+        "U2-A7",
+        "U2-A8",
+        "U2-A9",
+        "U2-A10"
+      ],
+      "correct_answers": {
+        "U2-A1": [
+          "She wakes up at six."
+        ],
+        "U2-A2": [
+          "don't"
+        ],
+        "U2-A3": [
+          "Does"
+        ],
+        "U2-A4": [
+          "at"
+        ],
+        "U2-A5": [
+          "in"
+        ],
+        "U2-A6": [
+          "He doesn't drink coffee."
+        ],
+        "U2-A7": [
+          "Sometimes"
+        ],
+        "U2-A8": [
+          "I usually get up early."
+        ],
+        "U2-A9": [
+          "in the morning"
+        ],
+        "U2-A10": [
+          "What time does she start work?"
+        ]
+      },
+      "min_correct": 8,
+      "total_questions": 10,
+      "xp_rule": {
+        "award_xp_if": "correct_count >= 8",
+        "xp": 30,
+        "no_xp_if_below_threshold": true
+      }
+    },
+    "unit_completion": {
+      "required_activity_thresholds": {
+        "listening_recordings_passed": 2,
+        "grammar_sections_passed": 3,
+        "reading_passed": true,
+        "speaking_prompts_passed": 2,
+        "writing_tasks_passed": 1,
+        "final_assessment_passed": true
+      },
+      "completion_rule": "Award unit completion only when both listening recordings, all three grammar sections, the reading passage, both speaking prompts, the writing task, and the final assessment meet their individual scoring thresholds.",
+      "xp_policy": {
+        "award_xp_only_after_threshold": true,
+        "no_xp_for_opening_or_viewing_content": true,
+        "no_xp_for_submitting_blank_answers": true,
+        "no_xp_for_failed_attempts": true,
+        "track_attempts_separately": true,
+        "track_each_skill_separately": true,
+        "xp_does_not_equal_cefr_proficiency": true
+      }
+    }
+  }
+}
