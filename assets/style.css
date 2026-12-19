@@ -271,3 +271,9 @@ html[data-theme="dark"] .sheet .in{background:var(--card)}
 html[data-theme="dark"] .seg2{background:transparent}
 html[data-theme="dark"] .seg2 button.on{background:rgba(47,168,148,.16);color:var(--teal)}
 .fcmedia .emoji{display:inline-block;width:auto}
+
+/* feedback button: compact circle in the top bar, never over content */
+.fbic{flex:0 0 auto;width:30px;height:30px;padding:0;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--teal);font-size:14px;line-height:1;display:grid;place-items:center}
+html[data-theme="dark"] .fbic{background:#162825;border-color:#26433d}
+.fab{display:none}
+body{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
