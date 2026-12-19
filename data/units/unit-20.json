@@ -75,12 +75,12 @@
       "emoji": "🔧"
     },
     {
-      "word": "thank",
+      "word": "appreciate",
       "pos": "verb",
-      "meaning_ar": "يشكر",
-      "synonym": "say thanks",
+      "meaning_ar": "يقدّر",
+      "synonym": "be grateful for",
       "antonym": "",
-      "sentence": "I thanked her for her help.",
+      "sentence": "I appreciated her help.",
       "emoji": "🙏"
     },
     {
@@ -174,31 +174,31 @@
       "emoji": "➖"
     },
     {
-      "word": "solution",
+      "word": "agreement",
       "pos": "noun",
-      "meaning_ar": "حل",
-      "synonym": "answer",
-      "antonym": "problem",
-      "sentence": "We found a solution together.",
-      "emoji": "🔑"
+      "meaning_ar": "اتفاق",
+      "synonym": "plan everyone accepts",
+      "antonym": "argument",
+      "sentence": "We reached an agreement together.",
+      "emoji": "🤝"
     },
     {
       "word": "problem",
       "pos": "noun",
       "meaning_ar": "مشكلة",
       "synonym": "issue",
-      "antonym": "solution",
+      "antonym": "agreement",
       "sentence": "The problem was small but important.",
       "emoji": "🧩"
     },
     {
-      "word": "skill",
+      "word": "quality",
       "pos": "noun",
-      "meaning_ar": "مهارة",
-      "synonym": "ability",
+      "meaning_ar": "صفة",
+      "synonym": "good feature",
       "antonym": "",
-      "sentence": "Listening is an important skill at work.",
-      "emoji": "🎯"
+      "sentence": "Listening is an important quality at work.",
+      "emoji": "💎"
     },
     {
       "word": "progress",
@@ -432,7 +432,7 @@
     {
       "id": "U20-L1",
       "title": "A Difficult Day",
-      "script": "Hassan: Sara, can we talk about the list you sent yesterday?\nSara: Of course. Was there a problem?\nHassan: Yes. Three numbers were wrong, and the total was too high.\nSara: I am sorry. I was very busy yesterday.\nHassan: I understand. Could you check the numbers again before you send the list?\nSara: Yes, of course. Would you like me to send it today?\nHassan: Tomorrow morning is fine. Thank you for listening.",
+      "script": "Hassan: Sara, can we talk about the list you sent yesterday?\nSara: Of course. Was there a problem?\nHassan: Yes. Three numbers were wrong, and the total was too high.\nSara: I am sorry. I was very busy yesterday.\nHassan: I understand. Could you check the numbers again before you send the list?\nSara: Yes, of course. Would you like me to send it today?\nHassan: Tomorrow morning is fine. I appreciate your help.",
       "questions": [
         {
           "id": "U20-L1-Q1",
@@ -499,7 +499,7 @@
     {
       "id": "U20-L2",
       "title": "Feedback for the Team",
-      "script": "Nadia: Good morning, Karim. Do you have five minutes?\nKarim: Yes, sure. Is something wrong?\nNadia: No, not wrong. I want to give you some feedback about the presentation. Your slides were clear and the audience liked the chart.\nKarim: Thank you.\nNadia: One small point: the last slide was very full, so people could not read it.\nKarim: I see. Would you mind showing me how to make it shorter?\nNadia: Of course. We can do it together this afternoon.\nKarim: That would be great. Thank you for your help.",
+      "script": "Nadia: Good morning, Karim. Do you have five minutes?\nKarim: Yes, sure. Is something wrong?\nNadia: No, not wrong. I want to give you some feedback about the presentation. Your slides were clear and the audience liked the chart.\nKarim: I appreciate it.\nNadia: One small point: the last slide was very full, so people could not read it.\nKarim: I see. Would you mind showing me how to make it shorter?\nNadia: Of course. We can do it together this afternoon.\nKarim: That would be great. I appreciate your help.",
       "questions": [
         {
           "id": "U20-L2-Q1",
@@ -568,7 +568,7 @@
     {
       "id": "U20-R1",
       "title": "Feedback That Helps",
-      "text": "Nadia leads a small team in a call centre. Every Friday she gives each person short feedback about their week. She always starts with something positive, because people listen better when they hear a good point first. Then she explains one problem clearly, and she asks a question so the person can think about a solution. Last week she spoke to Karim. His calls were fast and polite, but two customers said he spoke too quickly. Karim was not happy at first. However, he listened, and he asked Nadia to help him practise. They worked together for twenty minutes, and his next call was much better. Nadia says feedback is not a negative thing. It is a kind of support, and it helps the whole team make progress. Honest words, she says, are better than silent problems.",
+      "text": "Nadia leads a small team in a call centre. Every Friday she gives each person short feedback about their week. She always starts with something positive, because people listen better when they hear a good point first. Then she explains one problem clearly, and she asks a question so the person can think about an agreement. Last week she spoke to Karim. His calls were fast and polite, but two customers said he spoke too quickly. Karim was not happy at first. However, he listened, and he asked Nadia to help him practise. They worked together for twenty minutes, and his next call was much better. Nadia says feedback is not a negative thing. It is a kind of support, and it helps the whole team make progress. Honest words, she says, are better than silent problems.",
       "questions": [
         {
           "id": "U20-R1-Q1",
@@ -648,7 +648,7 @@
   "speaking": [
     {
       "id": "U20-S1",
-      "prompt": "Give feedback to a teammate about a small mistake. Say one good thing first, explain the problem, ask for a change politely with could or would, and say why it matters. Finish with a thank you.",
+      "prompt": "Give feedback to a teammate about a small mistake. Say one good thing first, explain the problem, ask for a change politely with could or would, and say why it matters. Finish with a I appreciate it.",
       "target_seconds": 60,
       "key_phrases": [
         "Good job on",
@@ -657,7 +657,7 @@
         "Could you",
         "Would you mind",
         "Because",
-        "Thank you"
+        "appreciate you"
       ]
     },
     {
@@ -669,7 +669,7 @@
         "My team",
         "I helped",
         "The problem was",
-        "We found a solution",
+        "we reached an agreement",
         "I learned"
       ]
     }
@@ -745,19 +745,19 @@
     {
       "id": "U20-A6",
       "type": "multiple_choice",
-      "question": "Which word means 'ملاحظات أو تقييم'?",
+      "question": "What do we call the comments a manager gives about your work?",
       "options": [
         "Feedback",
         "Advice",
         "Progress",
-        "Skill"
+        "Quality"
       ],
       "answer": "Feedback"
     },
     {
       "id": "U20-A7",
       "type": "multiple_choice",
-      "question": "Which word means 'فريق'?",
+      "question": "What do we call the group of people who work together?",
       "options": [
         "Team",
         "Teamwork",
@@ -1026,9 +1026,10 @@
             "element": "closing",
             "phrase_groups": [
               [
-                "thank you",
-                "thanks",
-                "i appreciate"
+                "i appreciate",
+                "i am grateful",
+                "i appreciate it",
+                "i appreciate your help"
               ]
             ],
             "minimum_matches": 1
@@ -1071,9 +1072,10 @@
           {
             "group_id": "closing",
             "accepted_patterns": [
-              "thank you",
-              "thanks",
-              "i appreciate"
+              "i appreciate",
+              "i am grateful",
+              "i appreciate it",
+              "i appreciate your help"
             ],
             "minimum_matches": 1
           }
@@ -1083,7 +1085,7 @@
           "No positive point is detected.",
           "No polite request with could or would is detected.",
           "No reason with because, so or that is why is detected.",
-          "No closing thank you is detected."
+          "No closing appreciation phrase is detected."
         ],
         "xp_rule": {
           "award_xp_if": "intelligible_word_count >= 45 AND detected_required_elements >= 4 AND positive_point_matches >= 1 AND polite_request_matches >= 1 AND reason_matches >= 1 AND closing_matches >= 1",
@@ -1243,7 +1245,7 @@
                 "good job",
                 "i liked",
                 "well done",
-                "thank you for",
+                "appreciate you for",
                 "you did"
               ]
             ],
@@ -1288,11 +1290,10 @@
             "element": "closing",
             "phrase_groups": [
               [
-                "thank you",
-                "thanks",
-                "best regards",
-                "kind regards",
-                "regards"
+                "i appreciate",
+                "i am grateful",
+                "i appreciate it",
+                "i appreciate your help"
               ]
             ],
             "minimum_matches": 1
@@ -1307,7 +1308,7 @@
           "support",
           "mistake",
           "correct",
-          "thank",
+          "appreciate",
           "honest",
           "positive"
         ],
@@ -1316,14 +1317,9 @@
           {
             "pattern_id": "article",
             "accepted_patterns": [
-              "a mistake",
-              "the mistake",
-              "the team",
-              "a problem",
-              "the problem",
-              "a solution",
-              "the feedback",
-              "a point"
+              "a",
+              "an",
+              "the"
             ],
             "minimum_matches": 2
           },
@@ -1335,7 +1331,7 @@
               "ideas",
               "comments",
               "people",
-              "skills",
+              "qualities",
               "questions",
               "numbers"
             ],

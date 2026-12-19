@@ -44,7 +44,7 @@
       "meaning_ar": "أخت",
       "synonym": "sibling",
       "antonym": "brother",
-      "sentence": "I share a room with my sister.",
+      "sentence": "I sleep in the same room as my sister.",
       "emoji": "👧"
     },
     {
@@ -228,13 +228,13 @@
       "emoji": "📜"
     },
     {
-      "word": "share",
-      "pos": "verb",
-      "meaning_ar": "يشارك",
-      "synonym": "divide",
-      "antonym": "keep",
-      "sentence": "I share my bedroom with my brother.",
-      "emoji": "🤲"
+      "word": "guest",
+      "pos": "noun",
+      "meaning_ar": "ضيف",
+      "synonym": "visitor",
+      "antonym": "host",
+      "sentence": "My cousin is a guest in our home every Friday.",
+      "emoji": "🛋️"
     }
   ],
   "grammar": [
@@ -568,7 +568,7 @@
     {
       "id": "U4-R1",
       "title": "Sara's Family Home",
-      "text": "Sara and her family live in a flat on the second floor of a small building in Ismailia. The flat has got three bedrooms, a kitchen, a bathroom and a living room. Sara's parents have got the big bedroom, and Sara shares a room with her younger sister. There is a balcony next to the kitchen, and Sara's mother grows small plants there. In the living room there is an old sofa, a table and a cupboard full of photographs. The family hasn't got a garden, but there is a quiet park behind the building. Every Friday, Sara's grandmother visits them and cooks lunch. Sara's father's chair is next to the window, and nobody sits there when he reads the newspaper. Sara likes her room because the mirror on the wall makes it look bigger. Next year the family wants to move to a house with a garden.",
+      "text": "Sara and her family live in a flat on the second floor of a small building in Ismailia. The flat has got three bedrooms, a kitchen, a bathroom and a living room. Sara's parents have got the big bedroom, and Sara sleeps in the same room as her younger sister. There is a balcony next to the kitchen, and Sara's mother grows small plants there. In the living room there is an old sofa, a table and a cupboard full of photographs. The family hasn't got a garden, but there is a quiet park behind the building. Every Friday, Sara's grandmother visits them and cooks lunch. Sara's father's chair is next to the window, and nobody sits there when he reads the newspaper. Sara likes her room because the mirror on the wall makes it look bigger. Next year the family wants to move to a house with a garden.",
       "questions": [
         {
           "id": "U4-R1-Q1",
@@ -756,7 +756,7 @@
     {
       "id": "U4-A7",
       "type": "multiple_choice",
-      "question": "Which word means 'أثاث'?",
+      "question": "Which word covers tables, chairs and beds?",
       "options": [
         "Furniture",
         "Kitchen",
@@ -1291,12 +1291,9 @@
           {
             "pattern_id": "article",
             "accepted_patterns": [
-              "a flat",
-              "a house",
-              "a bedroom",
-              "the kitchen",
-              "the living room",
-              "the sofa"
+              "a",
+              "an",
+              "the"
             ],
             "minimum_matches": 2
           },
@@ -1353,7 +1350,7 @@
           "More than 50 percent of the text is an exact continuous copy of the task prompt."
         ],
         "xp_rule": {
-          "award_xp_if": "word_count >= 90 AND sentence_count >= 8 AND detected_required_elements >= 5 AND distinct_required_vocabulary_count >= 6 AND grammar_possessive_matches >= 1 AND article_matches >= 2 AND plural_noun_matches >= 2 AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
+          "award_xp_if": "word_count >= 90 AND sentence_count >= 8 AND detected_required_elements >= 5 AND distinct_required_vocabulary_count >= 6 AND possessive_matches >= 1 AND article_matches >= 2 AND plural_noun_matches >= 2 AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
           "xp": 25,
           "no_xp_if_fail_condition": true
         },

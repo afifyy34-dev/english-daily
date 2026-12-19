@@ -1,1546 +1,1543 @@
 {
- "unit": 10,
- "title": "Handling a Complaint",
- "objectives": [
-  "Say sorry and show that you understand a customer's problem.",
-  "Ask questions to find out what happened and when.",
-  "Use the past simple and the past continuous together in one sentence.",
-  "Make a promise with will and talk about a plan with going to.",
-  "Use must and have to to talk about rules and things that are necessary.",
-  "Understand a complaint on the phone and find the important details.",
-  "Handle a short complaint in speech and write a reply to a customer."
- ],
- "words": [
-  {
-   "word": "complaint",
-   "pos": "noun",
-   "meaning_ar": "شكوى",
-   "synonym": "grievance",
-   "antonym": "praise",
-   "sentence": "The customer made a complaint about the delivery.",
-   "emoji": "📣"
-  },
-  {
-   "word": "complain",
-   "pos": "verb",
-   "meaning_ar": "يشتكي",
-   "synonym": "make a complaint",
-   "antonym": "thank",
-   "sentence": "He complained about the late parcel.",
-   "emoji": "🗯️"
-  },
-  {
-   "word": "upset",
-   "pos": "adjective",
-   "meaning_ar": "منزعج",
-   "synonym": "unhappy",
-   "antonym": "calm",
-   "sentence": "The customer was upset, but she was polite.",
-   "emoji": "😟"
-  },
-  {
-   "word": "angry",
-   "pos": "adjective",
-   "meaning_ar": "غاضب",
-   "synonym": "furious",
-   "antonym": "calm",
-   "sentence": "He was very angry when he called.",
-   "emoji": "😠"
-  },
-  {
-   "word": "apologize",
-   "pos": "verb",
-   "meaning_ar": "يعتذر",
-   "synonym": "say sorry",
-   "antonym": "",
-   "sentence": "I apologized for the delay.",
-   "emoji": "🙏"
-  },
-  {
-   "word": "problem",
-   "pos": "noun",
-   "meaning_ar": "مشكلة",
-   "synonym": "difficulty",
-   "antonym": "solution",
-   "sentence": "There was a problem with the address.",
-   "emoji": "⚠️"
-  },
-  {
-   "word": "issue",
-   "pos": "noun",
-   "meaning_ar": "مسألة أو مشكلة",
-   "synonym": "problem",
-   "antonym": "",
-   "sentence": "The agent wrote the issue in the ticket.",
-   "emoji": "📋"
-  },
-  {
-   "word": "fault",
-   "pos": "noun",
-   "meaning_ar": "عيب",
-   "synonym": "defect",
-   "antonym": "",
-   "sentence": "The fault was in the machine, not in the card.",
-   "emoji": "🔧"
-  },
-  {
-   "word": "mistake",
-   "pos": "noun",
-   "meaning_ar": "خطأ",
-   "synonym": "error",
-   "antonym": "",
-   "sentence": "The wrong address was our mistake.",
-   "emoji": "❌"
-  },
-  {
-   "word": "delay",
-   "pos": "noun",
-   "meaning_ar": "تأخير",
-   "synonym": "wait",
-   "antonym": "",
-   "sentence": "I am sorry for the delay.",
-   "emoji": "⏳"
-  },
-  {
-   "word": "wrong",
-   "pos": "adjective",
-   "meaning_ar": "خطأ أو غير صحيح",
-   "synonym": "incorrect",
-   "antonym": "correct",
-   "sentence": "The address on the order was wrong.",
-   "emoji": "🚫"
-  },
-  {
-   "word": "order",
-   "pos": "noun",
-   "meaning_ar": "طلب",
-   "synonym": "purchase",
-   "antonym": "",
-   "sentence": "Can I have your order number, please?",
-   "emoji": "🛒"
-  },
-  {
-   "word": "parcel",
-   "pos": "noun",
-   "meaning_ar": "طرد",
-   "synonym": "package",
-   "antonym": "",
-   "sentence": "The parcel arrived on Monday.",
-   "emoji": "📦"
-  },
-  {
-   "word": "delivery",
-   "pos": "noun",
-   "meaning_ar": "توصيل",
-   "synonym": "shipping",
-   "antonym": "",
-   "sentence": "The delivery was two days late.",
-   "emoji": "🚚"
-  },
-  {
-   "word": "damaged",
-   "pos": "adjective",
-   "meaning_ar": "تالف",
-   "synonym": "broken",
-   "antonym": "perfect",
-   "sentence": "The box arrived damaged, but the table was fine.",
-   "emoji": "💥"
-  },
-  {
-   "word": "broken",
-   "pos": "adjective",
-   "meaning_ar": "مكسور",
-   "synonym": "damaged",
-   "antonym": "fixed",
-   "sentence": "One leg of the table was broken.",
-   "emoji": "🧩"
-  },
-  {
-   "word": "missing",
-   "pos": "adjective",
-   "meaning_ar": "ناقص أو مفقود",
-   "synonym": "lost",
-   "antonym": "found",
-   "sentence": "Two parts of the machine were missing.",
-   "emoji": "❓"
-  },
-  {
-   "word": "refund",
-   "pos": "noun",
-   "meaning_ar": "استرداد المال",
-   "synonym": "money back",
-   "antonym": "",
-   "sentence": "The refund will arrive in five working days.",
-   "emoji": "💵"
-  },
-  {
-   "word": "receipt",
-   "pos": "noun",
-   "meaning_ar": "إيصال",
-   "synonym": "proof of payment",
-   "antonym": "",
-   "sentence": "Please keep the receipt.",
-   "emoji": "🧾"
-  },
-  {
-   "word": "invoice",
-   "pos": "noun",
-   "meaning_ar": "فاتورة",
-   "synonym": "bill",
-   "antonym": "",
-   "sentence": "I sent a new invoice by email.",
-   "emoji": "📄"
-  },
-  {
-   "word": "explain",
-   "pos": "verb",
-   "meaning_ar": "يشرح",
-   "synonym": "make clear",
-   "antonym": "",
-   "sentence": "I explained the steps slowly.",
-   "emoji": "🗨️"
-  },
-  {
-   "word": "understand",
-   "pos": "verb",
-   "meaning_ar": "يفهم",
-   "synonym": "follow",
-   "antonym": "misunderstand",
-   "sentence": "I understand the problem, madam.",
-   "emoji": "💡"
-  },
-  {
-   "word": "calm down",
-   "pos": "phrasal verb",
-   "meaning_ar": "يهدأ",
-   "synonym": "relax",
-   "antonym": "get angry",
-   "sentence": "The customer calmed down after five minutes.",
-   "emoji": "🧘"
-  },
-  {
-   "word": "promise",
-   "pos": "verb",
-   "meaning_ar": "يوعد",
-   "synonym": "say you will do it",
-   "antonym": "",
-   "sentence": "I promised to call her back before six.",
-   "emoji": "🤝"
-  },
-  {
-   "word": "detail",
-   "pos": "noun",
-   "meaning_ar": "تفصيل",
-   "synonym": "piece of information",
-   "antonym": "",
-   "sentence": "She wrote every detail in the ticket.",
-   "emoji": "🔍"
-  }
- ],
- "grammar": [
-  {
-   "title": "Past Simple and Past Continuous Together",
-   "explanation": "Use the past continuous for the longer action and the past simple for the shorter action that happened in the middle. Join them with when: I was checking the order when the customer called. The customer called is the short action, and I was checking the order was already happening. Use while with the past continuous for two long actions: While I was listening, my supervisor was writing notes. Do not use the past simple form after was or were.",
-   "examples": [
-    "I was reading the email when the phone rang.",
-    "While she was talking, I wrote the order number.",
-    "The customer was waiting when the line went dead.",
-    "We were looking for the parcel when the driver called.",
-    "He was not listening when I gave the address."
-   ],
-   "exercises": [
+  "unit": 10,
+  "title": "Handling a Complaint",
+  "objectives": [
+    "Say sorry and show that you understand a customer's trouble.",
+    "Ask questions to find out what happened and when.",
+    "Use the past simple and the past continuous together in one sentence.",
+    "Make a promise with will and talk about a plan with going to.",
+    "Use must and have to to talk about rules and things that are necessary.",
+    "Understand a complaint on the phone and find the important details.",
+    "Handle a short complaint in speech and write a reply to a customer."
+  ],
+  "words": [
     {
-     "id": "U10-G1-E1",
-     "type": "multiple_choice",
-     "question": "I ___ the invoice when the customer called.",
-     "options": [
-      "was checking",
-      "checked",
-      "were checking",
-      "check"
-     ],
-     "answer": "was checking"
+      "word": "complaint",
+      "pos": "noun",
+      "meaning_ar": "شكوى",
+      "synonym": "grievance",
+      "antonym": "praise",
+      "sentence": "The customer made a complaint about the delivery.",
+      "emoji": "📣"
     },
     {
-     "id": "U10-G1-E2",
-     "type": "multiple_choice",
-     "question": "While she ___ on the phone, I opened the file.",
-     "options": [
-      "was talking",
-      "talked",
-      "were talking",
-      "talks"
-     ],
-     "answer": "was talking"
+      "word": "complain",
+      "pos": "verb",
+      "meaning_ar": "يشتكي",
+      "synonym": "make a complaint",
+      "antonym": "thank",
+      "sentence": "He complained about the late parcel.",
+      "emoji": "🗯️"
     },
     {
-     "id": "U10-G1-E3",
-     "type": "fill_blank",
-     "question": "The customer was ___ (wait) when the line went dead.",
-     "options": [],
-     "answer": "waiting"
+      "word": "upset",
+      "pos": "adjective",
+      "meaning_ar": "منزعج",
+      "synonym": "unhappy",
+      "antonym": "calm",
+      "sentence": "The customer was upset, but she was polite.",
+      "emoji": "😟"
     },
     {
-     "id": "U10-G1-E4",
-     "type": "fill_blank",
-     "question": "They were not ___ (work) when the manager came in.",
-     "options": [],
-     "answer": "working"
+      "word": "angry",
+      "pos": "adjective",
+      "meaning_ar": "غاضب",
+      "synonym": "furious",
+      "antonym": "calm",
+      "sentence": "He was very angry when he called.",
+      "emoji": "😠"
     },
     {
-     "id": "U10-G1-E5",
-     "type": "multiple_choice",
-     "question": "I was writing the note ___ the phone rang.",
-     "options": [
-      "when",
-      "while",
-      "what",
-      "who"
-     ],
-     "answer": "when"
+      "word": "apologize",
+      "pos": "verb",
+      "meaning_ar": "يعتذر",
+      "synonym": "say sorry",
+      "antonym": "",
+      "sentence": "I apologized for the delay.",
+      "emoji": "🙏"
+    },
+    {
+      "word": "trouble",
+      "pos": "noun",
+      "meaning_ar": "مشكلة",
+      "synonym": "a difficult situation",
+      "antonym": "",
+      "sentence": "I stay calm when there is trouble.",
+      "emoji": "⚠️"
+    },
+    {
+      "word": "issue",
+      "pos": "noun",
+      "meaning_ar": "مسألة أو مشكلة",
+      "synonym": "trouble",
+      "antonym": "",
+      "sentence": "The agent wrote the issue in the ticket.",
+      "emoji": "📋"
+    },
+    {
+      "word": "fault",
+      "pos": "noun",
+      "meaning_ar": "عيب",
+      "synonym": "defect",
+      "antonym": "",
+      "sentence": "The fault was in the machine, not in the card.",
+      "emoji": "🔧"
+    },
+    {
+      "word": "refuse",
+      "pos": "verb",
+      "meaning_ar": "يرفض",
+      "synonym": "say no",
+      "antonym": "accept",
+      "sentence": "The customer refused the voucher.",
+      "emoji": "🙅"
+    },
+    {
+      "word": "delay",
+      "pos": "noun",
+      "meaning_ar": "تأخير",
+      "synonym": "wait",
+      "antonym": "",
+      "sentence": "I am sorry for the delay.",
+      "emoji": "⏳"
+    },
+    {
+      "word": "wrong",
+      "pos": "adjective",
+      "meaning_ar": "خطأ أو غير صحيح",
+      "synonym": "incorrect",
+      "antonym": "correct",
+      "sentence": "The address on the purchase was wrong.",
+      "emoji": "🚫"
+    },
+    {
+      "word": "purchase",
+      "pos": "noun",
+      "meaning_ar": "مشتريات",
+      "synonym": "something you buy",
+      "antonym": "",
+      "sentence": "I am calling about my purchase.",
+      "emoji": "🛍️"
+    },
+    {
+      "word": "parcel",
+      "pos": "noun",
+      "meaning_ar": "طرد",
+      "synonym": "package",
+      "antonym": "",
+      "sentence": "The parcel arrived on Monday.",
+      "emoji": "📦"
+    },
+    {
+      "word": "delivery",
+      "pos": "noun",
+      "meaning_ar": "توصيل",
+      "synonym": "shipping",
+      "antonym": "",
+      "sentence": "The delivery was two days late.",
+      "emoji": "🚚"
+    },
+    {
+      "word": "damaged",
+      "pos": "adjective",
+      "meaning_ar": "تالف",
+      "synonym": "broken",
+      "antonym": "perfect",
+      "sentence": "The box arrived damaged, but the table was fine.",
+      "emoji": "💥"
+    },
+    {
+      "word": "broken",
+      "pos": "adjective",
+      "meaning_ar": "مكسور",
+      "synonym": "damaged",
+      "antonym": "fixed",
+      "sentence": "One leg of the table was broken.",
+      "emoji": "🧩"
+    },
+    {
+      "word": "missing",
+      "pos": "adjective",
+      "meaning_ar": "ناقص أو مفقود",
+      "synonym": "lost",
+      "antonym": "found",
+      "sentence": "Two parts of the machine were missing.",
+      "emoji": "❓"
+    },
+    {
+      "word": "voucher",
+      "pos": "noun",
+      "meaning_ar": "قسيمة شراء",
+      "synonym": "credit note",
+      "antonym": "",
+      "sentence": "The voucher will arrive in five working days.",
+      "emoji": "🎟️"
+    },
+    {
+      "word": "courier",
+      "pos": "noun",
+      "meaning_ar": "شركة التوصيل",
+      "synonym": "delivery company",
+      "antonym": "",
+      "sentence": "The courier will collect the table tomorrow.",
+      "emoji": "🚚"
+    },
+    {
+      "word": "invoice",
+      "pos": "noun",
+      "meaning_ar": "فاتورة",
+      "synonym": "bill",
+      "antonym": "",
+      "sentence": "I sent a new invoice by email.",
+      "emoji": "📄"
+    },
+    {
+      "word": "reason",
+      "pos": "noun",
+      "meaning_ar": "سبب",
+      "synonym": "why something happened",
+      "antonym": "",
+      "sentence": "The customer asked for the reason for the delay.",
+      "emoji": "❔"
+    },
+    {
+      "word": "understand",
+      "pos": "verb",
+      "meaning_ar": "يفهم",
+      "synonym": "follow",
+      "antonym": "misunderstand",
+      "sentence": "I understand the trouble, madam.",
+      "emoji": "💡"
+    },
+    {
+      "word": "calm down",
+      "pos": "phrasal verb",
+      "meaning_ar": "يهدأ",
+      "synonym": "relax",
+      "antonym": "get angry",
+      "sentence": "The customer calmed down after five minutes.",
+      "emoji": "🧘"
+    },
+    {
+      "word": "promise",
+      "pos": "verb",
+      "meaning_ar": "يوعد",
+      "synonym": "say you will do it",
+      "antonym": "",
+      "sentence": "I promised to call her back before six.",
+      "emoji": "🤝"
+    },
+    {
+      "word": "detail",
+      "pos": "noun",
+      "meaning_ar": "تفصيل",
+      "synonym": "piece of information",
+      "antonym": "",
+      "sentence": "She wrote every detail in the ticket.",
+      "emoji": "🔍"
     }
-   ]
-  },
-  {
-   "title": "Will and Going To for Promises",
-   "explanation": "Use will to make a promise at the moment you speak: I will send it today. I will call you back in ten minutes. Use going to for something you planned before the call: I am going to check the order with the warehouse. In speaking, will becomes 'll: I'll send it today. The negative is will not (won't) or am not going to. For a promise, will is the usual choice. For a plan that is already in your diary, going to is the usual choice for a plan already in your diary.",
-   "examples": [
-    "I will call you back before five.",
-    "I'll send you a new invoice today.",
-    "We are going to replace the parcel tomorrow.",
-    "I won't close the case until you are happy.",
-    "Are you going to visit the shop?"
-   ],
-   "exercises": [
-    {
-     "id": "U10-G2-E1",
-     "type": "multiple_choice",
-     "question": "Don't worry. I ___ call you back in ten minutes.",
-     "options": [
-      "will",
-      "am",
-      "did",
-      "was"
-     ],
-     "answer": "will"
-    },
-    {
-     "id": "U10-G2-E2",
-     "type": "multiple_choice",
-     "question": "We ___ going to send a new parcel on Monday.",
-     "options": [
-      "are",
-      "will",
-      "do",
-      "have"
-     ],
-     "answer": "are"
-    },
-    {
-     "id": "U10-G2-E3",
-     "type": "fill_blank",
-     "question": "She ___ going to check the order with the shop. (is / are)",
-     "options": [],
-     "answer": "is"
-    },
-    {
-     "id": "U10-G2-E4",
-     "type": "fill_blank",
-     "question": "I will ___ (call) you back after lunch.",
-     "options": [],
-     "answer": "call"
-    },
-    {
-     "id": "U10-G2-E5",
-     "type": "multiple_choice",
-     "question": "___ you going to visit the customer tomorrow?",
-     "options": [
-      "Are",
-      "Do",
-      "Will",
-      "Did"
-     ],
-     "answer": "Are"
-    }
-   ]
-  },
-  {
-   "title": "Must and Have To: Rules and Obligation",
-   "explanation": "Use must and have to when something is necessary. Must is often a rule from the speaker or the company: You must repeat the order number. Have to is often a rule from outside: I have to wear a headset in the call centre. The past of have to is had to: I had to call her twice. The negative forms are different. Mustn't means it is not allowed: You mustn't give the customer's details to another person. Don't have to means it is not necessary: You don't have to send an email; a note is enough.",
-   "examples": [
-    "You must check the address before you send the parcel.",
-    "I have to finish the notes today.",
-    "She had to speak to her manager.",
-    "You mustn't share the customer's card number.",
-    "You don't have to call him again."
-   ],
-   "exercises": [
-    {
-     "id": "U10-G3-E1",
-     "type": "multiple_choice",
-     "question": "All agents ___ wear a headset during a call. It is a company rule.",
-     "options": [
-      "must",
-      "mustn't",
-      "don't have to",
-      "not must"
-     ],
-     "answer": "must"
-    },
-    {
-     "id": "U10-G3-E2",
-     "type": "multiple_choice",
-     "question": "I ___ wait for the manager yesterday.",
-     "options": [
-      "had to",
-      "have to",
-      "must",
-      "was have to"
-     ],
-     "answer": "had to"
-    },
-    {
-     "id": "U10-G3-E3",
-     "type": "multiple_choice",
-     "question": "It is Saturday, so you ___ work today.",
-     "options": [
-      "don't have to",
-      "mustn't",
-      "must",
-      "have to"
-     ],
-     "answer": "don't have to"
-    },
-    {
-     "id": "U10-G3-E4",
-     "type": "fill_blank",
-     "question": "She ___ to ask her manager before she gives a refund. (has / have)",
-     "options": [],
-     "answer": "has"
-    },
-    {
-     "id": "U10-G3-E5",
-     "type": "multiple_choice",
-     "question": "Visitors ___ smoke in the office.",
-     "options": [
-      "mustn't",
-      "don't have to",
-      "must",
-      "have to"
-     ],
-     "answer": "mustn't"
-    }
-   ]
-  }
- ],
- "listening": [
-  {
-   "id": "U10-L1",
-   "title": "The Late Parcel",
-   "script": "Agent: Good afternoon, City Store. My name is Dina. How can I help you?\nCustomer: Good afternoon. I am calling about my order. It did not arrive.\nAgent: I am sorry to hear that. Can I have your order number, please?\nCustomer: Yes, it is C S four four one two.\nAgent: Thank you. When did you order it?\nCustomer: I ordered it on the third of May. The website said three days, but I waited two weeks.\nAgent: I am very sorry. I was checking the deliveries this morning, and there was a problem with the driver.\nCustomer: So where is my parcel now?\nAgent: The parcel is at our depot in Giza. I will call the depot now and I will call you back before six.\nCustomer: And what about the delivery cost?\nAgent: You don't have to pay it again. I will send you a refund for the delivery today.\nCustomer: OK. Thank you, Dina.\nAgent: You are welcome. I am sorry again for the delay.",
-   "questions": [
-    {
-     "id": "U10-L1-Q1",
-     "type": "multiple_choice",
-     "question": "Why did the customer call?",
-     "options": [
-      "Her order did not arrive",
-      "She wanted a new order",
-      "She wanted to pay",
-      "She wanted the shop's address"
-     ],
-     "answer": "Her order did not arrive"
-    },
-    {
-     "id": "U10-L1-Q2",
-     "type": "multiple_choice",
-     "question": "When did she order the parcel?",
-     "options": [
-      "On the third of May",
-      "On the third of March",
-      "Two days ago",
-      "Last week"
-     ],
-     "answer": "On the third of May"
-    },
-    {
-     "id": "U10-L1-Q3",
-     "type": "multiple_choice",
-     "question": "Where was the problem?",
-     "options": [
-      "With the driver",
-      "With the website",
-      "With the payment",
-      "With the address"
-     ],
-     "answer": "With the driver"
-    },
-    {
-     "id": "U10-L1-Q4",
-     "type": "multiple_choice",
-     "question": "Where is the parcel now?",
-     "options": [
-      "At the depot in Giza",
-      "At the customer's house",
-      "In the shop",
-      "With the driver"
-     ],
-     "answer": "At the depot in Giza"
-    },
-    {
-     "id": "U10-L1-Q5",
-     "type": "multiple_choice",
-     "question": "What did the agent promise?",
-     "options": [
-      "To call back before six and refund the delivery",
-      "To send a new parcel today",
-      "To visit the customer",
-      "To close the case"
-     ],
-     "answer": "To call back before six and refund the delivery"
-    }
-   ]
-  },
-  {
-   "id": "U10-L2",
-   "title": "A Damaged Table",
-   "script": "Supervisor: Nour, a customer is on line two and she is very upset. Can you take the call?\nNour: Of course. ... Good morning, madam. My name is Nour. I understand there is a problem with your order.\nCustomer: Yes! The table arrived this morning and it was broken.\nNour: I am very sorry about that. Was the box damaged too?\nCustomer: Yes, the box was open and one leg of the table was missing.\nNour: I see. When did the delivery arrive?\nCustomer: At nine o'clock. My husband was working in the garden when the van came, and he did not see the box.\nNour: Thank you. I have your order here. We must tell the delivery company today. Are you going to send the table back?\nCustomer: Yes, I don't want it now. I want my money back.\nNour: That is fine. I will send you a return label by email, and the refund will arrive in five working days.\nCustomer: Thank you. I was really angry this morning, but you were very helpful.\nNour: Thank you for your patience, madam.",
-   "questions": [
-    {
-     "id": "U10-L2-Q1",
-     "type": "multiple_choice",
-     "question": "Who asked Nour to take the call?",
-     "options": [
-      "Her supervisor",
-      "The customer",
-      "The delivery company",
-      "Another agent"
-     ],
-     "answer": "Her supervisor"
-    },
-    {
-     "id": "U10-L2-Q2",
-     "type": "multiple_choice",
-     "question": "What was wrong with the table?",
-     "options": [
-      "It was broken and a leg was missing",
-      "It was the wrong colour",
-      "It arrived late",
-      "It was too small"
-     ],
-     "answer": "It was broken and a leg was missing"
-    },
-    {
-     "id": "U10-L2-Q3",
-     "type": "multiple_choice",
-     "question": "When did the delivery arrive?",
-     "options": [
-      "At nine o'clock",
-      "At ten o'clock",
-      "In the afternoon",
-      "The day before"
-     ],
-     "answer": "At nine o'clock"
-    },
-    {
-     "id": "U10-L2-Q4",
-     "type": "multiple_choice",
-     "question": "What was the customer's husband doing?",
-     "options": [
-      "Working in the garden",
-      "Waiting at the door",
-      "Talking on the phone",
-      "Driving the van"
-     ],
-     "answer": "Working in the garden"
-    },
-    {
-     "id": "U10-L2-Q5",
-     "type": "multiple_choice",
-     "question": "What will Nour send?",
-     "options": [
-      "A return label by email",
-      "A new table",
-      "A receipt by post",
-      "A phone call"
-     ],
-     "answer": "A return label by email"
-    }
-   ]
-  }
- ],
- "reading": [
-  {
-   "id": "U10-R1",
-   "title": "The Angry Customer",
-   "text": "On Tuesday morning a customer called the internet company for the third time. His name was Mr Fathy and he was very angry. His internet stopped on Friday and he was working from home, so he lost two days of work. The agent, Mona, listened without speaking for two minutes. Then she said sorry and asked three questions: when the problem started, what the lights on the router showed, and what he tried to do. Mr Fathy was talking very fast, but Mona wrote every detail. She found that the line was dead because of a cut cable in the street. She promised to send an engineer the next morning, and she gave him her extension number. On Wednesday the engineer fixed the cable at ten o'clock. Mr Fathy called Mona back in the afternoon. He was not angry now. He said thank you and he asked for her name again, because he wanted to tell her manager.",
-   "questions": [
-    {
-     "id": "U10-R1-Q1",
-     "type": "multiple_choice",
-     "question": "Why was Mr Fathy angry?",
-     "options": [
-      "His internet stopped and he lost work",
-      "He could not pay his bill",
-      "The engineer was late",
-      "Mona hung up"
-     ],
-     "answer": "His internet stopped and he lost work"
-    },
-    {
-     "id": "U10-R1-Q2",
-     "type": "multiple_choice",
-     "question": "How long did Mona listen without speaking?",
-     "options": [
-      "Two minutes",
-      "Five minutes",
-      "Ten minutes",
-      "One minute"
-     ],
-     "answer": "Two minutes"
-    },
-    {
-     "id": "U10-R1-Q3",
-     "type": "multiple_choice",
-     "question": "What caused the problem?",
-     "options": [
-      "A cut cable in the street",
-      "A new router",
-      "A wrong password",
-      "A bill problem"
-     ],
-     "answer": "A cut cable in the street"
-    },
-    {
-     "id": "U10-R1-Q4",
-     "type": "multiple_choice",
-     "question": "What did Mona promise?",
-     "options": [
-      "To send an engineer the next morning",
-      "To give him free internet",
-      "To call him in a week",
-      "To send a new router"
-     ],
-     "answer": "To send an engineer the next morning"
-    },
-    {
-     "id": "U10-R1-Q5",
-     "type": "multiple_choice",
-     "question": "When did the engineer fix the cable?",
-     "options": [
-      "At ten o'clock on Wednesday",
-      "At nine o'clock on Tuesday",
-      "At ten o'clock on Friday",
-      "In the afternoon"
-     ],
-     "answer": "At ten o'clock on Wednesday"
-    },
-    {
-     "id": "U10-R1-Q6",
-     "type": "multiple_choice",
-     "question": "Why did Mr Fathy ask for Mona's name again?",
-     "options": [
-      "He wanted to tell her manager",
-      "He wanted to complain about her",
-      "He forgot it",
-      "He wanted to call her at home"
-     ],
-     "answer": "He wanted to tell her manager"
-    }
-   ]
-  }
- ],
- "speaking": [
-  {
-   "id": "U10-S1",
-   "prompt": "A customer calls because a parcel arrived late and the box arrived damaged. Say sorry, ask two questions about what happened, and promise a next step. Use the past simple and the past continuous.",
-   "target_seconds": 60,
-   "key_phrases": [
-    "I am sorry",
-    "Can you tell me",
-    "When did it arrive",
-    "I understand",
-    "I will",
-    "I am going to"
-   ]
-  },
-  {
-   "id": "U10-S2",
-   "prompt": "Role-play the end of a complaint call. The customer is still upset about a late delivery. Tell the customer what you must do, what they don't have to do, and what you will do next. Ask the customer to confirm that the plan is OK.",
-   "target_seconds": 50,
-   "key_phrases": [
-    "I must",
-    "You don't have to",
-    "I will send",
-    "Is that OK for you",
-    "Thank you for your patience"
-   ]
-  }
- ],
- "writing": [
-  {
-   "id": "U10-W1",
-   "prompt": "Write a short reply to a customer who complained about a late order (90-110 words). Say sorry, explain what happened in the past, tell the customer what you must do and what they don't have to do, and promise the next step. Use the past simple, will and have to. Use at least six of the new words from this unit.",
-   "min_words": 90
-  }
- ],
- "assessment": [
-  {
-   "id": "U10-A1",
-   "type": "multiple_choice",
-   "question": "Choose the missing words: While I ___ to the customer, the system stopped.",
-   "options": [
-    "was talking",
-    "talked",
-    "were talking",
-    "talk"
-   ],
-   "answer": "was talking"
-  },
-  {
-   "id": "U10-A2",
-   "type": "multiple_choice",
-   "question": "Which form is correct? I ___ you back before six. I promise.",
-   "options": [
-    "will call",
-    "am call",
-    "called",
-    "was calling"
-   ],
-   "answer": "will call"
-  },
-  {
-   "id": "U10-A3",
-   "type": "multiple_choice",
-   "question": "Which sentence talks about a plan that was made before the call?",
-   "options": [
-    "I am going to send the engineer on Thursday.",
-    "I will open a ticket now.",
-    "I opened a ticket.",
-    "I was opening a ticket."
-   ],
-   "answer": "I am going to send the engineer on Thursday."
-  },
-  {
-   "id": "U10-A4",
-   "type": "multiple_choice",
-   "question": "You ___ give the customer's card number to another person. It is not allowed.",
-   "options": [
-    "mustn't",
-    "don't have to",
-    "don't",
-    "should"
-   ],
-   "answer": "mustn't"
-  },
-  {
-   "id": "U10-A5",
-   "type": "multiple_choice",
-   "question": "Write the missing word: I ___ to speak to my supervisor before I sent the refund.",
-   "options": [
-    "had",
-    "have",
-    "must",
-    "was"
-   ],
-   "answer": "had"
-  },
-  {
-   "id": "U10-A6",
-   "type": "multiple_choice",
-   "question": "Which word means 'استرداد المال'?",
-   "options": [
-    "Refund",
-    "Receipt",
-    "Invoice",
-    "Delivery"
-   ],
-   "answer": "Refund"
-  },
-  {
-   "id": "U10-A7",
-   "type": "multiple_choice",
-   "question": "Which word means 'شكوى'?",
-   "options": [
-    "Complaint",
-    "Parcel",
-    "Fault",
-    "Detail"
-   ],
-   "answer": "Complaint"
-  },
-  {
-   "id": "U10-A8",
-   "type": "multiple_choice",
-   "question": "A customer is very angry about a late parcel. What should you say first?",
-   "options": [
-    "I am sorry about the delay.",
-    "You must wait.",
-    "That is not our problem.",
-    "Please call tomorrow."
-   ],
-   "answer": "I am sorry about the delay."
-  },
-  {
-   "id": "U10-A9",
-   "type": "multiple_choice",
-   "question": "The box arrived open and one part of the table was not inside. Which word describes that part?",
-   "options": [
-    "Missing",
-    "Clear",
-    "Busy",
-    "Polite"
-   ],
-   "answer": "Missing"
-  },
-  {
-   "id": "U10-A10",
-   "type": "multiple_choice",
-   "question": "Which sentence promises a next step?",
-   "options": [
-    "I will call the depot and call you back before six.",
-    "The parcel arrived this morning.",
-    "I was checking the delivery.",
-    "You must keep the receipt."
-   ],
-   "answer": "I will call the depot and call you back before six."
-  }
- ],
- "scoring": {
-  "normalization": {
-   "trim_whitespace": true,
-   "case_insensitive": true,
-   "collapse_internal_whitespace": true,
-   "ignore_terminal_punctuation": true
-  },
-  "listening": [
-   {
-    "recording_id": "U10-L1",
-    "question_ids": [
-     "U10-L1-Q1",
-     "U10-L1-Q2",
-     "U10-L1-Q3",
-     "U10-L1-Q4",
-     "U10-L1-Q5"
-    ],
-    "correct_answers": {
-     "U10-L1-Q1": [
-      "Her order did not arrive"
-     ],
-     "U10-L1-Q2": [
-      "On the third of May"
-     ],
-     "U10-L1-Q3": [
-      "With the driver"
-     ],
-     "U10-L1-Q4": [
-      "At the depot in Giza"
-     ],
-     "U10-L1-Q5": [
-      "To call back before six and refund the delivery"
-     ]
-    },
-    "min_correct": 4,
-    "total_questions": 5,
-    "xp_rule": {
-     "award_xp_if": "correct_count >= 4",
-     "xp": 20,
-     "no_xp_if_below_threshold": true
-    }
-   },
-   {
-    "recording_id": "U10-L2",
-    "question_ids": [
-     "U10-L2-Q1",
-     "U10-L2-Q2",
-     "U10-L2-Q3",
-     "U10-L2-Q4",
-     "U10-L2-Q5"
-    ],
-    "correct_answers": {
-     "U10-L2-Q1": [
-      "Her supervisor"
-     ],
-     "U10-L2-Q2": [
-      "It was broken and a leg was missing"
-     ],
-     "U10-L2-Q3": [
-      "At nine o'clock"
-     ],
-     "U10-L2-Q4": [
-      "Working in the garden"
-     ],
-     "U10-L2-Q5": [
-      "A return label by email"
-     ]
-    },
-    "min_correct": 4,
-    "total_questions": 5,
-    "xp_rule": {
-     "award_xp_if": "correct_count >= 4",
-     "xp": 20,
-     "no_xp_if_below_threshold": true
-    }
-   }
   ],
   "grammar": [
-   {
-    "exercise_ids": [
-     "U10-G1-E1",
-     "U10-G1-E2",
-     "U10-G1-E3",
-     "U10-G1-E4",
-     "U10-G1-E5"
-    ],
-    "correct_answers": {
-     "U10-G1-E1": [
-      "was checking"
-     ],
-     "U10-G1-E2": [
-      "was talking"
-     ],
-     "U10-G1-E3": [
-      "waiting"
-     ],
-     "U10-G1-E4": [
-      "working"
-     ],
-     "U10-G1-E5": [
-      "when"
-     ]
+    {
+      "title": "Past Simple and Past Continuous Together",
+      "explanation": "Use the past continuous for the longer action and the past simple for the shorter action that happened in the middle. Join them with when: I was checking the purchase when the customer called. The customer called is the short action, and I was checking the purchase was already happening. Use while with the past continuous for two long actions: While I was listening, my supervisor was writing notes. Do not use the past simple form after was or were.",
+      "examples": [
+        "I was reading the email when the phone rang.",
+        "While she was talking, I wrote the purchase number.",
+        "The customer was waiting when the line went dead.",
+        "We were looking for the parcel when the driver called.",
+        "He was not listening when I gave the address."
+      ],
+      "exercises": [
+        {
+          "id": "U10-G1-E1",
+          "type": "multiple_choice",
+          "question": "I ___ the invoice when the customer called.",
+          "options": [
+            "was checking",
+            "checked",
+            "were checking",
+            "check"
+          ],
+          "answer": "was checking"
+        },
+        {
+          "id": "U10-G1-E2",
+          "type": "multiple_choice",
+          "question": "While she ___ on the phone, I opened the file.",
+          "options": [
+            "was talking",
+            "talked",
+            "were talking",
+            "talks"
+          ],
+          "answer": "was talking"
+        },
+        {
+          "id": "U10-G1-E3",
+          "type": "fill_blank",
+          "question": "The customer was ___ (wait) when the line went dead.",
+          "options": [],
+          "answer": "waiting"
+        },
+        {
+          "id": "U10-G1-E4",
+          "type": "fill_blank",
+          "question": "They were not ___ (work) when the manager came in.",
+          "options": [],
+          "answer": "working"
+        },
+        {
+          "id": "U10-G1-E5",
+          "type": "multiple_choice",
+          "question": "I was writing the note ___ the phone rang.",
+          "options": [
+            "when",
+            "while",
+            "what",
+            "who"
+          ],
+          "answer": "when"
+        }
+      ]
     },
-    "min_correct": 4,
-    "total_questions": 5,
-    "xp_rule": {
-     "award_xp_if": "correct_count >= 4",
-     "xp": 15,
-     "no_xp_if_below_threshold": true
-    }
-   },
-   {
-    "exercise_ids": [
-     "U10-G2-E1",
-     "U10-G2-E2",
-     "U10-G2-E3",
-     "U10-G2-E4",
-     "U10-G2-E5"
-    ],
-    "correct_answers": {
-     "U10-G2-E1": [
-      "will"
-     ],
-     "U10-G2-E2": [
-      "are"
-     ],
-     "U10-G2-E3": [
-      "is"
-     ],
-     "U10-G2-E4": [
-      "call"
-     ],
-     "U10-G2-E5": [
-      "Are"
-     ]
+    {
+      "title": "Will and Going To for Promises",
+      "explanation": "Use will to make a promise at the moment you speak: I will send it today. I will call you back in ten minutes. Use going to for something you planned before the call: I am going to check the purchase with the warehouse. In speaking, will becomes 'll: I'll send it today. The negative is will not (won't) or am not going to. For a promise, will is the usual choice. For a plan that is already in your diary, going to is the usual choice for a plan already in your diary.",
+      "examples": [
+        "I will call you back before five.",
+        "I'll send you a new invoice today.",
+        "We are going to replace the parcel tomorrow.",
+        "I won't close the case until you are happy.",
+        "Are you going to visit the shop?"
+      ],
+      "exercises": [
+        {
+          "id": "U10-G2-E1",
+          "type": "multiple_choice",
+          "question": "Don't worry. I ___ call you back in ten minutes.",
+          "options": [
+            "will",
+            "am",
+            "did",
+            "was"
+          ],
+          "answer": "will"
+        },
+        {
+          "id": "U10-G2-E2",
+          "type": "multiple_choice",
+          "question": "We ___ going to send a new parcel on Monday.",
+          "options": [
+            "are",
+            "will",
+            "do",
+            "have"
+          ],
+          "answer": "are"
+        },
+        {
+          "id": "U10-G2-E3",
+          "type": "fill_blank",
+          "question": "She ___ going to check the purchase with the shop. (is / are)",
+          "options": [],
+          "answer": "is"
+        },
+        {
+          "id": "U10-G2-E4",
+          "type": "fill_blank",
+          "question": "I will ___ (call) you back after lunch.",
+          "options": [],
+          "answer": "call"
+        },
+        {
+          "id": "U10-G2-E5",
+          "type": "multiple_choice",
+          "question": "___ you going to visit the customer tomorrow?",
+          "options": [
+            "Are",
+            "Do",
+            "Will",
+            "Did"
+          ],
+          "answer": "Are"
+        }
+      ]
     },
-    "min_correct": 4,
-    "total_questions": 5,
-    "xp_rule": {
-     "award_xp_if": "correct_count >= 4",
-     "xp": 15,
-     "no_xp_if_below_threshold": true
+    {
+      "title": "Must and Have To: Rules and Obligation",
+      "explanation": "Use must and have to when something is necessary. Must is often a rule from the speaker or the company: You must repeat the purchase number. Have to is often a rule from outside: I have to wear a headset in the call centre. The past of have to is had to: I had to call her twice. The negative forms are different. Mustn't means it is not allowed: You mustn't give the customer's details to another person. Don't have to means it is not necessary: You don't have to send an email; a note is enough.",
+      "examples": [
+        "You must check the address before you send the parcel.",
+        "I have to finish the notes today.",
+        "She had to speak to her manager.",
+        "You mustn't share the customer's card number.",
+        "You don't have to call him again."
+      ],
+      "exercises": [
+        {
+          "id": "U10-G3-E1",
+          "type": "multiple_choice",
+          "question": "All agents ___ wear a headset during a call. It is a company rule.",
+          "options": [
+            "must",
+            "mustn't",
+            "don't have to",
+            "not must"
+          ],
+          "answer": "must"
+        },
+        {
+          "id": "U10-G3-E2",
+          "type": "multiple_choice",
+          "question": "I ___ wait for the manager yesterday.",
+          "options": [
+            "had to",
+            "have to",
+            "must",
+            "was have to"
+          ],
+          "answer": "had to"
+        },
+        {
+          "id": "U10-G3-E3",
+          "type": "multiple_choice",
+          "question": "It is Saturday, so you ___ work today.",
+          "options": [
+            "don't have to",
+            "mustn't",
+            "must",
+            "have to"
+          ],
+          "answer": "don't have to"
+        },
+        {
+          "id": "U10-G3-E4",
+          "type": "fill_blank",
+          "question": "She ___ to ask her manager before she gives a voucher. (has / have)",
+          "options": [],
+          "answer": "has"
+        },
+        {
+          "id": "U10-G3-E5",
+          "type": "multiple_choice",
+          "question": "Visitors ___ smoke in the office.",
+          "options": [
+            "mustn't",
+            "don't have to",
+            "must",
+            "have to"
+          ],
+          "answer": "mustn't"
+        }
+      ]
     }
-   },
-   {
-    "exercise_ids": [
-     "U10-G3-E1",
-     "U10-G3-E2",
-     "U10-G3-E3",
-     "U10-G3-E4",
-     "U10-G3-E5"
-    ],
-    "correct_answers": {
-     "U10-G3-E1": [
-      "must"
-     ],
-     "U10-G3-E2": [
-      "had to"
-     ],
-     "U10-G3-E3": [
-      "don't have to"
-     ],
-     "U10-G3-E4": [
-      "has"
-     ],
-     "U10-G3-E5": [
-      "mustn't"
-     ]
-    },
-    "min_correct": 4,
-    "total_questions": 5,
-    "xp_rule": {
-     "award_xp_if": "correct_count >= 4",
-     "xp": 15,
-     "no_xp_if_below_threshold": true
-    }
-   }
   ],
-  "speaking": [
-   {
-    "prompt_id": "U10-S1",
-    "required_elements": [
-     {
-      "element": "apology",
-      "phrase_groups": [
-       [
-        "i am sorry",
-        "i'm sorry",
-        "we are sorry",
-        "we're sorry",
-        "i apologize",
-        "i apologise"
-       ]
-      ],
-      "minimum_matches": 1
-     },
-     {
-      "element": "questions",
-      "phrase_groups": [
-       [
-        "can you tell me",
-        "could you tell me",
-        "when did",
-        "what did you",
-        "what happened",
-        "which order",
-        "may i ask"
-       ]
-      ],
-      "minimum_matches": 2
-     },
-     {
-      "element": "promise",
-      "phrase_groups": [
-       [
-        "i will",
-        "i'll",
-        "we will",
-        "we'll",
-        "going to"
-       ]
-      ],
-      "minimum_matches": 1
-     },
-     {
-      "element": "past_events",
-      "phrase_groups": [
-       [
-        "arrived",
-        "called",
-        "ordered",
-        "was",
-        "were",
-        "came",
-        "sent",
-        "found",
-        "saw",
-        "told"
-       ]
-      ],
-      "minimum_matches": 2
-     },
-     {
-      "element": "understanding",
-      "phrase_groups": [
-       [
-        "i understand",
-        "i see",
-        "i know this is"
-       ]
-      ],
-      "minimum_matches": 1
-     }
-    ],
-    "minimum_required_elements": 4,
-    "minimum_intelligible_words": 50,
-    "required_phrase_groups": [
-     {
-      "group_id": "apology",
-      "accepted_patterns": [
-       "i am sorry",
-       "i'm sorry",
-       "we are sorry",
-       "i apologize",
-       "i apologise"
-      ],
-      "minimum_matches": 1
-     },
-     {
-      "group_id": "fact_questions",
-      "accepted_patterns": [
-       "when did",
-       "what did you",
-       "what happened",
-       "can you tell me",
-       "could you tell me",
-       "which order",
-       "how long"
-      ],
-      "minimum_matches": 2
-     },
-     {
-      "group_id": "next_step",
-      "accepted_patterns": [
-       "i will",
-       "i'll",
-       "we will",
-       "we'll",
-       "going to",
-       "promise"
-      ],
-      "minimum_matches": 1
-     },
-     {
-      "group_id": "past_forms",
-      "accepted_patterns": [
-       "arrived",
-       "called",
-       "ordered",
-       "came",
-       "sent",
-       "found",
-       "was",
-       "were"
-      ],
-      "minimum_matches": 2
-     }
-    ],
-    "fail_conditions": [
-     "Response is empty or contains fewer than 50 intelligible words.",
-     "No apology phrase is detected.",
-     "Fewer than two fact-finding questions are detected.",
-     "No statement about the next step is detected."
-    ],
-    "xp_rule": {
-     "award_xp_if": "intelligible_word_count >= 50 AND detected_required_elements >= 4 AND apology_matches >= 1 AND fact_questions_matches >= 2 AND next_step_matches >= 1 AND past_forms_matches >= 2",
-     "xp": 25,
-     "no_xp_if_fail_condition": true
-    },
-    "assessment_limitations": {
-     "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
-     "not_automatically_assessed": [
-      "Pronunciation quality",
-      "Natural fluency",
-      "Whether the customer's problem is understood correctly"
-     ],
-     "closest_checkable_proxy": "Check the apology, the questions, the past forms and the next step; human review is needed for empathy and tone."
-    }
-   },
-   {
-    "prompt_id": "U10-S2",
-    "required_elements": [
-     {
-      "element": "obligation",
-      "phrase_groups": [
-       [
-        "i must",
-        "we must",
-        "i have to",
-        "we have to",
-        "you must",
-        "you have to"
-       ]
-      ],
-      "minimum_matches": 1
-     },
-     {
-      "element": "no_obligation",
-      "phrase_groups": [
-       [
-        "don't have to",
-        "doesn't have to",
-        "do not have to",
-        "not necessary"
-       ]
-      ],
-      "minimum_matches": 1
-     },
-     {
-      "element": "future_action",
-      "phrase_groups": [
-       [
-        "i will",
-        "i'll",
-        "we will",
-        "we'll",
-        "going to"
-       ]
-      ],
-      "minimum_matches": 1
-     },
-     {
-      "element": "check_agreement",
-      "phrase_groups": [
-       [
-        "is that ok",
-        "is that okay",
-        "does that help",
-        "are you happy",
-        "is that all right",
-        "is that fine"
-       ]
-      ],
-      "minimum_matches": 1
-     }
-    ],
-    "minimum_required_elements": 4,
-    "minimum_intelligible_words": 40,
-    "required_phrase_groups": [
-     {
-      "group_id": "obligation",
-      "accepted_patterns": [
-       "i must",
-       "we must",
-       "i have to",
-       "we have to",
-       "you must",
-       "you have to"
-      ],
-      "minimum_matches": 1
-     },
-     {
-      "group_id": "no_obligation",
-      "accepted_patterns": [
-       "don't have to",
-       "doesn't have to",
-       "do not have to",
-       "not necessary"
-      ],
-      "minimum_matches": 1
-     },
-     {
-      "group_id": "future_action",
-      "accepted_patterns": [
-       "i will",
-       "i'll",
-       "we will",
-       "we'll",
-       "going to"
-      ],
-      "minimum_matches": 1
-     },
-     {
-      "group_id": "agreement_check",
-      "accepted_patterns": [
-       "is that ok",
-       "is that okay",
-       "does that help",
-       "are you happy",
-       "is that all right",
-       "is that fine"
-      ],
-      "minimum_matches": 1
-     }
-    ],
-    "fail_conditions": [
-     "Response is empty or contains fewer than 40 intelligible words.",
-     "No statement of what is necessary is detected.",
-     "No statement of what is not necessary is detected.",
-     "No question that checks the customer's agreement is detected."
-    ],
-    "xp_rule": {
-     "award_xp_if": "intelligible_word_count >= 40 AND detected_required_elements >= 4 AND obligation_matches >= 1 AND no_obligation_matches >= 1 AND future_action_matches >= 1 AND agreement_check_matches >= 1",
-     "xp": 20,
-     "no_xp_if_fail_condition": true
-    },
-    "assessment_limitations": {
-     "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
-     "not_automatically_assessed": [
-      "Pronunciation quality",
-      "Natural turn-taking",
-      "Politeness and tone"
-     ],
-     "closest_checkable_proxy": "Check the obligation, the no-obligation statement, the next action and the agreement question; human review is needed for conversational quality."
-    }
-   }
-  ],
-  "writing": [
-   {
-    "task_id": "U10-W1",
-    "minimum_words": 90,
-    "minimum_sentences": 8,
-    "maximum_identical_sentences": 1,
-    "required_elements": [
-     {
-      "element": "apology",
-      "phrase_groups": [
-       [
-        "i am sorry",
-        "i'm sorry",
-        "we are sorry",
-        "we apologise",
-        "we apologize"
-       ]
-      ],
-      "minimum_matches": 1
-     },
-     {
-      "element": "what_happened",
-      "phrase_groups": [
-       [
-        "arrived late",
-        "was late",
-        "did not arrive",
-        "arrived damaged",
-        "was broken",
-        "there was a problem",
-        "was missing"
-       ]
-      ],
-      "minimum_matches": 1
-     },
-     {
-      "element": "past_actions",
-      "phrase_groups": [
-       [
-        "checked",
-        "called",
-        "sent",
-        "asked",
-        "found",
-        "waited",
-        "ordered",
-        "spoke",
-        "wrote",
-        "told"
-       ]
-      ],
-      "minimum_matches": 2
-     },
-     {
-      "element": "promise_next_step",
-      "phrase_groups": [
-       [
-        "i will",
-        "i'll",
-        "we will",
-        "we'll",
-        "going to"
-       ]
-      ],
-      "minimum_matches": 1
-     },
-     {
-      "element": "obligation",
-      "phrase_groups": [
-       [
-        "must",
-        "have to",
-        "don't have to",
-        "do not have to"
-       ]
-      ],
-      "minimum_matches": 1
-     }
-    ],
-    "minimum_required_elements": 5,
-    "required_vocabulary": [
-     "complaint",
-     "complain",
-     "apologize",
-     "problem",
-     "delay",
-     "order",
-     "parcel",
-     "delivery",
-     "refund",
-     "detail"
-    ],
-    "minimum_required_vocabulary_count": 6,
-    "required_grammar_patterns": [
-     {
-      "pattern_id": "possessive",
-      "accepted_patterns": [
-       "customer's",
-       "caller's",
-       "client's",
-       "manager's",
-       "company's"
-      ],
-      "minimum_matches": 1
-     },
-     {
-      "pattern_id": "article",
-      "accepted_patterns": [
-       "a parcel",
-       "a refund",
-       "the customer",
-       "the order",
-       "the delivery",
-       "an order"
-      ],
-      "minimum_matches": 2
-     },
-     {
-      "pattern_id": "plural_noun",
-      "accepted_patterns": [
-       "orders",
-       "parcels",
-       "deliveries",
-       "days",
-       "details",
-       "problems",
-       "customers",
-       "steps",
-       "emails",
-       "questions"
-      ],
-      "minimum_matches": 2
-     }
-    ],
-    "structure_checklist": [
-     {
-      "element": "the_apology",
-      "required_elements": [
-       "apology"
+  "listening": [
+    {
+      "id": "U10-L1",
+      "title": "The Late Parcel",
+      "script": "Agent: Good afternoon, City Store. My name is Dina. How can I help you?\nCustomer: Good afternoon. I am calling about my purchase. It did not arrive.\nAgent: I am sorry to hear that. Can I have your purchase number, please?\nCustomer: Yes, it is C S four four one two.\nAgent: Thank you. When did you purchase it?\nCustomer: I purchased it on the third of May. The website said three days, but I waited two weeks.\nAgent: I am very sorry. I was checking the deliveries this morning, and there was trouble with the driver.\nCustomer: So where is my parcel now?\nAgent: The parcel is at our depot in Giza. I will call the depot now and I will call you back before six.\nCustomer: And what about the delivery cost?\nAgent: You don't have to pay it again. I will send you a voucher for the delivery today.\nCustomer: OK. Thank you, Dina.\nAgent: You are welcome. I am sorry again for the delay.",
+      "questions": [
+        {
+          "id": "U10-L1-Q1",
+          "type": "multiple_choice",
+          "question": "Why did the customer call?",
+          "options": [
+            "Her purchase did not arrive",
+            "She wanted a new purchase",
+            "She wanted to pay",
+            "She wanted the shop's address"
+          ],
+          "answer": "Her purchase did not arrive"
+        },
+        {
+          "id": "U10-L1-Q2",
+          "type": "multiple_choice",
+          "question": "When did she purchase the parcel?",
+          "options": [
+            "On the third of May",
+            "On the third of March",
+            "Two days ago",
+            "Last week"
+          ],
+          "answer": "On the third of May"
+        },
+        {
+          "id": "U10-L1-Q3",
+          "type": "multiple_choice",
+          "question": "Where was the trouble?",
+          "options": [
+            "With the driver",
+            "With the website",
+            "With the payment",
+            "With the address"
+          ],
+          "answer": "With the driver"
+        },
+        {
+          "id": "U10-L1-Q4",
+          "type": "multiple_choice",
+          "question": "Where is the parcel now?",
+          "options": [
+            "At the depot in Giza",
+            "At the customer's house",
+            "In the shop",
+            "With the driver"
+          ],
+          "answer": "At the depot in Giza"
+        },
+        {
+          "id": "U10-L1-Q5",
+          "type": "multiple_choice",
+          "question": "What did the agent promise?",
+          "options": [
+            "To call back before six and send a voucher for the delivery",
+            "To send a new parcel today",
+            "To visit the customer",
+            "To close the case"
+          ],
+          "answer": "To call back before six and send a voucher for the delivery"
+        }
       ]
-     },
-     {
-      "element": "the_explanation",
-      "required_elements": [
-       "what_happened",
-       "past_actions"
-      ]
-     },
-     {
-      "element": "the_next_step",
-      "required_elements": [
-       "promise_next_step",
-       "obligation"
-      ]
-     }
-    ],
-    "fail_conditions": [
-     "Text is empty or contains fewer than 90 words.",
-     "Text contains fewer than 8 detectable sentences.",
-     "Fewer than five required content elements are detected.",
-     "Fewer than six distinct required vocabulary items are detected.",
-     "No possessive 's pattern is detected.",
-     "Fewer than two accepted article patterns are detected.",
-     "Fewer than two plural noun patterns are detected.",
-     "Two or more sentences are identical after normalization.",
-     "More than 50 percent of the text is an exact continuous copy of the task prompt."
-    ],
-    "xp_rule": {
-     "award_xp_if": "word_count >= 90 AND sentence_count >= 8 AND detected_required_elements >= 5 AND distinct_required_vocabulary_count >= 6 AND grammar_possessive_matches >= 1 AND article_matches >= 2 AND plural_noun_matches >= 2 AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
-     "xp": 25,
-     "no_xp_if_fail_condition": true
     },
-    "assessment_limitations": {
-     "automatic_proxy": "Keyword and phrase matching, sentence-boundary counting, vocabulary counting, and duplicate-text detection.",
-     "not_automatically_assessed": [
-      "Full grammatical accuracy",
-      "Natural paragraph flow",
-      "Whether the apology sounds sincere"
-     ],
-     "closest_checkable_proxy": "Evaluate only the explicit checklist and patterns; do not label the whole reply grammatically correct because the checklist is complete."
+    {
+      "id": "U10-L2",
+      "title": "A Damaged Table",
+      "script": "Supervisor: Nour, a customer is on line two and she is very upset. Can you take the call?\nNour: Of course. ... Good morning, madam. My name is Nour. I understand there is trouble with your purchase.\nCustomer: Yes! The table arrived this morning and it was broken.\nNour: I am very sorry about that. Was the box damaged too?\nCustomer: Yes, the box was open and one leg of the table was missing.\nNour: I see. When did the delivery arrive?\nCustomer: At nine o'clock. My husband was working in the garden when the van came, and he did not see the box.\nNour: Thank you. I have your purchase here. We must tell the delivery company today. Are you going to send the table back?\nCustomer: Yes, I don't want it now. I want my money back.\nNour: That is fine. I will send you a return label by email, and the voucher will arrive in five working days.\nCustomer: Thank you. I was really angry this morning, but you were very helpful.\nNour: Thank you for your patience, madam.",
+      "questions": [
+        {
+          "id": "U10-L2-Q1",
+          "type": "multiple_choice",
+          "question": "Who asked Nour to take the call?",
+          "options": [
+            "Her supervisor",
+            "The customer",
+            "The delivery company",
+            "Another agent"
+          ],
+          "answer": "Her supervisor"
+        },
+        {
+          "id": "U10-L2-Q2",
+          "type": "multiple_choice",
+          "question": "What was wrong with the table?",
+          "options": [
+            "It was broken and a leg was missing",
+            "It was the wrong colour",
+            "It arrived late",
+            "It was too small"
+          ],
+          "answer": "It was broken and a leg was missing"
+        },
+        {
+          "id": "U10-L2-Q3",
+          "type": "multiple_choice",
+          "question": "When did the delivery arrive?",
+          "options": [
+            "At nine o'clock",
+            "At ten o'clock",
+            "In the afternoon",
+            "The day before"
+          ],
+          "answer": "At nine o'clock"
+        },
+        {
+          "id": "U10-L2-Q4",
+          "type": "multiple_choice",
+          "question": "What was the customer's husband doing?",
+          "options": [
+            "Working in the garden",
+            "Waiting at the door",
+            "Talking on the phone",
+            "Driving the van"
+          ],
+          "answer": "Working in the garden"
+        },
+        {
+          "id": "U10-L2-Q5",
+          "type": "multiple_choice",
+          "question": "What will Nour send?",
+          "options": [
+            "A return label by email",
+            "A new table",
+            "A new table by post",
+            "A phone call"
+          ],
+          "answer": "A return label by email"
+        }
+      ]
     }
-   }
   ],
   "reading": [
-   {
-    "passage_id": "U10-R1",
-    "question_ids": [
-     "U10-R1-Q1",
-     "U10-R1-Q2",
-     "U10-R1-Q3",
-     "U10-R1-Q4",
-     "U10-R1-Q5",
-     "U10-R1-Q6"
-    ],
-    "correct_answers": {
-     "U10-R1-Q1": [
-      "His internet stopped and he lost work"
-     ],
-     "U10-R1-Q2": [
-      "Two minutes"
-     ],
-     "U10-R1-Q3": [
-      "A cut cable in the street"
-     ],
-     "U10-R1-Q4": [
-      "To send an engineer the next morning"
-     ],
-     "U10-R1-Q5": [
-      "At ten o'clock on Wednesday"
-     ],
-     "U10-R1-Q6": [
-      "He wanted to tell her manager"
-     ]
-    },
-    "min_correct": 5,
-    "total_questions": 6,
-    "xp_rule": {
-     "award_xp_if": "correct_count >= 5",
-     "xp": 20,
-     "no_xp_if_below_threshold": true
+    {
+      "id": "U10-R1",
+      "title": "The Angry Customer",
+      "text": "On Tuesday morning a customer called the internet company for the third time. His name was Mr Fathy and he was very angry. His internet stopped on Friday and he was working from home, so he lost two days of work. The agent, Mona, listened without speaking for two minutes. Then she said sorry and asked three questions: when the trouble started, what the lights on the router showed, and what he tried to do. Mr Fathy was talking very fast, but Mona wrote every detail. She found that the line was dead because of a cut cable in the street. She promised to send an engineer the next morning, and she gave him her extension number. On Wednesday the engineer fixed the cable at ten o'clock. Mr Fathy called Mona back in the afternoon. He was not angry now. He said thank you and he asked for her name again, because he wanted to tell her manager.",
+      "questions": [
+        {
+          "id": "U10-R1-Q1",
+          "type": "multiple_choice",
+          "question": "Why was Mr Fathy angry?",
+          "options": [
+            "His internet stopped and he lost work",
+            "He could not pay his bill",
+            "The engineer was late",
+            "Mona hung up"
+          ],
+          "answer": "His internet stopped and he lost work"
+        },
+        {
+          "id": "U10-R1-Q2",
+          "type": "multiple_choice",
+          "question": "How long did Mona listen without speaking?",
+          "options": [
+            "Two minutes",
+            "Five minutes",
+            "Ten minutes",
+            "One minute"
+          ],
+          "answer": "Two minutes"
+        },
+        {
+          "id": "U10-R1-Q3",
+          "type": "multiple_choice",
+          "question": "What caused the trouble?",
+          "options": [
+            "A cut cable in the street",
+            "A new router",
+            "A wrong password",
+            "A bill trouble"
+          ],
+          "answer": "A cut cable in the street"
+        },
+        {
+          "id": "U10-R1-Q4",
+          "type": "multiple_choice",
+          "question": "What did Mona promise?",
+          "options": [
+            "To send an engineer the next morning",
+            "To give him free internet",
+            "To call him in a week",
+            "To send a new router"
+          ],
+          "answer": "To send an engineer the next morning"
+        },
+        {
+          "id": "U10-R1-Q5",
+          "type": "multiple_choice",
+          "question": "When did the engineer fix the cable?",
+          "options": [
+            "At ten o'clock on Wednesday",
+            "At nine o'clock on Tuesday",
+            "At ten o'clock on Friday",
+            "In the afternoon"
+          ],
+          "answer": "At ten o'clock on Wednesday"
+        },
+        {
+          "id": "U10-R1-Q6",
+          "type": "multiple_choice",
+          "question": "Why did Mr Fathy ask for Mona's name again?",
+          "options": [
+            "He wanted to tell her manager",
+            "He wanted to complain about her",
+            "He forgot it",
+            "He wanted to call her at home"
+          ],
+          "answer": "He wanted to tell her manager"
+        }
+      ]
     }
-   }
   ],
-  "assessment": {
-   "question_ids": [
-    "U10-A1",
-    "U10-A2",
-    "U10-A3",
-    "U10-A4",
-    "U10-A5",
-    "U10-A6",
-    "U10-A7",
-    "U10-A8",
-    "U10-A9",
-    "U10-A10"
-   ],
-   "correct_answers": {
-    "U10-A1": [
-     "was talking"
+  "speaking": [
+    {
+      "id": "U10-S1",
+      "prompt": "A customer calls because a parcel arrived late and the box arrived damaged. Say sorry, ask two questions about what happened, and promise a next step. Use the past simple and the past continuous.",
+      "target_seconds": 60,
+      "key_phrases": [
+        "I am sorry",
+        "Can you tell me",
+        "When did it arrive",
+        "I understand",
+        "I will",
+        "I am going to"
+      ]
+    },
+    {
+      "id": "U10-S2",
+      "prompt": "Role-play the end of a complaint call. The customer is still upset about a late delivery. Tell the customer what you must do, what they don't have to do, and what you will do next. Ask the customer to confirm that the plan is OK.",
+      "target_seconds": 50,
+      "key_phrases": [
+        "I must",
+        "You don't have to",
+        "I will send",
+        "Is that OK for you",
+        "Thank you for your patience"
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "U10-W1",
+      "prompt": "Write a short reply to a customer who complained about a late purchase (90-110 words). Say sorry, explain what happened in the past, tell the customer what you must do and what they don't have to do, and promise the next step. Use the past simple, will and have to. Use at least six of the new words from this unit.",
+      "min_words": 90
+    }
+  ],
+  "assessment": [
+    {
+      "id": "U10-A1",
+      "type": "multiple_choice",
+      "question": "Choose the missing words: While I ___ to the customer, the system stopped.",
+      "options": [
+        "was talking",
+        "talked",
+        "were talking",
+        "talk"
+      ],
+      "answer": "was talking"
+    },
+    {
+      "id": "U10-A2",
+      "type": "multiple_choice",
+      "question": "Which form is correct? I ___ you back before six. I promise.",
+      "options": [
+        "will call",
+        "am call",
+        "called",
+        "was calling"
+      ],
+      "answer": "will call"
+    },
+    {
+      "id": "U10-A3",
+      "type": "multiple_choice",
+      "question": "Which sentence talks about a plan that was made before the call?",
+      "options": [
+        "I am going to send the engineer on Thursday.",
+        "I will open a case now.",
+        "I opened a ticket.",
+        "I was opening a ticket."
+      ],
+      "answer": "I am going to send the engineer on Thursday."
+    },
+    {
+      "id": "U10-A4",
+      "type": "multiple_choice",
+      "question": "You ___ give the customer's card number to another person. It is not allowed.",
+      "options": [
+        "mustn't",
+        "don't have to",
+        "don't",
+        "should"
+      ],
+      "answer": "mustn't"
+    },
+    {
+      "id": "U10-A5",
+      "type": "multiple_choice",
+      "question": "Write the missing word: I ___ to speak to my supervisor before I sent the voucher.",
+      "options": [
+        "had",
+        "have",
+        "must",
+        "was"
+      ],
+      "answer": "had"
+    },
+    {
+      "id": "U10-A6",
+      "type": "multiple_choice",
+      "question": "Which word is a piece of paper you can use instead of money in the same shop?",
+      "options": [
+        "Voucher",
+        "Purchase",
+        "Delivery",
+        "Parcel"
+      ],
+      "answer": "Voucher"
+    },
+    {
+      "id": "U10-A7",
+      "type": "multiple_choice",
+      "question": "When someone says they are not happy with a service, what do they make?",
+      "options": [
+        "Complaint",
+        "Parcel",
+        "Fault",
+        "Detail"
+      ],
+      "answer": "Complaint"
+    },
+    {
+      "id": "U10-A8",
+      "type": "multiple_choice",
+      "question": "A customer is very angry about a late parcel. What should you say first?",
+      "options": [
+        "I am sorry about the delay.",
+        "You must wait.",
+        "That is not our issue.",
+        "Please call tomorrow."
+      ],
+      "answer": "I am sorry about the delay."
+    },
+    {
+      "id": "U10-A9",
+      "type": "multiple_choice",
+      "question": "The box arrived open and one part of the table was not inside. Which word describes that part?",
+      "options": [
+        "Missing",
+        "Clear",
+        "Busy",
+        "Polite"
+      ],
+      "answer": "Missing"
+    },
+    {
+      "id": "U10-A10",
+      "type": "multiple_choice",
+      "question": "Which sentence promises a next step?",
+      "options": [
+        "I will call the depot and call you back before six.",
+        "The parcel arrived this morning.",
+        "I was checking the delivery.",
+        "You must keep the box."
+      ],
+      "answer": "I will call the depot and call you back before six."
+    }
+  ],
+  "scoring": {
+    "normalization": {
+      "trim_whitespace": true,
+      "case_insensitive": true,
+      "collapse_internal_whitespace": true,
+      "ignore_terminal_punctuation": true
+    },
+    "listening": [
+      {
+        "recording_id": "U10-L1",
+        "question_ids": [
+          "U10-L1-Q1",
+          "U10-L1-Q2",
+          "U10-L1-Q3",
+          "U10-L1-Q4",
+          "U10-L1-Q5"
+        ],
+        "correct_answers": {
+          "U10-L1-Q1": [
+            "Her purchase did not arrive"
+          ],
+          "U10-L1-Q2": [
+            "On the third of May"
+          ],
+          "U10-L1-Q3": [
+            "With the driver"
+          ],
+          "U10-L1-Q4": [
+            "At the depot in Giza"
+          ],
+          "U10-L1-Q5": [
+            "To call back before six and send a voucher for the delivery"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "recording_id": "U10-L2",
+        "question_ids": [
+          "U10-L2-Q1",
+          "U10-L2-Q2",
+          "U10-L2-Q3",
+          "U10-L2-Q4",
+          "U10-L2-Q5"
+        ],
+        "correct_answers": {
+          "U10-L2-Q1": [
+            "Her supervisor"
+          ],
+          "U10-L2-Q2": [
+            "It was broken and a leg was missing"
+          ],
+          "U10-L2-Q3": [
+            "At nine o'clock"
+          ],
+          "U10-L2-Q4": [
+            "Working in the garden"
+          ],
+          "U10-L2-Q5": [
+            "A return label by email"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
     ],
-    "U10-A2": [
-     "will call"
+    "grammar": [
+      {
+        "exercise_ids": [
+          "U10-G1-E1",
+          "U10-G1-E2",
+          "U10-G1-E3",
+          "U10-G1-E4",
+          "U10-G1-E5"
+        ],
+        "correct_answers": {
+          "U10-G1-E1": [
+            "was checking"
+          ],
+          "U10-G1-E2": [
+            "was talking"
+          ],
+          "U10-G1-E3": [
+            "waiting"
+          ],
+          "U10-G1-E4": [
+            "working"
+          ],
+          "U10-G1-E5": [
+            "when"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U10-G2-E1",
+          "U10-G2-E2",
+          "U10-G2-E3",
+          "U10-G2-E4",
+          "U10-G2-E5"
+        ],
+        "correct_answers": {
+          "U10-G2-E1": [
+            "will"
+          ],
+          "U10-G2-E2": [
+            "are"
+          ],
+          "U10-G2-E3": [
+            "is"
+          ],
+          "U10-G2-E4": [
+            "call"
+          ],
+          "U10-G2-E5": [
+            "Are"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U10-G3-E1",
+          "U10-G3-E2",
+          "U10-G3-E3",
+          "U10-G3-E4",
+          "U10-G3-E5"
+        ],
+        "correct_answers": {
+          "U10-G3-E1": [
+            "must"
+          ],
+          "U10-G3-E2": [
+            "had to"
+          ],
+          "U10-G3-E3": [
+            "don't have to"
+          ],
+          "U10-G3-E4": [
+            "has"
+          ],
+          "U10-G3-E5": [
+            "mustn't"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      }
     ],
-    "U10-A3": [
-     "I am going to send the engineer on Thursday."
+    "speaking": [
+      {
+        "prompt_id": "U10-S1",
+        "required_elements": [
+          {
+            "element": "apology",
+            "phrase_groups": [
+              [
+                "i am sorry",
+                "i'm sorry",
+                "we are sorry",
+                "we're sorry",
+                "i apologize",
+                "i apologise"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "questions",
+            "phrase_groups": [
+              [
+                "can you tell me",
+                "could you tell me",
+                "when did",
+                "what did you",
+                "what happened",
+                "which purchase",
+                "may i ask"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "promise",
+            "phrase_groups": [
+              [
+                "i will",
+                "i'll",
+                "we will",
+                "we'll",
+                "going to"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "past_events",
+            "phrase_groups": [
+              [
+                "arrived",
+                "called",
+                "purchased",
+                "was",
+                "were",
+                "came",
+                "sent",
+                "found",
+                "saw",
+                "told"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "understanding",
+            "phrase_groups": [
+              [
+                "i understand",
+                "i see",
+                "i know this is"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 4,
+        "minimum_intelligible_words": 50,
+        "required_phrase_groups": [
+          {
+            "group_id": "apology",
+            "accepted_patterns": [
+              "i am sorry",
+              "i'm sorry",
+              "we are sorry",
+              "i apologize",
+              "i apologise"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "fact_questions",
+            "accepted_patterns": [
+              "when did",
+              "what did you",
+              "what happened",
+              "can you tell me",
+              "could you tell me",
+              "which purchase",
+              "how long"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "group_id": "next_step",
+            "accepted_patterns": [
+              "i will",
+              "i'll",
+              "we will",
+              "we'll",
+              "going to",
+              "promise"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "past_forms",
+            "accepted_patterns": [
+              "arrived",
+              "called",
+              "purchased",
+              "came",
+              "sent",
+              "found",
+              "was",
+              "were"
+            ],
+            "minimum_matches": 2
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 50 intelligible words.",
+          "No apology phrase is detected.",
+          "Fewer than two fact-finding questions are detected.",
+          "No statement about the next step is detected."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 50 AND detected_required_elements >= 4 AND apology_matches >= 1 AND fact_questions_matches >= 2 AND next_step_matches >= 1 AND past_forms_matches >= 2",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Natural fluency",
+            "Whether the customer's trouble is understood correctly"
+          ],
+          "closest_checkable_proxy": "Check the apology, the questions, the past forms and the next step; human review is needed for empathy and tone."
+        }
+      },
+      {
+        "prompt_id": "U10-S2",
+        "required_elements": [
+          {
+            "element": "obligation",
+            "phrase_groups": [
+              [
+                "i must",
+                "we must",
+                "i have to",
+                "we have to",
+                "you must",
+                "you have to"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "no_obligation",
+            "phrase_groups": [
+              [
+                "don't have to",
+                "doesn't have to",
+                "do not have to",
+                "not necessary"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "future_action",
+            "phrase_groups": [
+              [
+                "i will",
+                "i'll",
+                "we will",
+                "we'll",
+                "going to"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "check_agreement",
+            "phrase_groups": [
+              [
+                "is that ok",
+                "is that okay",
+                "does that help",
+                "are you happy",
+                "is that all right",
+                "is that fine"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 4,
+        "minimum_intelligible_words": 40,
+        "required_phrase_groups": [
+          {
+            "group_id": "obligation",
+            "accepted_patterns": [
+              "i must",
+              "we must",
+              "i have to",
+              "we have to",
+              "you must",
+              "you have to"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "no_obligation",
+            "accepted_patterns": [
+              "don't have to",
+              "doesn't have to",
+              "do not have to",
+              "not necessary"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "future_action",
+            "accepted_patterns": [
+              "i will",
+              "i'll",
+              "we will",
+              "we'll",
+              "going to"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "agreement_check",
+            "accepted_patterns": [
+              "is that ok",
+              "is that okay",
+              "does that help",
+              "are you happy",
+              "is that all right",
+              "is that fine"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 40 intelligible words.",
+          "No statement of what is necessary is detected.",
+          "No statement of what is not necessary is detected.",
+          "No question that checks the customer's agreement is detected."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 40 AND detected_required_elements >= 4 AND obligation_matches >= 1 AND no_obligation_matches >= 1 AND future_action_matches >= 1 AND agreement_check_matches >= 1",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Natural turn-taking",
+            "Politeness and tone"
+          ],
+          "closest_checkable_proxy": "Check the obligation, the no-obligation statement, the next action and the agreement question; human review is needed for conversational quality."
+        }
+      }
     ],
-    "U10-A4": [
-     "mustn't"
+    "writing": [
+      {
+        "task_id": "U10-W1",
+        "minimum_words": 90,
+        "minimum_sentences": 8,
+        "maximum_identical_sentences": 1,
+        "required_elements": [
+          {
+            "element": "apology",
+            "phrase_groups": [
+              [
+                "i am sorry",
+                "i'm sorry",
+                "we are sorry",
+                "we apologise",
+                "we apologize"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "what_happened",
+            "phrase_groups": [
+              [
+                "arrived late",
+                "was late",
+                "did not arrive",
+                "arrived damaged",
+                "was broken",
+                "there was a trouble",
+                "was missing"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "past_actions",
+            "phrase_groups": [
+              [
+                "checked",
+                "called",
+                "sent",
+                "asked",
+                "found",
+                "waited",
+                "purchased",
+                "spoke",
+                "wrote",
+                "told"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "promise_next_step",
+            "phrase_groups": [
+              [
+                "i will",
+                "i'll",
+                "we will",
+                "we'll",
+                "going to"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "obligation",
+            "phrase_groups": [
+              [
+                "must",
+                "have to",
+                "don't have to",
+                "do not have to"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 5,
+        "required_vocabulary": [
+          "complaint",
+          "complain",
+          "apologize",
+          "trouble",
+          "delay",
+          "purchase",
+          "parcel",
+          "delivery",
+          "voucher",
+          "detail"
+        ],
+        "minimum_required_vocabulary_count": 6,
+        "required_grammar_patterns": [
+          {
+            "pattern_id": "possessive",
+            "accepted_patterns": [
+              "customer's",
+              "caller's",
+              "client's",
+              "manager's",
+              "company's"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "pattern_id": "article",
+            "accepted_patterns": [
+              "a",
+              "an",
+              "the"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "pattern_id": "plural_noun",
+            "accepted_patterns": [
+              "purchases",
+              "parcels",
+              "deliveries",
+              "days",
+              "details",
+              "troubles",
+              "customers",
+              "steps",
+              "emails",
+              "questions"
+            ],
+            "minimum_matches": 2
+          }
+        ],
+        "structure_checklist": [
+          {
+            "element": "the_apology",
+            "required_elements": [
+              "apology"
+            ]
+          },
+          {
+            "element": "the_explanation",
+            "required_elements": [
+              "what_happened",
+              "past_actions"
+            ]
+          },
+          {
+            "element": "the_next_step",
+            "required_elements": [
+              "promise_next_step",
+              "obligation"
+            ]
+          }
+        ],
+        "fail_conditions": [
+          "Text is empty or contains fewer than 90 words.",
+          "Text contains fewer than 8 detectable sentences.",
+          "Fewer than five required content elements are detected.",
+          "Fewer than six distinct required vocabulary items are detected.",
+          "No possessive 's pattern is detected.",
+          "Fewer than two accepted article patterns are detected.",
+          "Fewer than two plural noun patterns are detected.",
+          "Two or more sentences are identical after normalization.",
+          "More than 50 percent of the text is an exact continuous copy of the task prompt."
+        ],
+        "xp_rule": {
+          "award_xp_if": "word_count >= 90 AND sentence_count >= 8 AND detected_required_elements >= 5 AND distinct_required_vocabulary_count >= 6 AND possessive_matches >= 1 AND article_matches >= 2 AND plural_noun_matches >= 2 AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Keyword and phrase matching, sentence-boundary counting, vocabulary counting, and duplicate-text detection.",
+          "not_automatically_assessed": [
+            "Full grammatical accuracy",
+            "Natural paragraph flow",
+            "Whether the apology sounds sincere"
+          ],
+          "closest_checkable_proxy": "Evaluate only the explicit checklist and patterns; do not label the whole reply grammatically correct because the checklist is complete."
+        }
+      }
     ],
-    "U10-A5": [
-     "had"
+    "reading": [
+      {
+        "passage_id": "U10-R1",
+        "question_ids": [
+          "U10-R1-Q1",
+          "U10-R1-Q2",
+          "U10-R1-Q3",
+          "U10-R1-Q4",
+          "U10-R1-Q5",
+          "U10-R1-Q6"
+        ],
+        "correct_answers": {
+          "U10-R1-Q1": [
+            "His internet stopped and he lost work"
+          ],
+          "U10-R1-Q2": [
+            "Two minutes"
+          ],
+          "U10-R1-Q3": [
+            "A cut cable in the street"
+          ],
+          "U10-R1-Q4": [
+            "To send an engineer the next morning"
+          ],
+          "U10-R1-Q5": [
+            "At ten o'clock on Wednesday"
+          ],
+          "U10-R1-Q6": [
+            "He wanted to tell her manager"
+          ]
+        },
+        "min_correct": 5,
+        "total_questions": 6,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 5",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
     ],
-    "U10-A6": [
-     "Refund"
-    ],
-    "U10-A7": [
-     "Complaint"
-    ],
-    "U10-A8": [
-     "I am sorry about the delay."
-    ],
-    "U10-A9": [
-     "Missing"
-    ],
-    "U10-A10": [
-     "I will call the depot and call you back before six."
-    ]
-   },
-   "min_correct": 8,
-   "total_questions": 10,
-   "xp_rule": {
-    "award_xp_if": "correct_count >= 8",
-    "xp": 30,
-    "no_xp_if_below_threshold": true
-   }
-  },
-  "unit_completion": {
-   "completion_rule": "Award unit completion only when both listening recordings, all three grammar sections, the reading passage, both speaking prompts, the writing task, and the final assessment meet their individual scoring thresholds."
+    "assessment": {
+      "question_ids": [
+        "U10-A1",
+        "U10-A2",
+        "U10-A3",
+        "U10-A4",
+        "U10-A5",
+        "U10-A6",
+        "U10-A7",
+        "U10-A8",
+        "U10-A9",
+        "U10-A10"
+      ],
+      "correct_answers": {
+        "U10-A1": [
+          "was talking"
+        ],
+        "U10-A2": [
+          "will call"
+        ],
+        "U10-A3": [
+          "I am going to send the engineer on Thursday."
+        ],
+        "U10-A4": [
+          "mustn't"
+        ],
+        "U10-A5": [
+          "had"
+        ],
+        "U10-A6": [
+          "Voucher"
+        ],
+        "U10-A7": [
+          "Complaint"
+        ],
+        "U10-A8": [
+          "I am sorry about the delay."
+        ],
+        "U10-A9": [
+          "Missing"
+        ],
+        "U10-A10": [
+          "I will call the depot and call you back before six."
+        ]
+      },
+      "min_correct": 8,
+      "total_questions": 10,
+      "xp_rule": {
+        "award_xp_if": "correct_count >= 8",
+        "xp": 30,
+        "no_xp_if_below_threshold": true
+      }
+    },
+    "unit_completion": {
+      "completion_rule": "Award unit completion only when both listening recordings, all three grammar sections, the reading passage, both speaking prompts, the writing task, and the final assessment meet their individual scoring thresholds."
+    }
   }
- }
 }

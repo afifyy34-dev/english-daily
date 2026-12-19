@@ -6,7 +6,7 @@
     "Compare your skills with comparative adjectives.",
     "Say what you are best at with superlative adjectives.",
     "Say what you will do in the future with the first conditional.",
-    "Describe a weakness in an honest and positive way.",
+    "Describe a weakness in an loyal and cheerful way.",
     "Understand interview talk about skills and strengths.",
     "Present your strengths in speech and in writing."
   ],
@@ -84,21 +84,21 @@
       "emoji": "📞"
     },
     {
-      "word": "solve",
+      "word": "perform",
       "pos": "verb",
-      "meaning_ar": "يحل",
-      "synonym": "fix",
+      "meaning_ar": "يؤدي",
+      "synonym": "do a task well",
       "antonym": "",
-      "sentence": "I can solve simple problems quickly.",
-      "emoji": "🔧"
+      "sentence": "I perform well under pressure.",
+      "emoji": "📈"
     },
     {
-      "word": "problem",
+      "word": "difficulty",
       "pos": "noun",
-      "meaning_ar": "مشكلة",
-      "synonym": "difficulty",
-      "antonym": "solution",
-      "sentence": "I stay calm when there is a problem.",
+      "meaning_ar": "صعوبة",
+      "synonym": "problem",
+      "antonym": "ease",
+      "sentence": "I stay calm when there are difficulties at work.",
       "emoji": "⚠️"
     },
     {
@@ -129,13 +129,13 @@
       "emoji": "🗂️"
     },
     {
-      "word": "detail",
+      "word": "example",
       "pos": "noun",
-      "meaning_ar": "تفصيل",
-      "synonym": "small fact",
+      "meaning_ar": "مثال",
+      "synonym": "instance",
       "antonym": "",
-      "sentence": "I check every detail before I answer.",
-      "emoji": "🔍"
+      "sentence": "I give a clear example in every interview.",
+      "emoji": "📌"
     },
     {
       "word": "flexible",
@@ -156,12 +156,12 @@
       "emoji": "🌱"
     },
     {
-      "word": "teamwork",
+      "word": "cooperation",
       "pos": "noun",
-      "meaning_ar": "عمل جماعي",
+      "meaning_ar": "تعاون",
       "synonym": "working together",
-      "antonym": "",
-      "sentence": "Teamwork makes the shift easier.",
+      "antonym": "conflict",
+      "sentence": "Cooperation makes the shift easier.",
       "emoji": "🧩"
     },
     {
@@ -179,26 +179,26 @@
       "meaning_ar": "سلوك",
       "synonym": "way of thinking",
       "antonym": "",
-      "sentence": "I have a positive attitude at work.",
+      "sentence": "I have a cheerful attitude at work.",
       "emoji": "🙂"
     },
     {
-      "word": "positive",
+      "word": "cheerful",
       "pos": "adjective",
-      "meaning_ar": "إيجابي",
-      "synonym": "hopeful",
-      "antonym": "negative",
-      "sentence": "I try to stay positive on difficult calls.",
-      "emoji": "➕"
+      "meaning_ar": "مبتهج",
+      "synonym": "happy and friendly",
+      "antonym": "sad",
+      "sentence": "I try to stay cheerful on difficult calls.",
+      "emoji": "😊"
     },
     {
-      "word": "honest",
+      "word": "loyal",
       "pos": "adjective",
-      "meaning_ar": "صادق",
-      "synonym": "truthful",
-      "antonym": "dishonest",
-      "sentence": "I am honest with my manager about mistakes.",
-      "emoji": "🫱"
+      "meaning_ar": "مخلص",
+      "synonym": "always there for the team",
+      "antonym": "disloyal",
+      "sentence": "I am loyal to my team.",
+      "emoji": "🤝"
     },
     {
       "word": "punctual",
@@ -366,7 +366,7 @@
     },
     {
       "title": "First Conditional: If I Get the Job",
-      "explanation": "Use the first conditional for a real possibility in the future. The pattern is If plus the present simple, then will plus the base verb: If I get the job, I will start on Sunday. You can also put the if part second: I will call you if I have a question. Do not use will in the if part. Use the first conditional in interviews to make promises about your future work, and to answer questions like What will you do if a customer is angry?",
+      "explanation": "Use the first conditional for a real possibility in the future. The pattern is If plus the present simple, then will plus the base verb: If I get the job, I will start on Sunday. You can also put the if part second: I will call you if I have a question. Do not use will in the if part. Use the first conditional in interviews to make promises about your future work, and to reply to questions like What will you do if a customer is angry?",
       "examples": [
         "If I get the job, I will start on Sunday.",
         "If a customer is angry, I will listen first.",
@@ -499,7 +499,7 @@
     {
       "id": "U14-L2",
       "title": "A Better Team",
-      "script": "Omar: How is your new team, Dina?\nDina: It is much better than my old one. The people are friendlier.\nOmar: Is the work harder?\nDina: A little, but the training was the best part. My supervisor is the most patient person in the building.\nOmar: What will you do if you have a problem?\nDina: If I have a problem, I will ask her first. She always explains everything.\nOmar: Do you think I should apply?\nDina: Yes. If you apply this week, they will call you for an interview.\nOmar: Good. I am more confident now than last month.\nDina: You are also the fastest learner I know.",
+      "script": "Omar: How is your new team, Dina?\nDina: It is much better than my old one. The people are friendlier.\nOmar: Is the work harder?\nDina: A little, but the training was the best part. My supervisor is the most patient person in the building.\nOmar: What will you do if there is a difficulty?\nDina: If there is a difficulty, I will ask her first. She always explains everything.\nOmar: Do you think I should apply?\nDina: Yes. If you apply this week, they will call you for an interview.\nOmar: Good. I am more confident now than last month.\nDina: You are also the fastest learner I know.",
       "questions": [
         {
           "id": "U14-L2-Q1",
@@ -540,7 +540,7 @@
         {
           "id": "U14-L2-Q4",
           "type": "multiple_choice",
-          "question": "What will Dina do if she has a problem?",
+          "question": "What will Dina do if there is a difficulty?",
           "options": [
             "Ask her supervisor",
             "Leave the team",
@@ -568,7 +568,7 @@
     {
       "id": "U14-R1",
       "title": "Nour's First Interview",
-      "text": "Nour applied for a job at a call centre last month. Before the interview, she wrote a list of her skills. She is patient, she is organized, and she is a good listener. Her biggest weakness is that she is shy, but she is working on it. On the day of the interview, the interviewer asked her which skill was the most important for the job. Nour said that listening was the most important, because angry customers need to feel understood. The interviewer also asked, 'What will you do if a customer shouts at you?' Nour answered, 'If a customer shouts, I will stay calm and I will listen. Then I will explain what I can do.' The interviewer smiled and said that her answer was the best one that day. Nour felt more confident than before, and she got the job.",
+      "text": "Nour applied for a job at a call centre last month. Before the interview, she wrote a list of her skills. She is patient, she is organized, and she is a good listener. Her biggest weakness is that she is shy, but she is working on it. On the day of the interview, the interviewer asked her which skill was the most important for the job. Nour said that listening was the most important, because angry customers need to feel understood. The interviewer also asked, 'What will you do if a customer shouts at you?' Nour replied, 'If a customer shouts, I will stay calm and I will listen. Then I will explain what I can do.' The interviewer smiled and said that her reply was the best one that day. Nour felt more confident than before, and she got the job.",
       "questions": [
         {
           "id": "U14-R1-Q1",
@@ -661,7 +661,7 @@
     },
     {
       "id": "U14-S2",
-      "prompt": "The interviewer asks: What is your weakness? Answer in about 45 seconds. Name one real weakness, say what you are doing to improve it, and finish with a strength. Use a comparative or a superlative.",
+      "prompt": "The interviewer asks: What is your weakness? Reply in about 45 seconds. Name one real weakness, say what you are doing to improve it, and finish with a strength. Use a comparative or a superlative.",
       "target_seconds": 50,
       "key_phrases": [
         "My weakness is",
@@ -796,7 +796,7 @@
         "listener",
         "leadership",
         "attitude",
-        "detail"
+        "example"
       ],
       "answer": "listener"
     }
@@ -1182,7 +1182,7 @@
           "Response is empty or contains fewer than 40 intelligible words.",
           "No weakness is named.",
           "No statement about improving the weakness is detected.",
-          "No positive statement at the end is detected."
+          "No cheerful statement at the end is detected."
         ],
         "xp_rule": {
           "award_xp_if": "intelligible_word_count >= 40 AND detected_required_elements >= 3 AND weakness_matches >= 1 AND improvement_matches >= 1 AND positive_matches >= 1",
@@ -1194,9 +1194,9 @@
           "not_automatically_assessed": [
             "Pronunciation quality",
             "Natural fluency",
-            "Honesty of the answer"
+            "Honesty of the reply"
           ],
-          "closest_checkable_proxy": "Check the weakness, the improvement and the positive ending; human review is needed for tone."
+          "closest_checkable_proxy": "Check the weakness, the improvement and the cheerful ending; human review is needed for tone."
         }
       }
     ],
@@ -1276,18 +1276,18 @@
           "confidence",
           "communicate",
           "communication",
-          "solve",
-          "problem",
+          "perform",
+          "difficulty",
           "patient",
           "reliable",
           "organized",
-          "detail",
+          "example",
           "flexible",
           "adapt",
-          "teamwork",
+          "cooperation",
           "independent",
-          "positive",
-          "honest",
+          "cheerful",
+          "loyal",
           "punctual",
           "creative",
           "leadership",
@@ -1299,12 +1299,9 @@
           {
             "pattern_id": "article",
             "accepted_patterns": [
-              "a skill",
-              "a team",
-              "a customer",
-              "the job",
-              "the company",
-              "an interview"
+              "a",
+              "an",
+              "the"
             ],
             "minimum_matches": 2
           },
@@ -1314,7 +1311,7 @@
               "skills",
               "strengths",
               "customers",
-              "problems",
+              "difficulties",
               "calls",
               "people"
             ],

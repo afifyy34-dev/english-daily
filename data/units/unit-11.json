@@ -1,1512 +1,1509 @@
 {
- "unit": 11,
- "title": "Solving the Problem",
- "objectives": [
-  "Ask clear questions to find out what is wrong.",
-  "Explain a technical problem in simple words.",
-  "Give advice with should and shouldn't.",
-  "Choose between will and going to for a decision and a plan.",
-  "Ask and answer past simple questions about the problem.",
-  "Follow a short call and note the steps to a solution.",
-  "Solve a small problem in speech and write the steps for a customer."
- ],
- "words": [
-  {
-   "word": "solution",
-   "pos": "noun",
-   "meaning_ar": "حل",
-   "synonym": "answer",
-   "antonym": "problem",
-   "sentence": "The solution was a new cable.",
-   "emoji": "✅"
-  },
-  {
-   "word": "solve",
-   "pos": "verb",
-   "meaning_ar": "يحل",
-   "synonym": "fix",
-   "antonym": "cause",
-   "sentence": "We solved the problem in ten minutes.",
-   "emoji": "🧩"
-  },
-  {
-   "word": "check",
-   "pos": "verb",
-   "meaning_ar": "يتحقق أو يفحص",
-   "synonym": "look at",
-   "antonym": "ignore",
-   "sentence": "I checked the cable at the back of the machine.",
-   "emoji": "🔍"
-  },
-  {
-   "word": "fix",
-   "pos": "verb",
-   "meaning_ar": "يصلح",
-   "synonym": "repair",
-   "antonym": "break",
-   "sentence": "The engineer fixed the line in the morning.",
-   "emoji": "🔧"
-  },
-  {
-   "word": "repair",
-   "pos": "verb",
-   "meaning_ar": "يصلح",
-   "synonym": "fix",
-   "antonym": "damage",
-   "sentence": "They repaired the card machine in one hour.",
-   "emoji": "🛠️"
-  },
-  {
-   "word": "replace",
-   "pos": "verb",
-   "meaning_ar": "يستبدل",
-   "synonym": "change",
-   "antonym": "keep",
-   "sentence": "We will replace the router tomorrow.",
-   "emoji": "♻️"
-  },
-  {
-   "word": "send",
-   "pos": "verb",
-   "meaning_ar": "يرسل",
-   "synonym": "post",
-   "antonym": "receive",
-   "sentence": "I sent the reset link to your email.",
-   "emoji": "📤"
-  },
-  {
-   "word": "receive",
-   "pos": "verb",
-   "meaning_ar": "يستقبل",
-   "synonym": "get",
-   "antonym": "send",
-   "sentence": "You will receive the link in two minutes.",
-   "emoji": "📥"
-  },
-  {
-   "word": "track",
-   "pos": "verb",
-   "meaning_ar": "يتتبع",
-   "synonym": "follow",
-   "antonym": "",
-   "sentence": "I tracked the parcel for the customer.",
-   "emoji": "🛰️"
-  },
-  {
-   "word": "tracking number",
-   "pos": "noun",
-   "meaning_ar": "رقم تتبع الشحنة",
-   "synonym": "parcel number",
-   "antonym": "",
-   "sentence": "The tracking number is on the receipt.",
-   "emoji": "🔢"
-  },
-  {
-   "word": "status",
-   "pos": "noun",
-   "meaning_ar": "حالة الطلب",
-   "synonym": "state",
-   "antonym": "",
-   "sentence": "The status of the ticket is open.",
-   "emoji": "📊"
-  },
-  {
-   "word": "update",
-   "pos": "verb",
-   "meaning_ar": "يحدّث",
-   "synonym": "make current",
-   "antonym": "",
-   "sentence": "I updated the address on the system.",
-   "emoji": "🔄"
-  },
-  {
-   "word": "system",
-   "pos": "noun",
-   "meaning_ar": "نظام",
-   "synonym": "program",
-   "antonym": "",
-   "sentence": "The system was slow this morning.",
-   "emoji": "💻"
-  },
-  {
-   "word": "technical",
-   "pos": "adjective",
-   "meaning_ar": "فني",
-   "synonym": "machine related",
-   "antonym": "",
-   "sentence": "The technical team will call you back.",
-   "emoji": "⚙️"
-  },
-  {
-   "word": "error",
-   "pos": "noun",
-   "meaning_ar": "خطأ في النظام",
-   "synonym": "fault",
-   "antonym": "",
-   "sentence": "The screen shows an error message.",
-   "emoji": "❗"
-  },
-  {
-   "word": "password",
-   "pos": "noun",
-   "meaning_ar": "كلمة المرور",
-   "synonym": "code",
-   "antonym": "",
-   "sentence": "Your password must have eight letters.",
-   "emoji": "🔑"
-  },
-  {
-   "word": "reset",
-   "pos": "verb",
-   "meaning_ar": "يعيد الضبط",
-   "synonym": "start again",
-   "antonym": "",
-   "sentence": "Please reset the router and wait one minute.",
-   "emoji": "🔁"
-  },
-  {
-   "word": "instructions",
-   "pos": "noun",
-   "meaning_ar": "تعليمات",
-   "synonym": "steps",
-   "antonym": "",
-   "sentence": "I sent the instructions by email.",
-   "emoji": "📝"
-  },
-  {
-   "word": "step",
-   "pos": "noun",
-   "meaning_ar": "خطوة",
-   "synonym": "stage",
-   "antonym": "",
-   "sentence": "The first step is to check the cable.",
-   "emoji": "👣"
-  },
-  {
-   "word": "option",
-   "pos": "noun",
-   "meaning_ar": "خيار",
-   "synonym": "choice",
-   "antonym": "",
-   "sentence": "You have two options: call us or write an email.",
-   "emoji": "🔀"
-  },
-  {
-   "word": "suggest",
-   "pos": "verb",
-   "meaning_ar": "يقترح",
-   "synonym": "recommend",
-   "antonym": "",
-   "sentence": "I suggest a new password.",
-   "emoji": "💬"
-  },
-  {
-   "word": "agree",
-   "pos": "verb",
-   "meaning_ar": "يوافق",
-   "synonym": "say yes",
-   "antonym": "refuse",
-   "sentence": "The customer agreed to the new time.",
-   "emoji": "👍"
-  },
-  {
-   "word": "follow up",
-   "pos": "phrasal verb",
-   "meaning_ar": "يتابع",
-   "synonym": "check again later",
-   "antonym": "ignore",
-   "sentence": "I will follow up on Monday.",
-   "emoji": "📅"
-  },
-  {
-   "word": "escalate",
-   "pos": "verb",
-   "meaning_ar": "يُصعّد إلى مسؤول أعلى",
-   "synonym": "pass to a manager",
-   "antonym": "",
-   "sentence": "We escalate the case when the problem is big.",
-   "emoji": "⬆️"
-  },
-  {
-   "word": "ticket",
-   "pos": "noun",
-   "meaning_ar": "تذكرة أو بلاغ مسجل",
-   "synonym": "case number",
-   "antonym": "",
-   "sentence": "I opened a ticket for your problem.",
-   "emoji": "🎫"
-  }
- ],
- "grammar": [
-  {
-   "title": "Should and Shouldn't: Giving Advice",
-   "explanation": "Use should and the base verb to give advice: You should restart the router. Use shouldn't for advice about something that is a bad idea: You shouldn't turn off the phone during an update. Should is the same for every person: he should, they should. For questions, put should before the subject: Should I send the email now? Do not use to after should: not you should to restart it. Use should when the choice belongs to the customer, and must or have to when it is a rule.",
-   "examples": [
-    "You should write the password on paper, not in your phone.",
-    "She should check the cable first.",
-    "You shouldn't click on that link.",
-    "Should I open a new ticket?",
-    "He should not wait for the engineer all day."
-   ],
-   "exercises": [
+  "unit": 11,
+  "title": "Solving the Problem",
+  "objectives": [
+    "Ask clear questions to find out what is wrong.",
+    "Explain a technical problem in simple words.",
+    "Give advice with should and shouldn't.",
+    "Choose between will and going to for a decision and a plan.",
+    "Ask and answer past simple questions about the problem.",
+    "Follow a short call and note the steps to a solution.",
+    "Solve a small problem in speech and write the steps for a customer."
+  ],
+  "words": [
     {
-     "id": "U11-G1-E1",
-     "type": "multiple_choice",
-     "question": "You ___ restart your router first.",
-     "options": [
-      "should",
-      "should to",
-      "must to",
-      "are should"
-     ],
-     "answer": "should"
+      "word": "solution",
+      "pos": "noun",
+      "meaning_ar": "حل",
+      "synonym": "answer",
+      "antonym": "problem",
+      "sentence": "The solution was a new cable.",
+      "emoji": "✅"
     },
     {
-     "id": "U11-G1-E2",
-     "type": "multiple_choice",
-     "question": "Customers ___ share their password with anybody.",
-     "options": [
-      "shouldn't",
-      "don't should",
-      "should not to",
-      "not should"
-     ],
-     "answer": "shouldn't"
+      "word": "solve",
+      "pos": "verb",
+      "meaning_ar": "يحل",
+      "synonym": "fix",
+      "antonym": "cause",
+      "sentence": "We solved the problem in ten minutes.",
+      "emoji": "🧩"
     },
     {
-     "id": "U11-G1-E3",
-     "type": "fill_blank",
-     "question": "___ I send the form by email? (Should / Must)",
-     "options": [],
-     "answer": "Should"
+      "word": "check",
+      "pos": "verb",
+      "meaning_ar": "يتحقق أو يفحص",
+      "synonym": "look at",
+      "antonym": "ignore",
+      "sentence": "I checked the cable at the back of the machine.",
+      "emoji": "🔍"
     },
     {
-     "id": "U11-G1-E4",
-     "type": "fill_blank",
-     "question": "You should ___ (check) the cable before you call us.",
-     "options": [],
-     "answer": "check"
+      "word": "fix",
+      "pos": "verb",
+      "meaning_ar": "يصلح",
+      "synonym": "repair",
+      "antonym": "break",
+      "sentence": "The engineer fixed the line in the morning.",
+      "emoji": "🔧"
     },
     {
-     "id": "U11-G1-E5",
-     "type": "multiple_choice",
-     "question": "The light is red. What ___ I do?",
-     "options": [
-      "should",
-      "shouldn't",
-      "do",
-      "am"
-     ],
-     "answer": "should"
+      "word": "repair",
+      "pos": "verb",
+      "meaning_ar": "يصلح",
+      "synonym": "fix",
+      "antonym": "damage",
+      "sentence": "They repaired the card machine in one hour.",
+      "emoji": "🛠️"
+    },
+    {
+      "word": "replace",
+      "pos": "verb",
+      "meaning_ar": "يستبدل",
+      "synonym": "change",
+      "antonym": "keep",
+      "sentence": "We will replace the router tomorrow.",
+      "emoji": "♻️"
+    },
+    {
+      "word": "send",
+      "pos": "verb",
+      "meaning_ar": "يرسل",
+      "synonym": "post",
+      "antonym": "receive",
+      "sentence": "I will send the reset link to you.",
+      "emoji": "📤"
+    },
+    {
+      "word": "receive",
+      "pos": "verb",
+      "meaning_ar": "يستقبل",
+      "synonym": "get",
+      "antonym": "send",
+      "sentence": "You will receive the link in two minutes.",
+      "emoji": "📥"
+    },
+    {
+      "word": "track",
+      "pos": "verb",
+      "meaning_ar": "يتتبع",
+      "synonym": "follow",
+      "antonym": "",
+      "sentence": "I tracked the parcel for the customer.",
+      "emoji": "🛰️"
+    },
+    {
+      "word": "tracking number",
+      "pos": "noun",
+      "meaning_ar": "رقم تتبع الشحنة",
+      "synonym": "parcel number",
+      "antonym": "",
+      "sentence": "The tracking number is on the receipt.",
+      "emoji": "🔢"
+    },
+    {
+      "word": "status",
+      "pos": "noun",
+      "meaning_ar": "حالة الطلب",
+      "synonym": "state",
+      "antonym": "",
+      "sentence": "The status of the case is open.",
+      "emoji": "📊"
+    },
+    {
+      "word": "install",
+      "pos": "verb",
+      "meaning_ar": "يثبّت",
+      "synonym": "put a program on a device",
+      "antonym": "remove",
+      "sentence": "I installed the new version on the phone.",
+      "emoji": "💾"
+    },
+    {
+      "word": "system",
+      "pos": "noun",
+      "meaning_ar": "نظام",
+      "synonym": "program",
+      "antonym": "",
+      "sentence": "The system was slow this morning.",
+      "emoji": "💻"
+    },
+    {
+      "word": "technical",
+      "pos": "adjective",
+      "meaning_ar": "فني",
+      "synonym": "machine related",
+      "antonym": "",
+      "sentence": "The technical team will call you back.",
+      "emoji": "⚙️"
+    },
+    {
+      "word": "error",
+      "pos": "noun",
+      "meaning_ar": "خطأ في النظام",
+      "synonym": "fault",
+      "antonym": "",
+      "sentence": "The screen shows an error message.",
+      "emoji": "❗"
+    },
+    {
+      "word": "password",
+      "pos": "noun",
+      "meaning_ar": "كلمة المرور",
+      "synonym": "code",
+      "antonym": "",
+      "sentence": "Your password must have eight letters.",
+      "emoji": "🔑"
+    },
+    {
+      "word": "reset",
+      "pos": "verb",
+      "meaning_ar": "يعيد الضبط",
+      "synonym": "start again",
+      "antonym": "",
+      "sentence": "Please reset the router and wait one minute.",
+      "emoji": "🔁"
+    },
+    {
+      "word": "instructions",
+      "pos": "noun",
+      "meaning_ar": "تعليمات",
+      "synonym": "steps",
+      "antonym": "",
+      "sentence": "I sent the instructions by email.",
+      "emoji": "📝"
+    },
+    {
+      "word": "step",
+      "pos": "noun",
+      "meaning_ar": "خطوة",
+      "synonym": "stage",
+      "antonym": "",
+      "sentence": "The first step is to check the cable.",
+      "emoji": "👣"
+    },
+    {
+      "word": "option",
+      "pos": "noun",
+      "meaning_ar": "خيار",
+      "synonym": "choice",
+      "antonym": "",
+      "sentence": "You have two options: call us or write an email.",
+      "emoji": "🔀"
+    },
+    {
+      "word": "recommend",
+      "pos": "verb",
+      "meaning_ar": "يوصي",
+      "synonym": "say what is good",
+      "antonym": "",
+      "sentence": "I recommend a new password.",
+      "emoji": "👍"
+    },
+    {
+      "word": "approve",
+      "pos": "verb",
+      "meaning_ar": "يوافق على",
+      "synonym": "say yes to",
+      "antonym": "refuse",
+      "sentence": "The customer approved the new time.",
+      "emoji": "✅"
+    },
+    {
+      "word": "notify",
+      "pos": "verb",
+      "meaning_ar": "يُبلِغ",
+      "synonym": "tell officially",
+      "antonym": "",
+      "sentence": "I will notify the customer on Monday.",
+      "emoji": "📣"
+    },
+    {
+      "word": "escalate",
+      "pos": "verb",
+      "meaning_ar": "يُصعّد إلى مسؤول أعلى",
+      "synonym": "pass to a manager",
+      "antonym": "",
+      "sentence": "We escalate the case when the problem is big.",
+      "emoji": "⬆️"
+    },
+    {
+      "word": "case",
+      "pos": "noun",
+      "meaning_ar": "حالة",
+      "synonym": "record",
+      "antonym": "",
+      "sentence": "I opened a case for your problem.",
+      "emoji": "🗂️"
     }
-   ]
-  },
-  {
-   "title": "Will and Going To: Quick Decisions and Plans",
-   "explanation": "Use will for a decision you make at the moment you speak, often during the call: OK, I will open a new ticket. Use going to for a plan you made before the call: I am going to send the engineer on Thursday. In a call centre, will is common for quick offers and promises, and going to is common for steps that are already in the system. The negative of will is won't. The negative of going to is am not, is not or are not going to. For questions, use Will you...? or Are you going to...?",
-   "examples": [
-    "I will check that for you now.",
-    "I'm going to send you a new password.",
-    "We won't close the ticket today.",
-    "Are you going to try the second option?",
-    "She will call you after the test."
-   ],
-   "exercises": [
-    {
-     "id": "U11-G2-E1",
-     "type": "multiple_choice",
-     "question": "The screen is frozen. OK, I ___ restart the system now.",
-     "options": [
-      "will",
-      "am going",
-      "going to",
-      "did"
-     ],
-     "answer": "will"
-    },
-    {
-     "id": "U11-G2-E2",
-     "type": "multiple_choice",
-     "question": "We ___ going to change the router on Friday. The engineer planned it last week.",
-     "options": [
-      "are",
-      "will",
-      "do",
-      "have"
-     ],
-     "answer": "are"
-    },
-    {
-     "id": "U11-G2-E3",
-     "type": "fill_blank",
-     "question": "I ___ (will not) close your ticket today. Use the short form.",
-     "options": [],
-     "answer": "won't"
-    },
-    {
-     "id": "U11-G2-E4",
-     "type": "fill_blank",
-     "question": "They are going to ___ (send) a new password.",
-     "options": [],
-     "answer": "send"
-    },
-    {
-     "id": "U11-G2-E5",
-     "type": "multiple_choice",
-     "question": "___ you going to try the app again?",
-     "options": [
-      "Are",
-      "Will",
-      "Do",
-      "Did"
-     ],
-     "answer": "Are"
-    }
-   ]
-  },
-  {
-   "title": "Past Simple Questions and Negatives",
-   "explanation": "For past simple questions, use did, then the subject, then the base verb: Did you check the cable? Did the app work? Do not use the past form after did: not did you checked. For negatives, use didn't and the base verb: I didn't see the error message. The verb be is different. Use was or were, not did: Were you at home? I wasn't at home. Short answers are Yes, I did and No, she didn't.",
-   "examples": [
-    "Did you restart the phone?",
-    "When did the problem start?",
-    "I didn't get your email.",
-    "Was the router on?",
-    "They weren't at the shop yesterday."
-   ],
-   "exercises": [
-    {
-     "id": "U11-G3-E1",
-     "type": "multiple_choice",
-     "question": "___ you try the second option?",
-     "options": [
-      "Did",
-      "Do",
-      "Was",
-      "Were"
-     ],
-     "answer": "Did"
-    },
-    {
-     "id": "U11-G3-E2",
-     "type": "multiple_choice",
-     "question": "When ___ the problem start?",
-     "options": [
-      "did",
-      "does",
-      "was",
-      "were"
-     ],
-     "answer": "did"
-    },
-    {
-     "id": "U11-G3-E3",
-     "type": "fill_blank",
-     "question": "I ___ (not / see) the error message.",
-     "options": [],
-     "answer": "didn't"
-    },
-    {
-     "id": "U11-G3-E4",
-     "type": "fill_blank",
-     "question": "___ you at home when the engineer called? (Was / Were)",
-     "options": [],
-     "answer": "Were"
-    },
-    {
-     "id": "U11-G3-E5",
-     "type": "multiple_choice",
-     "question": "They ___ not answer the phone.",
-     "options": [
-      "did",
-      "do",
-      "was",
-      "were"
-     ],
-     "answer": "did"
-    }
-   ]
-  }
- ],
- "listening": [
-  {
-   "id": "U11-L1",
-   "title": "The Password Problem",
-   "script": "Agent: Good morning, technical support. Ahmed speaking.\nCustomer: Good morning. I can't open my account. The screen says my password is wrong.\nAgent: I am sorry about that. Did you change your password recently?\nCustomer: Yes, I changed it last week, but now it doesn't work.\nAgent: OK. You should check the keyboard language first. Sometimes the keyboard is in Arabic and the password is in English.\nCustomer: Oh. I didn't think about that. ... No, it is in English.\nAgent: Thank you. I am going to send you a reset link now. You should open it in the next thirty minutes.\nCustomer: And what should I do after that?\nAgent: You should choose a new password with eight letters and one number. You mustn't use your name or your birthday.\nCustomer: OK. Will the link come to my email?\nAgent: Yes, it will. I will stay on the line until you open it.\nCustomer: Thank you. It worked! I am in.\nAgent: Great. I won't close the ticket until tomorrow, so you can call again when there is a problem.",
-   "questions": [
-    {
-     "id": "U11-L1-Q1",
-     "type": "multiple_choice",
-     "question": "What is the customer's problem?",
-     "options": [
-      "He cannot open his account",
-      "He forgot his email",
-      "His phone is broken",
-      "He cannot pay"
-     ],
-     "answer": "He cannot open his account"
-    },
-    {
-     "id": "U11-L1-Q2",
-     "type": "multiple_choice",
-     "question": "When did he change his password?",
-     "options": [
-      "Last week",
-      "Yesterday",
-      "Last month",
-      "This morning"
-     ],
-     "answer": "Last week"
-    },
-    {
-     "id": "U11-L1-Q3",
-     "type": "multiple_choice",
-     "question": "What did the agent ask him to check first?",
-     "options": [
-      "The keyboard language",
-      "The internet cable",
-      "His email address",
-      "The router lights"
-     ],
-     "answer": "The keyboard language"
-    },
-    {
-     "id": "U11-L1-Q4",
-     "type": "multiple_choice",
-     "question": "What must the customer not use in his new password?",
-     "options": [
-      "His name or his birthday",
-      "Numbers",
-      "Letters",
-      "A long password"
-     ],
-     "answer": "His name or his birthday"
-    },
-    {
-     "id": "U11-L1-Q5",
-     "type": "multiple_choice",
-     "question": "What will the agent do with the ticket?",
-     "options": [
-      "Keep it open until tomorrow",
-      "Close it now",
-      "Send it to another company",
-      "Delete it"
-     ],
-     "answer": "Keep it open until tomorrow"
-    }
-   ]
-  },
-  {
-   "id": "U11-L2",
-   "title": "A Slow Connection",
-   "script": "Supervisor: Rami, line three. The customer's internet is very slow and she is not happy.\nRami: Thank you. ... Hello, this is Rami. Can you tell me what happens when you open a page?\nCustomer: It takes about one minute. Yesterday it was fast, but this morning it stopped.\nRami: Did you restart the router this morning?\nCustomer: Yes, I did. Twice.\nRami: OK. How many devices are using the internet now?\nCustomer: Three phones and two computers.\nRami: That is a lot for this package. You should turn off the devices you don't use. And you shouldn't put the router behind the television.\nCustomer: I see. It is behind the television now.\nRami: That is the problem. Please move it. I am going to test the line from here now. ... The line is fine. The speed is good again.\nCustomer: Great. So I don't have to call again?\nRami: No, you don't. But please call us again tomorrow.",
-   "questions": [
-    {
-     "id": "U11-L2-Q1",
-     "type": "multiple_choice",
-     "question": "Which line was the customer on?",
-     "options": [
-      "Line three",
-      "Line two",
-      "Line one",
-      "Line four"
-     ],
-     "answer": "Line three"
-    },
-    {
-     "id": "U11-L2-Q2",
-     "type": "multiple_choice",
-     "question": "How long does it take to open a page?",
-     "options": [
-      "About one minute",
-      "About ten seconds",
-      "About five minutes",
-      "About one hour"
-     ],
-     "answer": "About one minute"
-    },
-    {
-     "id": "U11-L2-Q3",
-     "type": "multiple_choice",
-     "question": "How many devices were using the internet?",
-     "options": [
-      "Five",
-      "Three",
-      "Two",
-      "Four"
-     ],
-     "answer": "Five"
-    },
-    {
-     "id": "U11-L2-Q4",
-     "type": "multiple_choice",
-     "question": "What did Rami tell her to do with the router?",
-     "options": [
-      "Move it from behind the television",
-      "Buy a new router",
-      "Restart it again",
-      "Put it near the window"
-     ],
-     "answer": "Move it from behind the television"
-    },
-    {
-     "id": "U11-L2-Q5",
-     "type": "multiple_choice",
-     "question": "Does the customer have to call again?",
-     "options": [
-      "No, but the agent asked her to call tomorrow",
-      "Yes, tonight",
-      "Yes, every day",
-      "No, never"
-     ],
-     "answer": "No, but the agent asked her to call tomorrow"
-    }
-   ]
-  }
- ],
- "reading": [
-  {
-   "id": "U11-R1",
-   "title": "Two Steps to a Solution",
-   "text": "When a customer calls with a technical problem, the first job is to find the problem, not to guess. Rania works in technical support and she always asks the same three questions: What did you see on the screen? When did it start? What did you try? Last Thursday a customer called because her card machine did not work. She was opening the shop when she saw the message 'no connection'. Rania asked her to check the cable at the back of the machine. The customer did not want to do it, because the machine was under a lot of boxes. Rania stayed calm and explained the step slowly. The customer moved the boxes and found that the cable was out. She put it in, and the machine worked again. Rania did not have to send an engineer. She wrote the steps in the ticket, so the next agent can help the next customer faster.",
-   "questions": [
-    {
-     "id": "U11-R1-Q1",
-     "type": "multiple_choice",
-     "question": "What is Rania's first job when a customer calls?",
-     "options": [
-      "To find the problem",
-      "To send an engineer",
-      "To close the ticket",
-      "To give a refund"
-     ],
-     "answer": "To find the problem"
-    },
-    {
-     "id": "U11-R1-Q2",
-     "type": "multiple_choice",
-     "question": "How many questions does Rania always ask?",
-     "options": [
-      "Three",
-      "Two",
-      "Four",
-      "Five"
-     ],
-     "answer": "Three"
-    },
-    {
-     "id": "U11-R1-Q3",
-     "type": "multiple_choice",
-     "question": "What was the customer doing when she saw the message?",
-     "options": [
-      "Opening the shop",
-      "Closing the shop",
-      "Calling Rania",
-      "Cleaning the machine"
-     ],
-     "answer": "Opening the shop"
-    },
-    {
-     "id": "U11-R1-Q4",
-     "type": "multiple_choice",
-     "question": "What was wrong with the machine?",
-     "options": [
-      "The cable was out",
-      "The screen was broken",
-      "The password was wrong",
-      "The machine was old"
-     ],
-     "answer": "The cable was out"
-    },
-    {
-     "id": "U11-R1-Q5",
-     "type": "multiple_choice",
-     "question": "Why did the customer not want to check the cable?",
-     "options": [
-      "The machine was under boxes",
-      "She was too busy",
-      "She was angry",
-      "The cable was dirty"
-     ],
-     "answer": "The machine was under boxes"
-    },
-    {
-     "id": "U11-R1-Q6",
-     "type": "multiple_choice",
-     "question": "What did Rania write in the ticket?",
-     "options": [
-      "The steps of the solution",
-      "The customer's address",
-      "A complaint",
-      "The price of a new machine"
-     ],
-     "answer": "The steps of the solution"
-    }
-   ]
-  }
- ],
- "speaking": [
-  {
-   "id": "U11-S1",
-   "prompt": "A customer cannot log in to the app. Ask three questions to find the problem, give two pieces of advice with should, and say what you are going to do next.",
-   "target_seconds": 60,
-   "key_phrases": [
-    "Can you tell me",
-    "Did you",
-    "You should",
-    "You shouldn't",
-    "I am going to",
-    "Is that clear"
-   ]
-  },
-  {
-   "id": "U11-S2",
-   "prompt": "Explain the solution to a customer in three simple steps. Use should for the advice and the past simple to say what you checked. Ask the customer to repeat the last step back to you.",
-   "target_seconds": 50,
-   "key_phrases": [
-    "First",
-    "Then",
-    "After that",
-    "You should",
-    "I checked",
-    "Can you repeat that"
-   ]
-  }
- ],
- "writing": [
-  {
-   "id": "U11-W1",
-   "prompt": "Write the steps you can give a customer who cannot connect to the internet (90-110 words). Start with the first step, use should for your advice, say what you checked in the past, and finish with what you will do when the steps don't work. Use at least six of the new words from this unit.",
-   "min_words": 90
-  }
- ],
- "assessment": [
-  {
-   "id": "U11-A1",
-   "type": "multiple_choice",
-   "question": "The screen is black. You ___ press the power button for ten seconds.",
-   "options": [
-    "should",
-    "shouldn't",
-    "are",
-    "do"
-   ],
-   "answer": "should"
-  },
-  {
-   "id": "U11-A2",
-   "type": "multiple_choice",
-   "question": "Which sentence gives advice about something that is a bad idea?",
-   "options": [
-    "You shouldn't put the router behind the television.",
-    "You should restart the phone.",
-    "I will send a link.",
-    "I checked the cable."
-   ],
-   "answer": "You shouldn't put the router behind the television."
-  },
-  {
-   "id": "U11-A3",
-   "type": "multiple_choice",
-   "question": "Complete the sentence: OK, I ___ open a new ticket for you now.",
-   "options": [
-    "will",
-    "am going",
-    "going to",
-    "did"
-   ],
-   "answer": "will"
-  },
-  {
-   "id": "U11-A4",
-   "type": "multiple_choice",
-   "question": "Which sentence describes a plan, not a quick decision?",
-   "options": [
-    "We are going to change the router on Friday.",
-    "OK, I will open a ticket now.",
-    "I opened a ticket.",
-    "I was opening a ticket."
-   ],
-   "answer": "We are going to change the router on Friday."
-  },
-  {
-   "id": "U11-A5",
-   "type": "multiple_choice",
-   "question": "Ask about the past: ___ you restart the phone this morning?",
-   "options": [
-    "Did",
-    "Do",
-    "Was",
-    "Were"
-   ],
-   "answer": "Did"
-  },
-  {
-   "id": "U11-A6",
-   "type": "multiple_choice",
-   "question": "Which question asks about the past?",
-   "options": [
-    "When did the problem start?",
-    "When does the problem start?",
-    "When is the problem?",
-    "When will the problem start?"
-   ],
-   "answer": "When did the problem start?"
-  },
-  {
-   "id": "U11-A7",
-   "type": "multiple_choice",
-   "question": "What do we call 'خطأ في النظام' in English?",
-   "options": [
-    "Error",
-    "Status",
-    "Ticket",
-    "Option"
-   ],
-   "answer": "Error"
-  },
-  {
-   "id": "U11-A8",
-   "type": "multiple_choice",
-   "question": "Which word means 'يتابع' (to check again later)?",
-   "options": [
-    "Follow up",
-    "Replace",
-    "Reset",
-    "Escalate"
-   ],
-   "answer": "Follow up"
-  },
-  {
-   "id": "U11-A9",
-   "type": "multiple_choice",
-   "question": "The customer's password does not work. What should you do first?",
-   "options": [
-    "Ask what he sees on the screen.",
-    "Close the ticket.",
-    "Send an invoice.",
-    "Transfer the call to a manager."
-   ],
-   "answer": "Ask what he sees on the screen."
-  },
-  {
-   "id": "U11-A10",
-   "type": "multiple_choice",
-   "question": "Which sentence tells the customer the order of the steps?",
-   "options": [
-    "First restart the router, then open the app.",
-    "The router is old.",
-    "I will send a new router.",
-    "You must pay today."
-   ],
-   "answer": "First restart the router, then open the app."
-  }
- ],
- "scoring": {
-  "normalization": {
-   "trim_whitespace": true,
-   "case_insensitive": true,
-   "collapse_internal_whitespace": true,
-   "ignore_terminal_punctuation": true
-  },
-  "listening": [
-   {
-    "recording_id": "U11-L1",
-    "question_ids": [
-     "U11-L1-Q1",
-     "U11-L1-Q2",
-     "U11-L1-Q3",
-     "U11-L1-Q4",
-     "U11-L1-Q5"
-    ],
-    "correct_answers": {
-     "U11-L1-Q1": [
-      "He cannot open his account"
-     ],
-     "U11-L1-Q2": [
-      "Last week"
-     ],
-     "U11-L1-Q3": [
-      "The keyboard language"
-     ],
-     "U11-L1-Q4": [
-      "His name or his birthday"
-     ],
-     "U11-L1-Q5": [
-      "Keep it open until tomorrow"
-     ]
-    },
-    "min_correct": 4,
-    "total_questions": 5,
-    "xp_rule": {
-     "award_xp_if": "correct_count >= 4",
-     "xp": 20,
-     "no_xp_if_below_threshold": true
-    }
-   },
-   {
-    "recording_id": "U11-L2",
-    "question_ids": [
-     "U11-L2-Q1",
-     "U11-L2-Q2",
-     "U11-L2-Q3",
-     "U11-L2-Q4",
-     "U11-L2-Q5"
-    ],
-    "correct_answers": {
-     "U11-L2-Q1": [
-      "Line three"
-     ],
-     "U11-L2-Q2": [
-      "About one minute"
-     ],
-     "U11-L2-Q3": [
-      "Five"
-     ],
-     "U11-L2-Q4": [
-      "Move it from behind the television"
-     ],
-     "U11-L2-Q5": [
-      "No, but the agent asked her to call tomorrow"
-     ]
-    },
-    "min_correct": 4,
-    "total_questions": 5,
-    "xp_rule": {
-     "award_xp_if": "correct_count >= 4",
-     "xp": 20,
-     "no_xp_if_below_threshold": true
-    }
-   }
   ],
   "grammar": [
-   {
-    "exercise_ids": [
-     "U11-G1-E1",
-     "U11-G1-E2",
-     "U11-G1-E3",
-     "U11-G1-E4",
-     "U11-G1-E5"
-    ],
-    "correct_answers": {
-     "U11-G1-E1": [
-      "should"
-     ],
-     "U11-G1-E2": [
-      "shouldn't"
-     ],
-     "U11-G1-E3": [
-      "Should"
-     ],
-     "U11-G1-E4": [
-      "check"
-     ],
-     "U11-G1-E5": [
-      "should"
-     ]
+    {
+      "title": "Should and Shouldn't: Giving Advice",
+      "explanation": "Use should and the base verb to give advice: You should restart the router. Use shouldn't for advice about something that is a bad idea: You shouldn't turn off the phone during an install. Should is the same for every person: he should, they should. For questions, put should before the subject: Should I send the email now? Do not use to after should: not you should to restart it. Use should when the choice belongs to the customer, and must or have to when it is a rule.",
+      "examples": [
+        "You should write the password on paper, not in your phone.",
+        "She should check the cable first.",
+        "You shouldn't click on that link.",
+        "Should I open a new case?",
+        "He should not wait for the engineer all day."
+      ],
+      "exercises": [
+        {
+          "id": "U11-G1-E1",
+          "type": "multiple_choice",
+          "question": "You ___ restart your router first.",
+          "options": [
+            "should",
+            "should to",
+            "must to",
+            "are should"
+          ],
+          "answer": "should"
+        },
+        {
+          "id": "U11-G1-E2",
+          "type": "multiple_choice",
+          "question": "Customers ___ share their password with anybody.",
+          "options": [
+            "shouldn't",
+            "don't should",
+            "should not to",
+            "not should"
+          ],
+          "answer": "shouldn't"
+        },
+        {
+          "id": "U11-G1-E3",
+          "type": "fill_blank",
+          "question": "___ I send the form by email? (Should / Must)",
+          "options": [],
+          "answer": "Should"
+        },
+        {
+          "id": "U11-G1-E4",
+          "type": "fill_blank",
+          "question": "You should ___ (check) the cable before you call us.",
+          "options": [],
+          "answer": "check"
+        },
+        {
+          "id": "U11-G1-E5",
+          "type": "multiple_choice",
+          "question": "The light is red. What ___ I do?",
+          "options": [
+            "should",
+            "shouldn't",
+            "do",
+            "am"
+          ],
+          "answer": "should"
+        }
+      ]
     },
-    "min_correct": 4,
-    "total_questions": 5,
-    "xp_rule": {
-     "award_xp_if": "correct_count >= 4",
-     "xp": 15,
-     "no_xp_if_below_threshold": true
-    }
-   },
-   {
-    "exercise_ids": [
-     "U11-G2-E1",
-     "U11-G2-E2",
-     "U11-G2-E3",
-     "U11-G2-E4",
-     "U11-G2-E5"
-    ],
-    "correct_answers": {
-     "U11-G2-E1": [
-      "will"
-     ],
-     "U11-G2-E2": [
-      "are"
-     ],
-     "U11-G2-E3": [
-      "won't"
-     ],
-     "U11-G2-E4": [
-      "send"
-     ],
-     "U11-G2-E5": [
-      "Are"
-     ]
+    {
+      "title": "Will and Going To: Quick Decisions and Plans",
+      "explanation": "Use will for a decision you make at the moment you speak, often during the call: OK, I will open a new case. Use going to for a plan you made before the call: I am going to send the engineer on Thursday. In a call centre, will is common for quick offers and promises, and going to is common for steps that are already in the system. The negative of will is won't. The negative of going to is am not, is not or are not going to. For questions, use Will you...? or Are you going to...?",
+      "examples": [
+        "I will check that for you now.",
+        "I'm going to send you a new password.",
+        "We won't close the case today.",
+        "Are you going to try the second option?",
+        "She will call you after the test."
+      ],
+      "exercises": [
+        {
+          "id": "U11-G2-E1",
+          "type": "multiple_choice",
+          "question": "The screen is frozen. OK, I ___ restart the system now.",
+          "options": [
+            "will",
+            "am going",
+            "going to",
+            "did"
+          ],
+          "answer": "will"
+        },
+        {
+          "id": "U11-G2-E2",
+          "type": "multiple_choice",
+          "question": "We ___ going to change the router on Friday. The engineer planned it last week.",
+          "options": [
+            "are",
+            "will",
+            "do",
+            "have"
+          ],
+          "answer": "are"
+        },
+        {
+          "id": "U11-G2-E3",
+          "type": "fill_blank",
+          "question": "I ___ (will not) close your case today. Use the short form.",
+          "options": [],
+          "answer": "won't"
+        },
+        {
+          "id": "U11-G2-E4",
+          "type": "fill_blank",
+          "question": "They are going to ___ (send) a new password.",
+          "options": [],
+          "answer": "send"
+        },
+        {
+          "id": "U11-G2-E5",
+          "type": "multiple_choice",
+          "question": "___ you going to try the app again?",
+          "options": [
+            "Are",
+            "Will",
+            "Do",
+            "Did"
+          ],
+          "answer": "Are"
+        }
+      ]
     },
-    "min_correct": 4,
-    "total_questions": 5,
-    "xp_rule": {
-     "award_xp_if": "correct_count >= 4",
-     "xp": 15,
-     "no_xp_if_below_threshold": true
+    {
+      "title": "Past Simple Questions and Negatives",
+      "explanation": "For past simple questions, use did, then the subject, then the base verb: Did you check the cable? Did the app work? Do not use the past form after did: not did you checked. For negatives, use didn't and the base verb: I didn't see the error message. The verb be is different. Use was or were, not did: Were you at home? I wasn't at home. Short answers are Yes, I did and No, she didn't.",
+      "examples": [
+        "Did you restart the phone?",
+        "When did the problem start?",
+        "I didn't get your email.",
+        "Was the router on?",
+        "They weren't at the shop yesterday."
+      ],
+      "exercises": [
+        {
+          "id": "U11-G3-E1",
+          "type": "multiple_choice",
+          "question": "___ you try the second option?",
+          "options": [
+            "Did",
+            "Do",
+            "Was",
+            "Were"
+          ],
+          "answer": "Did"
+        },
+        {
+          "id": "U11-G3-E2",
+          "type": "multiple_choice",
+          "question": "When ___ the problem start?",
+          "options": [
+            "did",
+            "does",
+            "was",
+            "were"
+          ],
+          "answer": "did"
+        },
+        {
+          "id": "U11-G3-E3",
+          "type": "fill_blank",
+          "question": "I ___ (not / see) the error message.",
+          "options": [],
+          "answer": "didn't"
+        },
+        {
+          "id": "U11-G3-E4",
+          "type": "fill_blank",
+          "question": "___ you at home when the engineer called? (Was / Were)",
+          "options": [],
+          "answer": "Were"
+        },
+        {
+          "id": "U11-G3-E5",
+          "type": "multiple_choice",
+          "question": "They ___ not answer the phone.",
+          "options": [
+            "did",
+            "do",
+            "was",
+            "were"
+          ],
+          "answer": "did"
+        }
+      ]
     }
-   },
-   {
-    "exercise_ids": [
-     "U11-G3-E1",
-     "U11-G3-E2",
-     "U11-G3-E3",
-     "U11-G3-E4",
-     "U11-G3-E5"
-    ],
-    "correct_answers": {
-     "U11-G3-E1": [
-      "Did"
-     ],
-     "U11-G3-E2": [
-      "did"
-     ],
-     "U11-G3-E3": [
-      "didn't"
-     ],
-     "U11-G3-E4": [
-      "Were"
-     ],
-     "U11-G3-E5": [
-      "did"
-     ]
-    },
-    "min_correct": 4,
-    "total_questions": 5,
-    "xp_rule": {
-     "award_xp_if": "correct_count >= 4",
-     "xp": 15,
-     "no_xp_if_below_threshold": true
-    }
-   }
   ],
-  "speaking": [
-   {
-    "prompt_id": "U11-S1",
-    "required_elements": [
-     {
-      "element": "diagnostic_questions",
-      "phrase_groups": [
-       [
-        "can you tell me",
-        "could you tell me",
-        "did you",
-        "what happens",
-        "when did",
-        "what did you"
-       ]
-      ],
-      "minimum_matches": 2
-     },
-     {
-      "element": "advice",
-      "phrase_groups": [
-       [
-        "you should",
-        "you shouldn't",
-        "you should not",
-        "i suggest"
-       ]
-      ],
-      "minimum_matches": 2
-     },
-     {
-      "element": "plan",
-      "phrase_groups": [
-       [
-        "i am going to",
-        "i'm going to",
-        "we are going to",
-        "i will",
-        "i'll"
-       ]
-      ],
-      "minimum_matches": 1
-     },
-     {
-      "element": "sequence",
-      "phrase_groups": [
-       [
-        "first",
-        "then",
-        "after that",
-        "next",
-        "finally"
-       ]
-      ],
-      "minimum_matches": 1
-     }
-    ],
-    "minimum_required_elements": 4,
-    "minimum_intelligible_words": 50,
-    "required_phrase_groups": [
-     {
-      "group_id": "diagnostic_questions",
-      "accepted_patterns": [
-       "can you tell me",
-       "could you tell me",
-       "did you",
-       "what happens",
-       "when did",
-       "what did you"
-      ],
-      "minimum_matches": 2
-     },
-     {
-      "group_id": "advice",
-      "accepted_patterns": [
-       "you should",
-       "you shouldn't",
-       "you should not",
-       "i suggest"
-      ],
-      "minimum_matches": 2
-     },
-     {
-      "group_id": "plan",
-      "accepted_patterns": [
-       "i am going to",
-       "i'm going to",
-       "we are going to",
-       "i will",
-       "i'll"
-      ],
-      "minimum_matches": 1
-     },
-     {
-      "group_id": "sequence_words",
-      "accepted_patterns": [
-       "first",
-       "then",
-       "after that",
-       "next",
-       "finally"
-      ],
-      "minimum_matches": 1
-     }
-    ],
-    "fail_conditions": [
-     "Response is empty or contains fewer than 50 intelligible words.",
-     "Fewer than two diagnostic questions are detected.",
-     "Fewer than two pieces of advice with should are detected.",
-     "No statement about the next step is detected."
-    ],
-    "xp_rule": {
-     "award_xp_if": "intelligible_word_count >= 50 AND detected_required_elements >= 4 AND diagnostic_questions_matches >= 2 AND advice_matches >= 2 AND plan_matches >= 1 AND sequence_words_matches >= 1",
-     "xp": 25,
-     "no_xp_if_fail_condition": true
-    },
-    "assessment_limitations": {
-     "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
-     "not_automatically_assessed": [
-      "Pronunciation quality",
-      "Natural fluency",
-      "Whether the diagnosis is technically correct"
-     ],
-     "closest_checkable_proxy": "Check the questions, the advice, the plan and the sequence words; human review is needed for the quality of the diagnosis."
-    }
-   },
-   {
-    "prompt_id": "U11-S2",
-    "required_elements": [
-     {
-      "element": "sequence",
-      "phrase_groups": [
-       [
-        "first",
-        "then",
-        "after that",
-        "finally",
-        "next"
-       ]
-      ],
-      "minimum_matches": 2
-     },
-     {
-      "element": "advice",
-      "phrase_groups": [
-       [
-        "you should",
-        "you shouldn't",
-        "you should not"
-       ]
-      ],
-      "minimum_matches": 1
-     },
-     {
-      "element": "past_check",
-      "phrase_groups": [
-       [
-        "i checked",
-        "i tested",
-        "i looked",
-        "i found",
-        "i saw",
-        "i asked"
-       ]
-      ],
-      "minimum_matches": 1
-     },
-     {
-      "element": "check_understanding",
-      "phrase_groups": [
-       [
-        "can you repeat",
-        "could you repeat",
-        "is that clear",
-        "do you understand",
-        "does that make sense"
-       ]
-      ],
-      "minimum_matches": 1
-     }
-    ],
-    "minimum_required_elements": 4,
-    "minimum_intelligible_words": 40,
-    "required_phrase_groups": [
-     {
-      "group_id": "sequence_words",
-      "accepted_patterns": [
-       "first",
-       "then",
-       "after that",
-       "next",
-       "finally"
-      ],
-      "minimum_matches": 2
-     },
-     {
-      "group_id": "advice",
-      "accepted_patterns": [
-       "you should",
-       "you shouldn't",
-       "you should not"
-      ],
-      "minimum_matches": 1
-     },
-     {
-      "group_id": "past_check",
-      "accepted_patterns": [
-       "i checked",
-       "i tested",
-       "i looked",
-       "i found",
-       "i saw",
-       "i asked"
-      ],
-      "minimum_matches": 1
-     },
-     {
-      "group_id": "understanding_check",
-      "accepted_patterns": [
-       "can you repeat",
-       "could you repeat",
-       "is that clear",
-       "do you understand",
-       "does that make sense"
-      ],
-      "minimum_matches": 1
-     }
-    ],
-    "fail_conditions": [
-     "Response is empty or contains fewer than 40 intelligible words.",
-     "Fewer than two sequence words are detected.",
-     "No piece of advice with should is detected.",
-     "No request that checks the customer's understanding is detected."
-    ],
-    "xp_rule": {
-     "award_xp_if": "intelligible_word_count >= 40 AND detected_required_elements >= 4 AND sequence_words_matches >= 2 AND advice_matches >= 1 AND past_check_matches >= 1 AND understanding_check_matches >= 1",
-     "xp": 20,
-     "no_xp_if_fail_condition": true
-    },
-    "assessment_limitations": {
-     "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
-     "not_automatically_assessed": [
-      "Pronunciation quality",
-      "Natural fluency",
-      "Whether the steps are correct"
-     ],
-     "closest_checkable_proxy": "Check the sequence words, the advice, the past-tense checks and the understanding question; human review is needed for clarity."
-    }
-   }
-  ],
-  "writing": [
-   {
-    "task_id": "U11-W1",
-    "minimum_words": 90,
-    "minimum_sentences": 8,
-    "maximum_identical_sentences": 1,
-    "required_elements": [
-     {
-      "element": "steps",
-      "phrase_groups": [
-       [
-        "first",
-        "then",
-        "after that",
-        "finally",
-        "next"
-       ]
-      ],
-      "minimum_matches": 2
-     },
-     {
-      "element": "advice",
-      "phrase_groups": [
-       [
-        "you should",
-        "you shouldn't",
-        "you should not"
-       ]
-      ],
-      "minimum_matches": 1
-     },
-     {
-      "element": "past_actions",
-      "phrase_groups": [
-       [
-        "checked",
-        "tested",
-        "asked",
-        "found",
-        "saw",
-        "tried",
-        "called",
-        "restarted"
-       ]
-      ],
-      "minimum_matches": 2
-     },
-     {
-      "element": "future_help",
-      "phrase_groups": [
-       [
-        "i will",
-        "we will",
-        "i'll",
-        "we'll",
-        "going to",
-        "call us"
-       ]
-      ],
-      "minimum_matches": 1
-     },
-     {
-      "element": "problem_word",
-      "phrase_groups": [
-       [
-        "problem",
-        "connection",
-        "internet",
-        "router",
-        "password",
-        "error",
-        "signal"
-       ]
-      ],
-      "minimum_matches": 1
-     }
-    ],
-    "minimum_required_elements": 5,
-    "required_vocabulary": [
-     "solution",
-     "solve",
-     "check",
-     "fix",
-     "replace",
-     "send",
-     "receive",
-     "track",
-     "status",
-     "instructions"
-    ],
-    "minimum_required_vocabulary_count": 6,
-    "required_grammar_patterns": [
-     {
-      "pattern_id": "possessive",
-      "accepted_patterns": [
-       "customer's",
-       "router's",
-       "client's",
-       "company's",
-       "machine's"
-      ],
-      "minimum_matches": 1
-     },
-     {
-      "pattern_id": "article",
-      "accepted_patterns": [
-       "a router",
-       "a password",
-       "the app",
-       "the cable",
-       "the customer",
-       "an error"
-      ],
-      "minimum_matches": 2
-     },
-     {
-      "pattern_id": "plural_noun",
-      "accepted_patterns": [
-       "steps",
-       "minutes",
-       "problems",
-       "options",
-       "devices",
-       "instructions",
-       "customers",
-       "errors",
-       "emails",
-       "questions",
-       "tickets"
-      ],
-      "minimum_matches": 2
-     }
-    ],
-    "structure_checklist": [
-     {
-      "element": "the_problem",
-      "required_elements": [
-       "problem_word"
+  "listening": [
+    {
+      "id": "U11-L1",
+      "title": "The Password Problem",
+      "script": "Agent: Good morning, technical support. Ahmed speaking.\nCustomer: Good morning. I can't open my account. The screen says my password is wrong.\nAgent: I am sorry about that. Did you change your password recently?\nCustomer: Yes, I changed it last week, but now it doesn't work.\nAgent: OK. You should check the keyboard language first. Sometimes the keyboard is in Arabic and the password is in English.\nCustomer: Oh. I didn't think about that. ... No, it is in English.\nAgent: Thank you. I am going to send you a reset link now. You should open it in the next thirty minutes.\nCustomer: And what should I do after that?\nAgent: You should choose a new password with eight letters and one number. You mustn't use your name or your birthday.\nCustomer: OK. Will the link come to my email?\nAgent: Yes, it will. I will stay on the line until you open it.\nCustomer: Thank you. It worked! I am in.\nAgent: Great. I won't close the case until tomorrow, so you can call again when there is a problem.",
+      "questions": [
+        {
+          "id": "U11-L1-Q1",
+          "type": "multiple_choice",
+          "question": "What is the customer's problem?",
+          "options": [
+            "He cannot open his account",
+            "He forgot his email",
+            "His phone is broken",
+            "He cannot pay"
+          ],
+          "answer": "He cannot open his account"
+        },
+        {
+          "id": "U11-L1-Q2",
+          "type": "multiple_choice",
+          "question": "When did he change his password?",
+          "options": [
+            "Last week",
+            "Yesterday",
+            "Last month",
+            "This morning"
+          ],
+          "answer": "Last week"
+        },
+        {
+          "id": "U11-L1-Q3",
+          "type": "multiple_choice",
+          "question": "What did the agent ask him to check first?",
+          "options": [
+            "The keyboard language",
+            "The internet cable",
+            "His email address",
+            "The router lights"
+          ],
+          "answer": "The keyboard language"
+        },
+        {
+          "id": "U11-L1-Q4",
+          "type": "multiple_choice",
+          "question": "What must the customer not use in his new password?",
+          "options": [
+            "His name or his birthday",
+            "Numbers",
+            "Letters",
+            "A long password"
+          ],
+          "answer": "His name or his birthday"
+        },
+        {
+          "id": "U11-L1-Q5",
+          "type": "multiple_choice",
+          "question": "What will the agent do with the case?",
+          "options": [
+            "Keep it open until tomorrow",
+            "Close it now",
+            "Send it to another company",
+            "Delete it"
+          ],
+          "answer": "Keep it open until tomorrow"
+        }
       ]
-     },
-     {
-      "element": "the_steps",
-      "required_elements": [
-       "steps",
-       "advice"
-      ]
-     },
-     {
-      "element": "the_next_step",
-      "required_elements": [
-       "past_actions",
-       "future_help"
-      ]
-     }
-    ],
-    "fail_conditions": [
-     "Text is empty or contains fewer than 90 words.",
-     "Text contains fewer than 8 detectable sentences.",
-     "Fewer than five required content elements are detected.",
-     "Fewer than six distinct required vocabulary items are detected.",
-     "No possessive 's pattern is detected.",
-     "Fewer than two accepted article patterns are detected.",
-     "Fewer than two plural noun patterns are detected.",
-     "Two or more sentences are identical after normalization.",
-     "More than 50 percent of the text is an exact continuous copy of the task prompt."
-    ],
-    "xp_rule": {
-     "award_xp_if": "word_count >= 90 AND sentence_count >= 8 AND detected_required_elements >= 5 AND distinct_required_vocabulary_count >= 6 AND grammar_possessive_matches >= 1 AND article_matches >= 2 AND plural_noun_matches >= 2 AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
-     "xp": 25,
-     "no_xp_if_fail_condition": true
     },
-    "assessment_limitations": {
-     "automatic_proxy": "Keyword and phrase matching, sentence-boundary counting, vocabulary counting, and duplicate-text detection.",
-     "not_automatically_assessed": [
-      "Full grammatical accuracy",
-      "Natural paragraph flow",
-      "Whether the technical steps are correct"
-     ],
-     "closest_checkable_proxy": "Evaluate only the explicit checklist and patterns; do not label the whole text grammatically correct because the checklist is complete."
+    {
+      "id": "U11-L2",
+      "title": "A Slow Connection",
+      "script": "Supervisor: Rami, line three. The customer's internet is very slow and she is not happy.\nRami: Thank you. ... Hello, this is Rami. Can you tell me what happens when you open a page?\nCustomer: It takes about one minute. Yesterday it was fast, but this morning it stopped.\nRami: Did you restart the router this morning?\nCustomer: Yes, I did. Twice.\nRami: OK. How many devices are using the internet now?\nCustomer: Three phones and two computers.\nRami: That is a lot for this package. You should turn off the devices you don't use. And you shouldn't put the router behind the television.\nCustomer: I see. It is behind the television now.\nRami: That is the problem. Please move it. I am going to test the line from here now. ... The line is fine. The speed is good again.\nCustomer: Great. So I don't have to call again?\nRami: No, you don't. But please call us again tomorrow.",
+      "questions": [
+        {
+          "id": "U11-L2-Q1",
+          "type": "multiple_choice",
+          "question": "Which line was the customer on?",
+          "options": [
+            "Line three",
+            "Line two",
+            "Line one",
+            "Line four"
+          ],
+          "answer": "Line three"
+        },
+        {
+          "id": "U11-L2-Q2",
+          "type": "multiple_choice",
+          "question": "How long does it take to open a page?",
+          "options": [
+            "About one minute",
+            "About ten seconds",
+            "About five minutes",
+            "About one hour"
+          ],
+          "answer": "About one minute"
+        },
+        {
+          "id": "U11-L2-Q3",
+          "type": "multiple_choice",
+          "question": "How many devices were using the internet?",
+          "options": [
+            "Five",
+            "Three",
+            "Two",
+            "Four"
+          ],
+          "answer": "Five"
+        },
+        {
+          "id": "U11-L2-Q4",
+          "type": "multiple_choice",
+          "question": "What did Rami tell her to do with the router?",
+          "options": [
+            "Move it from behind the television",
+            "Buy a new router",
+            "Restart it again",
+            "Put it near the window"
+          ],
+          "answer": "Move it from behind the television"
+        },
+        {
+          "id": "U11-L2-Q5",
+          "type": "multiple_choice",
+          "question": "Does the customer have to call again?",
+          "options": [
+            "No, but the agent asked her to call tomorrow",
+            "Yes, tonight",
+            "Yes, every day",
+            "No, never"
+          ],
+          "answer": "No, but the agent asked her to call tomorrow"
+        }
+      ]
     }
-   }
   ],
   "reading": [
-   {
-    "passage_id": "U11-R1",
-    "question_ids": [
-     "U11-R1-Q1",
-     "U11-R1-Q2",
-     "U11-R1-Q3",
-     "U11-R1-Q4",
-     "U11-R1-Q5",
-     "U11-R1-Q6"
-    ],
-    "correct_answers": {
-     "U11-R1-Q1": [
-      "To find the problem"
-     ],
-     "U11-R1-Q2": [
-      "Three"
-     ],
-     "U11-R1-Q3": [
-      "Opening the shop"
-     ],
-     "U11-R1-Q4": [
-      "The cable was out"
-     ],
-     "U11-R1-Q5": [
-      "The machine was under boxes"
-     ],
-     "U11-R1-Q6": [
-      "The steps of the solution"
-     ]
-    },
-    "min_correct": 5,
-    "total_questions": 6,
-    "xp_rule": {
-     "award_xp_if": "correct_count >= 5",
-     "xp": 20,
-     "no_xp_if_below_threshold": true
+    {
+      "id": "U11-R1",
+      "title": "Two Steps to a Solution",
+      "text": "When a customer calls with a technical problem, the first job is to find the problem, not to guess. Rania works in technical support and she always asks the same three questions: What did you see on the screen? When did it start? What did you try? Last Thursday a customer called because her card machine did not work. She was opening the shop when she saw the message 'no connection'. Rania asked her to check the cable at the back of the machine. The customer did not want to do it, because the machine was under a lot of boxes. Rania stayed calm and explained the step slowly. The customer moved the boxes and found that the cable was out. She put it in, and the machine worked again. Rania did not have to send an engineer. She wrote the steps in the case, so the next agent can help the next customer faster.",
+      "questions": [
+        {
+          "id": "U11-R1-Q1",
+          "type": "multiple_choice",
+          "question": "What is Rania's first job when a customer calls?",
+          "options": [
+            "To find the problem",
+            "To send an engineer",
+            "To close the case",
+            "To give a refund"
+          ],
+          "answer": "To find the problem"
+        },
+        {
+          "id": "U11-R1-Q2",
+          "type": "multiple_choice",
+          "question": "How many questions does Rania always ask?",
+          "options": [
+            "Three",
+            "Two",
+            "Four",
+            "Five"
+          ],
+          "answer": "Three"
+        },
+        {
+          "id": "U11-R1-Q3",
+          "type": "multiple_choice",
+          "question": "What was the customer doing when she saw the message?",
+          "options": [
+            "Opening the shop",
+            "Closing the shop",
+            "Calling Rania",
+            "Cleaning the machine"
+          ],
+          "answer": "Opening the shop"
+        },
+        {
+          "id": "U11-R1-Q4",
+          "type": "multiple_choice",
+          "question": "What was wrong with the machine?",
+          "options": [
+            "The cable was out",
+            "The screen was broken",
+            "The password was wrong",
+            "The machine was old"
+          ],
+          "answer": "The cable was out"
+        },
+        {
+          "id": "U11-R1-Q5",
+          "type": "multiple_choice",
+          "question": "Why did the customer not want to check the cable?",
+          "options": [
+            "The machine was under boxes",
+            "She was too busy",
+            "She was angry",
+            "The cable was dirty"
+          ],
+          "answer": "The machine was under boxes"
+        },
+        {
+          "id": "U11-R1-Q6",
+          "type": "multiple_choice",
+          "question": "What did Rania write in the case?",
+          "options": [
+            "The steps of the solution",
+            "The customer's address",
+            "A complaint",
+            "The price of a new machine"
+          ],
+          "answer": "The steps of the solution"
+        }
+      ]
     }
-   }
   ],
-  "assessment": {
-   "question_ids": [
-    "U11-A1",
-    "U11-A2",
-    "U11-A3",
-    "U11-A4",
-    "U11-A5",
-    "U11-A6",
-    "U11-A7",
-    "U11-A8",
-    "U11-A9",
-    "U11-A10"
-   ],
-   "correct_answers": {
-    "U11-A1": [
-     "should"
+  "speaking": [
+    {
+      "id": "U11-S1",
+      "prompt": "A customer cannot log in to the app. Ask three questions to find the problem, give two pieces of advice with should, and say what you are going to do next.",
+      "target_seconds": 60,
+      "key_phrases": [
+        "Can you tell me",
+        "Did you",
+        "You should",
+        "You shouldn't",
+        "I am going to",
+        "Is that clear"
+      ]
+    },
+    {
+      "id": "U11-S2",
+      "prompt": "Explain the solution to a customer in three simple steps. Use should for the advice and the past simple to say what you checked. Ask the customer to repeat the last step back to you.",
+      "target_seconds": 50,
+      "key_phrases": [
+        "First",
+        "Then",
+        "After that",
+        "You should",
+        "I checked",
+        "Can you repeat that"
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "U11-W1",
+      "prompt": "Write the steps you can give a customer who cannot connect to the internet (90-110 words). Start with the first step, use should for your advice, say what you checked in the past, and finish with what you will do when the steps don't work. Use at least six of the new words from this unit.",
+      "min_words": 90
+    }
+  ],
+  "assessment": [
+    {
+      "id": "U11-A1",
+      "type": "multiple_choice",
+      "question": "The screen is black. You ___ press the power button for ten seconds.",
+      "options": [
+        "should",
+        "shouldn't",
+        "are",
+        "do"
+      ],
+      "answer": "should"
+    },
+    {
+      "id": "U11-A2",
+      "type": "multiple_choice",
+      "question": "Which sentence gives advice about something that is a bad idea?",
+      "options": [
+        "You shouldn't put the router behind the television.",
+        "You should restart the phone.",
+        "I will send a link.",
+        "I checked the cable."
+      ],
+      "answer": "You shouldn't put the router behind the television."
+    },
+    {
+      "id": "U11-A3",
+      "type": "multiple_choice",
+      "question": "Complete the sentence: OK, I ___ open a new case for you now.",
+      "options": [
+        "will",
+        "am going",
+        "going to",
+        "did"
+      ],
+      "answer": "will"
+    },
+    {
+      "id": "U11-A4",
+      "type": "multiple_choice",
+      "question": "Which sentence describes a plan, not a quick decision?",
+      "options": [
+        "We are going to change the router on Friday.",
+        "OK, I will open a case now.",
+        "I opened a case.",
+        "I was opening a case."
+      ],
+      "answer": "We are going to change the router on Friday."
+    },
+    {
+      "id": "U11-A5",
+      "type": "multiple_choice",
+      "question": "Ask about the past: ___ you restart the phone this morning?",
+      "options": [
+        "Did",
+        "Do",
+        "Was",
+        "Were"
+      ],
+      "answer": "Did"
+    },
+    {
+      "id": "U11-A6",
+      "type": "multiple_choice",
+      "question": "Which question asks about the past?",
+      "options": [
+        "When did the problem start?",
+        "When does the problem start?",
+        "When is the problem?",
+        "When will the problem start?"
+      ],
+      "answer": "When did the problem start?"
+    },
+    {
+      "id": "U11-A7",
+      "type": "multiple_choice",
+      "question": "What do we call 'خطأ في النظام' in English?",
+      "options": [
+        "Error",
+        "Status",
+        "case",
+        "Option"
+      ],
+      "answer": "Error"
+    },
+    {
+      "id": "U11-A8",
+      "type": "multiple_choice",
+      "question": "Which word means 'يُبلِغ' (to tell someone officially)?",
+      "options": [
+        "Notify",
+        "Replace",
+        "Reset",
+        "Escalate"
+      ],
+      "answer": "Notify"
+    },
+    {
+      "id": "U11-A9",
+      "type": "multiple_choice",
+      "question": "The customer's password does not work. What should you do first?",
+      "options": [
+        "Ask what he sees on the screen.",
+        "Close the case.",
+        "Send an invoice.",
+        "Transfer the call to a manager."
+      ],
+      "answer": "Ask what he sees on the screen."
+    },
+    {
+      "id": "U11-A10",
+      "type": "multiple_choice",
+      "question": "Which sentence tells the customer the order of the steps?",
+      "options": [
+        "First restart the router, then open the app.",
+        "The router is old.",
+        "I will send a new router.",
+        "You must pay today."
+      ],
+      "answer": "First restart the router, then open the app."
+    }
+  ],
+  "scoring": {
+    "normalization": {
+      "trim_whitespace": true,
+      "case_insensitive": true,
+      "collapse_internal_whitespace": true,
+      "ignore_terminal_punctuation": true
+    },
+    "listening": [
+      {
+        "recording_id": "U11-L1",
+        "question_ids": [
+          "U11-L1-Q1",
+          "U11-L1-Q2",
+          "U11-L1-Q3",
+          "U11-L1-Q4",
+          "U11-L1-Q5"
+        ],
+        "correct_answers": {
+          "U11-L1-Q1": [
+            "He cannot open his account"
+          ],
+          "U11-L1-Q2": [
+            "Last week"
+          ],
+          "U11-L1-Q3": [
+            "The keyboard language"
+          ],
+          "U11-L1-Q4": [
+            "His name or his birthday"
+          ],
+          "U11-L1-Q5": [
+            "Keep it open until tomorrow"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "recording_id": "U11-L2",
+        "question_ids": [
+          "U11-L2-Q1",
+          "U11-L2-Q2",
+          "U11-L2-Q3",
+          "U11-L2-Q4",
+          "U11-L2-Q5"
+        ],
+        "correct_answers": {
+          "U11-L2-Q1": [
+            "Line three"
+          ],
+          "U11-L2-Q2": [
+            "About one minute"
+          ],
+          "U11-L2-Q3": [
+            "Five"
+          ],
+          "U11-L2-Q4": [
+            "Move it from behind the television"
+          ],
+          "U11-L2-Q5": [
+            "No, but the agent asked her to call tomorrow"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
     ],
-    "U11-A2": [
-     "You shouldn't put the router behind the television."
+    "grammar": [
+      {
+        "exercise_ids": [
+          "U11-G1-E1",
+          "U11-G1-E2",
+          "U11-G1-E3",
+          "U11-G1-E4",
+          "U11-G1-E5"
+        ],
+        "correct_answers": {
+          "U11-G1-E1": [
+            "should"
+          ],
+          "U11-G1-E2": [
+            "shouldn't"
+          ],
+          "U11-G1-E3": [
+            "Should"
+          ],
+          "U11-G1-E4": [
+            "check"
+          ],
+          "U11-G1-E5": [
+            "should"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U11-G2-E1",
+          "U11-G2-E2",
+          "U11-G2-E3",
+          "U11-G2-E4",
+          "U11-G2-E5"
+        ],
+        "correct_answers": {
+          "U11-G2-E1": [
+            "will"
+          ],
+          "U11-G2-E2": [
+            "are"
+          ],
+          "U11-G2-E3": [
+            "won't"
+          ],
+          "U11-G2-E4": [
+            "send"
+          ],
+          "U11-G2-E5": [
+            "Are"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U11-G3-E1",
+          "U11-G3-E2",
+          "U11-G3-E3",
+          "U11-G3-E4",
+          "U11-G3-E5"
+        ],
+        "correct_answers": {
+          "U11-G3-E1": [
+            "Did"
+          ],
+          "U11-G3-E2": [
+            "did"
+          ],
+          "U11-G3-E3": [
+            "didn't"
+          ],
+          "U11-G3-E4": [
+            "Were"
+          ],
+          "U11-G3-E5": [
+            "did"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      }
     ],
-    "U11-A3": [
-     "will"
+    "speaking": [
+      {
+        "prompt_id": "U11-S1",
+        "required_elements": [
+          {
+            "element": "diagnostic_questions",
+            "phrase_groups": [
+              [
+                "can you tell me",
+                "could you tell me",
+                "did you",
+                "what happens",
+                "when did",
+                "what did you"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "advice",
+            "phrase_groups": [
+              [
+                "you should",
+                "you shouldn't",
+                "you should not",
+                "i recommend"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "plan",
+            "phrase_groups": [
+              [
+                "i am going to",
+                "i'm going to",
+                "we are going to",
+                "i will",
+                "i'll"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "sequence",
+            "phrase_groups": [
+              [
+                "first",
+                "then",
+                "after that",
+                "next",
+                "finally"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 4,
+        "minimum_intelligible_words": 50,
+        "required_phrase_groups": [
+          {
+            "group_id": "diagnostic_questions",
+            "accepted_patterns": [
+              "can you tell me",
+              "could you tell me",
+              "did you",
+              "what happens",
+              "when did",
+              "what did you"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "group_id": "advice",
+            "accepted_patterns": [
+              "you should",
+              "you shouldn't",
+              "you should not",
+              "i recommend"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "group_id": "plan",
+            "accepted_patterns": [
+              "i am going to",
+              "i'm going to",
+              "we are going to",
+              "i will",
+              "i'll"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "sequence_words",
+            "accepted_patterns": [
+              "first",
+              "then",
+              "after that",
+              "next",
+              "finally"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 50 intelligible words.",
+          "Fewer than two diagnostic questions are detected.",
+          "Fewer than two pieces of advice with should are detected.",
+          "No statement about the next step is detected."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 50 AND detected_required_elements >= 4 AND diagnostic_questions_matches >= 2 AND advice_matches >= 2 AND plan_matches >= 1 AND sequence_words_matches >= 1",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Natural fluency",
+            "Whether the diagnosis is technically correct"
+          ],
+          "closest_checkable_proxy": "Check the questions, the advice, the plan and the sequence words; human review is needed for the quality of the diagnosis."
+        }
+      },
+      {
+        "prompt_id": "U11-S2",
+        "required_elements": [
+          {
+            "element": "sequence",
+            "phrase_groups": [
+              [
+                "first",
+                "then",
+                "after that",
+                "finally",
+                "next"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "advice",
+            "phrase_groups": [
+              [
+                "you should",
+                "you shouldn't",
+                "you should not"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "past_check",
+            "phrase_groups": [
+              [
+                "i checked",
+                "i tested",
+                "i looked",
+                "i found",
+                "i saw",
+                "i asked"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "check_understanding",
+            "phrase_groups": [
+              [
+                "can you repeat",
+                "could you repeat",
+                "is that clear",
+                "do you understand",
+                "does that make sense"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 4,
+        "minimum_intelligible_words": 40,
+        "required_phrase_groups": [
+          {
+            "group_id": "sequence_words",
+            "accepted_patterns": [
+              "first",
+              "then",
+              "after that",
+              "next",
+              "finally"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "group_id": "advice",
+            "accepted_patterns": [
+              "you should",
+              "you shouldn't",
+              "you should not"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "past_check",
+            "accepted_patterns": [
+              "i checked",
+              "i tested",
+              "i looked",
+              "i found",
+              "i saw",
+              "i asked"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "understanding_check",
+            "accepted_patterns": [
+              "can you repeat",
+              "could you repeat",
+              "is that clear",
+              "do you understand",
+              "does that make sense"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 40 intelligible words.",
+          "Fewer than two sequence words are detected.",
+          "No piece of advice with should is detected.",
+          "No request that checks the customer's understanding is detected."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 40 AND detected_required_elements >= 4 AND sequence_words_matches >= 2 AND advice_matches >= 1 AND past_check_matches >= 1 AND understanding_check_matches >= 1",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Natural fluency",
+            "Whether the steps are correct"
+          ],
+          "closest_checkable_proxy": "Check the sequence words, the advice, the past-tense checks and the understanding question; human review is needed for clarity."
+        }
+      }
     ],
-    "U11-A4": [
-     "We are going to change the router on Friday."
+    "writing": [
+      {
+        "task_id": "U11-W1",
+        "minimum_words": 90,
+        "minimum_sentences": 8,
+        "maximum_identical_sentences": 1,
+        "required_elements": [
+          {
+            "element": "steps",
+            "phrase_groups": [
+              [
+                "first",
+                "then",
+                "after that",
+                "finally",
+                "next"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "advice",
+            "phrase_groups": [
+              [
+                "you should",
+                "you shouldn't",
+                "you should not"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "past_actions",
+            "phrase_groups": [
+              [
+                "checked",
+                "tested",
+                "asked",
+                "found",
+                "saw",
+                "tried",
+                "called",
+                "restarted"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "future_help",
+            "phrase_groups": [
+              [
+                "i will",
+                "we will",
+                "i'll",
+                "we'll",
+                "going to",
+                "call us"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "problem_word",
+            "phrase_groups": [
+              [
+                "problem",
+                "connection",
+                "internet",
+                "router",
+                "password",
+                "error",
+                "signal"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 5,
+        "required_vocabulary": [
+          "solution",
+          "solve",
+          "check",
+          "fix",
+          "replace",
+          "send",
+          "receive",
+          "track",
+          "status",
+          "instructions"
+        ],
+        "minimum_required_vocabulary_count": 6,
+        "required_grammar_patterns": [
+          {
+            "pattern_id": "possessive",
+            "accepted_patterns": [
+              "customer's",
+              "router's",
+              "client's",
+              "company's",
+              "machine's"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "pattern_id": "article",
+            "accepted_patterns": [
+              "a",
+              "an",
+              "the"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "pattern_id": "plural_noun",
+            "accepted_patterns": [
+              "steps",
+              "minutes",
+              "problems",
+              "options",
+              "devices",
+              "instructions",
+              "customers",
+              "errors",
+              "emails",
+              "questions",
+              "cases"
+            ],
+            "minimum_matches": 2
+          }
+        ],
+        "structure_checklist": [
+          {
+            "element": "the_problem",
+            "required_elements": [
+              "problem_word"
+            ]
+          },
+          {
+            "element": "the_steps",
+            "required_elements": [
+              "steps",
+              "advice"
+            ]
+          },
+          {
+            "element": "the_next_step",
+            "required_elements": [
+              "past_actions",
+              "future_help"
+            ]
+          }
+        ],
+        "fail_conditions": [
+          "Text is empty or contains fewer than 90 words.",
+          "Text contains fewer than 8 detectable sentences.",
+          "Fewer than five required content elements are detected.",
+          "Fewer than six distinct required vocabulary items are detected.",
+          "No possessive 's pattern is detected.",
+          "Fewer than two accepted article patterns are detected.",
+          "Fewer than two plural noun patterns are detected.",
+          "Two or more sentences are identical after normalization.",
+          "More than 50 percent of the text is an exact continuous copy of the task prompt."
+        ],
+        "xp_rule": {
+          "award_xp_if": "word_count >= 90 AND sentence_count >= 8 AND detected_required_elements >= 5 AND distinct_required_vocabulary_count >= 6 AND possessive_matches >= 1 AND article_matches >= 2 AND plural_noun_matches >= 2 AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Keyword and phrase matching, sentence-boundary counting, vocabulary counting, and duplicate-text detection.",
+          "not_automatically_assessed": [
+            "Full grammatical accuracy",
+            "Natural paragraph flow",
+            "Whether the technical steps are correct"
+          ],
+          "closest_checkable_proxy": "Evaluate only the explicit checklist and patterns; do not label the whole text grammatically correct because the checklist is complete."
+        }
+      }
     ],
-    "U11-A5": [
-     "Did"
+    "reading": [
+      {
+        "passage_id": "U11-R1",
+        "question_ids": [
+          "U11-R1-Q1",
+          "U11-R1-Q2",
+          "U11-R1-Q3",
+          "U11-R1-Q4",
+          "U11-R1-Q5",
+          "U11-R1-Q6"
+        ],
+        "correct_answers": {
+          "U11-R1-Q1": [
+            "To find the problem"
+          ],
+          "U11-R1-Q2": [
+            "Three"
+          ],
+          "U11-R1-Q3": [
+            "Opening the shop"
+          ],
+          "U11-R1-Q4": [
+            "The cable was out"
+          ],
+          "U11-R1-Q5": [
+            "The machine was under boxes"
+          ],
+          "U11-R1-Q6": [
+            "The steps of the solution"
+          ]
+        },
+        "min_correct": 5,
+        "total_questions": 6,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 5",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
     ],
-    "U11-A6": [
-     "When did the problem start?"
-    ],
-    "U11-A7": [
-     "Error"
-    ],
-    "U11-A8": [
-     "Follow up"
-    ],
-    "U11-A9": [
-     "Ask what he sees on the screen."
-    ],
-    "U11-A10": [
-     "First restart the router, then open the app."
-    ]
-   },
-   "min_correct": 8,
-   "total_questions": 10,
-   "xp_rule": {
-    "award_xp_if": "correct_count >= 8",
-    "xp": 30,
-    "no_xp_if_below_threshold": true
-   }
-  },
-  "unit_completion": {
-   "completion_rule": "Award unit completion only when both listening recordings, all three grammar sections, the reading passage, both speaking prompts, the writing task, and the final assessment meet their individual scoring thresholds."
+    "assessment": {
+      "question_ids": [
+        "U11-A1",
+        "U11-A2",
+        "U11-A3",
+        "U11-A4",
+        "U11-A5",
+        "U11-A6",
+        "U11-A7",
+        "U11-A8",
+        "U11-A9",
+        "U11-A10"
+      ],
+      "correct_answers": {
+        "U11-A1": [
+          "should"
+        ],
+        "U11-A2": [
+          "You shouldn't put the router behind the television."
+        ],
+        "U11-A3": [
+          "will"
+        ],
+        "U11-A4": [
+          "We are going to change the router on Friday."
+        ],
+        "U11-A5": [
+          "Did"
+        ],
+        "U11-A6": [
+          "When did the problem start?"
+        ],
+        "U11-A7": [
+          "Error"
+        ],
+        "U11-A8": [
+          "Notify"
+        ],
+        "U11-A9": [
+          "Ask what he sees on the screen."
+        ],
+        "U11-A10": [
+          "First restart the router, then open the app."
+        ]
+      },
+      "min_correct": 8,
+      "total_questions": 10,
+      "xp_rule": {
+        "award_xp_if": "correct_count >= 8",
+        "xp": 30,
+        "no_xp_if_below_threshold": true
+      }
+    },
+    "unit_completion": {
+      "completion_rule": "Award unit completion only when both listening recordings, all three grammar sections, the reading passage, both speaking prompts, the writing task, and the final assessment meet their individual scoring thresholds."
+    }
   }
- }
 }

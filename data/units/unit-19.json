@@ -540,7 +540,7 @@
         {
           "id": "U19-L2-Q4",
           "type": "multiple_choice",
-          "question": "What is the problem?",
+          "question": "What did the audience say was a problem?",
           "options": [
             "Speed",
             "Price",
@@ -731,7 +731,7 @@
     {
       "id": "U19-A5",
       "type": "multiple_choice",
-      "question": "Which word means 'انخفاض'?",
+      "question": "Which word means a number going down?",
       "options": [
         "Decrease",
         "Increase",
@@ -743,7 +743,7 @@
     {
       "id": "U19-A6",
       "type": "multiple_choice",
-      "question": "Which word means 'رسم بياني'?",
+      "question": "What do we call a picture of numbers on a slide?",
       "options": [
         "Chart",
         "Screen",
@@ -1330,14 +1330,9 @@
           {
             "pattern_id": "article",
             "accepted_patterns": [
-              "a chart",
-              "the chart",
-              "a survey",
-              "the survey",
-              "the slide",
-              "a number",
-              "the total",
-              "the result"
+              "a",
+              "an",
+              "the"
             ],
             "minimum_matches": 2
           },

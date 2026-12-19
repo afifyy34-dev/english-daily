@@ -421,7 +421,7 @@
         {
           "id": "U2-G3-E5",
           "type": "multiple_choice",
-          "question": "Choose the correct sentence.",
+          "question": "Which sentence puts never in the right place?",
           "options": [
             "He is never late.",
             "He never is late.",
@@ -692,7 +692,8 @@
   "assessment": [
     {
       "id": "U2-A1",
-      "question": "Choose the correct sentence.",
+      "type": "multiple_choice",
+      "question": "Which sentence about a morning routine is correct?",
       "options": [
         "She wake up at six.",
         "She wakes up at six.",
@@ -703,6 +704,7 @@
     },
     {
       "id": "U2-A2",
+      "type": "multiple_choice",
       "question": "My parents ___ work on Fridays.",
       "options": [
         "doesn't",
@@ -714,6 +716,7 @@
     },
     {
       "id": "U2-A3",
+      "type": "multiple_choice",
       "question": "___ your brother exercise every day?",
       "options": [
         "Do",
@@ -725,6 +728,7 @@
     },
     {
       "id": "U2-A4",
+      "type": "multiple_choice",
       "question": "I start work ___ 8:30.",
       "options": [
         "in",
@@ -736,6 +740,7 @@
     },
     {
       "id": "U2-A5",
+      "type": "multiple_choice",
       "question": "We usually have dinner ___ the evening.",
       "options": [
         "at",
@@ -747,7 +752,8 @@
     },
     {
       "id": "U2-A6",
-      "question": "Choose the correct sentence.",
+      "type": "multiple_choice",
+      "question": "Which negative sentence about coffee is correct?",
       "options": [
         "He doesn't drinks coffee.",
         "He don't drink coffee.",
@@ -758,7 +764,8 @@
     },
     {
       "id": "U2-A7",
-      "question": "Which word means 'أحيانًا'?",
+      "type": "multiple_choice",
+      "question": "Which adverb means that something happens on some days but not every day?",
       "options": [
         "Always",
         "Never",
@@ -769,7 +776,8 @@
     },
     {
       "id": "U2-A8",
-      "question": "Choose the correct sentence.",
+      "type": "multiple_choice",
+      "question": "Which sentence about a usual habit is correct?",
       "options": [
         "I usually get up early.",
         "I get usually up early.",
@@ -780,6 +788,7 @@
     },
     {
       "id": "U2-A9",
+      "type": "multiple_choice",
       "question": "Which expression is correct?",
       "options": [
         "on the morning",
@@ -791,6 +800,7 @@
     },
     {
       "id": "U2-A10",
+      "type": "multiple_choice",
       "question": "Choose the correct question about a daily routine.",
       "options": [
         "What time does she start work?",
@@ -803,28 +813,10 @@
   ],
   "scoring": {
     "normalization": {
-      "text_answers": {
-        "trim_whitespace": true,
-        "lowercase": true,
-        "collapse_repeated_whitespace": true,
-        "remove_terminal_punctuation": true,
-        "normalize_apostrophes": true,
-        "ignore_case": true,
-        "accepted_answers_are_explicit_only": true,
-        "fuzzy_matching": false
-      },
-      "multiple_choice": {
-        "comparison": "exact_option_value_after_trim_and_case_normalization"
-      },
-      "word_count": {
-        "method": "split_on_whitespace_after_removing_standalone_punctuation",
-        "ignore_tokens": [
-          "um",
-          "uh",
-          "erm",
-          "ah"
-        ]
-      }
+      "trim_whitespace": true,
+      "case_insensitive": true,
+      "collapse_internal_whitespace": true,
+      "ignore_terminal_punctuation": true
     },
     "listening": [
       {
@@ -1101,15 +1093,43 @@
         "minimum_required_elements": 6,
         "minimum_intelligible_words": 55,
         "required_phrase_groups": [
-          [
-            "i usually",
-            "i often",
-            "i sometimes",
-            "i always"
-          ],
-          [
-            "at"
-          ]
+          {
+            "group_id": "frequency",
+            "accepted_patterns": [
+              "i usually",
+              "i often",
+              "i sometimes",
+              "i always"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "time_expression",
+            "accepted_patterns": [
+              "at six",
+              "at seven",
+              "at eight",
+              "at nine",
+              "at ten",
+              "at eleven",
+              "at twelve",
+              "at one",
+              "at two",
+              "at three",
+              "at four",
+              "at five",
+              "at six thirty",
+              "at seven thirty",
+              "at eight thirty",
+              "at nine thirty",
+              "at 6:00",
+              "at 7:00",
+              "at 8:00",
+              "at 9:00",
+              "at 10:00"
+            ],
+            "minimum_matches": 3
+          }
         ],
         "fail_conditions": [
           "ASR transcript is empty or contains fewer than 55 intelligible words.",
@@ -1119,7 +1139,7 @@
           "More than 50 percent of transcript tokens are repetitions of the same single content word."
         ],
         "xp_rule": {
-          "award_xp_if": "word_count >= 55 AND detected_required_elements >= 6 AND time_expression_count >= 3 AND frequency_adverb_detected AND repetition_ratio <= 0.5",
+          "award_xp_if": "intelligible_word_count >= 55 AND detected_required_elements >= 6 AND frequency_matches >= 1 AND time_expression_matches >= 3",
           "xp": 25,
           "no_xp_if_fail_condition": true
         },
@@ -1216,23 +1236,35 @@
         "minimum_required_elements": 5,
         "minimum_intelligible_words": 45,
         "required_phrase_groups": [
-          [
-            "on weekdays",
-            "during the week"
-          ],
-          [
-            "at the weekend",
-            "on the weekend",
-            "on friday",
-            "on fridays"
-          ],
-          [
-            "usually",
-            "sometimes",
-            "never",
-            "often",
-            "always"
-          ]
+          {
+            "group_id": "weekday",
+            "accepted_patterns": [
+              "on weekdays",
+              "during the week"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "weekend",
+            "accepted_patterns": [
+              "at the weekend",
+              "on the weekend",
+              "on friday",
+              "on fridays"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "frequency",
+            "accepted_patterns": [
+              "usually",
+              "sometimes",
+              "never",
+              "often",
+              "always"
+            ],
+            "minimum_matches": 2
+          }
         ],
         "fail_conditions": [
           "ASR transcript is empty or contains fewer than 45 intelligible words.",
@@ -1242,8 +1274,8 @@
           "More than 50 percent of transcript tokens are repetitions of the same single content word."
         ],
         "xp_rule": {
-          "award_xp_if": "word_count >= 45 AND detected_required_elements >= 5 AND weekday_weekend_groups_matched AND frequency_adverb_count >= 2 AND repetition_ratio <= 0.5",
-          "xp": 20,
+          "award_xp_if": "intelligible_word_count >= 45 AND detected_required_elements >= 5 AND weekday_matches >= 1 AND weekend_matches >= 1 AND frequency_matches >= 2",
+          "xp": 25,
           "no_xp_if_fail_condition": true
         },
         "assessment_limitations": {
@@ -1264,6 +1296,17 @@
         "minimum_sentences": 8,
         "maximum_identical_sentences": 1,
         "required_elements": [
+          {
+            "element": "opening",
+            "phrase_groups": [
+              [
+                "my name is",
+                "my daily routine",
+                "on weekdays"
+              ]
+            ],
+            "minimum_matches": 1
+          },
           {
             "element": "morning_routine",
             "phrase_groups": [
@@ -1441,20 +1484,21 @@
         "structure_checklist": [
           {
             "element": "opening",
-            "accepted_patterns": [
-              "my name is",
-              "my daily routine",
-              "on weekdays"
-            ],
-            "minimum_matches": 1
+            "required_elements": [
+              "opening"
+            ]
           },
           {
             "element": "morning",
-            "required_element": "morning_routine"
+            "required_elements": [
+              "morning_routine"
+            ]
           },
           {
             "element": "daytime",
-            "required_element": "work_or_study"
+            "required_elements": [
+              "work_or_study"
+            ]
           },
           {
             "element": "evening_and_bedtime",
@@ -1477,7 +1521,7 @@
           "More than 50 percent of the text is an exact continuous copy of the task prompt."
         ],
         "xp_rule": {
-          "award_xp_if": "word_count >= 80 AND sentence_count >= 8 AND detected_required_elements >= 6 AND distinct_required_vocabulary_count >= 6 AND present_simple_matches >= 4 AND frequency_adverb_matches >= 2 AND time_expression_matches >= 3 AND opening_detected AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
+          "award_xp_if": "word_count >= 80 AND sentence_count >= 8 AND detected_required_elements >= 6 AND distinct_required_vocabulary_count >= 6 AND present_simple_first_person_matches >= 4 AND frequency_adverb_matches >= 2 AND time_preposition_matches >= 3 AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
           "xp": 25,
           "no_xp_if_fail_condition": true
         },
@@ -1586,24 +1630,7 @@
       }
     },
     "unit_completion": {
-      "required_activity_thresholds": {
-        "listening_recordings_passed": 2,
-        "grammar_sections_passed": 3,
-        "reading_passed": true,
-        "speaking_prompts_passed": 2,
-        "writing_tasks_passed": 1,
-        "final_assessment_passed": true
-      },
-      "completion_rule": "Award unit completion only when both listening recordings, all three grammar sections, the reading passage, both speaking prompts, the writing task, and the final assessment meet their individual scoring thresholds.",
-      "xp_policy": {
-        "award_xp_only_after_threshold": true,
-        "no_xp_for_opening_or_viewing_content": true,
-        "no_xp_for_submitting_blank_answers": true,
-        "no_xp_for_failed_attempts": true,
-        "track_attempts_separately": true,
-        "track_each_skill_separately": true,
-        "xp_does_not_equal_cefr_proficiency": true
-      }
+      "completion_rule": "Award unit completion only when both listening recordings, all three grammar sections, the reading passage, both speaking prompts, the writing task, and the final assessment meet their individual scoring thresholds."
     }
   }
 }

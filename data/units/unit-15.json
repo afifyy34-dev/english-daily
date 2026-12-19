@@ -3,11 +3,11 @@
   "title": "Difficult Questions",
   "objectives": [
     "Answer difficult interview questions calmly and honestly.",
-    "Talk about a mistake and what you learned from it.",
+    "Talk about a mix-up and what you learned from it.",
     "Use the present perfect with ever and never to answer Have you ever questions.",
     "Use used to to show how you have changed.",
     "Use the first conditional to say how you will handle a hard situation.",
-    "Understand a conversation about an angry customer.",
+    "Understand a conversation about an rude customer.",
     "Answer difficult questions in speech and in writing."
   ],
   "words": [
@@ -39,13 +39,13 @@
       "emoji": "🏔️"
     },
     {
-      "word": "mistake",
+      "word": "mix-up",
       "pos": "noun",
-      "meaning_ar": "خطأ",
-      "synonym": "error",
+      "meaning_ar": "خطأ أو لبس",
+      "synonym": "confusion",
       "antonym": "",
-      "sentence": "I made a mistake on a customer account.",
-      "emoji": "❌"
+      "sentence": "I had a mix-up with a bill last year.",
+      "emoji": "🔀"
     },
     {
       "word": "stress",
@@ -84,49 +84,49 @@
       "emoji": "🧊"
     },
     {
-      "word": "angry",
+      "word": "rude",
       "pos": "adjective",
-      "meaning_ar": "غاضب",
-      "synonym": "mad",
-      "antonym": "calm",
-      "sentence": "The customer was angry about the delay.",
+      "meaning_ar": "وقح",
+      "synonym": "not polite",
+      "antonym": "polite",
+      "sentence": "The customer was rude about the delay.",
       "emoji": "😠"
     },
     {
-      "word": "upset",
+      "word": "annoyed",
       "pos": "adjective",
       "meaning_ar": "منزعج",
-      "synonym": "unhappy",
-      "antonym": "happy",
-      "sentence": "She was upset because her phone stopped working.",
+      "synonym": "not happy",
+      "antonym": "pleased",
+      "sentence": "She was annoyed because her phone stopped working.",
       "emoji": "😟"
     },
     {
-      "word": "complain",
+      "word": "shout",
       "pos": "verb",
-      "meaning_ar": "يشتكي",
-      "synonym": "say you are unhappy",
-      "antonym": "praise",
-      "sentence": "The customer complained about the bill.",
+      "meaning_ar": "يصرخ",
+      "synonym": "speak very loudly",
+      "antonym": "whisper",
+      "sentence": "The customer shouted about the bill.",
       "emoji": "📢"
     },
     {
-      "word": "complaint",
+      "word": "argument",
       "pos": "noun",
-      "meaning_ar": "شكوى",
-      "synonym": "problem report",
-      "antonym": "praise",
-      "sentence": "I answered a complaint about a late delivery.",
-      "emoji": "📋"
+      "meaning_ar": "جدال",
+      "synonym": "disagreement",
+      "antonym": "agreement",
+      "sentence": "I handled an argument about a late delivery.",
+      "emoji": "🗯️"
     },
     {
-      "word": "solution",
+      "word": "plan",
       "pos": "noun",
-      "meaning_ar": "حل",
-      "synonym": "answer",
-      "antonym": "problem",
-      "sentence": "I found a solution for the customer.",
-      "emoji": "💡"
+      "meaning_ar": "خطة",
+      "synonym": "idea for the next step",
+      "antonym": "",
+      "sentence": "I found a plan that helped the customer.",
+      "emoji": "🗺️"
     },
     {
       "word": "situation",
@@ -138,21 +138,21 @@
       "emoji": "🎬"
     },
     {
-      "word": "explain",
+      "word": "describe",
       "pos": "verb",
-      "meaning_ar": "يشرح",
-      "synonym": "make clear",
+      "meaning_ar": "يصف",
+      "synonym": "say what something is like",
       "antonym": "",
-      "sentence": "I explained the steps slowly.",
+      "sentence": "I described the steps slowly.",
       "emoji": "🗨️"
     },
     {
-      "word": "apologize",
+      "word": "say sorry",
       "pos": "verb",
       "meaning_ar": "يعتذر",
-      "synonym": "say sorry",
+      "synonym": "be polite about a mix-up",
       "antonym": "",
-      "sentence": "I apologized for the mistake.",
+      "sentence": "I always say sorry when I make a mix-up.",
       "emoji": "🙏"
     },
     {
@@ -165,12 +165,12 @@
       "emoji": "🫤"
     },
     {
-      "word": "feedback",
+      "word": "review",
       "pos": "noun",
-      "meaning_ar": "ملاحظات",
-      "synonym": "advice",
+      "meaning_ar": "مراجعة",
+      "synonym": "comments on your work",
       "antonym": "",
-      "sentence": "My manager gave me feedback after the call.",
+      "sentence": "My manager gave me a review after the call.",
       "emoji": "📝"
     },
     {
@@ -240,10 +240,10 @@
   "grammar": [
     {
       "title": "Answering Have You Ever Questions",
-      "explanation": "This is the present perfect with ever and never. Interviewers use Have you ever...? to ask about your experience. Answer with Yes, I have or No, I have never, and then add one short example. Use have or has with the past participle. Never means not at any time. When you give the example, the past simple is usual, and you can add a time: I made a mistake with a bill last year. Keep the answer short and honest. If the answer is no, add what you will do in that situation.",
+      "explanation": "This is the present perfect with ever and never. Interviewers use Have you ever...? to ask about your experience. Answer with Yes, I have or No, I have never, and then add one short example. Use have or has with the past participle. Never means not at any time. When you give the example, the past simple is usual, and you can add a time: I made a mix-up with a bill last year. Keep the answer short and honest. If the answer is no, add what you will do in that situation.",
       "examples": [
-        "Have you ever made a mistake at work?",
-        "Yes, I have. I made a mistake with a bill last year.",
+        "Have you ever had a mix-up at work?",
+        "Yes, I have. I had a mix-up with a bill last year.",
         "No, I have never missed a shift.",
         "I have never lost my temper with a customer.",
         "She has never worked under pressure before."
@@ -252,7 +252,7 @@
         {
           "id": "U15-G1-E1",
           "type": "multiple_choice",
-          "question": "___ you ever made a mistake at work?",
+          "question": "___ you ever made a mix-up at work?",
           "options": [
             "Have",
             "Has",
@@ -306,7 +306,7 @@
       "explanation": "Use used to plus the base verb for something that was true in the past but is different now. This is useful in an interview when you describe how you have changed: I used to be nervous on the phone, but now I am calm. The negative is didn't use to, and the question is Did you use to...? After did, write use to without d. Do not use used to for something that is still true today.",
       "examples": [
         "I used to be nervous on the phone.",
-        "I used to make mistakes with names.",
+        "I used to make mix-ups with names.",
         "She didn't use to speak English at work.",
         "Did you use to work under pressure?",
         "We used to use paper forms; now everything is on the computer."
@@ -351,7 +351,7 @@
         {
           "id": "U15-G2-E4",
           "type": "fill_blank",
-          "question": "I ___ to make mistakes with names. (used / use)",
+          "question": "I ___ to make mix-ups with names. (used / use)",
           "options": [],
           "answer": "used"
         },
@@ -366,13 +366,13 @@
     },
     {
       "title": "First Conditional for Difficult Situations",
-      "explanation": "Interviewers often ask What will you do if...? Answer with the first conditional: If plus the present simple, then will plus the base verb. If a customer shouts, I will stay calm. Never put will in the if part. You can put the if part second: I will apologize if I make a mistake. Use this pattern to show that you have a plan for a hard situation, and keep the answer short and practical.",
+      "explanation": "Interviewers often ask What will you do if...? Answer with the first conditional: If plus the present simple, then will plus the base verb. If a customer shouts, I will stay calm. Never put will in the if part. You can put the if part second: I will say sorry if I make a mix-up. Use this pattern to show that you have a plan for a hard situation, and keep the answer short and practical.",
       "examples": [
         "If a customer shouts, I will stay calm.",
         "If I do not know the answer, I will ask my supervisor.",
         "If the system stops working, I will tell the customer and call IT.",
-        "I will apologize if I make a mistake.",
-        "If the customer is still angry, I will offer a solution."
+        "I will say sorry if I make a mix-up.",
+        "If the customer is still rude, I will offer a plan."
       ],
       "exercises": [
         {
@@ -402,7 +402,7 @@
         {
           "id": "U15-G3-E3",
           "type": "multiple_choice",
-          "question": "I will apologize if I ___ a mistake.",
+          "question": "I will say sorry if I ___ a mix-up.",
           "options": [
             "make",
             "makes",
@@ -421,7 +421,7 @@
         {
           "id": "U15-G3-E5",
           "type": "fill_blank",
-          "question": "If the customer ___ still angry, I will offer a solution. (is / will be)",
+          "question": "If the customer ___ still rude, I will offer a plan. (is / will be)",
           "options": [],
           "answer": "is"
         }
@@ -431,13 +431,13 @@
   "listening": [
     {
       "id": "U15-L1",
-      "title": "The Angry Customer",
-      "script": "Agent: Good morning, customer service. My name is Karim. How can I help you?\nCustomer: My internet has not worked since Friday, and nobody has called me back!\nAgent: I am sorry about that. I understand why you are upset. Can I take your number, please?\nCustomer: It is 0102 445 8891. I have called three times.\nAgent: Thank you. I can see the problem now. If the line is still down, I will send a technician tomorrow morning.\nCustomer: Tomorrow? I work tomorrow.\nAgent: In that case, I will book the technician for Saturday afternoon. Will that be OK?\nCustomer: Yes, that is better. Thank you.\nAgent: You are welcome. I am sorry for the delay.",
+      "title": "The rude Customer",
+      "script": "Agent: Good morning, customer service. My name is Karim. How can I help you?\nCustomer: My internet has not worked since Friday, and nobody has called me back!\nAgent: I am sorry about that. I understand why you are annoyed. Can I take your number, please?\nCustomer: It is 0102 445 8891. I have called three times.\nAgent: Thank you. I can see the problem now. If the line is still down, I will send a technician tomorrow morning.\nCustomer: Tomorrow? I work tomorrow.\nAgent: In that case, I will book the technician for Saturday afternoon. Will that be OK?\nCustomer: Yes, that is better. Thank you.\nAgent: You are welcome. I am sorry for the delay.",
       "questions": [
         {
           "id": "U15-L1-Q1",
           "type": "multiple_choice",
-          "question": "What is the customer's problem?",
+          "question": "What has not worked since Friday?",
           "options": [
             "The internet has not worked since Friday",
             "The phone is broken",
@@ -499,24 +499,24 @@
     {
       "id": "U15-L2",
       "title": "After the Interview",
-      "script": "Mona: How was the interview?\nTarek: Hard. The interviewer asked me about a mistake I made at work.\nMona: What did you say?\nTarek: I told her about a bill I sent to the wrong customer. I apologized, and I fixed it the same day.\nMona: Did you use to be nervous in interviews?\nTarek: Yes, I used to be very nervous. Now I am calmer because I practise.\nMona: What will you do if they offer you the job?\nTarek: If they offer me the job, I will accept it immediately.\nMona: Good luck. Have you ever had a worse interview?\nTarek: Never. That was the most difficult one.",
+      "script": "Mona: How was the interview?\nTarek: Hard. The interviewer asked me about a mix-up I made at work.\nMona: What did you say?\nTarek: I told her about a bill I sent to the wrong customer. I said sorry, and I fixed it the same day.\nMona: Did you use to be nervous in interviews?\nTarek: Yes, I used to be very nervous. Now I am calmer because I practise.\nMona: What will you do if they offer you the job?\nTarek: If they offer me the job, I will accept it immediately.\nMona: Good luck. Have you ever had a worse interview?\nTarek: Never. That was the most difficult one.",
       "questions": [
         {
           "id": "U15-L2-Q1",
           "type": "multiple_choice",
           "question": "What did the interviewer ask Tarek about?",
           "options": [
-            "A mistake he made at work",
+            "A mix-up he made at work",
             "His family",
             "His salary",
             "His holiday"
           ],
-          "answer": "A mistake he made at work"
+          "answer": "A mix-up he made at work"
         },
         {
           "id": "U15-L2-Q2",
           "type": "multiple_choice",
-          "question": "What was Tarek's mistake?",
+          "question": "What was Tarek's mix-up?",
           "options": [
             "He sent a bill to the wrong customer",
             "He arrived late",
@@ -528,14 +528,14 @@
         {
           "id": "U15-L2-Q3",
           "type": "multiple_choice",
-          "question": "What did he do after the mistake?",
+          "question": "What did he do after the mix-up?",
           "options": [
-            "He apologized and fixed it the same day",
+            "He said sorry and fixed it the same day",
             "He hid it",
             "He blamed a colleague",
             "He left early"
           ],
-          "answer": "He apologized and fixed it the same day"
+          "answer": "He said sorry and fixed it the same day"
         },
         {
           "id": "U15-L2-Q4",
@@ -544,7 +544,7 @@
           "options": [
             "Calmer than before",
             "More nervous than before",
-            "Angry",
+            "rude",
             "Bored"
           ],
           "answer": "Calmer than before"
@@ -567,8 +567,8 @@
   "reading": [
     {
       "id": "U15-R1",
-      "title": "The Complaint",
-      "text": "Last Tuesday, a customer called the bank because his card stopped working. He was angry, and he spoke very loudly. The agent, Farida, stayed calm. She listened to the whole story, and then she apologized for the problem. She did not blame the customer, and she did not avoid the difficult questions. She explained the problem. The card had a security block, and she promised to remove it. The customer asked about the time. Farida said, 'If we remove the block today, you will have the card again by Thursday.' The customer was still upset, so she offered to send him a message when the card was ready. He thanked her before he ended the call. Farida has worked in the call centre for two years, and she says patience is the most important skill on a difficult call.",
+      "title": "The argument",
+      "text": "Last Tuesday, a customer called the bank because his card stopped working. He was rude, and he spoke very loudly. The agent, Farida, stayed calm. She listened to the whole story, and then she said sorry for the problem. She did not blame the customer, and she did not avoid the difficult questions. She described the problem: the card had a security block, and she promised to remove it. The customer asked about the time. Farida said, 'If we remove the block today, you will have the card again by Thursday.' The customer was still annoyed, so she offered to send him a message when the card was ready. He thanked her before he ended the call. Farida has worked in the call centre for two years, and she says patience is the most important skill on a difficult call.",
       "questions": [
         {
           "id": "U15-R1-Q1",
@@ -653,20 +653,20 @@
       "key_phrases": [
         "One difficult situation was",
         "I stayed calm",
-        "I apologized",
-        "I explained",
+        "I said sorry",
+        "I described",
         "I learned that",
         "I used to"
       ]
     },
     {
       "id": "U15-S2",
-      "prompt": "The interviewer asks: Have you ever made a mistake at work? Answer honestly in about 45 seconds. Say what happened, what you did after it, and what you do differently now.",
+      "prompt": "The interviewer asks: Have you ever had a mix-up at work? Answer honestly in about 45 seconds. Say what happened, what you did after it, and what you do differently now.",
       "target_seconds": 50,
       "key_phrases": [
         "Yes, I have",
-        "I made a mistake",
-        "I apologized",
+        "I made a mix-up",
+        "I said sorry",
         "I fixed it",
         "Now I always"
       ]
@@ -695,7 +695,7 @@
     {
       "id": "U15-A2",
       "type": "multiple_choice",
-      "question": "I have ___ seen a customer so angry.",
+      "question": "I have ___ seen a customer so rude.",
       "options": [
         "never",
         "ever",
@@ -755,35 +755,35 @@
     {
       "id": "U15-A7",
       "type": "multiple_choice",
-      "question": "When a customer says they are not happy with the service, they make a ___.",
+      "question": "When a customer says they are not happy with the service, what do they start?",
       "options": [
-        "complaint",
-        "solution",
-        "feedback",
-        "mistake"
+        "argument",
+        "plan",
+        "review",
+        "mix-up"
       ],
-      "answer": "complaint"
+      "answer": "argument"
     },
     {
       "id": "U15-A8",
       "type": "multiple_choice",
-      "question": "The customer was angry, so I ___ for the delay.",
+      "question": "The customer was rude, so I ___ for the delay.",
       "options": [
-        "apologized",
+        "said sorry",
         "admitted",
         "avoided",
         "blamed"
       ],
-      "answer": "apologized"
+      "answer": "said sorry"
     },
     {
       "id": "U15-A9",
       "type": "multiple_choice",
-      "question": "What should you do first when a customer complains?",
+      "question": "What should you do first when a customer shouts at you?",
       "options": [
         "Listen to the whole story",
         "End the call",
-        "Blame the customer",
+        "Shout back",
         "Send an email"
       ],
       "answer": "Listen to the whole story"
@@ -791,14 +791,14 @@
     {
       "id": "U15-A10",
       "type": "multiple_choice",
-      "question": "We have never ___ a complaint like this.",
+      "question": "We have never ___ an argument like this before.",
       "options": [
-        "received",
-        "receive",
-        "receiving",
-        "receives"
+        "had",
+        "have",
+        "has",
+        "having"
       ],
-      "answer": "received"
+      "answer": "had"
     }
   ],
   "scoring": {
@@ -854,13 +854,13 @@
         ],
         "correct_answers": {
           "U15-L2-Q1": [
-            "A mistake he made at work"
+            "A mix-up he made at work"
           ],
           "U15-L2-Q2": [
             "He sent a bill to the wrong customer"
           ],
           "U15-L2-Q3": [
-            "He apologized and fixed it the same day"
+            "He said sorry and fixed it the same day"
           ],
           "U15-L2-Q4": [
             "Calmer than before"
@@ -1002,8 +1002,8 @@
               [
                 "i stayed calm",
                 "i listened",
-                "i explained",
-                "i apologized",
+                "i described",
+                "i said sorry",
                 "i offered",
                 "i called"
               ]
@@ -1054,8 +1054,8 @@
             "accepted_patterns": [
               "i stayed calm",
               "i listened",
-              "i explained",
-              "i apologized",
+              "i described",
+              "i said sorry",
               "i offered",
               "i called",
               "i asked"
@@ -1102,7 +1102,7 @@
             "phrase_groups": [
               [
                 "yes, i have",
-                "i made a mistake",
+                "i made a mix-up",
                 "i have made",
                 "once i"
               ]
@@ -1113,7 +1113,7 @@
             "element": "repair",
             "phrase_groups": [
               [
-                "i apologized",
+                "i said sorry",
                 "i fixed",
                 "i told my manager",
                 "i corrected"
@@ -1141,7 +1141,7 @@
             "group_id": "admission",
             "accepted_patterns": [
               "yes, i have",
-              "i made a mistake",
+              "i made a mix-up",
               "i have made",
               "once i"
             ],
@@ -1150,7 +1150,7 @@
           {
             "group_id": "repair",
             "accepted_patterns": [
-              "i apologized",
+              "i said sorry",
               "i fixed",
               "i told my manager",
               "i corrected"
@@ -1170,7 +1170,7 @@
         ],
         "fail_conditions": [
           "Response is empty or contains fewer than 40 intelligible words.",
-          "No mistake is admitted.",
+          "No mix-up is admitted.",
           "No repair action is described.",
           "No statement about doing something differently now is detected."
         ],
@@ -1203,9 +1203,9 @@
               [
                 "the problem",
                 "the customer was",
-                "he was angry",
-                "she was upset",
-                "complained"
+                "he was rude",
+                "she was annoyed",
+                "shouted"
               ]
             ],
             "minimum_matches": 1
@@ -1228,8 +1228,8 @@
               [
                 "i said",
                 "i told",
-                "i explained",
-                "i apologized"
+                "i described",
+                "i said sorry"
               ]
             ],
             "minimum_matches": 1
@@ -1262,21 +1262,21 @@
           "difficult",
           "challenge",
           "challenging",
-          "mistake",
+          "mix-up",
           "stress",
           "stressful",
           "pressure",
           "calm",
-          "angry",
-          "upset",
-          "complain",
-          "complaint",
-          "solution",
+          "rude",
+          "annoyed",
+          "shout",
+          "argument",
+          "plan",
           "situation",
-          "explain",
-          "apologize",
+          "describe",
+          "say sorry",
           "admit",
-          "feedback",
+          "review",
           "nervous",
           "respond",
           "learn",
@@ -1290,12 +1290,9 @@
           {
             "pattern_id": "article",
             "accepted_patterns": [
-              "a customer",
-              "a mistake",
-              "the call",
-              "the problem",
-              "a solution",
-              "an apology"
+              "a",
+              "an",
+              "the"
             ],
             "minimum_matches": 2
           },
@@ -1304,7 +1301,7 @@
             "accepted_patterns": [
               "customers",
               "calls",
-              "mistakes",
+              "mix-ups",
               "questions",
               "problems",
               "steps"
@@ -1443,16 +1440,16 @@
           "I used to be nervous, but now I am calm."
         ],
         "U15-A7": [
-          "complaint"
+          "argument"
         ],
         "U15-A8": [
-          "apologized"
+          "said sorry"
         ],
         "U15-A9": [
           "Listen to the whole story"
         ],
         "U15-A10": [
-          "received"
+          "had"
         ]
       },
       "min_correct": 8,

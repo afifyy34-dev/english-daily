@@ -8,7 +8,7 @@
     "Report a question without do, does or did.",
     "Ask for something and offer something politely with could and would.",
     "Understand two short conversations about meetings.",
-    "Take part in a short meeting and write a summary of it."
+    "Take part in a short meeting and write a overview of it."
   ],
   "words": [
     {
@@ -219,13 +219,13 @@
       "emoji": "✏️"
     },
     {
-      "word": "summary",
+      "word": "overview",
       "pos": "noun",
-      "meaning_ar": "ملخص",
-      "synonym": "short report",
+      "meaning_ar": "ملخص عام",
+      "synonym": "short description",
       "antonym": "",
-      "sentence": "The summary of the call is two pages long.",
-      "emoji": "📄"
+      "sentence": "The overview of the call is two pages long.",
+      "emoji": "🗒️"
     },
     {
       "word": "ask",
@@ -465,7 +465,7 @@
           "options": [
             "The new time",
             "The numbers",
-            "The summary",
+            "The overview",
             "The minutes"
           ],
           "answer": "The new time"
@@ -499,7 +499,7 @@
     {
       "id": "U18-L2",
       "title": "After the Call",
-      "script": "Hana: How was the call with the managers?\nOmar: It was good. They said the plan was clear.\nHana: Did they agree with the new schedule?\nOmar: Yes, they agreed, but they asked if we could finish earlier.\nHana: What did you say?\nOmar: I said we would try. They also asked when the summary would be ready.\nHana: And what did you tell them?\nOmar: I told them it would be ready on Monday.",
+      "script": "Hana: How was the call with the managers?\nOmar: It was good. They said the plan was clear.\nHana: Did they agree with the new schedule?\nOmar: Yes, they agreed, but they asked if we could finish earlier.\nHana: What did you say?\nOmar: I said we would try. They also asked when the overview would be ready.\nHana: And what did you tell them?\nOmar: I told them it would be ready on Monday.",
       "questions": [
         {
           "id": "U18-L2-Q1",
@@ -542,17 +542,17 @@
           "type": "multiple_choice",
           "question": "What else did the managers ask?",
           "options": [
-            "When the summary would be ready",
+            "When the overview would be ready",
             "Who wrote the minutes",
             "Where the call was",
             "How many people attended"
           ],
-          "answer": "When the summary would be ready"
+          "answer": "When the overview would be ready"
         },
         {
           "id": "U18-L2-Q5",
           "type": "multiple_choice",
-          "question": "When will the summary be ready?",
+          "question": "When will the overview be ready?",
           "options": [
             "On Monday",
             "On Thursday",
@@ -676,7 +676,7 @@
   "writing": [
     {
       "id": "U18-W1",
-      "prompt": "Write a short summary of a team meeting (90-110 words). Say when it was and who attended, name the topic, explain one decision and what one person said, and finish with the next step.",
+      "prompt": "Write a short overview of a team meeting (90-110 words). Say when it was and who attended, name the topic, explain one decision and what one person said, and finish with the next step.",
       "min_words": 90
     }
   ],
@@ -756,11 +756,11 @@
     {
       "id": "U18-A7",
       "type": "multiple_choice",
-      "question": "Which word means 'جدول الأعمال'?",
+      "question": "What do we call the list of points for a meeting?",
       "options": [
         "Agenda",
         "Minutes",
-        "Summary",
+        "Overview",
         "Opinion"
       ],
       "answer": "Agenda"
@@ -768,7 +768,7 @@
     {
       "id": "U18-A8",
       "type": "multiple_choice",
-      "question": "Which word means 'يؤجل'?",
+      "question": "Which word means to move a meeting to a later time?",
       "options": [
         "Postpone",
         "Attend",
@@ -864,7 +864,7 @@
             "Try to finish earlier"
           ],
           "U18-L2-Q4": [
-            "When the summary would be ready"
+            "When the overview would be ready"
           ],
           "U18-L2-Q5": [
             "On Monday"
@@ -1289,21 +1289,16 @@
           "decision",
           "suggest",
           "minutes",
-          "summary"
+          "overview"
         ],
         "minimum_required_vocabulary_count": 6,
         "required_grammar_patterns": [
           {
             "pattern_id": "article",
             "accepted_patterns": [
-              "a call",
-              "the call",
-              "the agenda",
-              "a decision",
-              "the minutes",
-              "a suggestion",
-              "the summary",
-              "the topic"
+              "a",
+              "an",
+              "the"
             ],
             "minimum_matches": 2
           },
@@ -1368,10 +1363,10 @@
           "automatic_proxy": "Keyword and phrase matching, sentence-boundary counting, vocabulary counting, and duplicate-text detection.",
           "not_automatically_assessed": [
             "Full grammatical accuracy",
-            "Natural summary flow",
+            "Natural overview flow",
             "Accuracy of the reported words"
           ],
-          "closest_checkable_proxy": "Evaluate only the explicit checklist and patterns; do not label the whole summary grammatically correct because the checklist is complete."
+          "closest_checkable_proxy": "Evaluate only the explicit checklist and patterns; do not label the whole overview grammatically correct because the checklist is complete."
         }
       }
     ],

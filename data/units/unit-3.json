@@ -744,7 +744,7 @@
     {
       "id": "U3-A6",
       "type": "multiple_choice",
-      "question": "Choose the correct sentence.",
+      "question": "Which sentence about ability at work is correct?",
       "options": [
         "He can prepares the report.",
         "He cans prepare the report.",
@@ -756,7 +756,7 @@
     {
       "id": "U3-A7",
       "type": "multiple_choice",
-      "question": "Which word means 'موعد نهائي للتسليم'?",
+      "question": "Which word is the last day when work must be finished?",
       "options": [
         "Appointment",
         "Deadline",
@@ -995,7 +995,7 @@
                 "applicant"
               ]
             ],
-            "minimum_matches": 3
+            "minimum_matches": 4
           },
           {
             "element": "work_areas",
@@ -1034,7 +1034,7 @@
               "receptionist",
               "applicant"
             ],
-            "minimum_matches": 3
+            "minimum_matches": 4
           },
           {
             "group_id": "work_areas",
@@ -1064,7 +1064,7 @@
           "No example of colleague support is given."
         ],
         "xp_rule": {
-          "award_xp_if": "intelligible_word_count >= 45 AND detected_required_elements >= 3 AND workplace_role_matches >= 3 AND work_area_matches >= 2 AND cooperation_matches >= 1",
+          "award_xp_if": "intelligible_word_count >= 45 AND detected_required_elements >= 3 AND workplace_roles_matches >= 4 AND work_areas_matches >= 2 AND cooperation_matches >= 1",
           "xp": 25,
           "no_xp_if_fail_condition": true
         },
@@ -1097,9 +1097,8 @@
             "phrase_groups": [
               [
                 "this is",
-                "meet",
-                "his name is",
-                "her name is"
+                "let me introduce",
+                "meet my"
               ]
             ],
             "minimum_matches": 2
@@ -1108,35 +1107,35 @@
             "element": "explain_two_locations_or_items",
             "phrase_groups": [
               [
-                "the printer is",
-                "the kitchen is",
-                "the meeting room is",
-                "it is next to",
+                "next to",
                 "on the left",
-                "on the right"
+                "on the right",
+                "in front of",
+                "behind",
+                "upstairs",
+                "downstairs"
               ]
             ],
             "minimum_matches": 2
           },
           {
-            "element": "one_can_permission_or_ability_statement",
+            "element": "can_statement",
             "phrase_groups": [
               [
                 "you can",
-                "can use",
-                "you are able to"
+                "can i",
+                "can use"
               ]
             ],
             "minimum_matches": 1
           },
           {
-            "element": "one_cant_restriction",
+            "element": "cant_statement",
             "phrase_groups": [
               [
                 "you can't",
                 "cannot",
-                "not allowed",
-                "don't use"
+                "you cannot"
               ]
             ],
             "minimum_matches": 1
@@ -1205,43 +1204,43 @@
             "element": "workplace_description",
             "phrase_groups": [
               [
-                "work",
-                "office",
-                "company",
-                "department"
+                "i work in",
+                "i work at",
+                "my workplace",
+                "our office",
+                "the company"
               ]
             ],
             "minimum_matches": 1
           },
           {
-            "element": "three_people_and_roles",
+            "element": "people_and_roles",
             "phrase_groups": [
               [
-                "supervisor",
                 "colleague",
+                "supervisor",
                 "teammate",
                 "receptionist",
-                "manager",
-                "agent"
+                "applicant"
               ]
             ],
             "minimum_matches": 3
           },
           {
-            "element": "two_departments_or_work_areas",
+            "element": "work_areas",
             "phrase_groups": [
               [
                 "department",
                 "workstation",
-                "office",
                 "conference room",
-                "reception"
+                "branch",
+                "headquarters"
               ]
             ],
             "minimum_matches": 2
           },
           {
-            "element": "two_examples_of_cooperation",
+            "element": "cooperation",
             "phrase_groups": [
               [
                 "help",
@@ -1253,16 +1252,12 @@
             "minimum_matches": 2
           },
           {
-            "element": "one_can_or_cant_rule",
+            "element": "can_or_cant_rule",
             "phrase_groups": [
               [
-                "can help",
-                "can use",
-                "can attend",
-                "can't enter",
-                "cannot share",
-                "you can",
-                "you can't"
+                "can",
+                "can't",
+                "cannot"
               ]
             ],
             "minimum_matches": 1
@@ -1320,26 +1315,26 @@
           {
             "element": "workplace",
             "required_elements": [
-              "workplace_type",
-              "work_area_or_department"
+              "workplace_description",
+              "work_areas"
             ]
           },
           {
             "element": "people_and_roles",
             "required_elements": [
-              "three_distinct_people_or_roles"
+              "people_and_roles"
             ]
           },
           {
             "element": "teamwork",
             "required_elements": [
-              "two_cooperation_examples"
+              "cooperation"
             ]
           },
           {
             "element": "workplace_rule",
             "required_elements": [
-              "can_or_cant_statement"
+              "can_or_cant_rule"
             ]
           }
         ],
@@ -1355,7 +1350,7 @@
           "More than 50 percent of the text is an exact continuous copy of the task prompt."
         ],
         "xp_rule": {
-          "award_xp_if": "word_count >= 90 AND sentence_count >= 8 AND detected_required_elements >= 5 AND distinct_required_vocabulary_count >= 6 AND article_matches >= 3 AND plural_noun_matches >= 2 AND can_or_cant_matches >= 1 AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
+          "award_xp_if": "word_count >= 90 AND sentence_count >= 8 AND detected_required_elements >= 5 AND distinct_required_vocabulary_count >= 6 AND articles_matches >= 3 AND plural_nouns_matches >= 2 AND can_or_cant_matches >= 1 AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
           "xp": 25,
           "no_xp_if_fail_condition": true
         },

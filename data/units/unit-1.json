@@ -632,6 +632,18 @@
             "To become a football player"
           ],
           "answer": "To improve his English, gain experience, and build a career"
+        },
+        {
+          "id": "U1-R1-Q6",
+          "type": "multiple_choice",
+          "question": "Why is Karim learning English?",
+          "options": [
+            "He wants to work for an international company.",
+            "He wants to study medicine abroad.",
+            "His manager asked him to study.",
+            "He needs it for a football club."
+          ],
+          "answer": "He wants to work for an international company."
         }
       ]
     }
@@ -679,7 +691,8 @@
   "assessment": [
     {
       "id": "U1-A1",
-      "question": "Choose the correct sentence.",
+      "type": "multiple_choice",
+      "question": "Which sentence introduces a person from Egypt correctly?",
       "options": [
         "I is from Egypt.",
         "I am from Egypt.",
@@ -690,6 +703,7 @@
     },
     {
       "id": "U1-A2",
+      "type": "multiple_choice",
       "question": "Mona is my sister. ___ is twenty years old.",
       "options": [
         "He",
@@ -701,6 +715,7 @@
     },
     {
       "id": "U1-A3",
+      "type": "multiple_choice",
       "question": "Ahmed has a job. ___ job is in Cairo.",
       "options": [
         "Her",
@@ -712,6 +727,7 @@
     },
     {
       "id": "U1-A4",
+      "type": "multiple_choice",
       "question": "Choose the correct question about someone's nationality.",
       "options": [
         "Where are you nationality?",
@@ -723,6 +739,7 @@
     },
     {
       "id": "U1-A5",
+      "type": "multiple_choice",
       "question": "Choose the correct answer to: Where do you live?",
       "options": [
         "I am twenty-three.",
@@ -734,7 +751,8 @@
     },
     {
       "id": "U1-A6",
-      "question": "Choose the correct sentence.",
+      "type": "multiple_choice",
+      "question": "Which sentence describes a friendly person correctly?",
       "options": [
         "She are friendly.",
         "She am friendly.",
@@ -745,6 +763,7 @@
     },
     {
       "id": "U1-A7",
+      "type": "multiple_choice",
       "question": "What does the word hardworking mean?",
       "options": [
         "Lazy",
@@ -756,6 +775,7 @@
     },
     {
       "id": "U1-A8",
+      "type": "multiple_choice",
       "question": "Choose the correct sentence about a personal goal.",
       "options": [
         "My goal are improve English.",
@@ -767,6 +787,7 @@
     },
     {
       "id": "U1-A9",
+      "type": "multiple_choice",
       "question": "Choose the correct question.",
       "options": [
         "Are you from Egypt?",
@@ -778,6 +799,7 @@
     },
     {
       "id": "U1-A10",
+      "type": "multiple_choice",
       "question": "Which sentence describes work experience?",
       "options": [
         "I have experience in customer service.",
@@ -790,28 +812,10 @@
   ],
   "scoring": {
     "normalization": {
-      "text_answers": {
-        "trim_whitespace": true,
-        "lowercase": true,
-        "collapse_repeated_whitespace": true,
-        "remove_terminal_punctuation": true,
-        "normalize_apostrophes": true,
-        "ignore_case": true,
-        "accepted_answers_are_explicit_only": true,
-        "fuzzy_matching": false
-      },
-      "multiple_choice": {
-        "comparison": "exact_option_value_after_trim_and_case_normalization"
-      },
-      "word_count": {
-        "method": "split_on_whitespace_after_removing_standalone_punctuation",
-        "ignore_tokens": [
-          "um",
-          "uh",
-          "erm",
-          "ah"
-        ]
-      }
+      "trim_whitespace": true,
+      "case_insensitive": true,
+      "collapse_internal_whitespace": true,
+      "ignore_terminal_punctuation": true
     },
     "listening": [
       {
@@ -997,7 +1001,8 @@
                 "i am",
                 "i'm"
               ]
-            ]
+            ],
+            "minimum_matches": 1
           },
           {
             "element": "age",
@@ -1006,7 +1011,8 @@
                 "years old",
                 "my age is"
               ]
-            ]
+            ],
+            "minimum_matches": 1
           },
           {
             "element": "nationality_or_origin",
@@ -1018,7 +1024,8 @@
                 "i am egyptian",
                 "i'm egyptian"
               ]
-            ]
+            ],
+            "minimum_matches": 1
           },
           {
             "element": "city",
@@ -1028,7 +1035,8 @@
                 "i am living in",
                 "i'm living in"
               ]
-            ]
+            ],
+            "minimum_matches": 1
           },
           {
             "element": "education",
@@ -1041,7 +1049,8 @@
                 "i am a student",
                 "i'm a student"
               ]
-            ]
+            ],
+            "minimum_matches": 1
           },
           {
             "element": "work_or_study_experience",
@@ -1054,7 +1063,8 @@
                 "i am working",
                 "i'm working"
               ]
-            ]
+            ],
+            "minimum_matches": 1
           },
           {
             "element": "personality",
@@ -1066,7 +1076,8 @@
                 "helpful",
                 "patient"
               ]
-            ]
+            ],
+            "minimum_matches": 1
           },
           {
             "element": "hobby",
@@ -1077,7 +1088,8 @@
                 "i enjoy",
                 "i like"
               ]
-            ]
+            ],
+            "minimum_matches": 1
           },
           {
             "element": "future_goal",
@@ -1088,23 +1100,32 @@
                 "i would like to",
                 "i hope to"
               ]
-            ]
+            ],
+            "minimum_matches": 1
           }
         ],
         "minimum_required_elements": 7,
         "minimum_intelligible_words": 45,
         "required_phrase_groups": [
-          [
-            "my name is",
-            "i am",
-            "i'm"
-          ],
-          [
-            "i want to",
-            "my goal is",
-            "i would like to",
-            "i hope to"
-          ]
+          {
+            "group_id": "identity",
+            "accepted_patterns": [
+              "my name is",
+              "i am",
+              "i'm"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "goal",
+            "accepted_patterns": [
+              "my goal is",
+              "i want to",
+              "i would like to",
+              "i hope to"
+            ],
+            "minimum_matches": 1
+          }
         ],
         "fail_conditions": [
           "ASR transcript is empty or contains fewer than 45 intelligible words.",
@@ -1114,7 +1135,7 @@
           "The transcript consists only of isolated words without any detected target phrase group."
         ],
         "xp_rule": {
-          "award_xp_if": "word_count >= 45 AND detected_required_elements >= 7 AND required_phrase_groups_all_matched AND repetition_ratio <= 0.5",
+          "award_xp_if": "intelligible_word_count >= 45 AND detected_required_elements >= 7 AND identity_matches >= 1 AND goal_matches >= 1",
           "xp": 25,
           "no_xp_if_fail_condition": true
         },
@@ -1140,7 +1161,8 @@
                 "i am",
                 "i'm"
               ]
-            ]
+            ],
+            "minimum_matches": 1
           },
           {
             "element": "origin",
@@ -1151,7 +1173,8 @@
                 "i am egyptian",
                 "i'm egyptian"
               ]
-            ]
+            ],
+            "minimum_matches": 1
           },
           {
             "element": "work_or_study",
@@ -1164,7 +1187,8 @@
                 "i am a graduate",
                 "i'm a graduate"
               ]
-            ]
+            ],
+            "minimum_matches": 1
           },
           {
             "element": "hobby",
@@ -1175,7 +1199,8 @@
                 "i like",
                 "in my free time"
               ]
-            ]
+            ],
+            "minimum_matches": 1
           },
           {
             "element": "future_goal",
@@ -1186,23 +1211,32 @@
                 "i would like to",
                 "i hope to"
               ]
-            ]
+            ],
+            "minimum_matches": 1
           }
         ],
         "minimum_required_elements": 4,
         "minimum_intelligible_words": 30,
         "required_phrase_groups": [
-          [
-            "my name is",
-            "i am",
-            "i'm"
-          ],
-          [
-            "my goal",
-            "i want to",
-            "i would like to",
-            "i hope to"
-          ]
+          {
+            "group_id": "identity",
+            "accepted_patterns": [
+              "my name is",
+              "i am",
+              "i'm"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "goal",
+            "accepted_patterns": [
+              "my goal",
+              "i want to",
+              "i would like to",
+              "i hope to"
+            ],
+            "minimum_matches": 1
+          }
         ],
         "fail_conditions": [
           "ASR transcript is empty or contains fewer than 30 intelligible words.",
@@ -1211,8 +1245,8 @@
           "More than 50 percent of transcript tokens are repetitions of the same single content word."
         ],
         "xp_rule": {
-          "award_xp_if": "word_count >= 30 AND detected_required_elements >= 4 AND required_phrase_groups_all_matched AND repetition_ratio <= 0.5",
-          "xp": 20,
+          "award_xp_if": "intelligible_word_count >= 30 AND detected_required_elements >= 4 AND identity_matches >= 1 AND goal_matches >= 1",
+          "xp": 25,
           "no_xp_if_fail_condition": true
         },
         "assessment_limitations": {
@@ -1234,6 +1268,18 @@
         "minimum_sentences": 7,
         "required_elements": [
           {
+            "element": "opening",
+            "phrase_groups": [
+              [
+                "hello",
+                "hi",
+                "let me introduce myself",
+                "my name is"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
             "element": "name",
             "phrase_groups": [
               [
@@ -1241,7 +1287,8 @@
                 "i am",
                 "i'm"
               ]
-            ]
+            ],
+            "minimum_matches": 1
           },
           {
             "element": "age",
@@ -1250,7 +1297,8 @@
                 "years old",
                 "my age is"
               ]
-            ]
+            ],
+            "minimum_matches": 1
           },
           {
             "element": "nationality_or_origin",
@@ -1262,7 +1310,8 @@
                 "i'm egyptian",
                 "my nationality is"
               ]
-            ]
+            ],
+            "minimum_matches": 1
           },
           {
             "element": "city",
@@ -1272,7 +1321,8 @@
                 "i am living in",
                 "i'm living in"
               ]
-            ]
+            ],
+            "minimum_matches": 1
           },
           {
             "element": "education",
@@ -1285,7 +1335,8 @@
                 "i am a student",
                 "i'm a student"
               ]
-            ]
+            ],
+            "minimum_matches": 1
           },
           {
             "element": "work_or_study_experience",
@@ -1298,7 +1349,8 @@
                 "i am working",
                 "i'm working"
               ]
-            ]
+            ],
+            "minimum_matches": 1
           },
           {
             "element": "personal_qualities",
@@ -1322,7 +1374,8 @@
                 "i like",
                 "in my free time"
               ]
-            ]
+            ],
+            "minimum_matches": 1
           },
           {
             "element": "future_goal",
@@ -1333,7 +1386,8 @@
                 "i would like to",
                 "i hope to"
               ]
-            ]
+            ],
+            "minimum_matches": 1
           }
         ],
         "minimum_required_elements": 9,
@@ -1394,19 +1448,15 @@
         "structure_checklist": [
           {
             "element": "opening",
-            "accepted_patterns": [
-              "hello",
-              "hi",
-              "let me introduce myself",
-              "my name is"
-            ],
-            "minimum_matches": 1
+            "required_elements": [
+              "opening"
+            ]
           },
           {
             "element": "personal_details",
             "required_elements": [
               "age",
-              "origin",
+              "nationality_or_origin",
               "city"
             ]
           },
@@ -1438,7 +1488,7 @@
           "More than 50 percent of the text is an exact continuous copy of the task prompt."
         ],
         "xp_rule": {
-          "award_xp_if": "word_count >= 70 AND sentence_count >= 7 AND detected_required_elements >= 9 AND distinct_required_vocabulary_count >= 5 AND grammar_present_be_matches >= 2 AND grammar_possessive_matches >= 1 AND opening_detected AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
+          "award_xp_if": "word_count >= 70 AND sentence_count >= 7 AND detected_required_elements >= 9 AND distinct_required_vocabulary_count >= 5 AND present_be_matches >= 2 AND possessive_adjective_matches >= 1 AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
           "xp": 25,
           "no_xp_if_fail_condition": true
         },
@@ -1451,7 +1501,8 @@
             "Truthfulness of personal information"
           ],
           "closest_checkable_proxy": "Check the required phrase patterns and structure checklist. Do not label the writing fully correct based only on checklist completion."
-        }
+        },
+        "maximum_identical_sentences": 1
       }
     ],
     "reading": [
@@ -1462,7 +1513,8 @@
           "U1-R1-Q2",
           "U1-R1-Q3",
           "U1-R1-Q4",
-          "U1-R1-Q5"
+          "U1-R1-Q5",
+          "U1-R1-Q6"
         ],
         "correct_answers": {
           "U1-R1-Q1": [
@@ -1479,10 +1531,13 @@
           ],
           "U1-R1-Q5": [
             "To improve his English, gain experience, and build a career"
+          ],
+          "U1-R1-Q6": [
+            "He wants to work for an international company."
           ]
         },
-        "min_correct": 4,
-        "total_questions": 5,
+        "min_correct": 5,
+        "total_questions": 6,
         "xp_rule": {
           "award_xp_if": "correct_count >= 4",
           "xp": 20,
@@ -1544,24 +1599,7 @@
       }
     },
     "unit_completion": {
-      "required_activity_thresholds": {
-        "listening_recordings_passed": 2,
-        "grammar_sections_passed": 3,
-        "reading_passed": true,
-        "speaking_prompts_passed": 2,
-        "writing_tasks_passed": 1,
-        "final_assessment_passed": true
-      },
-      "completion_rule": "Award unit completion only when both listening recordings, all three grammar sections, the reading passage, both speaking prompts, the writing task, and the final assessment meet their individual scoring thresholds.",
-      "xp_policy": {
-        "award_xp_only_after_threshold": true,
-        "no_xp_for_opening_or_viewing_content": true,
-        "no_xp_for_submitting_blank_answers": true,
-        "no_xp_for_failed_attempts": true,
-        "track_attempts_separately": true,
-        "track_each_skill_separately": true,
-        "xp_does_not_equal_cefr_proficiency": true
-      }
+      "completion_rule": "Award unit completion only when both listening recordings, all three grammar sections, the reading passage, both speaking prompts, the writing task, and the final assessment meet their individual scoring thresholds."
     }
   }
 }

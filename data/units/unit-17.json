@@ -2,13 +2,13 @@
   "unit": 17,
   "title": "Emails and Messages at Work",
   "objectives": [
-    "Name the parts of a work email and the words for sending, replying and forwarding.",
-    "Write a short, polite email to a colleague or a customer.",
+    "Name the parts of a work email and the words for sharing, replying and forwarding.",
+    "Write a short, respectful email to a colleague or a customer.",
     "Ask for something and offer something politely with could and would.",
     "Say what happens to a message with the passive voice in the present simple.",
     "Join ideas with because, so, but, however and although.",
     "Understand two short conversations about messages at work.",
-    "Leave a clear voice message and write a short email of your own."
+    "Leave a simple voice message and write a short email of your own."
   ],
   "words": [
     {
@@ -17,7 +17,7 @@
       "meaning_ar": "بريد إلكتروني",
       "synonym": "e-mail",
       "antonym": "",
-      "sentence": "I sent the email at nine o'clock.",
+      "sentence": "I shared the email at nine o'clock.",
       "emoji": "✉️"
     },
     {
@@ -26,7 +26,7 @@
       "meaning_ar": "رسالة",
       "synonym": "note",
       "antonym": "",
-      "sentence": "Her message was short and clear.",
+      "sentence": "Her message was short and simple.",
       "emoji": "💬"
     },
     {
@@ -35,7 +35,7 @@
       "meaning_ar": "موضوع الرسالة",
       "synonym": "topic",
       "antonym": "",
-      "sentence": "Write a clear subject so the reader knows the topic.",
+      "sentence": "Write a simple subject so the reader knows the topic.",
       "emoji": "🏷️"
     },
     {
@@ -71,7 +71,7 @@
       "meaning_ar": "مرفق",
       "synonym": "enclosed file",
       "antonym": "",
-      "sentence": "The attachment was too big, so I sent a link.",
+      "sentence": "The attachment was too big, so I shared a link.",
       "emoji": "📄"
     },
     {
@@ -87,28 +87,28 @@
       "word": "forward",
       "pos": "verb",
       "meaning_ar": "يعيد إرسال",
-      "synonym": "send on",
+      "synonym": "share on",
       "antonym": "",
       "sentence": "Could you forward this message to the manager?",
       "emoji": "➡️"
     },
     {
-      "word": "send",
+      "word": "share",
       "pos": "verb",
-      "meaning_ar": "يُرسل",
-      "synonym": "post",
-      "antonym": "receive",
-      "sentence": "I will send the list before five.",
-      "emoji": "📤"
+      "meaning_ar": "يشارك",
+      "synonym": "give to others",
+      "antonym": "keep",
+      "sentence": "I will share the list before five.",
+      "emoji": "🔗"
     },
     {
-      "word": "receive",
-      "pos": "verb",
-      "meaning_ar": "يستقبل",
-      "synonym": "get",
-      "antonym": "send",
-      "sentence": "We receive about fifty emails every day.",
-      "emoji": "📥"
+      "word": "file",
+      "pos": "noun",
+      "meaning_ar": "ملف",
+      "synonym": "document",
+      "antonym": "",
+      "sentence": "Please attach the file to your reply.",
+      "emoji": "📎"
     },
     {
       "word": "inbox",
@@ -134,17 +134,17 @@
       "meaning_ar": "مسودة",
       "synonym": "rough copy",
       "antonym": "",
-      "sentence": "I saved the email as a draft and sent it later.",
+      "sentence": "I saved the email as a draft and shared it later.",
       "emoji": "📝"
     },
     {
-      "word": "polite",
+      "word": "respectful",
       "pos": "adjective",
-      "meaning_ar": "مؤدب",
-      "synonym": "courteous",
+      "meaning_ar": "محترم",
+      "synonym": "showing respect",
       "antonym": "rude",
-      "sentence": "A polite email starts with a greeting and ends with a thank you.",
-      "emoji": "🙂"
+      "sentence": "A respectful email starts with a greeting.",
+      "emoji": "🙏"
     },
     {
       "word": "formal",
@@ -165,13 +165,13 @@
       "emoji": "😊"
     },
     {
-      "word": "urgent",
+      "word": "important",
       "pos": "adjective",
-      "meaning_ar": "عاجل",
-      "synonym": "pressing",
-      "antonym": "",
-      "sentence": "The customer wrote urgent in the subject line.",
-      "emoji": "⏰"
+      "meaning_ar": "مهم",
+      "synonym": "needs attention",
+      "antonym": "minor",
+      "sentence": "The customer wrote important in the subject line.",
+      "emoji": "❗"
     },
     {
       "word": "request",
@@ -179,26 +179,26 @@
       "meaning_ar": "طلب",
       "synonym": "ask",
       "antonym": "",
-      "sentence": "She sent a request for the new price list.",
+      "sentence": "She shared a request for the new price list.",
       "emoji": "🙏"
     },
     {
-      "word": "apologize",
-      "pos": "verb",
-      "meaning_ar": "يعتذر",
-      "synonym": "say sorry",
-      "antonym": "",
-      "sentence": "I apologized because the file was late.",
-      "emoji": "😔"
+      "word": "closing",
+      "pos": "noun",
+      "meaning_ar": "ختام الرسالة",
+      "synonym": "the end of a letter",
+      "antonym": "opening",
+      "sentence": "Write a short closing at the end of the email.",
+      "emoji": "🔚"
     },
     {
-      "word": "confirm",
+      "word": "verify",
       "pos": "verb",
-      "meaning_ar": "يؤكد",
-      "synonym": "check",
-      "antonym": "cancel",
-      "sentence": "Please confirm the date of the call.",
-      "emoji": "✅"
+      "meaning_ar": "يتحقق من",
+      "synonym": "make sure it is true",
+      "antonym": "",
+      "sentence": "Please verify the date of the call.",
+      "emoji": "✔️"
     },
     {
       "word": "remind",
@@ -210,22 +210,22 @@
       "emoji": "🔔"
     },
     {
-      "word": "check",
+      "word": "upload",
       "pos": "verb",
-      "meaning_ar": "يتحقق",
-      "synonym": "look at",
-      "antonym": "ignore",
-      "sentence": "Check the address before you send the email.",
-      "emoji": "🔍"
+      "meaning_ar": "يرفع",
+      "synonym": "put on the system",
+      "antonym": "download",
+      "sentence": "All files are uploaded before five.",
+      "emoji": "⬆️"
     },
     {
-      "word": "clear",
+      "word": "simple",
       "pos": "adjective",
-      "meaning_ar": "واضح",
+      "meaning_ar": "بسيط",
       "synonym": "easy to understand",
-      "antonym": "unclear",
-      "sentence": "The message was short and clear.",
-      "emoji": "💡"
+      "antonym": "complicated",
+      "sentence": "Her message was short and simple.",
+      "emoji": "✅"
     },
     {
       "word": "delete",
@@ -239,11 +239,11 @@
   ],
   "grammar": [
     {
-      "title": "Could and Would for Polite Requests and Offers",
-      "explanation": "Use Could you ...? and Would you ...? to ask someone to do something politely. Use Could I ...? to ask for permission. Use Would you like me to ...? to offer to do something yourself, and Would you like ...? to offer something to another person. Could and would are followed by the base verb: Could you send, not Could you to send. Adding please makes the request softer. Short answers are Yes, of course. / Sure. / I am sorry, I can't.",
+      "title": "Could and Would for respectful Requests and Offers",
+      "explanation": "Use Could you ...? and Would you ...? to ask someone to do something politely. Use Could I ...? to ask for permission. Use Would you like me to ...? to offer to do something yourself, and Would you like ...? to offer something to another person. Could and would are followed by the base verb: Could you share, not Could you to share. Adding please makes the request softer. Short answers are Yes, of course. / Sure. / I am sorry, I can't.",
       "examples": [
-        "Could you send me the new address, please?",
-        "Would you check this email before I send it?",
+        "Could you share me the new address, please?",
+        "Would you look at this email before I share it?",
         "Could I use your computer for a minute?",
         "Would you like me to reply to this message?",
         "Would you like a copy of the file?"
@@ -252,7 +252,7 @@
         {
           "id": "U17-G1-E1",
           "type": "multiple_choice",
-          "question": "___ you send me the new address, please?",
+          "question": "___ you share me the new address, please?",
           "options": [
             "Could",
             "Are",
@@ -288,7 +288,7 @@
         {
           "id": "U17-G1-E4",
           "type": "fill_blank",
-          "question": "___ you check this email before I send it? (Could / Are)",
+          "question": "___ you look at this email before I share it? (Could / Are)",
           "options": [],
           "answer": "Could"
         },
@@ -303,19 +303,19 @@
     },
     {
       "title": "The Passive Voice in the Present Simple",
-      "explanation": "Use the passive when the action is more important than the person, or when we do not know who does it. Make it with is or are and a past participle: The email is sent every morning. The files are checked before we send them. The negative is isn't or aren't and a past participle: The attachment isn't opened. For a question, put is or are first: Is the message sent today? Many past participles look like the past simple: sent, checked, written, made, given, opened. Add by and a person when the person matters: The message is written by the manager.",
+      "explanation": "Use the passive when the action is more important than the person, or when we do not know who does it. Make it with is or are and a past participle: The email is shared every morning. The files are looked at before we share them. The negative is isn't or aren't and a past participle: The attachment isn't opened. For a question, put is or are first: Is the message shared today? Many past participles look like the past simple: shared, looked at, written, made, given, opened. Add by and a person when the person matters: The message is written by the manager.",
       "examples": [
-        "The daily update is sent at nine.",
-        "All emails are checked before they leave the office.",
+        "The daily update is shared at nine.",
+        "All emails are looked at before they leave the office.",
         "The attachment isn't opened by the team.",
-        "Is the invoice sent every month?",
+        "Is the invoice shared every month?",
         "The messages are written by the reception team."
       ],
       "exercises": [
         {
           "id": "U17-G2-E1",
           "type": "multiple_choice",
-          "question": "The weekly update ___ sent every Monday.",
+          "question": "The weekly update ___ shared every Monday.",
           "options": [
             "is",
             "are",
@@ -327,7 +327,7 @@
         {
           "id": "U17-G2-E2",
           "type": "multiple_choice",
-          "question": "All files ___ checked before we send them.",
+          "question": "All files ___ looked at before we share them.",
           "options": [
             "are",
             "is",
@@ -358,7 +358,7 @@
         {
           "id": "U17-G2-E5",
           "type": "fill_blank",
-          "question": "___ the message sent today? (Is / Does)",
+          "question": "___ the message shared today? (Is / Does)",
           "options": [],
           "answer": "Is"
         }
@@ -366,11 +366,11 @@
     },
     {
       "title": "Linking Words for Reason and Contrast",
-      "explanation": "Use because to give a reason and so to show a result: I called because the email was late. The file was big, so I sent a link. Use but in the middle of a sentence and however at the start of a new sentence to contrast two ideas: The email was short, but it was clear. The message was polite. However, it was very long. Use although with a subject and a verb: Although the email was long, it was clear.",
+      "explanation": "Use because to give a reason and so to show a result: I called because the email was late. The file was big, so I shared a link. Use but in the middle of a sentence and however at the start of a new sentence to contrast two ideas: The email was short, but it was simple. The message was respectful. However, it was very long. Use although with a subject and a verb: Although the email was long, it was simple.",
       "examples": [
-        "I sent a voice message because the email was not clear.",
+        "I shared a voice message because the email was not simple.",
         "The address was wrong, so the email came back.",
-        "The reply was short, but it was polite.",
+        "The reply was short, but it was respectful.",
         "The email was formal. However, it was easy to read.",
         "Although she was busy, she replied in ten minutes."
       ],
@@ -390,7 +390,7 @@
         {
           "id": "U17-G3-E2",
           "type": "multiple_choice",
-          "question": "The email was long, ___ it was clear.",
+          "question": "The email was long, ___ it was simple.",
           "options": [
             "but",
             "because",
@@ -421,7 +421,7 @@
         {
           "id": "U17-G3-E5",
           "type": "fill_blank",
-          "question": "The email was polite. ___ , it was very long. (However / Because)",
+          "question": "The email was respectful. ___ , it was very long. (However / Because)",
           "options": [],
           "answer": "However"
         }
@@ -432,12 +432,12 @@
     {
       "id": "U17-L1",
       "title": "The Wrong Address",
-      "script": "Sami: Good morning, Dina. Did you send the file to the customer?\nDina: Yes, I sent it at nine, but it came back.\nSami: Came back? Why?\nDina: Because I wrote the wrong address. The email went to the old office.\nSami: Oh no. Is the file urgent?\nDina: Yes, the customer needs it today. Could you check the address for me?\nSami: Of course. Send it to me and I will forward it.\nDina: Thank you. I will send it in five minutes.",
+      "script": "Sami: Good morning, Dina. Did you share the file with the customer?\nDina: Yes, I shared it at nine, but it came back.\nSami: Came back? Why?\nDina: Because I wrote the wrong address. The email went to the old office.\nSami: Oh no. Is the file important?\nDina: Yes, the customer needs it today. Could you look at the address for me?\nSami: Of course. Share it with me and I will forward it.\nDina: Thank you. I will share it in five minutes.",
       "questions": [
         {
           "id": "U17-L1-Q1",
           "type": "multiple_choice",
-          "question": "What did Dina send at nine?",
+          "question": "What did Dina share at nine?",
           "options": [
             "The file to the customer",
             "The price list to Sami",
@@ -475,12 +475,12 @@
           "type": "multiple_choice",
           "question": "What does Dina ask Sami to do?",
           "options": [
-            "Check the address",
+            "look at the address",
             "Write the email",
             "Call the customer",
-            "Send the invoice"
+            "share the invoice"
           ],
-          "answer": "Check the address"
+          "answer": "look at the address"
         },
         {
           "id": "U17-L1-Q5",
@@ -499,7 +499,7 @@
     {
       "id": "U17-L2",
       "title": "A Voice Message",
-      "script": "Nour: Nour: Hi Karim, it's Nour. I cannot open the file you sent this morning. Could you send it again, please? I need it before three because the manager wants the numbers. Also, would you like me to write the reply to the customer? I have time this afternoon. Please call me back when you can. Thank you.",
+      "script": "Nour: Hi Karim, it's Nour. I cannot open the file you shared this morning. Could you share it again, please? I need it before three because the manager wants the numbers. Also, would you like me to write the reply to the customer? I have time this afternoon. Please call me back when you can. Thank you.",
       "questions": [
         {
           "id": "U17-L2-Q1",
@@ -518,12 +518,12 @@
           "type": "multiple_choice",
           "question": "What does Nour ask Karim to do?",
           "options": [
-            "Send the file again",
+            "share the file again",
             "Write the reply",
             "Call the customer",
-            "Check the address"
+            "look at the address"
           ],
-          "answer": "Send the file again"
+          "answer": "share the file again"
         },
         {
           "id": "U17-L2-Q3",
@@ -545,7 +545,7 @@
             "The manager wants the numbers",
             "The customer wants a price list",
             "She has a meeting with Karim",
-            "She wants to send an invoice"
+            "She wants to share an invoice"
           ],
           "answer": "The manager wants the numbers"
         },
@@ -555,9 +555,9 @@
           "question": "What does Nour offer to do?",
           "options": [
             "Write the reply to the customer",
-            "Send the file to the manager",
+            "share the file to the manager",
             "Call the customer",
-            "Check the numbers"
+            "look at the numbers"
           ],
           "answer": "Write the reply to the customer"
         }
@@ -568,7 +568,7 @@
     {
       "id": "U17-R1",
       "title": "A Day of Emails",
-      "text": "Rania works in a small office in Cairo. Every morning she opens her inbox at eight o'clock and reads the new messages. Some emails are short, and some are very long. Rania answers the urgent ones first because customers do not like to wait. She writes a clear subject line so the reader knows the topic. She always checks the address before she sends a message, because one wrong letter can send an email to the wrong person. Last week a customer asked for a new price list. Rania attached the file and replied in ten minutes. The customer was happy, but he asked for a formal letter too, so Rania wrote one in the afternoon. She signed it with her name and her job title. Rania says a good email is polite, short and easy to read.",
+      "text": "Rania works in a small office in Cairo. Every morning she opens her inbox at eight o'clock and reads the new messages. Some emails are short, and some are very long. Rania answers the important ones first because customers do not like to wait. She writes a simple subject line so the reader knows the topic. She always looks at the address before she shares a message, because one wrong letter can take an email to the wrong person. Last week a customer asked for a new price list. Rania attached the file and replied in ten minutes. The customer was happy, but he asked for a formal letter too, so Rania wrote one in the afternoon. She signed it with her name and her job title. Rania says a good email is respectful, short and easy to read.",
       "questions": [
         {
           "id": "U17-R1-Q1",
@@ -587,17 +587,17 @@
           "type": "multiple_choice",
           "question": "Which emails does she answer first?",
           "options": [
-            "The urgent ones",
+            "The important ones",
             "The long ones",
             "The formal ones",
             "The old ones"
           ],
-          "answer": "The urgent ones"
+          "answer": "The important ones"
         },
         {
           "id": "U17-R1-Q3",
           "type": "multiple_choice",
-          "question": "Why does she write a clear subject line?",
+          "question": "Why does she write a simple subject line?",
           "options": [
             "So the reader knows the topic",
             "So the email looks formal",
@@ -609,7 +609,7 @@
         {
           "id": "U17-R1-Q4",
           "type": "multiple_choice",
-          "question": "What does she check before she sends a message?",
+          "question": "What does she look at before she shares a message?",
           "options": [
             "The address",
             "The signature",
@@ -638,7 +638,7 @@
             "She wrote a formal letter",
             "She called the customer",
             "She deleted her drafts",
-            "She checked her inbox"
+            "She looked at her inbox"
           ],
           "answer": "She wrote a formal letter"
         }
@@ -648,11 +648,11 @@
   "speaking": [
     {
       "id": "U17-S1",
-      "prompt": "Leave a voice message for a colleague about a message you sent that has a problem. Say what you sent and when, explain the problem, ask for help politely with could or would, and thank them.",
+      "prompt": "Leave a voice message for a colleague about a message you shared that has a problem. Say what you shared and when, explain the problem, ask for help politely with could or would, and thank them.",
       "target_seconds": 60,
       "key_phrases": [
         "Hi, it's",
-        "I sent",
+        "I shared",
         "The problem is",
         "Could you",
         "Would you like me to",
@@ -676,7 +676,7 @@
   "writing": [
     {
       "id": "U17-W1",
-      "prompt": "Write a short email to a colleague asking for a file you need today (90-110 words). Start with a greeting, say what you need and why, ask politely with could or would, add one sentence about the file, and end with a polite closing.",
+      "prompt": "Write a short email to a colleague asking for a file you need today (90-110 words). Start with a greeting, say what you need and why, ask politely with could or would, add one sentence about the file, and end with a respectful closing.",
       "min_words": 90
     }
   ],
@@ -684,7 +684,7 @@
     {
       "id": "U17-A1",
       "type": "multiple_choice",
-      "question": "Complete the request: ___ you send me the price list, please?",
+      "question": "Complete the request: ___ you share the price list with me, please?",
       "options": [
         "Could",
         "Do",
@@ -696,14 +696,14 @@
     {
       "id": "U17-A2",
       "type": "multiple_choice",
-      "question": "Which reply is the most polite?",
+      "question": "Which reply is the most respectful?",
       "options": [
-        "Yes, of course. I will send it now.",
-        "Send it yourself.",
+        "Yes, of course. I will share it now.",
+        "Share it yourself.",
         "I am busy now.",
         "No."
       ],
-      "answer": "Yes, of course. I will send it now."
+      "answer": "Yes, of course. I will share it now."
     },
     {
       "id": "U17-A3",
@@ -720,7 +720,7 @@
     {
       "id": "U17-A4",
       "type": "multiple_choice",
-      "question": "Fill the gap: The daily update ___ sent at nine every morning.",
+      "question": "Fill the gap: The daily update ___ shared at nine every morning.",
       "options": [
         "is",
         "are",
@@ -732,7 +732,7 @@
     {
       "id": "U17-A5",
       "type": "multiple_choice",
-      "question": "All messages ___ checked before they are sent.",
+      "question": "All messages ___ looked at before they are shared.",
       "options": [
         "are",
         "is",
@@ -744,7 +744,7 @@
     {
       "id": "U17-A6",
       "type": "multiple_choice",
-      "question": "Join the two ideas: The email was long, ___ it was clear.",
+      "question": "Join the two ideas: The email was long, ___ it was simple.",
       "options": [
         "but",
         "because",
@@ -756,7 +756,7 @@
     {
       "id": "U17-A7",
       "type": "multiple_choice",
-      "question": "Which word means 'مرفق'?",
+      "question": "What do we call the file you add to an email?",
       "options": [
         "Attachment",
         "Subject",
@@ -780,26 +780,26 @@
     {
       "id": "U17-A9",
       "type": "multiple_choice",
-      "question": "What do you do before you send an email to a new address?",
+      "question": "What do you do before you share an email with a new customer?",
       "options": [
-        "Check the address",
+        "Look at the address",
         "Delete the message",
         "Forward the message",
         "Write the signature"
       ],
-      "answer": "Check the address"
+      "answer": "Look at the address"
     },
     {
       "id": "U17-A10",
       "type": "multiple_choice",
       "question": "Which sentence uses the passive voice?",
       "options": [
-        "The file is sent every Friday.",
-        "I send the file every Friday.",
+        "The file is shared every Friday.",
+        "I share the file every Friday.",
         "She writes the emails.",
-        "They check the file."
+        "They look at the file."
       ],
-      "answer": "The file is sent every Friday."
+      "answer": "The file is shared every Friday."
     }
   ],
   "scoring": {
@@ -830,7 +830,7 @@
             "To the old office"
           ],
           "U17-L1-Q4": [
-            "Check the address"
+            "look at the address"
           ],
           "U17-L1-Q5": [
             "Forward it"
@@ -858,7 +858,7 @@
             "A file she cannot open"
           ],
           "U17-L2-Q2": [
-            "Send the file again"
+            "share the file again"
           ],
           "U17-L2-Q3": [
             "Before three"
@@ -1000,8 +1000,8 @@
             "element": "message_problem",
             "phrase_groups": [
               [
-                "i sent",
-                "sent you",
+                "i shared",
+                "shared you",
                 "email",
                 "message",
                 "file",
@@ -1038,8 +1038,8 @@
           {
             "group_id": "message_problem",
             "accepted_patterns": [
-              "i sent",
-              "sent you",
+              "i shared",
+              "shared you",
               "email",
               "message",
               "file",
@@ -1059,7 +1059,7 @@
         ],
         "fail_conditions": [
           "Response is empty or contains fewer than 45 intelligible words.",
-          "No polite request with could or would is detected.",
+          "No respectful request with could or would is detected.",
           "Fewer than two references to the email, message, file or attachment are detected.",
           "No reason with because, so or that is why is detected."
         ],
@@ -1076,7 +1076,7 @@
             "Politeness of tone",
             "Whether the problem is described accurately"
           ],
-          "closest_checkable_proxy": "Check the polite request, the references to the message, and the reason; do not treat keyword detection as a complete speaking assessment."
+          "closest_checkable_proxy": "look at the respectful request, the references to the message, and the reason; do not treat keyword detection as a complete speaking assessment."
         }
       },
       {
@@ -1149,7 +1149,7 @@
         ],
         "fail_conditions": [
           "Response is empty or contains fewer than 40 intelligible words.",
-          "No polite request with could or would is detected.",
+          "No respectful request with could or would is detected.",
           "No offer of help is detected.",
           "No reason with because or so is detected."
         ],
@@ -1166,7 +1166,7 @@
             "Politeness and tone",
             "Whether the offer is realistic"
           ],
-          "closest_checkable_proxy": "Check the request, the offer and the reason; human review is needed for politeness and tone."
+          "closest_checkable_proxy": "Look at the request, the offer and the reason; human review is needed for politeness and tone."
         }
       }
     ],
@@ -1245,24 +1245,19 @@
           "attach",
           "attachment",
           "reply",
-          "send",
-          "receive",
-          "polite",
-          "urgent"
+          "share",
+          "file",
+          "respectful",
+          "important"
         ],
         "minimum_required_vocabulary_count": 6,
         "required_grammar_patterns": [
           {
             "pattern_id": "article",
             "accepted_patterns": [
-              "an email",
-              "the email",
-              "a message",
-              "the message",
-              "the subject",
-              "an attachment",
-              "the file",
-              "a reply"
+              "a",
+              "an",
+              "the"
             ],
             "minimum_matches": 2
           },
@@ -1350,7 +1345,7 @@
             "At eight o'clock"
           ],
           "U17-R1-Q2": [
-            "The urgent ones"
+            "The important ones"
           ],
           "U17-R1-Q3": [
             "So the reader knows the topic"
@@ -1392,7 +1387,7 @@
           "Could"
         ],
         "U17-A2": [
-          "Yes, of course. I will send it now."
+          "Yes, of course. I will share it now."
         ],
         "U17-A3": [
           "to"
@@ -1413,10 +1408,10 @@
           "In the inbox"
         ],
         "U17-A9": [
-          "Check the address"
+          "Look at the address"
         ],
         "U17-A10": [
-          "The file is sent every Friday."
+          "The file is shared every Friday."
         ]
       },
       "min_correct": 8,

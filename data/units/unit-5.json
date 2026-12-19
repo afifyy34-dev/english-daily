@@ -756,7 +756,7 @@
     {
       "id": "U5-A7",
       "type": "multiple_choice",
-      "question": "Which word means 'لذيذ'?",
+      "question": "Which word describes food that tastes very good?",
       "options": [
         "Spicy",
         "Fresh",
@@ -1279,7 +1279,7 @@
           "bill",
           "tip",
           "dish",
-          "dishes",
+          "dish",
           "soup",
           "salad",
           "chicken",
@@ -1289,7 +1289,7 @@
           "delicious",
           "spicy",
           "fresh",
-          "tables"
+          "waiter"
         ],
         "minimum_required_vocabulary_count": 6,
         "required_grammar_patterns": [
@@ -1371,7 +1371,7 @@
           "More than 50 percent of the text is an exact continuous copy of the task prompt."
         ],
         "xp_rule": {
-          "award_xp_if": "word_count >= 90 AND sentence_count >= 8 AND detected_required_elements >= 5 AND distinct_required_vocabulary_count >= 6 AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
+          "award_xp_if": "word_count >= 90 AND sentence_count >= 8 AND detected_required_elements >= 5 AND distinct_required_vocabulary_count >= 6 AND some_any_matches >= 1 AND much_many_matches >= 1 AND present_continuous_matches >= 1 AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
           "xp": 25,
           "no_xp_if_fail_condition": true
         },

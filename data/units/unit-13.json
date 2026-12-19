@@ -44,7 +44,7 @@
       "meaning_ar": "يتقدم بطلب",
       "synonym": "ask for a job",
       "antonym": "",
-      "sentence": "I applied for a job at a phone company.",
+      "sentence": "I want to apply for this job today.",
       "emoji": "📝"
     },
     {
@@ -71,7 +71,7 @@
       "meaning_ar": "وظيفة",
       "synonym": "job",
       "antonym": "",
-      "sentence": "I am interested in the customer service position.",
+      "sentence": "I am interested in the client support position.",
       "emoji": "💼"
     },
     {
@@ -80,7 +80,7 @@
       "meaning_ar": "دور",
       "synonym": "job",
       "antonym": "",
-      "sentence": "My role was to answer customer calls.",
+      "sentence": "My role was to answer client calls.",
       "emoji": "🎯"
     },
     {
@@ -125,7 +125,7 @@
       "meaning_ar": "مسؤولية",
       "synonym": "duty",
       "antonym": "",
-      "sentence": "My main responsibility was to help customers.",
+      "sentence": "My main responsibility was to help clients.",
       "emoji": "✅"
     },
     {
@@ -156,13 +156,13 @@
       "emoji": "☎️"
     },
     {
-      "word": "customer",
+      "word": "client",
       "pos": "noun",
       "meaning_ar": "عميل",
-      "synonym": "client",
+      "synonym": "buyer",
       "antonym": "",
-      "sentence": "I helped a customer with a broken phone.",
-      "emoji": "🛎️"
+      "sentence": "I helped a client with a broken phone.",
+      "emoji": "🤝"
     },
     {
       "word": "service",
@@ -170,7 +170,7 @@
       "meaning_ar": "خدمة",
       "synonym": "help",
       "antonym": "",
-      "sentence": "I worked in customer service for one year.",
+      "sentence": "Our service is fast and friendly.",
       "emoji": "🤝"
     },
     {
@@ -240,9 +240,9 @@
   "grammar": [
     {
       "title": "Present Perfect with Ever and Never",
-      "explanation": "Use have or has plus the past participle to talk about experience at any time before now. The exact time is not important. Put ever in questions to mean at any time in your life: Have you ever worked with customers? Put never in positive sentences to mean not at any time: I have never worked at night. Short forms are common: I've, he's, haven't, hasn't. Do not use ever in a simple positive statement: say I have worked with customers, not I have ever worked with customers. Use the past simple when you say exactly when something happened.",
+      "explanation": "Use have or has plus the past participle to talk about experience at any time before now. The exact time is not important. Put ever in questions to mean at any time in your life: Have you ever worked with clients? Put never in positive sentences to mean not at any time: I have never worked at night. Short forms are common: I've, he's, haven't, hasn't. Do not use ever in a simple positive statement: say I have worked with clients, not I have ever worked with clients. Use the past simple when you say exactly when something happened.",
       "examples": [
-        "Have you ever spoken to a customer in English?",
+        "Have you ever spoken to a client in English?",
         "I have never worked in a call centre.",
         "Nobody has ever complained about my work.",
         "He hasn't ever been late for an interview.",
@@ -264,7 +264,7 @@
         {
           "id": "U13-G1-E2",
           "type": "multiple_choice",
-          "question": "She has ___ spoken to a customer in English.",
+          "question": "She has ___ spoken to a client in English.",
           "options": [
             "ever",
             "never",
@@ -432,7 +432,7 @@
     {
       "id": "U13-L1",
       "title": "The Interview",
-      "script": "Nadia: Good morning, Youssef. Please sit down. Have you ever worked in a call centre?\nYoussef: Good morning. No, I have never worked in a call centre, but I worked in a phone shop for two years.\nNadia: What did you do there?\nYoussef: I used to help customers with new phones, and I handled about thirty calls a day.\nNadia: Have you ever dealt with an angry customer?\nYoussef: Yes, I have. I always listen first, and then I find a solution.\nNadia: Good. Why do you want this job?\nYoussef: I want to improve my English, and I enjoy speaking to people.\nNadia: We will call you on Thursday. Thank you for coming.",
+      "script": "Nadia: Good morning, Youssef. Please sit down. Have you ever worked in a call centre?\nYoussef: Good morning. No, I have never worked in a call centre, but I worked in a phone shop for two years.\nNadia: What did you do there?\nYoussef: I used to help clients with new phones, and I handled about thirty calls a day.\nNadia: Have you ever dealt with an angry client?\nYoussef: Yes, I have. I always listen first, and then I find a solution.\nNadia: Good. Why do you want this job?\nYoussef: I want to improve my English, and I enjoy speaking to people.\nNadia: We will call you on Thursday. Thank you for coming.",
       "questions": [
         {
           "id": "U13-L1-Q1",
@@ -442,7 +442,7 @@
             "Worked in a call centre",
             "Worked in a phone shop",
             "Handled calls",
-            "Helped customers"
+            "Helped clients"
           ],
           "answer": "Worked in a call centre"
         },
@@ -473,7 +473,7 @@
         {
           "id": "U13-L1-Q4",
           "type": "multiple_choice",
-          "question": "What does he do first with an angry customer?",
+          "question": "What does he do first with an angry client?",
           "options": [
             "He listens",
             "He shouts",
@@ -568,12 +568,12 @@
     {
       "id": "U13-R1",
       "title": "From a Shop to a Call Centre",
-      "text": "Mariam has worked in customer service for three years. She started in a small phone shop in Ismailia, where she used to sell phones and help customers every day. At first she was shy, and she didn't use to speak much English. Then she took a part-time English course and practised with the staff at work. In 2024 she applied for a job at a call centre, and the interviewer asked her many questions about her experience. She has never worked at night, so she was happy that the new job was full-time in the day. Her best achievement was helping a very angry customer who later thanked her. She has worked in the call centre since March 2024, and now she wants to become a team leader.",
+      "text": "Mariam has worked in client support for three years. She started in a small phone shop in Ismailia, where she used to sell phones and help clients every day. At first she was shy, and she didn't use to speak much English. Then she took a part-time English course and practised with the staff at work. In 2024 she applied for a job at a call centre, and the interviewer asked her many questions about her experience. She has never worked at night, so she was happy that the new job was full-time in the day. Her best achievement was helping a very angry client who later thanked her. She has worked in the call centre since March 2024, and now she wants to become a team leader.",
       "questions": [
         {
           "id": "U13-R1-Q1",
           "type": "multiple_choice",
-          "question": "How long has Mariam worked in customer service?",
+          "question": "How long has Mariam worked in client support?",
           "options": [
             "Three years",
             "Two years",
@@ -587,12 +587,12 @@
           "type": "multiple_choice",
           "question": "What did she use to do in the phone shop?",
           "options": [
-            "Sell phones and help customers",
+            "Sell phones and help clients",
             "Repair computers",
             "Drive a taxi",
             "Teach English"
           ],
-          "answer": "Sell phones and help customers"
+          "answer": "Sell phones and help clients"
         },
         {
           "id": "U13-R1-Q3",
@@ -623,12 +623,12 @@
           "type": "multiple_choice",
           "question": "What was her best achievement?",
           "options": [
-            "Helping an angry customer",
+            "Helping an angry client",
             "Selling a phone",
             "Finishing a course",
             "Becoming a team leader"
           ],
-          "answer": "Helping an angry customer"
+          "answer": "Helping an angry client"
         },
         {
           "id": "U13-R1-Q6",
@@ -661,7 +661,7 @@
     },
     {
       "id": "U13-S2",
-      "prompt": "The interviewer asks: Have you ever dealt with a difficult customer? Answer the question. Say yes or no clearly, give one short example from your work, and say what you learned from it.",
+      "prompt": "The interviewer asks: Have you ever dealt with a difficult client? Answer the question. Say yes or no clearly, give one short example from your work, and say what you learned from it.",
       "target_seconds": 50,
       "key_phrases": [
         "Yes, I have",
@@ -772,7 +772,7 @@
       "options": [
         "The interviewer",
         "The candidate",
-        "The customer",
+        "The client",
         "The employee"
       ],
       "answer": "The interviewer"
@@ -792,7 +792,7 @@
     {
       "id": "U13-A10",
       "type": "multiple_choice",
-      "question": "My previous job was in a shop, so I ___ a lot of customers every day.",
+      "question": "My previous job was in a shop, so I ___ a lot of clients every day.",
       "options": [
         "handled",
         "handle",
@@ -1020,7 +1020,7 @@
                 "my responsibility was",
                 "i was responsible for",
                 "i handled",
-                "i helped customers"
+                "i helped clients"
               ]
             ],
             "minimum_matches": 1
@@ -1309,7 +1309,7 @@
           "achieve",
           "achievement",
           "handle",
-          "customer",
+          "client",
           "service",
           "part-time",
           "full-time",
@@ -1325,19 +1325,16 @@
           {
             "pattern_id": "article",
             "accepted_patterns": [
-              "a job",
-              "a team",
-              "a customer",
-              "an interview",
-              "the company",
-              "the shop"
+              "a",
+              "an",
+              "the"
             ],
             "minimum_matches": 2
           },
           {
             "pattern_id": "plural_noun",
             "accepted_patterns": [
-              "customers",
+              "clients",
               "calls",
               "years",
               "months",
@@ -1418,7 +1415,7 @@
             "Three years"
           ],
           "U13-R1-Q2": [
-            "Sell phones and help customers"
+            "Sell phones and help clients"
           ],
           "U13-R1-Q3": [
             "Shy"
@@ -1427,7 +1424,7 @@
             "In 2024"
           ],
           "U13-R1-Q5": [
-            "Helping an angry customer"
+            "Helping an angry client"
           ],
           "U13-R1-Q6": [
             "Become a team leader"

@@ -3,11 +3,11 @@
   "title": "Asking Questions and Closing the Interview",
   "objectives": [
     "Ask clear questions at the end of an interview.",
-    "Ask about the team, the training, the schedule and the next step.",
+    "Ask about the group, the training, the timetable and the next step.",
     "Use the present perfect with for and since in questions.",
     "Use superlatives to ask about the best and most difficult parts of a job.",
     "Use the first conditional to talk about what happens next.",
-    "Close an interview politely and thank the interviewer.",
+    "Close an interview politely and show that you are grateful to the interviewer.",
     "Ask questions and close an interview in speech and in writing."
   ],
   "words": [
@@ -15,7 +15,7 @@
       "word": "question",
       "pos": "noun",
       "meaning_ar": "سؤال",
-      "synonym": "query",
+      "synonym": "something you ask",
       "antonym": "answer",
       "sentence": "I have a question about the training.",
       "emoji": "❓"
@@ -26,7 +26,7 @@
       "meaning_ar": "أتساءل",
       "synonym": "want to know",
       "antonym": "",
-      "sentence": "I wonder if you could tell me more about the team.",
+      "sentence": "I wonder if you could tell me more about the group.",
       "emoji": "🤔"
     },
     {
@@ -53,7 +53,7 @@
       "meaning_ar": "فرصة",
       "synonym": "chance",
       "antonym": "",
-      "sentence": "Thank you for the opportunity to meet you.",
+      "sentence": "I am grateful for the opportunity to meet you.",
       "emoji": "🚪"
     },
     {
@@ -93,13 +93,13 @@
       "emoji": "🎯"
     },
     {
-      "word": "thank",
-      "pos": "verb",
-      "meaning_ar": "يشكر",
-      "synonym": "say thank you",
+      "word": "impression",
+      "pos": "noun",
+      "meaning_ar": "انطباع",
+      "synonym": "the idea people have of you",
       "antonym": "",
-      "sentence": "I want to thank you for your time.",
-      "emoji": "🙌"
+      "sentence": "I want to leave a good impression.",
+      "emoji": "✨"
     },
     {
       "word": "grateful",
@@ -111,30 +111,30 @@
       "emoji": "💐"
     },
     {
-      "word": "appreciate",
+      "word": "smile",
       "pos": "verb",
-      "meaning_ar": "يقدّر",
-      "synonym": "value",
-      "antonym": "",
-      "sentence": "I appreciate your help today.",
-      "emoji": "🤍"
+      "meaning_ar": "يبتسم",
+      "synonym": "make a happy face",
+      "antonym": "frown",
+      "sentence": "I smile when I answer the phone.",
+      "emoji": "😊"
     },
     {
-      "word": "follow up",
+      "word": "get back to",
       "pos": "verb",
-      "meaning_ar": "يتابع",
-      "synonym": "check later",
+      "meaning_ar": "يعاود التواصل",
+      "synonym": "reply later",
       "antonym": "",
-      "sentence": "I will follow up by email tomorrow.",
-      "emoji": "📧"
+      "sentence": "I will get back to you tomorrow.",
+      "emoji": "📨"
     },
     {
-      "word": "email",
+      "word": "letter",
       "pos": "noun",
-      "meaning_ar": "بريد إلكتروني",
-      "synonym": "message",
+      "meaning_ar": "خطاب",
+      "synonym": "written message",
       "antonym": "",
-      "sentence": "You can contact me by email.",
+      "sentence": "I sent a short letter after the interview.",
       "emoji": "✉️"
     },
     {
@@ -147,13 +147,13 @@
       "emoji": "📱"
     },
     {
-      "word": "available",
+      "word": "ready",
       "pos": "adjective",
-      "meaning_ar": "متاح",
-      "synonym": "free",
+      "meaning_ar": "مستعد",
+      "synonym": "able to start",
       "antonym": "busy",
-      "sentence": "I am available to start next week.",
-      "emoji": "📅"
+      "sentence": "I am ready to start next week.",
+      "emoji": "✅"
     },
     {
       "word": "notice",
@@ -165,13 +165,13 @@
       "emoji": "🗓️"
     },
     {
-      "word": "schedule",
+      "word": "timetable",
       "pos": "noun",
-      "meaning_ar": "جدول",
-      "synonym": "timetable",
+      "meaning_ar": "جدول المواعيد",
+      "synonym": "plan of times",
       "antonym": "",
-      "sentence": "What is the schedule for new agents?",
-      "emoji": "🗒️"
+      "sentence": "What is the timetable for new agents?",
+      "emoji": "🗓️"
     },
     {
       "word": "hours",
@@ -192,13 +192,13 @@
       "emoji": "🎁"
     },
     {
-      "word": "team",
+      "word": "group",
       "pos": "noun",
-      "meaning_ar": "فريق",
-      "synonym": "group",
+      "meaning_ar": "مجموعة",
+      "synonym": "set of people",
       "antonym": "",
-      "sentence": "Could you tell me more about the team?",
-      "emoji": "🧑‍🤝‍🧑"
+      "sentence": "Could you tell me more about the group I will join?",
+      "emoji": "👥"
     },
     {
       "word": "manager",
@@ -210,21 +210,21 @@
       "emoji": "👔"
     },
     {
-      "word": "confirm",
+      "word": "double-check",
       "pos": "verb",
-      "meaning_ar": "يؤكد",
-      "synonym": "make sure",
+      "meaning_ar": "يتأكد مرة أخرى",
+      "synonym": "check again",
       "antonym": "",
-      "sentence": "Can you confirm the start date?",
-      "emoji": "✔️"
+      "sentence": "I will double-check the start date.",
+      "emoji": "🔁"
     },
     {
-      "word": "decision",
+      "word": "choice",
       "pos": "noun",
-      "meaning_ar": "قرار",
-      "synonym": "choice",
+      "meaning_ar": "قرار أو اختيار",
+      "synonym": "what you pick",
       "antonym": "",
-      "sentence": "When will you make a decision?",
+      "sentence": "When will you make a choice about the job?",
       "emoji": "⚖️"
     },
     {
@@ -240,9 +240,9 @@
   "grammar": [
     {
       "title": "Present Perfect with For and Since in Questions",
-      "explanation": "To ask how long something has continued, use How long have or has plus the subject and the past participle: How long have you worked here? Answer with for plus a length of time, or since plus the point when it started. Use for two weeks, for six months, for a long time. Use since January, since 2024, since I finished school. This question form is common at the end of an interview, when you ask about the training or about the team.",
+      "explanation": "To ask how long something has continued, use How long have or has plus the subject and the past participle: How long have you worked here? Answer with for plus a length of time, or since plus the point when it started. Use for two weeks, for six months, for a long time. Use since January, since 2024, since I finished school. This question form is common at the end of an interview, when you ask about the training or about the group.",
       "examples": [
-        "How long have you worked with this team?",
+        "How long have you worked with this group?",
         "How long has the training period been?",
         "I have been here since January.",
         "She has worked here for six months.",
@@ -252,7 +252,7 @@
         {
           "id": "U16-G1-E1",
           "type": "multiple_choice",
-          "question": "How long ___ you worked with this team?",
+          "question": "How long ___ you worked with this group?",
           "options": [
             "have",
             "has",
@@ -303,12 +303,12 @@
     },
     {
       "title": "Superlatives in Questions",
-      "explanation": "Use the superlative to ask about one thing inside a group. Put the before the adjective: What is the most difficult part of the job? For short adjectives add -est, and for longer adjectives use the most. These questions are polite and they show real interest. You can ask about the best thing, the busiest shift, the most important task, or the most experienced person on the team.",
+      "explanation": "Use the superlative to ask about one thing inside a group. Put the before the adjective: What is the most difficult part of the job? For short adjectives add -est, and for longer adjectives use the most. These questions are polite and they show real interest. You can ask about the best thing, the busiest shift, the most important task, or the most experienced person on the group.",
       "examples": [
         "What is the most difficult part of the job?",
         "What is the best thing about working here?",
         "Which is the busiest shift in the week?",
-        "Who is the most experienced agent on the team?",
+        "Who is the most experienced agent on the group?",
         "What is the most important thing to learn first?"
       ],
       "exercises": [
@@ -351,7 +351,7 @@
         {
           "id": "U16-G2-E4",
           "type": "fill_blank",
-          "question": "Who is the ___ experienced agent on the team? (most / more)",
+          "question": "Who is the ___ experienced agent on the group? (most / more)",
           "options": [],
           "answer": "most"
         },
@@ -366,12 +366,12 @@
     },
     {
       "title": "First Conditional: What Happens Next",
-      "explanation": "Use the first conditional to ask and answer about the next step. The pattern is if plus the present simple, then will plus the base verb: If I get the job, when will I start? Use it for a real future possibility, and for a promise you make at the end of an interview: If you need more information, I will send an email. Do not use will in the if part. With please, you can also use the imperative: If you have any questions, please contact me.",
+      "explanation": "Use the first conditional to ask and answer about the next step. The pattern is if plus the present simple, then will plus the base verb: If I get the job, when will I start? Use it for a real future possibility, and for a promise you make at the end of an interview: If you need more information, I will send a letter. Do not use will in the if part. With please, you can also use the imperative: If you have any questions, please contact me.",
       "examples": [
         "If I get the job, when will I start?",
-        "If you need more information, I will send an email.",
+        "If you need more information, I will send a letter.",
         "If the interview goes well, they will call me on Friday.",
-        "I will confirm the start date if they offer me the job.",
+        "I will double-check the start date if they offer me the job.",
         "If you have any questions, please contact me."
       ],
       "exercises": [
@@ -390,7 +390,7 @@
         {
           "id": "U16-G3-E2",
           "type": "multiple_choice",
-          "question": "If you need more information, I ___ send an email.",
+          "question": "If you need more information, I ___ send a letter.",
           "options": [
             "will",
             "would",
@@ -432,7 +432,7 @@
     {
       "id": "U16-L1",
       "title": "Your Questions for Us",
-      "script": "Nadia: Do you have any questions for us, Youssef?\nYoussef: Yes, thank you. How long has the training period been for new agents?\nNadia: It is three weeks, and you work with a coach for the first week.\nYoussef: What is the most difficult part of the job at the beginning?\nNadia: The system is difficult at first, but most people learn it in two weeks.\nYoussef: And what is the schedule? Are the hours the same every week?\nNadia: The hours change every month, but you will know the schedule two weeks before.\nYoussef: That is clear. When will you make a decision?\nNadia: We will call you on Thursday. If you have any questions, please email me.\nYoussef: Thank you very much for your time. I look forward to hearing from you.",
+      "script": "Nadia: Do you have any questions for us, Youssef?\nYoussef: Yes, thank you. How long has the training period been for new agents?\nNadia: It is three weeks, and you work with a coach for the first week.\nYoussef: What is the most difficult part of the job at the beginning?\nNadia: The system is difficult at first, but most people learn it in two weeks.\nYoussef: And what is the timetable? Are the hours the same every week?\nNadia: The hours change every month, but you will know the timetable two weeks before.\nYoussef: That is clear. When will you make a choice?\nNadia: We will call you on Thursday. If you have any questions, please write to me.\nYoussef: Thank you very much for your time. I look forward to hearing from you.",
       "questions": [
         {
           "id": "U16-L1-Q1",
@@ -473,7 +473,7 @@
         {
           "id": "U16-L1-Q4",
           "type": "multiple_choice",
-          "question": "When will they make a decision?",
+          "question": "When will they make a choice?",
           "options": [
             "On Thursday",
             "On Friday",
@@ -487,48 +487,48 @@
           "type": "multiple_choice",
           "question": "What should Youssef do if he has questions?",
           "options": [
-            "Email Nadia",
+            "Write a letter to Nadia",
             "Call the office",
             "Visit the building",
             "Ask a friend"
           ],
-          "answer": "Email Nadia"
+          "answer": "Write a letter to Nadia"
         }
       ]
     },
     {
       "id": "U16-L2",
-      "title": "The Follow-Up Email",
-      "script": "Rania: How did the interview end?\nHisham: I thanked the interviewer, and I asked two questions.\nRania: What did you ask?\nHisham: I asked how long the training period has been for new staff, and what the schedule is like.\nRania: Good. Did you send a follow-up email?\nHisham: Yes, I sent it this morning. I thanked her again, and I confirmed that I am available to start next week.\nRania: What will you do if they do not reply?\nHisham: If they do not reply by Monday, I will call the office once.\nRania: That sounds polite. I hope you hear from them soon.\nHisham: Thank you. I am grateful for your help.",
+      "title": "The Follow-Up Letter",
+      "script": "Rania: How did the interview end?\nHisham: I said I was grateful, and I asked two questions.\nRania: What did you ask?\nHisham: I asked how long the training period has been for new staff, and what the timetable is like.\nRania: Good. Did you send a follow-up letter?\nHisham: Yes, I sent it this morning. I said I was grateful again, and I double-checked that I am ready to start next week.\nRania: What will you do if they do not reply?\nHisham: If they do not reply by Monday, I will call the office once.\nRania: That sounds polite. I hope you hear from them soon.\nHisham: I am grateful for your help.",
       "questions": [
         {
           "id": "U16-L2-Q1",
           "type": "multiple_choice",
           "question": "What did Hisham do at the end of the interview?",
           "options": [
-            "He thanked the interviewer and asked two questions",
+            "He said he was grateful and asked two questions",
             "He left quickly",
             "He asked about salary",
             "He cancelled the interview"
           ],
-          "answer": "He thanked the interviewer and asked two questions"
+          "answer": "He said he was grateful and asked two questions"
         },
         {
           "id": "U16-L2-Q2",
           "type": "multiple_choice",
           "question": "What did he ask about?",
           "options": [
-            "The training period and the schedule",
+            "The training period and the timetable",
             "The salary and the holidays",
-            "The manager and the team",
+            "The manager and the group",
             "The building and the parking"
           ],
-          "answer": "The training period and the schedule"
+          "answer": "The training period and the timetable"
         },
         {
           "id": "U16-L2-Q3",
           "type": "multiple_choice",
-          "question": "When did he send the follow-up email?",
+          "question": "When did he send The Follow-Up Letter?",
           "options": [
             "This morning",
             "Last night",
@@ -543,7 +543,7 @@
           "question": "What will he do if they do not reply by Monday?",
           "options": [
             "Call the office once",
-            "Send ten emails",
+            "Send ten letters",
             "Visit the office",
             "Forget about it"
           ],
@@ -568,7 +568,7 @@
     {
       "id": "U16-R1",
       "title": "The Last Five Minutes",
-      "text": "The last five minutes of an interview are important. When the interviewer asks, 'Do you have any questions for us?', you should always say yes. Prepare two or three questions before the interview. Ask about the team, the training period, the schedule, or the next step. Good questions show that you are interested in the job. Do not ask about salary in the first interview unless the interviewer speaks about it first. At the end, thank the interviewer, say that you are still interested, and ask when you will hear from them. If you have the interviewer's email, send a short follow-up the next day. In the email, thank them again, confirm that you are available, and keep it short. A polite closing leaves a good last impression, and it can make the difference between two similar candidates.",
+      "text": "The last five minutes of an interview are important. When the interviewer asks, 'Do you have any questions for us?', you should always say yes. Prepare two or three questions before the interview. Ask about the group, the training period, the timetable, or the next step. Good questions show that you are interested in the job. Do not ask about salary in the first interview unless the interviewer speaks about it first. At the end, show that you are grateful to the interviewer, say that you are still interested, and ask when you will hear from them. If you have the interviewer's email, send a short follow-up the next day. In the email, thank them again, double-check that you are ready, and keep it short. A polite closing leaves a good last impression, and it can make the difference between two similar candidates.",
       "questions": [
         {
           "id": "U16-R1-Q1",
@@ -612,16 +612,16 @@
           "question": "What should you not ask about in the first interview?",
           "options": [
             "Salary",
-            "The team",
+            "The group",
             "The training",
-            "The schedule"
+            "the timetable"
           ],
           "answer": "Salary"
         },
         {
           "id": "U16-R1-Q5",
           "type": "multiple_choice",
-          "question": "When should you send a follow-up email?",
+          "question": "When should you send a follow-up letter?",
           "options": [
             "The next day",
             "After two weeks",
@@ -648,25 +648,25 @@
   "speaking": [
     {
       "id": "U16-S1",
-      "prompt": "You are at the end of the interview. Ask the interviewer three questions about the job: the team, the training and the next step. Then thank the interviewer and say that you are still interested.",
+      "prompt": "You are at the end of the interview. Ask the interviewer three questions about the job: the group, the training and the next step. Then say that you are grateful and still interested.",
       "target_seconds": 55,
       "key_phrases": [
         "May I ask",
         "How long has",
         "What is the most",
         "When will you",
-        "Thank you for your time",
+        "I am grateful for your time",
         "I look forward to hearing from you"
       ]
     },
     {
       "id": "U16-S2",
-      "prompt": "The interviewer says: What questions do you have for us? Ask about the training period and the schedule, then ask what happens next.",
+      "prompt": "The interviewer says: What questions do you have for us? Ask about the training period and the timetable, then ask what happens next.",
       "target_seconds": 45,
       "key_phrases": [
         "Could you tell me",
         "How long",
-        "What is the schedule",
+        "What is the timetable",
         "What are the hours",
         "What happens next",
         "When will I hear"
@@ -676,7 +676,7 @@
   "writing": [
     {
       "id": "U16-W1",
-      "prompt": "Write a short follow-up email after an interview (90-110 words). Thank the interviewer, say which part of the conversation interested you most, ask one question about the next step, and confirm that you are available. Use the present perfect with for or since once, and the first conditional once.",
+      "prompt": "Write a short follow-up letter after an interview (90-110 words). Say that you are grateful to the interviewer, say which part of the conversation interested you most, ask one question about the next step, and double-check that you are ready. Use the present perfect with for or since once, and the first conditional once.",
       "min_words": 90
     }
   ],
@@ -758,12 +758,12 @@
       "type": "multiple_choice",
       "question": "At the end of an interview, what should you do?",
       "options": [
-        "Thank the interviewer and ask one or two questions",
+        "show that you are grateful to the interviewer and ask one or two questions",
         "Leave without speaking",
         "Ask about salary first",
         "Talk about your holiday"
       ],
-      "answer": "Thank the interviewer and ask one or two questions"
+      "answer": "show that you are grateful to the interviewer and ask one or two questions"
     },
     {
       "id": "U16-A8",
@@ -794,12 +794,12 @@
       "type": "multiple_choice",
       "question": "Which sentence closes an interview politely?",
       "options": [
-        "Thank you for your time. I look forward to hearing from you.",
+        "I am grateful for your time. I look forward to hearing from you.",
         "I finish now.",
         "Call me or not.",
         "Give me the job."
       ],
-      "answer": "Thank you for your time. I look forward to hearing from you."
+      "answer": "I am grateful for your time. I look forward to hearing from you."
     }
   ],
   "scoring": {
@@ -833,7 +833,7 @@
             "On Thursday"
           ],
           "U16-L1-Q5": [
-            "Email Nadia"
+            "Write a letter to Nadia"
           ]
         },
         "min_correct": 4,
@@ -855,10 +855,10 @@
         ],
         "correct_answers": {
           "U16-L2-Q1": [
-            "He thanked the interviewer and asked two questions"
+            "He said he was grateful and asked two questions"
           ],
           "U16-L2-Q2": [
-            "The training period and the schedule"
+            "The training period and the timetable"
           ],
           "U16-L2-Q3": [
             "This morning"
@@ -999,12 +999,13 @@
             "minimum_matches": 2
           },
           {
-            "element": "thanks",
+            "element": "gratitude",
             "phrase_groups": [
               [
-                "thank you for your time",
-                "thank you for seeing me",
-                "thank you for the opportunity"
+                "i am grateful",
+                "i am grateful",
+                "I am grateful for your time",
+                "I am grateful for the opportunity"
               ]
             ],
             "minimum_matches": 1
@@ -1038,11 +1039,12 @@
             "minimum_matches": 2
           },
           {
-            "group_id": "thanks",
+            "group_id": "gratitude",
             "accepted_patterns": [
-              "thank you for your time",
-              "thank you for seeing me",
-              "thank you for the opportunity"
+              "i am grateful",
+              "i am grateful",
+              "I am grateful for your time",
+              "I am grateful for the opportunity"
             ],
             "minimum_matches": 1
           },
@@ -1060,11 +1062,11 @@
         "fail_conditions": [
           "Response is empty or contains fewer than 40 intelligible words.",
           "Fewer than two questions are asked.",
-          "No thank-you phrase is detected.",
+          "No gratitude phrase is detected.",
           "No statement of continued interest is detected."
         ],
         "xp_rule": {
-          "award_xp_if": "intelligible_word_count >= 40 AND detected_required_elements >= 3 AND questions_matches >= 2 AND thanks_matches >= 1 AND interest_matches >= 1",
+          "award_xp_if": "intelligible_word_count >= 40 AND detected_required_elements >= 3 AND questions_matches >= 2 AND gratitude_matches >= 1 AND interest_matches >= 1",
           "xp": 25,
           "no_xp_if_fail_condition": true
         },
@@ -1075,7 +1077,7 @@
             "Natural fluency",
             "Politeness and tone"
           ],
-          "closest_checkable_proxy": "Check the question forms, the thank-you and the interest statement; human review is needed for tone."
+          "closest_checkable_proxy": "Check the question forms, the gratitude phrase and the interest statement; human review is needed for tone."
         }
       },
       {
@@ -1096,7 +1098,7 @@
             "element": "schedule_question",
             "phrase_groups": [
               [
-                "what is the schedule",
+                "what is the timetable",
                 "are the hours",
                 "what are the hours",
                 "which days"
@@ -1132,7 +1134,7 @@
           {
             "group_id": "schedule_question",
             "accepted_patterns": [
-              "what is the schedule",
+              "what is the timetable",
               "are the hours",
               "what are the hours",
               "which days"
@@ -1153,7 +1155,7 @@
         "fail_conditions": [
           "Response is empty or contains fewer than 35 intelligible words.",
           "No question about duration is asked.",
-          "No question about the schedule is asked.",
+          "No question about the timetable is asked.",
           "No question about the next step is asked."
         ],
         "xp_rule": {
@@ -1180,12 +1182,13 @@
         "maximum_identical_sentences": 1,
         "required_elements": [
           {
-            "element": "thanks",
+            "element": "gratitude",
             "phrase_groups": [
               [
-                "thank you for your time",
-                "thank you for meeting",
-                "thank you for the interview"
+                "i am grateful",
+                "i am grateful",
+                "I am grateful for your time",
+                "I am grateful for the opportunity"
               ]
             ],
             "minimum_matches": 1
@@ -1217,7 +1220,7 @@
             "element": "availability",
             "phrase_groups": [
               [
-                "i am available",
+                "I am ready",
                 "i can start",
                 "i am free"
               ]
@@ -1247,21 +1250,21 @@
           "offer",
           "interest",
           "interested",
-          "thank",
+          "impression",
           "grateful",
-          "appreciate",
-          "follow up",
-          "email",
+          "smile",
+          "get back to",
+          "letter",
           "contact",
-          "available",
+          "ready",
           "notice",
-          "schedule",
+          "timetable",
           "hours",
           "benefit",
-          "team",
+          "group",
           "manager",
-          "confirm",
-          "decision",
+          "double-check",
+          "choice",
           "hear"
         ],
         "minimum_required_vocabulary_count": 6,
@@ -1269,12 +1272,9 @@
           {
             "pattern_id": "article",
             "accepted_patterns": [
-              "the team",
-              "the training",
-              "a question",
-              "the interview",
-              "an email",
-              "the schedule"
+              "a",
+              "an",
+              "the"
             ],
             "minimum_matches": 2
           },
@@ -1293,9 +1293,9 @@
         ],
         "structure_checklist": [
           {
-            "element": "thanks",
+            "element": "gratitude",
             "required_elements": [
-              "thanks"
+              "gratitude"
             ]
           },
           {
@@ -1342,10 +1342,10 @@
           "automatic_proxy": "Keyword and phrase matching, sentence-boundary counting, vocabulary counting, and duplicate-text detection.",
           "not_automatically_assessed": [
             "Full grammatical accuracy",
-            "Natural email tone",
+            "Natural letter tone",
             "Whether the details are true"
           ],
-          "closest_checkable_proxy": "Evaluate only the explicit checklist and patterns; do not label the whole email grammatically correct because the checklist is complete."
+          "closest_checkable_proxy": "Evaluate only the explicit checklist and patterns; do not label the whole letter grammatically correct because the checklist is complete."
         }
       }
     ],
@@ -1422,7 +1422,7 @@
           "will"
         ],
         "U16-A7": [
-          "Thank the interviewer and ask one or two questions"
+          "show that you are grateful to the interviewer and ask one or two questions"
         ],
         "U16-A8": [
           "Could you tell me more about the training?"
@@ -1431,7 +1431,7 @@
           "grateful"
         ],
         "U16-A10": [
-          "Thank you for your time. I look forward to hearing from you."
+          "I am grateful for your time. I look forward to hearing from you."
         ]
       },
       "min_correct": 8,
