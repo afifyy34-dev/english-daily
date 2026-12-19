@@ -293,7 +293,13 @@
     return String(m || '');
   }
   function doOut() {
-    sb.auth.signOut().then(function () { USER = null; PROFILE = null; window.AUTH_PAINT(); });
+    sb.auth.signOut().then(function () {
+      USER = null; PROFILE = null;
+      try { localStorage.removeItem('engdaily.v2'); } catch (e) {}
+      if (window.APP && APP.resetLocal) APP.resetLocal(null);
+      if (window.APP) APP.render();
+      window.AUTH_PAINT();
+    });
   }
   function saveName() {
     var v = ((el('dn') || {}).value || '').trim().slice(0, 40);
@@ -314,6 +320,11 @@
     closeGate();
     return loadProfile().then(function () {
       updateBtn();
+      var localOwner = (window.APP && APP.ownerId) ? APP.ownerId() : null;
+      if (window.APP && APP.resetLocal) {
+        if (localOwner && localOwner !== USER.id) APP.resetLocal(USER.id);
+        else APP.setOwner(USER.id);
+      }
       var remote = PROFILE && PROFILE.state ? PROFILE.state : null;
       var merged = !!(remote && window.APP && APP.applyRemote && APP.applyRemote(remote));
       if (remote) setSync('full'); else setSync('partial');

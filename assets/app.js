@@ -1116,7 +1116,13 @@
     lessons: function () { return DATA_LESSONS.length; },
     getState: function () { return S; },
     applyRemote: applyRemote,
-    applyLegacy: applyLegacy
+    applyLegacy: applyLegacy,
+    ownerId: function () { return S.owner || null; },
+    setOwner: function (id) { S.owner = id || null; save(); },
+    resetLocal: function (id) {
+      S = { revealed: {}, exams: {}, xpBonus: {}, v: 2, start: todayISO(), xp: {}, words: {}, answers: {}, quiz: {}, review: [], writing: {}, speaking: {}, grammar: {}, book: {}, listen: {}, owner: id || null };
+      save(); paintXp();
+    }
   };
   VIEW.lesson = 1;
   applyTheme(theme());
