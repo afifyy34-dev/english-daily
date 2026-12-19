@@ -195,11 +195,11 @@
       h = '<h1 class="pt">Account</h1><div class="card">';
       h += '<p class="muted" style="margin:0 0 12px">Sign in so your progress is saved to your account.</p>';
       h += '<div class="seg2"><button data-mode="signin" class="' + (MODE === 'signin' ? 'on' : '') + '">Sign in</button><button data-mode="signup" class="' + (MODE === 'signup' ? 'on' : '') + '">New account</button></div>';
-      if (MODE === 'signup') h += '<label class="field"><span>Your name</span><input id="f-name" type="text" maxlength="40"></label>';
-      h += '<label class="field"><span>Email</span><input id="f-email" type="email" dir="ltr"></label>';
-      h += '<label class="field"><span>Password</span><input id="f-pass" type="password" dir="ltr"></label>';
+      if (MODE === 'signup') h += '<label class="field"><span>Your name</span><input id="a-name" type="text" maxlength="40"></label>';
+      h += '<label class="field"><span>Email</span><input id="a-email" type="email" dir="ltr"></label>';
+      h += '<label class="field"><span>Password</span><input id="a-pass" type="password" dir="ltr"></label>';
       if (LASTMSG) h += '<div class="msg ' + LASTMSG.kind + '">' + esc(LASTMSG.text) + '</div>';
-      h += '<button class="btn" id="go">' + (MODE === 'signup' ? 'Create account' : 'Sign in') + '</button></div>';
+      h += '<button class="btn" id="a-go">' + (MODE === 'signup' ? 'Create account' : 'Sign in') + '</button></div>';
     }
     h += '<div id="adminbox"></div>';
     box.innerHTML = h;
@@ -207,7 +207,7 @@
     var so = el('signout'); if (so) so.onclick = doOut;
     var sd = el('savedn'); if (sd) sd.onclick = saveName;
     var ta = el('toadmin'); if (ta) ta.onclick = renderAdmin;
-    var g = el('go'); if (g) g.onclick = submit;
+    var g = el('a-go'); if (g) g.onclick = function () { submit('a-'); };
     box.querySelectorAll('[data-mode]').forEach(function (b) { b.onclick = function () { MODE = b.getAttribute('data-mode'); LASTMSG = null; window.AUTH_PAINT(); }; });
   };
   // ---------- opening gate: sign in / create account ----------
@@ -237,7 +237,7 @@
     g.innerHTML = gateHTML();
     g.hidden = false;
     document.body.classList.add('gated');
-    var go = el('go'); if (go) go.onclick = submit;
+    var go = el('go'); if (go) go.onclick = function () { submit('f-'); };
     var sk = el('gskip'); if (sk) sk.onclick = function () { markSeen(); closeGate(); };
     g.querySelectorAll('[data-gmode]').forEach(function (b) {
       b.onclick = function () { MODE = b.getAttribute('data-gmode'); LASTMSG = null; paintGate(); };
@@ -268,9 +268,10 @@
   }
   function passedCount() { var c = 0; for (var i = 1; i <= (window.APP ? APP.lessons() : 0); i++) if (APP.passed(i)) c++; return c; }
 
-  function submit() {
+  function submit(prefix) {
     if (BUSY) return;
-    var email = ((el('f-email') || {}).value || '').trim(), pass = (el('f-pass') || {}).value || '', name = (el('f-name') || {}).value || '';
+    var p = prefix || 'f-';
+    var email = ((el(p + 'email') || {}).value || '').trim(), pass = (el(p + 'pass') || {}).value || '', name = (el(p + 'name') || {}).value || '';
     if (email.indexOf('@') < 1) { msg('err', 'Enter a valid email.'); repaint(); return; }
     if (pass.length < 6) { msg('err', 'The password must be 6 characters or more.'); repaint(); return; }
     BUSY = true;
