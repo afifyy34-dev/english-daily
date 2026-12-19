@@ -20,14 +20,25 @@
   function sentenceList(t) {
     return String(t || '').split(/[.!?]+/).map(function (x) { return x.trim(); }).filter(function (x) { return x.split(/\s+/).filter(Boolean).length > 1; });
   }
-  function patternHit(text, pat) {
-    var p = stripEnd(norm(pat));
-    if (!p) return false;
+  function hitOne(text, p) {
     var esc2 = p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     // apostrophes may be typed either way; allow them to match each other
     esc2 = esc2.replace(/'/g, "['\u2019]?");
-    var re = new RegExp('(^|[^a-z])' + esc2 + '($|[^a-z])', 'i');
-    return re.test(norm(text));
+    return new RegExp('(^|[^a-z])' + esc2 + '($|[^a-z])', 'i').test(text);
+  }
+  function patternHit(text, pat) {
+    var p = stripEnd(norm(pat));
+    if (!p) return false;
+    var t = norm(text);
+    if (hitOne(t, p)) return true;
+    // a single word also counts in its common inflections: colleague / colleagues,
+    // report / reports / reported, help / helps / helped / helping
+    if (p.indexOf(' ') === -1 && p.length > 2) {
+      var forms = [p + 's', p + 'es', p + 'd', p + 'ed', p + 'ing'];
+      if (/e$/.test(p)) forms.push(p.slice(0, -1) + 'ing');
+      for (var i = 0; i < forms.length; i++) if (hitOne(t, forms[i])) return true;
+    }
+    return false;
   }
   function countOccurrences(text, list) {
     var t = norm(text), n = 0;
