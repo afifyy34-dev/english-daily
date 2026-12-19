@@ -295,7 +295,7 @@
   }
   function doOut() {
     sb.auth.signOut().then(function () {
-      USER = null; PROFILE = null;
+      USER = null; PROFILE = null; window.IS_ADMIN = false;
       try { localStorage.removeItem('engdaily.v2'); } catch (e) {}
       if (window.APP && APP.resetLocal) APP.resetLocal(null);
       if (window.APP) APP.render();
@@ -312,8 +312,8 @@
   }
   function loadProfile() {
     return sb.from('profiles').select('*').eq('id', USER.id).maybeSingle().then(function (r) {
-      if (r.data) { PROFILE = r.data; return; }
-      return sb.from('profiles').insert({ id: USER.id, email: USER.email, display_name: (USER.user_metadata && USER.user_metadata.display_name) || (USER.email || '').split('@')[0] }).select().maybeSingle().then(function (r2) { if (r2.data) PROFILE = r2.data; });
+      if (r.data) { PROFILE = r.data; window.IS_ADMIN = PROFILE.role === 'admin'; return; }
+      return sb.from('profiles').insert({ id: USER.id, email: USER.email, display_name: (USER.user_metadata && USER.user_metadata.display_name) || (USER.email || '').split('@')[0] }).select().maybeSingle().then(function (r2) { if (r2.data) { PROFILE = r2.data; window.IS_ADMIN = false; } });
     });
   }
   function afterLogin() {
