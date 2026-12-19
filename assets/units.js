@@ -565,7 +565,8 @@
           var where = sectionOf(u, id, kind);
           if (!where) return;
           if (kind === 'reading' || kind === 'assessment') {
-            d[kind] = d[kind] || { answers: {} };
+            d[kind] = d[kind] || {};
+            d[kind].answers = d[kind].answers || {};
             if (d[kind].answers[id] != null) return;
             d[kind].answers[id] = b.getAttribute('data-val');
             saveState(); recomputeXp(n); APP.render(); return;
