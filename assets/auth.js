@@ -166,9 +166,15 @@
     document.body.classList.remove('gated');
   }
   function seenBefore() { try { return !!localStorage.getItem('engdaily.seen'); } catch (e) { return false; } }
-  function markSeen() { try { localStorage.setItem('engdaily.seen', '1'); } catch (e) {} }
+  var GUEST = false;
+  try { GUEST = sessionStorage.getItem('engdaily.guest') === '1'; } catch (e) {}
+  function markSeen() {
+    GUEST = true;
+    try { localStorage.setItem('engdaily.seen', '1'); } catch (e) {}
+    try { sessionStorage.setItem('engdaily.guest', '1'); } catch (e) {}
+  }
   function maybeGate() {
-    if (!sb || USER || !SPLASH_DONE) return;
+    if (GUEST || !sb || USER || !SPLASH_DONE) return;
     paintGate();
   }
 
