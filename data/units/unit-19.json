@@ -4,9 +4,9 @@
   "objectives": [
     "Talk about numbers, percentages and simple changes in data.",
     "Describe a chart and say what the numbers show.",
-    "Use the passive voice in the present simple and the past simple.",
-    "Report what someone said about the numbers with say and tell.",
-    "Join ideas with because, so, but, however and although.",
+    "Use the passive in the present simple.",
+    "Use the passive in the past simple.",
+    "Describe figures and trends with the passive.",
     "Understand two short presentations with numbers.",
     "Give the opening of a presentation and write a short summary of a chart."
   ],
@@ -239,22 +239,22 @@
   ],
   "grammar": [
     {
-      "title": "The Passive Voice in the Present Simple and the Past Simple",
-      "explanation": "The passive is be and a past participle. In the present simple use is or are: The results are shown on the slide. In the past simple use was or were: The survey was completed in March. Use the passive when the result is more important than the person, or when we do not know who did the action. Add by and a person when the person matters: The figures were checked by the manager. The negative is isn't, aren't, wasn't or weren't and a past participle. For a question, put is, are, was or were first: Was the survey finished?",
-      "explanation_ar": "المبني للمجهول = be + التصريف التالت. في المضارع is/are، وفي الماضي was/were. وبنستخدمه لما النتيجة أهم من اللي عملها. والنفي isn't/aren't/wasn't/weren't، والسؤال بتقدّم be.",
+      "title": "The Passive in the Present Simple",
+      "explanation": "Use is or are and a past participle when the action matters more than the person: The figures are shown on the last slide. The survey is checked by two people. The negative is isn't or aren't: The results aren't ready. For a question, put is or are first: Are the numbers shown in the chart? Add by and a person when the person matters. Many past participles look like the past simple: shown, checked, written, made, given.",
+      "explanation_ar": "المبني للمجهول في المضارع: is/are + التصريف التالت. بنستخدمه لما الفعل أهم من اللي عمله. والنفي isn't/aren't، والسؤال بيبدأ بـ is/are.",
       "video_url": "",
       "examples": [
-        "The figures are shown in the chart.",
-        "The survey was completed in March.",
-        "The data wasn't checked before the call.",
-        "Were the numbers correct?",
-        "The results were explained by the manager."
+        "The figures are shown on the last slide.",
+        "The survey is checked by two people.",
+        "The results aren't ready.",
+        "Are the numbers shown in the chart?",
+        "The data is written by the manager."
       ],
       "exercises": [
         {
           "id": "U19-G1-E1",
           "type": "multiple_choice",
-          "question": "The figures ___ shown on the second slide.",
+          "question": "The charts ___ shown at the end of the talk.",
           "options": [
             "are",
             "is",
@@ -266,7 +266,60 @@
         {
           "id": "U19-G1-E2",
           "type": "multiple_choice",
-          "question": "The survey ___ completed last month.",
+          "question": "The data ___ checked by two people.",
+          "options": [
+            "is",
+            "are",
+            "be",
+            "do"
+          ],
+          "answer": "is"
+        },
+        {
+          "id": "U19-G1-E3",
+          "type": "multiple_choice",
+          "question": "The results ___ ready.",
+          "options": [
+            "aren't",
+            "isn't",
+            "doesn't",
+            "don't"
+          ],
+          "answer": "aren't"
+        },
+        {
+          "id": "U19-G1-E4",
+          "type": "fill_blank",
+          "question": "___ the figures shown on the screen? (Are / Do)",
+          "options": [],
+          "answer": "Are"
+        },
+        {
+          "id": "U19-G1-E5",
+          "type": "fill_blank",
+          "question": "The survey ___ written by the manager. (is / are)",
+          "options": [],
+          "answer": "is"
+        }
+      ]
+    },
+    {
+      "title": "The Passive in the Past Simple",
+      "explanation": "For the past, use was or were and a past participle: The survey was completed in March. The figures were checked last week. The negative is wasn't or weren't, and a question starts with was or were: Was the data ready? Were the results shown? Use the past passive to report what happened to the work, not who did it: The order was accepted after the vote.",
+      "explanation_ar": "في الماضي: was/were + التصريف التالت. والنفي wasn't/weren't، والسؤال بيبدأ بـ was/were. بنستخدمه لما نتكلم عن اللي حصل للشغل نفسه.",
+      "video_url": "",
+      "examples": [
+        "The survey was completed in March.",
+        "The figures were checked last week.",
+        "The order wasn't accepted.",
+        "Was the data ready before the call?",
+        "The minutes were written by Sara."
+      ],
+      "exercises": [
+        {
+          "id": "U19-G2-E1",
+          "type": "multiple_choice",
+          "question": "The list ___ checked before the call.",
           "options": [
             "was",
             "were",
@@ -276,9 +329,9 @@
           "answer": "was"
         },
         {
-          "id": "U19-G1-E3",
+          "id": "U19-G2-E2",
           "type": "multiple_choice",
-          "question": "The numbers ___ checked before the presentation yesterday.",
+          "question": "The figures ___ checked before the presentation.",
           "options": [
             "were",
             "was",
@@ -288,148 +341,95 @@
           "answer": "were"
         },
         {
-          "id": "U19-G1-E4",
-          "type": "fill_blank",
-          "question": "The chart ___ explained by the manager yesterday. (was / were)",
-          "options": [],
-          "answer": "was"
-        },
-        {
-          "id": "U19-G1-E5",
-          "type": "fill_blank",
-          "question": "The results ___ shown at the end. (are / is)",
-          "options": [],
-          "answer": "are"
-        }
-      ]
-    },
-    {
-      "title": "Linking Words for Reason and Contrast in Presentations",
-      "explanation": "Use because to give a reason and so to show a result: Sales increased because the price was lower. The price was lower, so sales increased. Use but in the middle of a sentence and however at the start of a new sentence to contrast two ideas: The first chart is clear, but the second one is difficult. The first chart is clear. However, the second one is difficult. Use although with a subject and a verb: Although the numbers were low, the team was happy.",
-      "explanation_ar": "because للسبب و so للنتيجة. و but وسط الجملة، و however في أول جملة جديدة للتعارض. و although مع فاعل وفعل: Although the numbers were low, the team was happy.",
-      "video_url": "",
-      "examples": [
-        "Sales increased because the new price was lower.",
-        "The data was old, so we did not use it.",
-        "The chart is simple, but the numbers are not exact.",
-        "The first half was good. However, the second half was weak.",
-        "Although the survey was small, the results were clear."
-      ],
-      "exercises": [
-        {
-          "id": "U19-G2-E1",
-          "type": "multiple_choice",
-          "question": "Sales increased ___ the price was lower.",
-          "options": [
-            "because",
-            "but",
-            "so",
-            "however"
-          ],
-          "answer": "because"
-        },
-        {
-          "id": "U19-G2-E2",
-          "type": "multiple_choice",
-          "question": "The data was old, ___ we did not use it.",
-          "options": [
-            "so",
-            "because",
-            "although",
-            "but"
-          ],
-          "answer": "so"
-        },
-        {
           "id": "U19-G2-E3",
           "type": "multiple_choice",
-          "question": "The chart is clear, ___ the numbers are not exact.",
+          "question": "The order ___ accepted after the vote.",
           "options": [
-            "but",
-            "because",
-            "so",
-            "although"
+            "wasn't",
+            "weren't",
+            "isn't",
+            "don't"
           ],
-          "answer": "but"
+          "answer": "wasn't"
         },
         {
           "id": "U19-G2-E4",
           "type": "fill_blank",
-          "question": "___ the survey was small, the results were clear. (Although / However)",
+          "question": "___ the files ready before the call? (Were / Did)",
           "options": [],
-          "answer": "Although"
+          "answer": "Were"
         },
         {
           "id": "U19-G2-E5",
           "type": "fill_blank",
-          "question": "The first half was good. ___ , the second half was weak. (However / Because)",
+          "question": "The minutes ___ written by Sara. (were / was)",
           "options": [],
-          "answer": "However"
+          "answer": "were"
         }
       ]
     },
     {
-      "title": "Reported Speech: Say and Tell",
-      "explanation": "Use say when you do not name the person: He said the numbers were good. Use tell when you name the person: He told me the numbers were good. Do not use say with me: He said me is wrong. In reported speech the verb often moves back: are becomes were, is becomes was, will becomes would, can becomes could. We can leave out that. Use told us or told them for a group.",
-      "explanation_ar": "say من غير ما تذكر الشخص، و tell مع الشخص: He told me. ومينفعش say me. والفعل بيرجع خطوة للماضي في الكلام المنقول، وممكن نشيل that.",
+      "title": "The Passive for Describing Figures and Trends",
+      "explanation": "We often describe numbers and trends with the passive, because the data is more important than the person who collected it. Present: The results are compared in the next chart. The figures are shown in blue. Past: The survey was completed by two hundred people. Sales were recorded every month. The passive also lets us add the reason at the end: The total was shared late because the data was not ready.",
+      "explanation_ar": "لما توصف أرقام واتجاهات، المبني للمجهول أنسب لأن البيانات أهم من اللي جمعها: The results are compared، و Sales were recorded. ولو عايز السبب، ضيف because.",
       "video_url": "",
       "examples": [
-        "She said the results were ready.",
-        "She told me the survey was small.",
-        "He said the chart was easy to read.",
-        "They told us the numbers would change.",
-        "The manager said she could explain the figures."
+        "The results are compared in the next chart.",
+        "The figures are shown in blue.",
+        "The survey was completed by two hundred people.",
+        "Sales were recorded every month.",
+        "The total was shared late because the data was not ready."
       ],
       "exercises": [
         {
           "id": "U19-G3-E1",
           "type": "multiple_choice",
-          "question": "She ___ me the results were ready.",
+          "question": "The results ___ compared in the next chart.",
           "options": [
-            "told",
-            "said",
-            "spoke",
-            "asked"
+            "are",
+            "is",
+            "was",
+            "be"
           ],
-          "answer": "told"
+          "answer": "are"
         },
         {
           "id": "U19-G3-E2",
           "type": "multiple_choice",
-          "question": "He ___ the numbers were correct.",
+          "question": "Sales ___ recorded every month.",
           "options": [
-            "said",
-            "told",
-            "spoke",
-            "asked"
+            "were",
+            "was",
+            "is",
+            "are"
           ],
-          "answer": "said"
+          "answer": "were"
         },
         {
           "id": "U19-G3-E3",
           "type": "multiple_choice",
-          "question": "They told us they ___ send the data.",
+          "question": "The survey ___ completed by two hundred people.",
           "options": [
-            "would",
-            "will",
-            "can",
+            "was",
+            "were",
+            "is",
             "are"
           ],
-          "answer": "would"
+          "answer": "was"
         },
         {
           "id": "U19-G3-E4",
           "type": "fill_blank",
-          "question": "The manager ___ the figures were low. (said / told)",
+          "question": "The figures ___ shown in blue. (are / is)",
           "options": [],
-          "answer": "said"
+          "answer": "are"
         },
         {
           "id": "U19-G3-E5",
           "type": "fill_blank",
-          "question": "She ___ us the survey was finished. (told / said)",
+          "question": "The chart ___ checked before the presentation. (was / were)",
           "options": [],
-          "answer": "told"
+          "answer": "was"
         }
       ]
     }
@@ -725,14 +725,14 @@
     {
       "id": "U19-A4",
       "type": "multiple_choice",
-      "question": "Why did sales increase? ___ the price was lower.",
+      "question": "Which sentence is in the present passive?",
       "options": [
-        "Because",
-        "But",
-        "However",
-        "Although"
+        "The results are compared in the chart.",
+        "The results were compared in the chart.",
+        "We compare the results.",
+        "The results compare."
       ],
-      "answer": "Because"
+      "answer": "The results are compared in the chart."
     },
     {
       "id": "U19-A5",
@@ -773,26 +773,26 @@
     {
       "id": "U19-A8",
       "type": "multiple_choice",
-      "question": "Complete the report: She said the numbers ___ correct.",
+      "question": "Which sentence is in the past passive?",
       "options": [
-        "were",
-        "are",
-        "be",
-        "was"
+        "The data was checked twice.",
+        "The data is checked twice.",
+        "We check the data twice.",
+        "The data checks twice."
       ],
-      "answer": "were"
+      "answer": "The data was checked twice."
     },
     {
       "id": "U19-A9",
       "type": "multiple_choice",
-      "question": "Complete the sentence: He told ___ the survey was small.",
+      "question": "Fill the gap: The numbers ___ shown at the end of the talk.",
       "options": [
-        "me",
-        "said",
-        "spoke",
-        "to"
+        "were",
+        "was",
+        "is",
+        "are"
       ],
-      "answer": "me"
+      "answer": "were"
     },
     {
       "id": "U19-A10",
@@ -898,16 +898,16 @@
             "are"
           ],
           "U19-G1-E2": [
-            "was"
+            "is"
           ],
           "U19-G1-E3": [
-            "were"
+            "aren't"
           ],
           "U19-G1-E4": [
-            "was"
+            "Are"
           ],
           "U19-G1-E5": [
-            "are"
+            "is"
           ]
         },
         "min_correct": 4,
@@ -928,19 +928,19 @@
         ],
         "correct_answers": {
           "U19-G2-E1": [
-            "because"
+            "was"
           ],
           "U19-G2-E2": [
-            "so"
+            "were"
           ],
           "U19-G2-E3": [
-            "but"
+            "wasn't"
           ],
           "U19-G2-E4": [
-            "Although"
+            "Were"
           ],
           "U19-G2-E5": [
-            "However"
+            "were"
           ]
         },
         "min_correct": 4,
@@ -961,19 +961,19 @@
         ],
         "correct_answers": {
           "U19-G3-E1": [
-            "told"
+            "are"
           ],
           "U19-G3-E2": [
-            "said"
+            "were"
           ],
           "U19-G3-E3": [
-            "would"
+            "was"
           ],
           "U19-G3-E4": [
-            "said"
+            "are"
           ],
           "U19-G3-E5": [
-            "told"
+            "was"
           ]
         },
         "min_correct": 4,
@@ -1474,7 +1474,7 @@
           "were"
         ],
         "U19-A4": [
-          "Because"
+          "The results are compared in the chart."
         ],
         "U19-A5": [
           "Decrease"
@@ -1486,10 +1486,10 @@
           "One hundred"
         ],
         "U19-A8": [
-          "were"
+          "The data was checked twice."
         ],
         "U19-A9": [
-          "me"
+          "were"
         ],
         "U19-A10": [
           "Sales rose by ten percent."

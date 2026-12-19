@@ -4,11 +4,11 @@
   "objectives": [
     "Name the parts of a meeting and the people in it.",
     "Talk about a schedule and change it politely.",
-    "Say what someone said with reported speech in statements.",
+    "Report what someone said with said and told.",
     "Report a question without do, does or did.",
-    "Ask for something and offer something politely with could and would.",
+    "Summarise what was decided in a meeting.",
     "Understand two short conversations about meetings.",
-    "Take part in a short meeting and write a overview of it."
+    "Take part in a short meeting and write an overview of it."
   ],
   "words": [
     {
@@ -239,22 +239,22 @@
   ],
   "grammar": [
     {
-      "title": "Reported Speech: Basic Statements",
-      "explanation": "When we report what someone said, the verb often moves one step back: am and is become was, are become were, want becomes wanted, will becomes would, can becomes could. Use said when you do not need to name the person: She said the call started at ten. We can leave out that. We do not use quotation marks. Time words can change too: today becomes that day, tomorrow becomes the next day, now becomes then.",
-      "explanation_ar": "لما تنقل كلام حد، الفعل بيرجع خطوة للماضي: is بتبقى was، و will بتبقى would، و can بتبقى could. وبنستخدم said من غير ما نذكر الشخص، ومبنحتاجش علامات تنصيص. وكلمات الوقت بتتغير: today بتبقى that day.",
+      "title": "Reported Speech: Reporting Statements",
+      "explanation": "When we tell another person what someone said, the verb usually moves one step back: am and is become was, are become were, want becomes wanted, will becomes would, can becomes could. Use said when you do not name the person and told plus the person when you do: She said the call started at ten. She told me the call started at ten. We can leave out that, and we do not use quotation marks. Time words can change: today becomes that day, tomorrow becomes the next day, now becomes then.",
+      "explanation_ar": "لما تنقل كلام حد، الفعل بيرجع خطوة لورا: is يبقى was، و will يبقى would، و can يبقى could. و said لو مش هتقول لمين، و told + الشخص لو هتقول. وبنشيل that أو نسيبها، ومن غير علامات تنصيص.",
       "video_url": "",
       "examples": [
         "Direct: The call starts at ten. Reported: She said the call started at ten.",
-        "Direct: I am busy. Reported: He said he was busy.",
-        "Direct: We want two more days. Reported: They said they wanted two more days.",
-        "Direct: I will send the agenda. Reported: She said she would send the agenda.",
-        "Direct: We can finish today. Reported: He said they could finish that day."
+        "Direct: I am busy. Reported: He told me he was busy.",
+        "Direct: We will share the agenda. Reported: They said they would share the agenda.",
+        "Direct: I can attend. Reported: She said she could attend.",
+        "Direct: We want two more days. Reported: They told us they wanted two more days."
       ],
       "exercises": [
         {
           "id": "U18-G1-E1",
           "type": "multiple_choice",
-          "question": "Direct: I am ready. Reported: He said he ___ ready.",
+          "question": "Direct: I am ready. Reported: He told me he ___ ready.",
           "options": [
             "was",
             "is",
@@ -266,52 +266,52 @@
         {
           "id": "U18-G1-E2",
           "type": "multiple_choice",
-          "question": "Direct: We want more time. Reported: They said they ___ more time.",
-          "options": [
-            "wanted",
-            "want",
-            "wants",
-            "wanting"
-          ],
-          "answer": "wanted"
-        },
-        {
-          "id": "U18-G1-E3",
-          "type": "multiple_choice",
-          "question": "Direct: I will call you. Reported: She said she ___ call me.",
+          "question": "Direct: We will share the agenda. Reported: They said they ___ share the agenda.",
           "options": [
             "would",
             "will",
             "can",
-            "is"
+            "are"
           ],
           "answer": "would"
         },
         {
+          "id": "U18-G1-E3",
+          "type": "multiple_choice",
+          "question": "Direct: She can join the call. Reported: He said she ___ join the call.",
+          "options": [
+            "could",
+            "can",
+            "will",
+            "is"
+          ],
+          "answer": "could"
+        },
+        {
           "id": "U18-G1-E4",
           "type": "fill_blank",
-          "question": "Direct: The room is free. Reported: He said the room ___ free. (was / is)",
+          "question": "Direct: The room is free. Reported: She told me the room ___ free. (was / is)",
           "options": [],
           "answer": "was"
         },
         {
           "id": "U18-G1-E5",
           "type": "fill_blank",
-          "question": "Direct: We can start now. Reported: They said they ___ start then. (could / can)",
+          "question": "Direct: They want more time. Reported: They said they ___ more time. (wanted / want)",
           "options": [],
-          "answer": "could"
+          "answer": "wanted"
         }
       ]
     },
     {
-      "title": "Reported Speech: Basic Questions",
-      "explanation": "When we report a question, we do not use do, does or did, and the word order is the same as a statement: Where is the agenda? becomes She asked where the agenda was. For a yes or no question, use if or whether: Do you have the list? becomes He asked if I had the list. For other questions, keep the question word: what, when, where, who, why, how. Do not use a question mark at the end. The verb moves back: is becomes was, have becomes had, does becomes did.",
-      "explanation_ar": "لما تنقل سؤال، مبنستخدمش do/does/did، وترتيب الكلام زي الجملة العادية. وسؤال الجواب فيه نعم أو لا بننقله بـ if أو whether. وبنشيل علامة الاستفهام، والفعل بيرجع للماضي.",
+      "title": "Reported Speech: Reporting Questions",
+      "explanation": "When we report a question, the word order becomes the same as a statement and we do not use do, does or did: Where is the agenda? becomes She asked where the agenda was. For a yes or no question, use if or whether: Do you have the list? becomes He asked if I had the list. Keep the question word for the other questions: what, when, where, who, why, how. Do not use a question mark at the end, and move the verb back: is becomes was, have becomes had, does becomes did.",
+      "explanation_ar": "لما تنقل سؤال، الترتيب يبقى زى الجملة العادية، ومن غير do/does/did. وسؤال الـ yes/no بياخد if أو whether. وأداة السؤال تفضل في مكانها، وفي الآخر نقطة مش علامة استفهام.",
       "video_url": "",
       "examples": [
+        "Direct: Where is the agenda? Reported: She asked where the agenda was.",
+        "Direct: Do you have the list? Reported: He asked if I had the list.",
         "Direct: When does the call start? Reported: She asked when the call started.",
-        "Direct: Do you have the agenda? Reported: He asked if I had the agenda.",
-        "Direct: Who wrote the minutes? Reported: She asked who wrote the minutes.",
         "Direct: Are you free at two? Reported: He asked whether I was free at two.",
         "Direct: Why was the room closed? Reported: She asked why the room was closed."
       ],
@@ -319,19 +319,19 @@
         {
           "id": "U18-G2-E1",
           "type": "multiple_choice",
-          "question": "Direct: Where is the list? Reported: She asked where the list ___.",
+          "question": "Direct: Where are the minutes? Reported: She asked where the minutes ___.",
           "options": [
+            "were",
             "was",
-            "is",
-            "be",
-            "were"
+            "are",
+            "be"
           ],
-          "answer": "was"
+          "answer": "were"
         },
         {
           "id": "U18-G2-E2",
           "type": "multiple_choice",
-          "question": "Direct: Do you have the agenda? Reported: He asked ___ I had the agenda.",
+          "question": "Direct: Will they join the call? Reported: He asked ___ they would join the call.",
           "options": [
             "if",
             "that",
@@ -343,93 +343,93 @@
         {
           "id": "U18-G2-E3",
           "type": "multiple_choice",
-          "question": "Direct: When does it start? Reported: She asked when it ___.",
+          "question": "Direct: How do I open the file? Reported: She asked how she ___ the file.",
           "options": [
-            "started",
-            "starts",
-            "start",
-            "starting"
+            "opened",
+            "opens",
+            "open",
+            "opening"
           ],
-          "answer": "started"
+          "answer": "opened"
         },
         {
           "id": "U18-G2-E4",
           "type": "fill_blank",
-          "question": "Direct: Are you free? Reported: He asked ___ I was free. (if / that)",
+          "question": "Direct: Is the room free? Reported: He asked ___ the room was free. (if / that)",
           "options": [],
           "answer": "if"
         },
         {
           "id": "U18-G2-E5",
           "type": "fill_blank",
-          "question": "Direct: What did she say? Reported: He asked what she ___ said. (had / has)",
+          "question": "Direct: What does she want? Reported: He asked what she ___. (wanted / wants)",
           "options": [],
-          "answer": "had"
+          "answer": "wanted"
         }
       ]
     },
     {
-      "title": "Could and Would for Polite Requests in Meetings",
-      "explanation": "In a call or a meeting we ask politely with Could you ...? and Would you ...?: Could you repeat that, please? Would you share the list? Use Could I ...? to ask for permission to speak or act: Could I say something? Use Would you like me to ...? to offer to do something: Would you like me to write the notes? Use Would you like ...? to offer something to a person: Would you like some water? Could and would take the base verb, and please makes the request softer.",
-      "explanation_ar": "في المكالمة أو الاجتماع بنطلب بأدب بـ Could you...? و Would you...?. و Could I...? للاستئذان إنك تتكلم. و Would you like me to...? عرض مساعدة. وبعدهم الفعل الأصلي، و please بتخفف الطلب.",
+      "title": "Reported Speech: Summarising What Was Decided",
+      "explanation": "In a summary we report several short statements together. Use said, told, agreed, explained and asked, and keep the verb one step back: The team agreed that the call would be on Monday. The manager explained that the plan was ready. Sara said she had written the minutes. We can report a decision with decided and to plus the base verb: We decided to start earlier. We can report the next step with would: She said the next step would be a short call.",
+      "explanation_ar": "في الملخص بنجمع كذا جملة منقولة: said و told و agreed و explained. والفعل يرجع خطوة. والقرار ممكن يكون decided + to + الفعل، والخطوة الجاية بـ would.",
       "video_url": "",
       "examples": [
-        "Could you repeat the last point, please?",
-        "Would you send the agenda before Friday?",
-        "Could I ask a question?",
-        "Would you like me to take the notes?",
-        "Would you like some coffee before we start?"
+        "The team agreed that the call would be on Monday.",
+        "The manager explained that the plan was ready.",
+        "Sara said she had written the minutes.",
+        "We decided to start earlier.",
+        "She said the next step would be a short call."
       ],
       "exercises": [
         {
           "id": "U18-G3-E1",
           "type": "multiple_choice",
-          "question": "___ you repeat that, please?",
+          "question": "The team agreed that the call ___ on Monday.",
           "options": [
-            "Could",
-            "Do",
-            "Are",
-            "Have"
+            "would be",
+            "will be",
+            "is",
+            "be"
           ],
-          "answer": "Could"
+          "answer": "would be"
         },
         {
           "id": "U18-G3-E2",
           "type": "multiple_choice",
-          "question": "___ I ask a question about the plan?",
+          "question": "Sara said she ___ the minutes.",
           "options": [
-            "Could",
-            "Am",
-            "Do",
-            "Have"
+            "had written",
+            "has written",
+            "writes",
+            "writing"
           ],
-          "answer": "Could"
+          "answer": "had written"
         },
         {
           "id": "U18-G3-E3",
           "type": "multiple_choice",
-          "question": "Would you like me ___ the notes?",
+          "question": "We decided ___ earlier.",
           "options": [
-            "to take",
-            "take",
-            "taking",
-            "took"
+            "to start",
+            "start",
+            "starting",
+            "started"
           ],
-          "answer": "to take"
+          "answer": "to start"
         },
         {
           "id": "U18-G3-E4",
           "type": "fill_blank",
-          "question": "___ you share the list with us? (Would / Are)",
+          "question": "The manager explained that the plan ___ ready. (was / is)",
           "options": [],
-          "answer": "Would"
+          "answer": "was"
         },
         {
           "id": "U18-G3-E5",
           "type": "fill_blank",
-          "question": "___ you like some water? (Would / Could)",
+          "question": "He said the overview ___ be ready on Monday. (would / will)",
           "options": [],
-          "answer": "Would"
+          "answer": "would"
         }
       ]
     }
@@ -738,26 +738,26 @@
     {
       "id": "U18-A5",
       "type": "multiple_choice",
-      "question": "Ask politely: ___ you send the agenda before Friday?",
+      "question": "Report the sentence: 'I can join the call.' He said he ___ join the call.",
       "options": [
-        "Would",
-        "Do",
-        "Are",
-        "Have"
+        "could",
+        "can",
+        "will",
+        "is"
       ],
-      "answer": "Would"
+      "answer": "could"
     },
     {
       "id": "U18-A6",
       "type": "multiple_choice",
-      "question": "Offer to do something: Would you like me ___ the notes?",
+      "question": "Report the sentence: 'We want more time.' They told me they ___ more time.",
       "options": [
-        "to write",
-        "write",
-        "writing",
-        "wrote"
+        "wanted",
+        "want",
+        "wants",
+        "wanting"
       ],
-      "answer": "to write"
+      "answer": "wanted"
     },
     {
       "id": "U18-A7",
@@ -899,16 +899,16 @@
             "was"
           ],
           "U18-G1-E2": [
-            "wanted"
+            "would"
           ],
           "U18-G1-E3": [
-            "would"
+            "could"
           ],
           "U18-G1-E4": [
             "was"
           ],
           "U18-G1-E5": [
-            "could"
+            "wanted"
           ]
         },
         "min_correct": 4,
@@ -929,19 +929,19 @@
         ],
         "correct_answers": {
           "U18-G2-E1": [
-            "was"
+            "were"
           ],
           "U18-G2-E2": [
             "if"
           ],
           "U18-G2-E3": [
-            "started"
+            "opened"
           ],
           "U18-G2-E4": [
             "if"
           ],
           "U18-G2-E5": [
-            "had"
+            "wanted"
           ]
         },
         "min_correct": 4,
@@ -962,19 +962,19 @@
         ],
         "correct_answers": {
           "U18-G3-E1": [
-            "Could"
+            "would be"
           ],
           "U18-G3-E2": [
-            "Could"
+            "had written"
           ],
           "U18-G3-E3": [
-            "to take"
+            "to start"
           ],
           "U18-G3-E4": [
-            "Would"
+            "was"
           ],
           "U18-G3-E5": [
-            "Would"
+            "would"
           ]
         },
         "min_correct": 4,
@@ -1443,10 +1443,10 @@
           "was"
         ],
         "U18-A5": [
-          "Would"
+          "could"
         ],
         "U18-A6": [
-          "to write"
+          "wanted"
         ],
         "U18-A7": [
           "Agenda"

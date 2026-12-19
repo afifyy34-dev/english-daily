@@ -4,9 +4,9 @@
   "objectives": [
     "Talk about a team and the work each person does.",
     "Give feedback that is kind and clear.",
-    "Ask for a change politely with could, would and would you mind.",
-    "Say what happened to a mistake with the passive voice in the past simple.",
-    "Join ideas with because, so, but, however and although.",
+    "Give a reason with because and so.",
+    "Contrast two ideas with but, however and although.",
+    "Add ideas and conclude with also, then, finally and to sum up.",
     "Understand two short conversations about feedback at work.",
     "Give feedback to a teammate in speech and in writing."
   ],
@@ -239,152 +239,22 @@
   ],
   "grammar": [
     {
-      "title": "Could and Would for Polite Requests and Offers in Feedback",
-      "explanation": "Polite language helps when you give feedback or ask for a change. Use Could you ...? and Would you ...? to ask for a change: Could you check the numbers again? Use Would you mind and a verb in -ing for a very polite request: Would you mind checking this? Use Could I ...? to ask for permission, and Would you like me to ...? to offer help. Add please. A direct order can sound unfriendly, so a polite request is better at work.",
-      "explanation_ar": "الأدب مهم وقت ما تدي ملاحظات لحد. و Could you...? و Would you...? لطلب تغيير، و Would you mind + الفعل + ing لطلب مؤدب جدًا. و Could I...? للاستئذان، و Would you like me to...? للعرض. والأمر المباشر بيبان جاف، فالطلب المؤدب أحسن في الشغل.",
+      "title": "Linking Words for Reason",
+      "explanation": "Use because to give a reason: I checked the list because the numbers were wrong. Use so to give the result: The numbers were wrong, so I checked the list. Because can start a sentence or join two parts, and we put a comma before so. Do not use because and so in the same sentence: not Because the work was late, so we talked. With a reason in the sentence, the reader understands why something happened.",
+      "explanation_ar": "because بسبب، و so نتيجة. ومينفعش تجيب الاتنين في نفس الجملة: يا because يا so.",
       "video_url": "",
       "examples": [
-        "Could you check the last page again, please?",
-        "Would you mind explaining this step to me?",
-        "Would you like me to help you with the list?",
-        "Could I ask you a question about the plan?",
-        "Would you send me your notes when you finish?"
+        "I checked the list because the numbers were wrong.",
+        "The numbers were wrong, so I checked the list.",
+        "We worked together because the work was difficult.",
+        "The team was late, so we changed the schedule.",
+        "She gave me advice because she wanted to help."
       ],
       "exercises": [
         {
           "id": "U20-G1-E1",
           "type": "multiple_choice",
-          "question": "___ you check the last page again, please?",
-          "options": [
-            "Could",
-            "Do",
-            "Are",
-            "Have"
-          ],
-          "answer": "Could"
-        },
-        {
-          "id": "U20-G1-E2",
-          "type": "multiple_choice",
-          "question": "Would you mind ___ me with the list?",
-          "options": [
-            "helping",
-            "help",
-            "helped",
-            "to help"
-          ],
-          "answer": "helping"
-        },
-        {
-          "id": "U20-G1-E3",
-          "type": "multiple_choice",
-          "question": "Would you like me ___ the notes for the call?",
-          "options": [
-            "to write",
-            "write",
-            "writing",
-            "wrote"
-          ],
-          "answer": "to write"
-        },
-        {
-          "id": "U20-G1-E4",
-          "type": "fill_blank",
-          "question": "___ you send me the new version? (Could / Are)",
-          "options": [],
-          "answer": "Could"
-        },
-        {
-          "id": "U20-G1-E5",
-          "type": "fill_blank",
-          "question": "Could I ___ a question about the plan? (ask / asking)",
-          "options": [],
-          "answer": "ask"
-        }
-      ]
-    },
-    {
-      "title": "The Passive Voice in the Past Simple",
-      "explanation": "Use was or were and a past participle to talk about something that happened to a person or a thing in the past: The mistake was found by the team. The files were checked twice. Add by and a person when the person matters. The negative is wasn't or weren't and a past participle: The problem wasn't solved. For a question, put was or were first: Was the feedback given? The passive is useful in feedback because it focuses on the action and not on the person: The number was written twice sounds softer than You wrote the number twice.",
-      "explanation_ar": "was/were + التصريف التالت لحاجة حصلت لحاجة أو لحد في الماضي. والنفي wasn't/weren't، والسؤال بتقدّم was/were. والمبني للمجهول بيخفف الكلام في الملاحظات لأنه بيركز على الفعل مش على الشخص.",
-      "video_url": "",
-      "examples": [
-        "The mistake was found before the call.",
-        "The files were checked by two people.",
-        "The problem wasn't solved last week.",
-        "Was the feedback given to the team?",
-        "The notes were written by Sara."
-      ],
-      "exercises": [
-        {
-          "id": "U20-G2-E1",
-          "type": "multiple_choice",
-          "question": "The mistake ___ found before the call.",
-          "options": [
-            "was",
-            "were",
-            "is",
-            "are"
-          ],
-          "answer": "was"
-        },
-        {
-          "id": "U20-G2-E2",
-          "type": "multiple_choice",
-          "question": "The files ___ checked by two people.",
-          "options": [
-            "were",
-            "was",
-            "is",
-            "are"
-          ],
-          "answer": "were"
-        },
-        {
-          "id": "U20-G2-E3",
-          "type": "multiple_choice",
-          "question": "The problem ___ solved last week.",
-          "options": [
-            "wasn't",
-            "weren't",
-            "isn't",
-            "don't"
-          ],
-          "answer": "wasn't"
-        },
-        {
-          "id": "U20-G2-E4",
-          "type": "fill_blank",
-          "question": "The notes ___ written by Sara. (were / was)",
-          "options": [],
-          "answer": "were"
-        },
-        {
-          "id": "U20-G2-E5",
-          "type": "fill_blank",
-          "question": "___ the feedback given to the team? (Was / Did)",
-          "options": [],
-          "answer": "Was"
-        }
-      ]
-    },
-    {
-      "title": "Linking Words for Reason and Contrast in Teamwork",
-      "explanation": "Use because to give a reason and so to show a result: We worked together because the work was difficult. He listened to the advice, so he changed the plan. Use but in the middle of a sentence and however at the start of a new sentence to contrast: The team was small, but the work was finished on time. The idea was good. However, it was expensive. Use although with a subject and a verb: Although the mistake was small, we corrected it.",
-      "explanation_ar": "because للسبب و so للنتيجة، و but وسط الجملة و however في أول جملة جديدة، و although مع فاعل وفعل. وفي الشغل الجماعي الكلام بيفضل على الفعل مش على الشخص.",
-      "video_url": "",
-      "examples": [
-        "We worked together because the work was difficult.",
-        "He listened to the advice, so he changed the plan.",
-        "The team was small, but the work was finished on time.",
-        "The idea was good. However, it was expensive.",
-        "Although the mistake was small, we corrected it."
-      ],
-      "exercises": [
-        {
-          "id": "U20-G3-E1",
-          "type": "multiple_choice",
-          "question": "We worked together ___ the work was difficult.",
+          "question": "I checked the list ___ the numbers were wrong.",
           "options": [
             "because",
             "but",
@@ -394,21 +264,9 @@
           "answer": "because"
         },
         {
-          "id": "U20-G3-E2",
+          "id": "U20-G1-E2",
           "type": "multiple_choice",
-          "question": "The team was small, ___ the work was finished on time.",
-          "options": [
-            "but",
-            "because",
-            "so",
-            "although"
-          ],
-          "answer": "but"
-        },
-        {
-          "id": "U20-G3-E3",
-          "type": "multiple_choice",
-          "question": "He listened to the advice, ___ he changed the plan.",
+          "question": "The work was difficult, ___ we worked together.",
           "options": [
             "so",
             "because",
@@ -418,18 +276,160 @@
           "answer": "so"
         },
         {
-          "id": "U20-G3-E4",
+          "id": "U20-G1-E3",
+          "type": "multiple_choice",
+          "question": "She gave me advice ___ she wanted to help.",
+          "options": [
+            "because",
+            "so",
+            "but",
+            "however"
+          ],
+          "answer": "because"
+        },
+        {
+          "id": "U20-G1-E4",
           "type": "fill_blank",
-          "question": "___ the mistake was small, we corrected it. (Although / However)",
+          "question": "The team was late, ___ we changed the schedule. (so / because)",
+          "options": [],
+          "answer": "so"
+        },
+        {
+          "id": "U20-G1-E5",
+          "type": "fill_blank",
+          "question": "I thanked her ___ she helped me with the list. (because / but)",
+          "options": [],
+          "answer": "because"
+        }
+      ]
+    },
+    {
+      "title": "Linking Words for Contrast",
+      "explanation": "Use but in the middle of a sentence and however at the start of a new sentence to contrast two ideas: The feedback was negative, but it was useful. The feedback was negative. However, it was useful. Use although with a subject and a verb, at the start or in the middle: Although the mistake was small, we corrected it. Put a comma before but, and a comma after however and after the although part.",
+      "explanation_ar": "التعارض: but في وسط الجملة، و however في أول جملة جديدة وبعدها فاصلة. و although بتيجي مع فاعل وفعل.",
+      "video_url": "",
+      "examples": [
+        "The feedback was negative, but it was useful.",
+        "The feedback was negative. However, it was useful.",
+        "Although the mistake was small, we corrected it.",
+        "The team was small, but the work was finished on time.",
+        "The idea was good. However, it was expensive."
+      ],
+      "exercises": [
+        {
+          "id": "U20-G2-E1",
+          "type": "multiple_choice",
+          "question": "The feedback was negative, ___ it was useful.",
+          "options": [
+            "but",
+            "because",
+            "so",
+            "although"
+          ],
+          "answer": "but"
+        },
+        {
+          "id": "U20-G2-E2",
+          "type": "multiple_choice",
+          "question": "___ the numbers were wrong, the team shared the list on time.",
+          "options": [
+            "Although",
+            "However",
+            "Because",
+            "So"
+          ],
+          "answer": "Although"
+        },
+        {
+          "id": "U20-G2-E3",
+          "type": "multiple_choice",
+          "question": "The idea was good. ___ , it was expensive.",
+          "options": [
+            "However",
+            "Because",
+            "Although",
+            "So"
+          ],
+          "answer": "However"
+        },
+        {
+          "id": "U20-G2-E4",
+          "type": "fill_blank",
+          "question": "The team was small, ___ the work was finished on time. (but / so)",
+          "options": [],
+          "answer": "but"
+        },
+        {
+          "id": "U20-G2-E5",
+          "type": "fill_blank",
+          "question": "___ he listened carefully, he did not agree. (Although / However)",
           "options": [],
           "answer": "Although"
+        }
+      ]
+    },
+    {
+      "title": "Linking Words for Adding and Concluding",
+      "explanation": "Use and, also and too to add a second idea: The slides were simple, and the numbers were clear. She checked the list and she also checked the numbers. Use first, then, after that and finally to put ideas in order. To end a message or a talk, use in conclusion or to sum up: To sum up, the feedback was useful for the whole team. In a short message, finally is enough.",
+      "explanation_ar": "للإضافة: and و also و too. وللترتيب: first و then و finally. وللخاتمة: in conclusion أو to sum up.",
+      "video_url": "",
+      "examples": [
+        "The slides were simple, and the numbers were clear.",
+        "She checked the list and she also checked the numbers.",
+        "First we listened, then we discussed the problem, and finally we agreed.",
+        "To sum up, the feedback was useful for the whole team.",
+        "The work was difficult. In conclusion, teamwork made it possible."
+      ],
+      "exercises": [
+        {
+          "id": "U20-G3-E1",
+          "type": "multiple_choice",
+          "question": "The slides were simple, ___ the numbers were clear.",
+          "options": [
+            "and",
+            "but",
+            "because",
+            "although"
+          ],
+          "answer": "and"
+        },
+        {
+          "id": "U20-G3-E2",
+          "type": "multiple_choice",
+          "question": "First we listened, ___ we discussed the problem.",
+          "options": [
+            "then",
+            "but",
+            "however",
+            "because"
+          ],
+          "answer": "then"
+        },
+        {
+          "id": "U20-G3-E3",
+          "type": "multiple_choice",
+          "question": "___ sum up, the feedback was useful.",
+          "options": [
+            "To",
+            "For",
+            "In",
+            "On"
+          ],
+          "answer": "To"
+        },
+        {
+          "id": "U20-G3-E4",
+          "type": "fill_blank",
+          "question": "She checked the list and she ___ checked the numbers. (also / however)",
+          "options": [],
+          "answer": "also"
         },
         {
           "id": "U20-G3-E5",
           "type": "fill_blank",
-          "question": "The idea was good. ___ , it was expensive. (However / Because)",
+          "question": "We agreed on the plan. ___ conclusion, the call was useful. (In / To)",
           "options": [],
-          "answer": "However"
+          "answer": "In"
         }
       ]
     }
@@ -574,7 +574,7 @@
     {
       "id": "U20-R1",
       "title": "Feedback That Helps",
-      "text": "Nadia leads a small team in a call centre. Every Friday she gives each person short feedback about their week. She always starts with something positive, because people listen better when they hear a good point first. Then she explains one problem clearly, and she asks a question so the person can think about an agreement. Last week she spoke to Karim. His calls were fast and polite, but two customers said he spoke too quickly. Karim was not happy at first. However, he listened, and he asked Nadia to help him practise. They worked together for twenty minutes, and his next call was much better. Nadia says feedback is not a negative thing. It is a kind of support, and it helps the whole team make progress. Honest words, she says, are better than silent problems.",
+      "text": "Nadia leads a small team in a call centre. Every Friday she gives each person short feedback about their week. She always starts with something positive, because people listen better when they hear a good point first. Then she explains one problem clearly, and she asks a question so the person can think about a solution. Last week she spoke to Karim. His calls were fast and polite, but two customers said he spoke too quickly. Karim was not happy at first. However, he listened, and he asked Nadia to help him practise. They worked together for twenty minutes, and his next call was much better. Nadia says feedback is not a negative thing. It is a kind of support, and it helps the whole team make progress. Honest words, she says, are better than silent problems.",
       "questions": [
         {
           "id": "U20-R1-Q1",
@@ -654,7 +654,7 @@
   "speaking": [
     {
       "id": "U20-S1",
-      "prompt": "Give feedback to a teammate about a small mistake. Say one good thing first, explain the problem, ask for a change politely with could or would, and say why it matters. Finish with a I appreciate it.",
+      "prompt": "Give feedback to a teammate about a small mistake. Say one good thing first, explain the problem, ask for a change politely with could or would, and say why it matters. Finish with a thank you.",
       "target_seconds": 60,
       "key_phrases": [
         "Good job on",
@@ -691,50 +691,50 @@
     {
       "id": "U20-A1",
       "type": "multiple_choice",
-      "question": "Complete the polite request: ___ you help me with the list, please?",
+      "question": "Complete the sentence: We shared the list early ___ the team needed it.",
       "options": [
-        "Could",
-        "Do",
-        "Are",
-        "Have"
+        "because",
+        "but",
+        "so",
+        "however"
       ],
-      "answer": "Could"
+      "answer": "because"
     },
     {
       "id": "U20-A2",
       "type": "multiple_choice",
-      "question": "Would you mind ___ the last slide?",
+      "question": "Complete the sentence: The team was tired, ___ they finished the work.",
       "options": [
-        "checking",
-        "check",
-        "checked",
-        "to check"
+        "but",
+        "because",
+        "so",
+        "although"
       ],
-      "answer": "checking"
+      "answer": "but"
     },
     {
       "id": "U20-A3",
       "type": "multiple_choice",
-      "question": "The problem ___ solved after the call. Choose the correct form.",
+      "question": "Complete the sentence: ___ the plan was good, it was expensive.",
       "options": [
-        "was",
-        "were",
-        "is",
-        "are"
+        "Although",
+        "However",
+        "Because",
+        "So"
       ],
-      "answer": "was"
+      "answer": "Although"
     },
     {
       "id": "U20-A4",
       "type": "multiple_choice",
-      "question": "Fill the gap: The lists ___ checked by the team.",
+      "question": "Complete the sentence: She checked the numbers and she ___ checked the list.",
       "options": [
-        "were",
-        "was",
-        "is",
-        "are"
+        "also",
+        "however",
+        "although",
+        "but"
       ],
-      "answer": "were"
+      "answer": "also"
     },
     {
       "id": "U20-A5",
@@ -787,26 +787,26 @@
     {
       "id": "U20-A9",
       "type": "multiple_choice",
-      "question": "Complete the sentence: She was tired, ___ she finished the work.",
+      "question": "Which word contrasts two ideas in one sentence?",
       "options": [
         "but",
         "because",
         "so",
-        "although"
+        "and"
       ],
       "answer": "but"
     },
     {
       "id": "U20-A10",
       "type": "multiple_choice",
-      "question": "Which sentence uses the passive voice in the past simple?",
+      "question": "Which sentence ends a talk with a conclusion?",
       "options": [
-        "The problem was solved by the team.",
-        "The team solved the problem.",
-        "We solve problems together.",
-        "They are solving it now."
+        "To sum up, the feedback was useful.",
+        "First, we listened.",
+        "However, it was expensive.",
+        "Because the work was late."
       ],
-      "answer": "The problem was solved by the team."
+      "answer": "To sum up, the feedback was useful."
     }
   ],
   "scoring": {
@@ -897,19 +897,19 @@
         ],
         "correct_answers": {
           "U20-G1-E1": [
-            "Could"
+            "because"
           ],
           "U20-G1-E2": [
-            "helping"
+            "so"
           ],
           "U20-G1-E3": [
-            "to write"
+            "because"
           ],
           "U20-G1-E4": [
-            "Could"
+            "so"
           ],
           "U20-G1-E5": [
-            "ask"
+            "because"
           ]
         },
         "min_correct": 4,
@@ -930,19 +930,19 @@
         ],
         "correct_answers": {
           "U20-G2-E1": [
-            "was"
+            "but"
           ],
           "U20-G2-E2": [
-            "were"
+            "Although"
           ],
           "U20-G2-E3": [
-            "wasn't"
+            "However"
           ],
           "U20-G2-E4": [
-            "were"
+            "but"
           ],
           "U20-G2-E5": [
-            "Was"
+            "Although"
           ]
         },
         "min_correct": 4,
@@ -963,19 +963,19 @@
         ],
         "correct_answers": {
           "U20-G3-E1": [
-            "because"
+            "and"
           ],
           "U20-G3-E2": [
-            "but"
+            "then"
           ],
           "U20-G3-E3": [
-            "so"
+            "To"
           ],
           "U20-G3-E4": [
-            "Although"
+            "also"
           ],
           "U20-G3-E5": [
-            "However"
+            "In"
           ]
         },
         "min_correct": 4,
@@ -1452,16 +1452,16 @@
       ],
       "correct_answers": {
         "U20-A1": [
-          "Could"
+          "because"
         ],
         "U20-A2": [
-          "checking"
+          "but"
         ],
         "U20-A3": [
-          "was"
+          "Although"
         ],
         "U20-A4": [
-          "were"
+          "also"
         ],
         "U20-A5": [
           "because"
@@ -1479,7 +1479,7 @@
           "but"
         ],
         "U20-A10": [
-          "The problem was solved by the team."
+          "To sum up, the feedback was useful."
         ]
       },
       "min_correct": 8,

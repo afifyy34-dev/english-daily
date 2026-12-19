@@ -4,9 +4,9 @@
   "objectives": [
     "Name the parts of a work email and the words for sharing, replying and forwarding.",
     "Write a short, respectful email to a colleague or a customer.",
-    "Ask for something and offer something politely with could and would.",
-    "Say what happens to a message with the passive voice in the present simple.",
-    "Join ideas with because, so, but, however and although.",
+    "Ask another person to do something politely with could and would.",
+    "Offer help and suggest a plan with would and could.",
+    "Choose a formal or an informal tone for the reader.",
     "Understand two short conversations about messages at work.",
     "Leave a simple voice message and write a short email of your own."
   ],
@@ -170,7 +170,7 @@
       "meaning_ar": "مهم",
       "synonym": "needs attention",
       "antonym": "minor",
-      "sentence": "The customer wrote important in the subject line.",
+      "sentence": "The subject line says the message is important.",
       "emoji": "❗"
     },
     {
@@ -239,197 +239,197 @@
   ],
   "grammar": [
     {
-      "title": "Could and Would for respectful Requests and Offers",
-      "explanation": "Use Could you ...? and Would you ...? to ask someone to do something politely. Use Could I ...? to ask for permission. Use Would you like me to ...? to offer to do something yourself, and Would you like ...? to offer something to another person. Could and would are followed by the base verb: Could you share, not Could you to share. Adding please makes the request softer. Short answers are Yes, of course. / Sure. / I am sorry, I can't.",
-      "explanation_ar": "Could you...? و Would you...? طلبات مؤدبة. و Could I...? للاستئذان. و Would you like me to...? عرض إنك تعمل الحاجة بنفسك. وبعد could و would الفعل الأصلي من غير to، و please بتخفف الطلب.",
+      "title": "Could and Would for Making Requests",
+      "explanation": "Use Could you ...? and Would you ...? to ask another person to do something. Use Could I ...? to ask for permission for yourself. Could and would are followed by the base verb, with no to: Could you share the file, not Could you to share the file. Please makes the request softer, and it can go at the end or in the middle. Short answers are easy: Yes, of course. / Sure. / I am sorry, I can't. Would you is a little more formal than Could you, and both are more polite than Can you.",
+      "explanation_ar": "عشان تطلب من حد حاجة بأدب: Could you...? أو Would you...? ولو انت اللي عايز إذن: Could I...? وبعدهم الفعل بييجي من غير to. و please بتخفف الطلب، وبتيجي في الآخر أو في النص. والرد ممكن يكون قصير: Yes, of course. أو Sure.",
       "video_url": "",
       "examples": [
-        "Could you share me the new address, please?",
-        "Would you look at this email before I share it?",
+        "Could you share the file with me, please?",
+        "Would you verify the address before we share the email?",
         "Could I use your computer for a minute?",
-        "Would you like me to reply to this message?",
-        "Would you like a copy of the file?"
+        "Could you remind me before the call, please?",
+        "Would you reply to the customer today?"
       ],
       "exercises": [
         {
           "id": "U17-G1-E1",
           "type": "multiple_choice",
-          "question": "___ you share me the new address, please?",
+          "question": "___ you open the window, please?",
           "options": [
             "Could",
-            "Are",
             "Do",
-            "Does"
+            "Are",
+            "Have"
           ],
           "answer": "Could"
         },
         {
           "id": "U17-G1-E2",
           "type": "multiple_choice",
-          "question": "___ you like me to call the customer?",
-          "options": [
-            "Would",
-            "Could",
-            "Do",
-            "Are"
-          ],
-          "answer": "Would"
-        },
-        {
-          "id": "U17-G1-E3",
-          "type": "multiple_choice",
-          "question": "___ I open the window, please?",
+          "question": "___ I ask a question about the request?",
           "options": [
             "Could",
-            "Do",
             "Am",
+            "Do",
             "Have"
           ],
           "answer": "Could"
         },
         {
+          "id": "U17-G1-E3",
+          "type": "multiple_choice",
+          "question": "___ you forward this message to the manager?",
+          "options": [
+            "Would",
+            "Are",
+            "Do",
+            "Have"
+          ],
+          "answer": "Would"
+        },
+        {
           "id": "U17-G1-E4",
           "type": "fill_blank",
-          "question": "___ you look at this email before I share it? (Could / Are)",
+          "question": "Could you ___ me the price list? (share / sharing)",
           "options": [],
-          "answer": "Could"
+          "answer": "share"
         },
         {
           "id": "U17-G1-E5",
           "type": "fill_blank",
-          "question": "Would you like me ___ write the reply? (to / for)",
+          "question": "___ you remind me before the call? (Would / Are)",
           "options": [],
-          "answer": "to"
+          "answer": "Would"
         }
       ]
     },
     {
-      "title": "The Passive Voice in the Present Simple",
-      "explanation": "Use the passive when the action is more important than the person, or when we do not know who does it. Make it with is or are and a past participle: The email is shared every morning. The files are looked at before we share them. The negative is isn't or aren't and a past participle: The attachment isn't opened. For a question, put is or are first: Is the message shared today? Many past participles look like the past simple: shared, looked at, written, made, given, opened. Add by and a person when the person matters: The message is written by the manager.",
-      "explanation_ar": "المبني للمجهول بنستخدمه لما الفعل أهم من اللي عمله. والشكل: is/are + التصريف التالت. والنفي isn't/aren't، والسؤال بتقدّم is/are. ولو الشخص مهم، ضيف by + الشخص.",
+      "title": "Could and Would for Offers and Suggestions",
+      "explanation": "Use Would you like me to ...? to offer to do something yourself, and Would you like ...? to offer something to another person. Use We could ... or You could ... to suggest a plan. Could I ...? can also offer help. The verb after could and would is the base verb: Would you like me to upload the file, not Would you like me to uploading the file. Answer an offer with Yes, please or No, thank you.",
+      "explanation_ar": "لما تعرض حاجة على حد: Would you like me to...? يعني أنا أعملها؟ و Would you like...? يعني أقدملك حاجة. ولما تقترح خطة: We could... أو You could... والرد: Yes, please. أو No, thank you.",
       "video_url": "",
       "examples": [
-        "The daily update is shared at nine.",
-        "All emails are looked at before they leave the office.",
-        "The attachment isn't opened by the team.",
-        "Is the invoice shared every month?",
-        "The messages are written by the reception team."
+        "Would you like me to upload the file for you?",
+        "Would you like a copy of the message?",
+        "We could share the folder with the whole team.",
+        "You could ask Sara to verify the address.",
+        "Could I help you with the closing of the email?"
       ],
       "exercises": [
         {
           "id": "U17-G2-E1",
           "type": "multiple_choice",
-          "question": "The weekly update ___ shared every Monday.",
+          "question": "Would you like me ___ the file for you?",
           "options": [
-            "is",
-            "are",
-            "be",
-            "do"
+            "to upload",
+            "upload",
+            "uploading",
+            "uploaded"
           ],
-          "answer": "is"
+          "answer": "to upload"
         },
         {
           "id": "U17-G2-E2",
           "type": "multiple_choice",
-          "question": "All files ___ looked at before we share them.",
+          "question": "We ___ share the folder with the team.",
           "options": [
+            "could",
             "are",
-            "is",
-            "be",
-            "does"
+            "do",
+            "have"
           ],
-          "answer": "are"
+          "answer": "could"
         },
         {
           "id": "U17-G2-E3",
           "type": "multiple_choice",
-          "question": "The attachment ___ opened by the team.",
+          "question": "You ___ ask Sara to verify the address.",
           "options": [
-            "isn't",
-            "aren't",
-            "doesn't",
-            "don't"
+            "could",
+            "is",
+            "are",
+            "does"
           ],
-          "answer": "isn't"
+          "answer": "could"
         },
         {
           "id": "U17-G2-E4",
           "type": "fill_blank",
-          "question": "The emails ___ written by the manager. (are / is)",
+          "question": "Would you like me ___ reply to the customer? (to / for)",
           "options": [],
-          "answer": "are"
+          "answer": "to"
         },
         {
           "id": "U17-G2-E5",
           "type": "fill_blank",
-          "question": "___ the message shared today? (Is / Does)",
+          "question": "We ___ send it tomorrow. (could / are)",
           "options": [],
-          "answer": "Is"
+          "answer": "could"
         }
       ]
     },
     {
-      "title": "Linking Words for Reason and Contrast",
-      "explanation": "Use because to give a reason and so to show a result: I called because the email was late. The file was big, so I shared a link. Use but in the middle of a sentence and however at the start of a new sentence to contrast two ideas: The email was short, but it was simple. The message was respectful. However, it was very long. Use although with a subject and a verb: Although the email was long, it was simple.",
-      "explanation_ar": "because بسبب، و so نتيجة. و but في وسط الجملة، و however في أول جملة جديدة عشان تعارض فكرتين. و although بتيجي مع فاعل وفعل: Although the email was long, it was simple.",
+      "title": "Formal and Informal Tone in Requests",
+      "explanation": "At work we choose the tone for the reader. A formal email to a customer or a new company uses Could you ...? or Would you ...?, full words (I would like, not I'd like), please, and a closing such as Kind regards. An informal message to a colleague you know well can use Can you ...?, short forms and Hi or Thanks. A bare order sounds unfriendly in a formal email: Share the file is direct, but Could you share the file, please? is respectful. Formal writing also avoids exclamation marks.",
+      "explanation_ar": "الرسالة الرسمية للعميل أو شركة جديدة: Could you / Would you، وكلام كامل من غير اختصارات، و please، وختام زى Kind regards. وغير الرسمية لزميل تعرفه: Can you...? و Hi و Thanks. وفي الرسمي بلاش أوامر على المكشوف ولا علامات تعجب.",
       "video_url": "",
       "examples": [
-        "I shared a voice message because the email was not simple.",
-        "The address was wrong, so the email came back.",
-        "The reply was short, but it was respectful.",
-        "The email was formal. However, it was easy to read.",
-        "Although she was busy, she replied in ten minutes."
+        "Formal: Could you share the file with me, please? Kind regards, Nour.",
+        "Informal: Hi Sami, can you send me the file? Thanks!",
+        "Formal: I would like to request a short call.",
+        "Informal: Can we talk about the request today?",
+        "Formal: Would you reply to the customer before Friday, please?"
       ],
       "exercises": [
         {
           "id": "U17-G3-E1",
           "type": "multiple_choice",
-          "question": "I called him ___ the file was not ready.",
+          "question": "Which opening is best for a formal email to a new customer?",
           "options": [
-            "because",
-            "but",
-            "so",
-            "however"
+            "Dear Mr Hassan,",
+            "Hi mate,",
+            "Hey,",
+            "Yo,"
           ],
-          "answer": "because"
+          "answer": "Dear Mr Hassan,"
         },
         {
           "id": "U17-G3-E2",
           "type": "multiple_choice",
-          "question": "The email was long, ___ it was simple.",
+          "question": "Which request is the most formal?",
           "options": [
-            "but",
-            "because",
-            "so",
-            "although"
+            "Could you share the file with me, please?",
+            "Share the file.",
+            "Send me that file now.",
+            "File, please!"
           ],
-          "answer": "but"
+          "answer": "Could you share the file with me, please?"
         },
         {
           "id": "U17-G3-E3",
           "type": "multiple_choice",
-          "question": "The address was wrong, ___ the message came back.",
+          "question": "Which closing is best in a formal email?",
           "options": [
-            "so",
-            "because",
-            "although",
-            "however"
+            "Kind regards,",
+            "Bye!",
+            "See you,",
+            "Thanks a lot!!"
           ],
-          "answer": "so"
+          "answer": "Kind regards,"
         },
         {
           "id": "U17-G3-E4",
           "type": "fill_blank",
-          "question": "___ the email was late, the customer was patient. (Although / However)",
+          "question": "In a formal email we write I ___ like to request a call. (would / want)",
           "options": [],
-          "answer": "Although"
+          "answer": "would"
         },
         {
           "id": "U17-G3-E5",
           "type": "fill_blank",
-          "question": "The email was respectful. ___ , it was very long. (However / Because)",
+          "question": "A formal email often ends with Kind ___ . (regards / thanks)",
           "options": [],
-          "answer": "However"
+          "answer": "regards"
         }
       ]
     }
@@ -574,7 +574,7 @@
     {
       "id": "U17-R1",
       "title": "A Day of Emails",
-      "text": "Rania works in a small office in Cairo. Every morning she opens her inbox at eight o'clock and reads the new messages. Some emails are short, and some are very long. Rania answers the important ones first because customers do not like to wait. She writes a simple subject line so the reader knows the topic. She always looks at the address before she shares a message, because one wrong letter can take an email to the wrong person. Last week a customer asked for a new price list. Rania attached the file and replied in ten minutes. The customer was happy, but he asked for a formal letter too, so Rania wrote one in the afternoon. She signed it with her name and her job title. Rania says a good email is respectful, short and easy to read.",
+      "text": "Rania works in a small office in Cairo. Every morning she opens her inbox at eight o'clock and reads the new messages. Some emails are short, and some are very long. Rania answers the important ones first because customers do not like to wait. She writes a simple subject line so the reader knows the topic. She always looks at the address before she shares a message, because one wrong letter can send an email to the wrong person. Last week a customer asked for a new price list. Rania attached the file and replied in ten minutes. The customer was happy, but he asked for a formal letter too, so Rania wrote one in the afternoon. She signed it with her name and her job title. Rania says a good email is respectful, short and easy to read.",
       "questions": [
         {
           "id": "U17-R1-Q1",
@@ -726,38 +726,38 @@
     {
       "id": "U17-A4",
       "type": "multiple_choice",
-      "question": "Fill the gap: The daily update ___ shared at nine every morning.",
+      "question": "Choose the polite way to ask for permission: ___ I use your phone for a minute?",
       "options": [
-        "is",
-        "are",
-        "be",
-        "do"
+        "Could",
+        "Am",
+        "Do",
+        "Have"
       ],
-      "answer": "is"
+      "answer": "Could"
     },
     {
       "id": "U17-A5",
       "type": "multiple_choice",
-      "question": "All messages ___ looked at before they are shared.",
+      "question": "Which sentence offers help?",
       "options": [
-        "are",
-        "is",
-        "be",
-        "does"
+        "Would you like me to upload the file?",
+        "I upload the file.",
+        "You upload the file.",
+        "The file is uploaded."
       ],
-      "answer": "are"
+      "answer": "Would you like me to upload the file?"
     },
     {
       "id": "U17-A6",
       "type": "multiple_choice",
-      "question": "Join the two ideas: The email was long, ___ it was simple.",
+      "question": "Complete the suggestion: We ___ share the folder with the team.",
       "options": [
-        "but",
-        "because",
-        "so",
-        "although"
+        "could",
+        "are",
+        "do",
+        "have"
       ],
-      "answer": "but"
+      "answer": "could"
     },
     {
       "id": "U17-A7",
@@ -798,14 +798,14 @@
     {
       "id": "U17-A10",
       "type": "multiple_choice",
-      "question": "Which sentence uses the passive voice?",
+      "question": "Which question asks for permission, not for an action?",
       "options": [
-        "The file is shared every Friday.",
-        "I share the file every Friday.",
-        "She writes the emails.",
-        "They look at the file."
+        "Could I open the window?",
+        "Could you open the window?",
+        "Would you open the window?",
+        "Please open the window."
       ],
-      "answer": "The file is shared every Friday."
+      "answer": "Could I open the window?"
     }
   ],
   "scoring": {
@@ -899,16 +899,16 @@
             "Could"
           ],
           "U17-G1-E2": [
-            "Would"
+            "Could"
           ],
           "U17-G1-E3": [
-            "Could"
+            "Would"
           ],
           "U17-G1-E4": [
-            "Could"
+            "share"
           ],
           "U17-G1-E5": [
-            "to"
+            "Would"
           ]
         },
         "min_correct": 4,
@@ -929,19 +929,19 @@
         ],
         "correct_answers": {
           "U17-G2-E1": [
-            "is"
+            "to upload"
           ],
           "U17-G2-E2": [
-            "are"
+            "could"
           ],
           "U17-G2-E3": [
-            "isn't"
+            "could"
           ],
           "U17-G2-E4": [
-            "are"
+            "to"
           ],
           "U17-G2-E5": [
-            "Is"
+            "could"
           ]
         },
         "min_correct": 4,
@@ -962,19 +962,19 @@
         ],
         "correct_answers": {
           "U17-G3-E1": [
-            "because"
+            "Dear Mr Hassan,"
           ],
           "U17-G3-E2": [
-            "but"
+            "Could you share the file with me, please?"
           ],
           "U17-G3-E3": [
-            "so"
+            "Kind regards,"
           ],
           "U17-G3-E4": [
-            "Although"
+            "would"
           ],
           "U17-G3-E5": [
-            "However"
+            "regards"
           ]
         },
         "min_correct": 4,
@@ -1399,13 +1399,13 @@
           "to"
         ],
         "U17-A4": [
-          "is"
+          "Could"
         ],
         "U17-A5": [
-          "are"
+          "Would you like me to upload the file?"
         ],
         "U17-A6": [
-          "but"
+          "could"
         ],
         "U17-A7": [
           "Attachment"
@@ -1417,7 +1417,7 @@
           "Look at the address"
         ],
         "U17-A10": [
-          "The file is shared every Friday."
+          "Could I open the window?"
         ]
       },
       "min_correct": 8,
