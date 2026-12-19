@@ -52,10 +52,10 @@
     S.xp[n][part] = Math.min(XPMAX[part], Math.max(S.xp[n][part] || 0, v));
     save(); paintXp();
   }
-  function lessonXp(n) { var t = 0; for (var k in XPMAX) t += xpOf(n, k); return t; }
-  function lessonMax(n) { var L = lesson(n); return XPMAX.words + XPMAX.quiz + XPMAX.book + XPMAX.listening + XPMAX.speaking + XPMAX.grammar; }
+  function lessonXp(n) { if (window.UNITS && UNITS.isUnit(n)) return UNITS.xp(n); var t = 0; for (var k in XPMAX) t += xpOf(n, k); return t; }
+  function lessonMax(n) { if (window.UNITS && UNITS.isUnit(n)) return UNITS.maxXp(n); return XPMAX.words + XPMAX.quiz + XPMAX.book + XPMAX.listening + XPMAX.speaking + XPMAX.grammar; }
   function passMark(n) { return Math.ceil(lessonMax(n) * PASS_PCT / 100); }
-  function passed(n) { return lessonXp(n) >= passMark(n); }
+  function passed(n) { if (window.UNITS && UNITS.isUnit(n)) return UNITS.passed(n); return lessonXp(n) >= passMark(n); }
   var EXAM_XP = 5;              // XP per exam question
   var EXAMS = [
     { id: 'e1', units: [1, 2], title: 'Cumulative exam 1', covers: 'Workplace Environment and Personal Management' },
@@ -87,6 +87,11 @@
   }
   function unlocked(n) {
     if (n === 1) return true;
+    if (window.UNITS && UNITS.isUnit(n)) {
+      if (UNITS.isUnit(n - 1)) return UNITS.passed(n - 1);
+      return passed(n - 1);
+    }
+    if (window.UNITS && UNITS.count() >= n - 1 && UNITS.isUnit(n - 1)) return UNITS.passed(n - 1);
     var L = lesson(n);
     if (!passed(n - 1)) return false;
     var g = examGateFor(L.ch);
@@ -146,6 +151,7 @@
       if (on) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
     });
     paintXp(); wire();
+    if (VIEW.tab === 'lesson' && window.UNITS && UNITS.isUnit(VIEW.lesson)) UNITS.wire(m, VIEW.lesson);
     if (VIEW.tab === 'account' && window.AUTH_PAINT) window.AUTH_PAINT();
   }
 
@@ -267,7 +273,20 @@
     h += '<div class="row" style="margin-top:8px"><button class="chip2" data-go="board" style="border:0;cursor:pointer">🏆 Leaderboard</button></div></div>';
     h += '<h1 class="pt" style="font-size:17px">Chapters and lessons</h1><p class="sub">Five chapters in order. Each lesson unlocks when you pass the one before it.</p>';
     var chapters = {}, order = [];
-    DATA_LESSONS.forEach(function (L) { if (!chapters[L.ch]) { chapters[L.ch] = []; order.push(L.ch); } chapters[L.ch].push(L); });
+    var UN = (window.UNITS && UNITS.count) ? UNITS.count() : 0;
+    if (UN) {
+      h += '<h1 class="pt" style="font-size:17px">Units</h1><p class="sub">One unit at a time. A unit opens when the one before it is complete.</p><div class="chap">';
+      for (var ui = 1; ui <= UN; ui++) {
+        var u = UNITS.get(ui), pg = UNITS.progress(ui), uok = unlocked(ui);
+        h += '<a class="les' + (uok ? '' : ' locked') + (UNITS.passed(ui) ? ' pass' : '') + '" data-go="lesson" data-n="' + ui + '">';
+        h += ring(pg.pct, uok ? pg.pct + '%' : '');
+        h += '<span class="ttl">Unit ' + ui + ': ' + esc(u.title) + '<small>' + (UNITS.passed(ui) ? 'Complete ✓' : uok ? pg.got + ' of ' + pg.total + ' parts · ' + UNITS.xp(ui) + '/' + UNITS.maxXp(ui) + ' XP' : 'Locked') + '</small></span>';
+        h += uok ? '<span class="lock">›</span>' : '<span class="lock" style="font-size:12px;color:#c3bdb1">Locked</span>';
+        h += '</a>';
+      }
+      h += '</div>';
+    }
+    DATA_LESSONS.forEach(function (L) { if (L.n <= UN) return; if (!chapters[L.ch]) { chapters[L.ch] = []; order.push(L.ch); } chapters[L.ch].push(L); });
     order.forEach(function (c) {
       h += '<div class="chap"><div class="hd"><div class="no">' + c + '</div><b>' + esc(chapters[c][0].chName) + '</b></div>';
       chapters[c].forEach(function (L) {
@@ -300,7 +319,12 @@
       '<div class="xp' + (xp ? '' : ' zero') + '">' + xp + '/' + max + '</div><span class="lock">›</span></div>';
   }
   function viewLesson() {
-    var n = VIEW.lesson, L = lesson(n);
+    var n = VIEW.lesson;
+    if (window.UNITS && UNITS.isUnit(n)) {
+      if (!unlocked(n)) { VIEW.tab = 'home'; return viewHome(); }
+      return UNITS.viewLesson(n);
+    }
+    var L = lesson(n);
     if (!unlocked(n)) { VIEW.tab = 'home'; return viewHome(); }
     var wDone = wordsDone(n), q = S.quiz[n];
     var h = '<button class="back" data-go="home">‹ Journey</button>';
@@ -324,7 +348,9 @@
 
   // ---------- part dispatcher ----------
   function viewPart() {
-    var n = VIEW.lesson, L = lesson(n), p = VIEW.part;
+    var n = VIEW.lesson, p = VIEW.part;
+    if (window.UNITS && UNITS.isUnit(n)) return UNITS.viewPart(n, p);
+    var L = lesson(n);
     var back = '<button class="back" data-go="lesson" data-n="' + n + '">‹ ' + esc(L.title) + '</button>';
     if (p === 'words') return back + partWords(n);
     if (p === 'book') return back + partBook(n);
@@ -1118,6 +1144,8 @@
     applyRemote: applyRemote,
     applyLegacy: applyLegacy,
     ownerId: function () { return S.owner || null; },
+    saveNow: function () { save(); },
+    paintXpNow: function () { paintXp(); },
     setOwner: function (id) { S.owner = id || null; save(); },
     resetLocal: function (id) {
       S = { revealed: {}, exams: {}, xpBonus: {}, v: 2, start: todayISO(), xp: {}, words: {}, answers: {}, quiz: {}, review: [], writing: {}, speaking: {}, grammar: {}, book: {}, listen: {}, owner: id || null };
@@ -1151,9 +1179,12 @@
   }
   var BOOTED = false;
   function boot() { if (BOOTED) return; BOOTED = true; if (!fromHash()) render(); }
-  if (window.AUTH_READY && typeof window.AUTH_READY.then === 'function') {
-    window.AUTH_READY.then(boot, boot);
-    setTimeout(boot, 3000);
+  var waits = [];
+  if (window.AUTH_READY && typeof window.AUTH_READY.then === 'function') waits.push(window.AUTH_READY);
+  if (window.UNITS_READY && typeof window.UNITS_READY.then === 'function') waits.push(window.UNITS_READY);
+  if (waits.length) {
+    Promise.all(waits).then(boot, boot);
+    setTimeout(boot, 3500);
   } else boot();
   window.addEventListener('hashchange', function () { fromHash(); });
 
