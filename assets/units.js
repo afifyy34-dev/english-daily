@@ -29,6 +29,17 @@
     var re = new RegExp('(^|[^a-z])' + esc2 + '($|[^a-z])', 'i');
     return re.test(norm(text));
   }
+  function countOccurrences(text, list) {
+    var t = norm(text), n = 0;
+    (list || []).forEach(function (pat) {
+      var p = stripEnd(norm(pat)); if (!p) return;
+      var e = p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/'/g, "['\u2019]?");
+      var re = new RegExp('(^|[^a-z])' + e + '($|[^a-z])', 'g');
+      var m = t.match(re);
+      if (m) n += m.length;
+    });
+    return n;
+  }
   function countPatterns(text, list) {
     var n = 0;
     (list || []).forEach(function (p) { if (patternHit(text, p)) n++; });
@@ -51,7 +62,11 @@
         return;
       }
       var groups = el.phrase_groups || el.accepted_patterns || [];
-      var need = el.minimum_matches || 1, got = countPatterns(text, groups);
+      var need = el.minimum_matches || 1, got = 0;
+      groups.forEach(function (g) {
+        var alts = Array.isArray(g) ? g : (g.accepted_patterns || [g]);
+        got += countPatterns(text, alts);
+      });
       if (got >= need) hit.push(el.element || el.id || 'element');
     });
     return hit;
@@ -163,8 +178,14 @@
     vocab.forEach(function (v) { if (patternHit(t, v) && !seen[v]) { seen[v] = 1; distinct++; } });
     m.distinct_required_vocabulary_count = distinct;
     listOfGroups(spec.required_grammar_patterns).forEach(function (g) {
-      var n = countPatterns(t, g.patterns);
-      if (g.id) { m[g.id + '_matches'] = n; m['grammar_' + g.id + '_matches'] = n; }
+      var n = countOccurrences(t, g.patterns);
+      if (g.id) {
+        m[g.id + '_matches'] = n;
+        m['grammar_' + g.id + '_matches'] = n;
+        var head = String(g.id).split('_')[0];
+        if (m[head + '_matches'] === undefined) m[head + '_matches'] = n;
+        if (m['grammar_' + head + '_matches'] === undefined) m['grammar_' + head + '_matches'] = n;
+      }
     });
     m.present_simple_matches = m.present_simple_matches || countAny(t, ['i ', 'you ', 'we ', 'they ', 'he ', 'she ', 'do ', 'does ', 'don\'t ', 'doesn\'t ']);
     m.frequency_adverb_matches = m.frequency_adverb_matches || countAny(t, FREQ_WORDS);
