@@ -271,7 +271,7 @@
     var h = '<div class="hero"><div class="lbl">Total XP</div>';
     h += '<div class="big"><bdi>' + totalXp() + '</bdi> <small>XP</small></div>';
     h += '<div class="bar"><i style="width:' + Math.round(passedN * 100 / DATA_LESSONS.length) + '%"></i></div>';
-    h += '<div class="row"><span class="chip2"><bdi>' + passedN + '</bdi> of <bdi>' + DATA_LESSONS.length + '</bdi> done</span>';
+    h += '<div class="row"><span class="chip2"><bdi>' + passedN + '</bdi>/<bdi>' + DATA_LESSONS.length + '</bdi> done</span>';
     h += '<span class="chip2">Next: ' + esc(nextLabel) + nextExtra + '</span>';
     h += '<button data-go="lesson" data-n="' + cur + '">Continue ›</button></div>';
     h += '<div class="row" style="margin-top:8px"><button class="chip2" data-go="board" style="border:0;cursor:pointer">🏆 Leaderboard</button></div></div>';
