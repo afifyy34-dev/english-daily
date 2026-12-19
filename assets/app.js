@@ -22,7 +22,7 @@
   if (!S.revealed) S.revealed = {};
   if (!S.exams) S.exams = {};
   if (!S.xpBonus) S.xpBonus = {};
-  function save() { try { localStorage.setItem(LS, JSON.stringify(S)); } catch (e) {} }
+  function save() { try { localStorage.setItem(LS, JSON.stringify(S)); } catch (e) {} if (window.HOOKS && HOOKS.state) { try { HOOKS.state(S); } catch (e) {} } }
   function toast(m) { var t = document.getElementById('toast'); t.textContent = m; t.classList.add('show'); clearTimeout(toast._h); toast._h = setTimeout(function () { t.classList.remove('show'); }, 1600); }
   function el(id) { return document.getElementById(id); }
 
@@ -409,7 +409,7 @@
     if (VIEW.page >= pages) VIEW.page = 0;
     var slice = items.slice(VIEW.page * per, VIEW.page * per + per);
     var h = '<h1 class="pt">Lesson words</h1>';
-    h += '<p class="sub">' + PER.words + ' Cambridge words + ' + PER.work + ' work words + ' + PER.func + ' function words. Every word has audio and an icon.</p>';
+    h += '<p class="sub">' + PER.words + ' everyday words (A1–A2) + ' + PER.work + ' work words + ' + PER.func + ' function words. Every word has audio and an icon.</p>';
     h += '<div class="pager"><button data-page="' + (VIEW.page - 1) + '"' + (VIEW.page === 0 ? ' disabled' : '') + '>‹ Prev</button>';
     h += '<span class="num" dir="ltr">' + (VIEW.page + 1) + ' / ' + pages + '</span>';
     h += '<button data-page="' + (VIEW.page + 1) + '"' + (VIEW.page >= pages - 1 ? ' disabled' : '') + '>Next ›</button></div>';
@@ -463,17 +463,39 @@
   }
 
   // ---------- book ----------
+  function writingResult(n, text) {
+    var b = lesson(n).book, t = String(text || '');
+    var words = t.trim() ? t.trim().split(/\s+/).length : 0;
+    var items = [{ label: 'At least ' + b.minWords + ' words', ok: words >= b.minWords, got: words + ' words' }];
+    (b.check || []).forEach(function (c) {
+      var res = Array.isArray(c.re) ? c.re : [c.re];
+      var ok = res.every(function (re) { try { return new RegExp(re, 'i').test(t); } catch (e) { return false; } });
+      items.push({ label: c.label, ok: ok });
+    });
+    var low = t.toLowerCase(), hit = [];
+    wordItems(n).forEach(function (it) { if (it.w && low.indexOf(String(it.w).toLowerCase()) >= 0 && hit.length < 3) hit.push(it.w); });
+    items.push({ label: 'Use a word from this lesson', ok: hit.length > 0, got: hit.join(', ') });
+    var met = items.filter(function (x) { return x.ok; }).length;
+    return { words: words, items: items, met: met, total: items.length, xp: words >= b.minWords ? Math.round(met * XPMAX.book / items.length) : 0 };
+  }
   function partBook(n) {
     var L = lesson(n), b = L.book, h = '<h1 class="pt">' + esc(b.title) + '</h1>';
     if (b.kind === 'writing') {
       var saved = S.writing[n] || '';
+      var res = writingResult(n, saved);
       h += '<p class="sub">From In the Workplace · ' + b.minWords + ' words minimum · ' + XPMAX.book + ' XP</p>';
       h += '<p class="credit">Task based on <b>In the Workplace</b>, Bow Valley College, CC BY-SA 4.0.</p>';
       h += '<div class="card"><div class="ar" style="font-size:15px">' + esc(b.prompt) + '</div></div>';
       h += '<textarea id="wtxt" placeholder="Write here in English...">' + esc(saved) + '</textarea>';
-      h += '<p class="muted" id="wcount">' + (saved ? saved.trim().split(/\s+/).length : 0) + ' words</p>';
-      h += '<button class="btn" data-savewrite="' + n + '">Save</button>';
-      if (xpOf(n, 'book') >= XPMAX.book) h += '<p class="msg ok">Saved and XP counted ✓</p>';
+      h += '<p class="muted" id="wcount">' + res.words + ' words</p>';
+      h += '<button class="btn" data-savewrite="' + n + '">Save and check</button>';
+      if (saved) {
+        h += '<div class="card"><div class="muted" style="margin-bottom:6px">Checklist</div>';
+        res.items.forEach(function (it) {
+          h += '<div style="display:flex;gap:8px;padding:6px 0"><b style="color:' + (it.ok ? '#0e7c6b' : '#b45309') + '">' + (it.ok ? '✓' : '·') + '</b><span style="font-size:14px">' + esc(it.label) + (it.got ? ' <span class="muted">(' + esc(it.got) + ')</span>' : '') + '</span></div>';
+        });
+        h += '<p class="msg ' + (res.met === res.total ? 'ok' : '') + '">' + res.met + ' of ' + res.total + ' checks · ' + xpOf(n, 'book') + ' of ' + XPMAX.book + ' XP</p></div>';
+      }
       return h;
     }
     var qs = b.qs || [], ans = (S.answers[n + ':book'] || {});
@@ -507,39 +529,101 @@
   }
 
   // ---------- listening ----------
+  function listenQuestions(n) {
+    var ids = (lesson(n).listen && lesson(n).listen.items) || [], out = [];
+    (DATA_LISTEN.tracks || []).forEach(function (tr) {
+      if (ids.indexOf(tr.id) < 0 || !tr.qs || !tr.qs.length) return;
+      tr.qs.forEach(function (q) { out.push({ tr: tr, q: q, key: out.length }); });
+    });
+    return out;
+  }
+  function listenScore(n) {
+    var qs = listenQuestions(n), ans = S.answers[n + ':listen'] || {}, c = 0, a = 0;
+    qs.forEach(function (x) { if (ans[x.key] != null) a++; if (ans[x.key] === x.q.a) c++; });
+    return { correct: c, total: qs.length, answered: a };
+  }
   function partListening(n) {
     var L = lesson(n), h = '<h1 class="pt">Listening</h1>';
     var ids = (L.listen && L.listen.items) || [];
     var items = (DATA_LISTEN.tracks || []).filter(function (t) { return ids.indexOf(t.id) >= 0; });
-    h += '<p class="sub">Two recordings: a phone call you will recognise, then the book passage. Listen twice, then write what you caught · ' + XPMAX.listening + ' XP</p>';
+    var qs = listenQuestions(n), sc = listenScore(n), ans = S.answers[n + ':listen'] || {};
+    h += '<p class="sub">Listen twice, then answer the questions about the call. The ' + XPMAX.listening + ' XP comes from correct answers, not from pressing a button.</p>';
     if (!items.length) h += '<div class="empty">Audio file not found.</div>';
     items.forEach(function (tr, i) {
-      var label = tr.kind === 'book' ? 'The book passage' : 'A call you will hear at work';
+      var label = tr.kind === 'book' ? 'The book passage (practice, not scored)' : 'A call you will hear at work';
       h += '<div class="card"><div class="lbl2">' + (i + 1) + ' · ' + esc(label) + '</div>';
       h += '<div class="ar" style="margin:2px 0 8px">' + esc(tr.title) + '</div>';
       h += '<audio controls preload="metadata" src="' + esc(tr.file) + '"></audio>';
       if (tr.kind === 'book') h += '<p class="credit">Text: <b>In the Workplace</b>, Bow Valley College, CC BY-SA 4.0, read aloud.</p>';
       h += '</div>';
     });
-    h += '<div class="card"><div class="ar" style="margin-bottom:6px">Write 3 phrases you heard</div><textarea id="lnotes" style="min-height:90px">' + esc((S.listen[n] && S.listen[n].notes) || '') + '</textarea></div>';
-    h += '<button class="btn" data-listendone="' + n + '">Listening done</button>';
-    if (xpOf(n, 'listening') >= XPMAX.listening) h += '<p class="msg ok">Counted ✓</p>';
+    if (!qs.length) { h += '<div class="empty">No comprehension questions for this lesson.</div>'; return h; }
+    h += '<h1 class="pt" style="font-size:16px">Comprehension</h1>';
+    qs.forEach(function (x, qi) {
+      var picked = ans[x.key];
+      h += '<div class="qbox"><div class="muted" style="margin-bottom:4px">Question ' + (qi + 1) + ' of ' + qs.length + '</div>';
+      h += '<div class="qt" dir="ltr" style="text-align:left">' + esc(x.q.q) + '</div>';
+      x.q.o.forEach(function (o) {
+        var cls = picked == null ? '' : (o === x.q.a ? ' ok' : (o === picked ? ' no' : ''));
+        h += '<button class="opt' + cls + '" data-lq="' + x.key + '" data-val="' + esc(o) + '">' + esc(o) + '</button>';
+      });
+      h += '</div>';
+    });
+    if (sc.answered >= sc.total) {
+      h += '<p class="msg ' + (sc.correct === sc.total ? 'ok' : '') + '">Correct ' + sc.correct + ' of ' + sc.total + ' · earned ' + xpOf(n, 'listening') + ' of ' + XPMAX.listening + ' XP</p>';
+      if (sc.correct < sc.total) h += '<button class="btn ghost" data-lretry="' + n + '">Listen again and retry</button>';
+    } else {
+      h += '<p class="muted">Answered ' + sc.answered + ' of ' + sc.total + '. All the questions count together.</p>';
+    }
     return h;
   }
 
   // ---------- speaking ----------
   var REC = { mr: null, chunks: [], t0: 0, timer: null, sr: null, text: '' };
+  var RECPLAY = {};
+  var SPEAK_MIN_WORDS = 20, SPEAK_MIN_CONTENT = 10;
+  var STOPW = { the: 1, and: 1, to: 1, a: 1, an: 1, of: 1, in: 1, is: 1, it: 1, you: 1, i: 1, that: 1, for: 1, on: 1, with: 1, my: 1, me: 1, we: 1, he: 1, she: 1, they: 1, this: 1, be: 1, are: 1, was: 1, were: 1, at: 1, so: 1, do: 1, does: 1, not: 1, have: 1, has: 1, but: 1, or: 1, if: 1, um: 1, uh: 1, er: 1, ah: 1, hmm: 1, mm: 1, like: 1, okay: 1, ok: 1, yeah: 1, just: 1, very: 1, really: 1, can: 1, will: 1, would: 1, about: 1, from: 1, there: 1, what: 1, when: 1, how: 1, am: 1, been: 1, them: 1, his: 1, her: 1, our: 1, your: 1, its: 1, all: 1, some: 1, any: 1, get: 1, got: 1, going: 1, up: 1, out: 1, then: 1, than: 1, too: 1, also: 1, because: 1, here: 1, now: 1, yes: 1, no: 1, one: 1, two: 1 };
+  function speechStats(text) {
+    var words = String(text || '').toLowerCase().match(/[a-z][a-z']*/g) || [];
+    var content = words.filter(function (w) { return w.length > 2 && !STOPW[w]; });
+    return { words: words.length, content: content.length };
+  }
+  function hasSpeechRecognition() { return !!(window.SpeechRecognition || window.webkitSpeechRecognition); }
+  function applySpeech(n, text, sec, typed) {
+    var L = lesson(n), st = speechStats(text), cur = S.speaking[n] || {};
+    var passes = (sec || cur.sec || 0) >= L.speak.minSec && st.words >= SPEAK_MIN_WORDS && st.content >= SPEAK_MIN_CONTENT;
+    cur.sec = Math.max(sec || 0, cur.sec || 0);
+    cur.at = todayISO();
+    if (typed) cur.typed = text; else cur.text = text;
+    if (passes) cur.passed = true;
+    S.speaking[n] = cur;
+    save();
+    if (cur.passed) addXp(n, 'speaking', XPMAX.speaking);
+    return { stats: st, passed: !!cur.passed, enough: passes };
+  }
   function partSpeaking(n) {
-    var L = lesson(n), s = S.speaking[n] || {};
-    var h = '<h1 class="pt">Speaking</h1><p class="sub">Record at least ' + L.speak.minSec + ' seconds minimum · ' + XPMAX.speaking + ' XP</p>';
+    var L = lesson(n), s = S.speaking[n] || {}, h = '';
+    h += '<h1 class="pt">Speaking</h1><p class="sub">Speak for at least ' + L.speak.minSec + ' seconds, in full sentences · ' + XPMAX.speaking + ' XP</p>';
     h += '<div class="card"><div class="ar" style="font-size:15px">' + esc(L.speak.prompt) + '</div></div>';
     h += '<div class="card"><div id="recstate" class="muted">Ready to record</div>';
     h += '<button class="btn" id="recbtn">🎙️ Start recording</button>';
     h += '<div id="rectrans" style="margin-top:10px"></div>';
-    h += '</div>';
-    if (s.text) h += '<div class="card"><div class="muted" style="margin-bottom:4px">Last take · ' + (s.sec || 0) + ' seconds</div><div style="direction:ltr;text-align:left">' + esc(s.text) + '</div></div>';
-    if (s.audio) h += '<div class="card"><audio controls src="' + s.audio + '"></audio></div>';
-    if (xpOf(n, 'speaking') >= XPMAX.speaking) h += '<p class="msg ok">Counted ✓</p>';
+    h += '<p class="muted" style="margin:10px 0 0;font-size:12.5px">A take counts when the words are real: at least ' + SPEAK_MIN_WORDS + ' words, ' + SPEAK_MIN_CONTENT + ' of them content words, and ' + L.speak.minSec + ' seconds of speech.</p></div>';
+    if (s.text || s.typed) {
+      var t = s.typed || s.text, st = speechStats(t);
+      h += '<div class="card"><div class="muted" style="margin-bottom:4px">' + (s.typed ? 'What you typed' : 'What was heard') + ' · ' + (s.sec || 0) + ' seconds</div>';
+      h += '<div style="direction:ltr;text-align:left">' + esc(t) + '</div>';
+      h += '<p class="muted" style="margin:8px 0 0">' + st.words + ' words, ' + st.content + ' content words.</p>';
+      h += '<p class="msg ' + (s.passed ? 'ok' : '') + '">' + (s.passed ? 'Counted ✓ ' + XPMAX.speaking + ' XP' : 'Not counted. You need ' + SPEAK_MIN_WORDS + ' words with ' + SPEAK_MIN_CONTENT + ' content words, and ' + L.speak.minSec + ' seconds.') + '</p></div>';
+    }
+    h += '<div class="card"><div class="muted" style="margin-bottom:6px">' + (hasSpeechRecognition() ? 'If the recording did not hear you, type what you said and check it:' : 'This browser cannot turn a recording into words, so type what you said. The check uses your typing, not the audio.') + '</div>';
+    h += '<textarea id="sptext" dir="ltr" style="min-height:80px">' + esc(s.typed || '') + '</textarea>';
+    h += '<button class="btn ghost" data-spcheck="' + n + '">Check what I said</button></div>';
+    if (RECPLAY[n] || s.path) {
+      h += '<div class="card"><div class="muted" style="margin-bottom:6px">Your last recording</div>';
+      h += '<audio id="spaudio" controls preload="metadata"' + (RECPLAY[n] ? ' src="' + esc(RECPLAY[n]) + '"' : '') + '></audio>';
+      h += '<p class="muted" id="spstore" style="margin:8px 0 0">' + (s.path ? 'Saved on your account.' : (s.stored === false ? 'Saved on this device only.' : '')) + '</p></div>';
+    }
     return h;
   }
 
@@ -647,9 +731,8 @@
       mr.onstop = function () {
         stream.getTracks().forEach(function (t) { t.stop(); });
         var blob = new Blob(chunks, { type: chunks[0] && chunks[0].type || 'audio/webm' });
-        var fr = new FileReader();
-        fr.onload = function () { RECW[key] = fr.result; toast('Recorded, tap My voice to hear it'); render(); };
-        fr.readAsDataURL(blob);
+        RECW[key] = URL.createObjectURL(blob);
+        toast('Recorded, tap My voice to hear it'); render();
       };
       mr.start();
       toast('Recording, tap Record me again to stop');
@@ -740,7 +823,7 @@
         var qs = lesson(n).book.qs, ans = S.answers[n + ':book'];
         if (Object.keys(ans).length >= qs.length) {
           var c = 0; qs.forEach(function (q, k) { if (ans[k] === q.a) c++; });
-          addXp(n, 'book', 10 + Math.round(c * 10 / qs.length));
+          addXp(n, 'book', Math.round(c * XPMAX.book / qs.length));
         }
         render();
       };
@@ -754,7 +837,7 @@
         var qs = DATA_GRAMMAR[lesson(n).grammar].q, ans = S.answers[n + ':gram'];
         if (Object.keys(ans).length >= qs.length) {
           var c = 0; qs.forEach(function (q, k) { if (ans[k] === q.a) c++; });
-          addXp(n, 'grammar', 5 + Math.round(c * 10 / qs.length));
+          addXp(n, 'grammar', Math.round(c * XPMAX.grammar / qs.length));
         }
         render();
       };
@@ -768,19 +851,42 @@
     var sw = m.querySelector('[data-savewrite]');
     if (sw) sw.onclick = function () {
       var n = +sw.getAttribute('data-savewrite'), t = el('wtxt').value.trim();
-      var wc = t ? t.split(/\s+/).length : 0;
       S.writing[n] = t; save();
-      if (wc >= lesson(n).book.minWords) { addXp(n, 'book', XPMAX.book); toast('Saved ✓'); }
-      else toast('Need ' + lesson(n).book.minWords + ' words (' + wc + ')');
-      if (window.HOOKS && HOOKS.submit) HOOKS.submit(n, 'writing', t, wc);
+      var res = writingResult(n, t);
+      if (res.xp > 0) addXp(n, 'book', res.xp);
+      if (res.words < lesson(n).book.minWords) toast('Need ' + lesson(n).book.minWords + ' words (' + res.words + ')');
+      else toast(res.met + ' of ' + res.total + ' checks');
+      if (window.HOOKS && HOOKS.submit) HOOKS.submit(n, 'writing', t, res.words);
       render();
     };
     var ld = m.querySelector('[data-listendone]');
-    if (ld) ld.onclick = function () {
-      var n = +ld.getAttribute('data-listendone');
-      S.listen[n] = { notes: (el('lnotes') || {}).value || '', at: todayISO() }; save();
-      addXp(n, 'listening', XPMAX.listening); toast('Counted ✓'); render();
-    };
+    if (ld) ld.onclick = function () { render(); };
+    m.querySelectorAll('[data-lq]').forEach(function (b) {
+      b.onclick = function () {
+        var key = +b.getAttribute('data-lq'), n = VIEW.lesson;
+        if (!S.answers[n + ':listen']) S.answers[n + ':listen'] = {};
+        if (S.answers[n + ':listen'][key] != null) return;
+        S.answers[n + ':listen'][key] = b.getAttribute('data-val'); save();
+        var sc = listenScore(n);
+        if (sc.answered >= sc.total) addXp(n, 'listening', Math.round(sc.correct * XPMAX.listening / sc.total));
+        render();
+      };
+    });
+    m.querySelectorAll('[data-lretry]').forEach(function (b) {
+      b.onclick = function () { var n = +b.getAttribute('data-lretry'); delete S.answers[n + ':listen']; save(); render(); };
+    });
+    m.querySelectorAll('[data-spcheck]').forEach(function (b) {
+      b.onclick = function () {
+        var n = +b.getAttribute('data-spcheck');
+        var txt = ((el('sptext') || {}).value || '').trim();
+        var cur = S.speaking[n] || {};
+        if (!cur.sec) { toast('Record first: the check needs a recording of ' + lesson(n).speak.minSec + ' seconds'); return; }
+        if (!txt) { toast('Type what you said first'); return; }
+        var r = applySpeech(n, txt, cur.sec, true);
+        toast(r.enough ? 'Counted ✓' : r.stats.words + ' words, ' + r.stats.content + ' content words');
+        render();
+      };
+    });
     var rm = m.querySelectorAll('[data-rm]');
     rm.forEach(function (b) {
       b.onclick = function () {
@@ -841,28 +947,150 @@
     }).catch(function () { toast('Microphone permission needed'); });
   }
   function stopRec(n) {
-    var btn = el('recbtn'), st = el('recstate');
+    var btn = el('recbtn');
     clearInterval(REC.timer);
     var sec = Math.round((Date.now() - REC.t0) / 1000);
     var mr = REC.mr;
+    if (!mr) return;
     mr.onstop = function () {
-      var blob = new Blob(REC.chunks, { type: 'audio/webm' });
-      var fr = new FileReader();
-      fr.onload = function () {
-        var dataUrl = fr.result;
-        S.speaking[n] = { text: REC.text || '', sec: sec, audio: dataUrl, at: todayISO() };
-        try { save(); } catch (e) { S.speaking[n] = { text: REC.text || '', sec: sec, at: todayISO() }; save(); toast('Recording too large, text saved only'); }
-        if (sec >= lesson(n).speak.minSec) addXp(n, 'speaking', XPMAX.speaking);
-        if (window.HOOKS && HOOKS.submit) HOOKS.submit(n, 'speaking', REC.text || '', sec, dataUrl);
-        render();
-      };
-      fr.readAsDataURL(blob);
+      var blob = new Blob(REC.chunks, { type: (REC.chunks[0] && REC.chunks[0].type) || 'audio/webm' });
+      var text = REC.text || '';
+      RECPLAY[n] = URL.createObjectURL(blob);
+      var rec = S.speaking[n] || {};
+      rec.sec = Math.max(sec, rec.sec || 0);
+      rec.at = todayISO();
+      rec.path = null;
+      S.speaking[n] = rec;
+      if (text) applySpeech(n, text, sec, false); else save();
+      render();
+      if (window.HOOKS && HOOKS.audio) {
+        HOOKS.audio(n, blob).then(function (path) {
+          var cur = S.speaking[n] || {};
+          cur.path = path || null; cur.stored = !!path;
+          S.speaking[n] = cur; save(); render();
+        }).catch(function () {
+          var c = S.speaking[n] || {}; c.stored = false; S.speaking[n] = c; save(); render();
+        });
+      } else {
+        var c2 = S.speaking[n] || {}; c2.stored = false; S.speaking[n] = c2; save(); render();
+      }
       mr.stream.getTracks().forEach(function (t) { t.stop(); });
     };
     try { mr.stop(); } catch (e) {}
     if (REC.sr) { try { REC.sr.stop(); } catch (e) {} }
     REC.mr = null;
     if (btn) btn.textContent = '🎙️ Start recording';
+  }
+
+  // ---------- restore from the account ----------
+  function num(v) { return typeof v === 'number' && isFinite(v) ? v : 0; }
+  function mergeMax(a, b) {
+    var out = {};
+    [a || {}, b || {}].forEach(function (src) {
+      for (var n in src) {
+        var s = src[n];
+        if (!s || typeof s !== 'object') continue;
+        out[n] = out[n] || {};
+        for (var p in s) out[n][p] = Math.max(num(out[n][p]), num(s[p]));
+      }
+    });
+    return out;
+  }
+  function mergeFlags(a, b) {
+    var out = {};
+    [a || {}, b || {}].forEach(function (src) { for (var k in src) if (src[k]) out[k] = 1; });
+    return out;
+  }
+  function applyRemote(remote) {
+    if (!remote || typeof remote !== 'object') return false;
+    var r = remote, k;
+    S.xp = mergeMax(S.xp, r.xp);
+    S.xpBonus = mergeFlags(S.xpBonus, r.xpBonus);
+    S.words = mergeFlags(S.words, r.words);
+    S.revealed = mergeFlags(S.revealed, r.revealed);
+    S.answers = S.answers || {};
+    for (k in (r.answers || {})) if (!S.answers[k]) S.answers[k] = r.answers[k];
+    S.quiz = S.quiz || {};
+    for (k in (r.quiz || {})) {
+      var q = r.quiz[k] || {}, mine = S.quiz[k];
+      if (!mine || (num(q.score) / Math.max(1, num(q.total))) > (num(mine.score) / Math.max(1, num(mine.total)))) S.quiz[k] = q;
+    }
+    S.writing = S.writing || {};
+    for (k in (r.writing || {})) if (!S.writing[k] || String(r.writing[k]).length > String(S.writing[k]).length) S.writing[k] = r.writing[k];
+    S.speaking = S.speaking || {};
+    for (k in (r.speaking || {})) {
+      var rs = r.speaking[k] || {}, ms = S.speaking[k];
+      if (!ms) { S.speaking[k] = rs; continue; }
+      ms.sec = Math.max(num(ms.sec), num(rs.sec));
+      if (!ms.text && rs.text) ms.text = rs.text;
+      if (!ms.typed && rs.typed) ms.typed = rs.typed;
+      if (!ms.path && rs.path) ms.path = rs.path;
+      if (rs.passed) ms.passed = true;
+    }
+    S.exams = S.exams || {};
+    for (k in (r.exams || {})) {
+      var re = r.exams[k] || {}, me = S.exams[k];
+      if (!me) { S.exams[k] = re; continue; }
+      me.passed = !!(me.passed || re.passed);
+      if (num(re.score) > num(me.score)) me.score = re.score;
+      me.total = Math.max(num(me.total), num(re.total));
+    }
+    if (r.start && (!S.start || r.start < S.start)) S.start = r.start;
+    save(); paintXp();
+    return true;
+  }
+  function applyLegacy(d) {
+    if (!d) return false;
+    var changed = false, k, n;
+    (d.progress || []).forEach(function (p) {
+      if (!p || p.day == null || !p.item_key) return;
+      var key = p.day + ':' + p.item_key;
+      if (!S.words[key]) { S.words[key] = 1; changed = true; }
+    });
+    var counts = {};
+    for (k in S.words) if (S.words[k]) { n = +String(k).split(':')[0]; if (n) counts[n] = (counts[n] || 0) + 1; }
+    for (n in counts) {
+      var target = Math.min(XPMAX.words, counts[n]);
+      if (xpOf(+n, 'words') < target) { if (!S.xp[n]) S.xp[n] = {}; S.xp[n].words = target; changed = true; }
+    }
+    (d.quiz || []).forEach(function (q) {
+      if (!q || !q.total) return;
+      var cur = S.quiz[q.day];
+      if (!cur || (q.score / q.total) > (cur.score / cur.total)) S.quiz[q.day] = { score: q.score, total: q.total };
+      var t = Math.round(q.score * XPMAX.quiz / q.total);
+      if (xpOf(q.day, 'quiz') < t) { if (!S.xp[q.day]) S.xp[q.day] = {}; S.xp[q.day].quiz = t; changed = true; }
+    });
+    (d.exams || []).forEach(function (e) {
+      if (!e || !e.exam) return;
+      var cur = S.exams[e.exam];
+      if (!cur) S.exams[e.exam] = { score: num(e.score), total: num(e.total), passed: !!e.passed };
+      else {
+        if (num(e.score) > num(cur.score)) cur.score = e.score;
+        cur.total = Math.max(num(cur.total), num(e.total));
+        if (e.passed) cur.passed = true;
+      }
+      if (e.passed) { S.xpBonus = S.xpBonus || {}; S.xpBonus[e.exam] = 1; }
+      changed = true;
+    });
+    (d.review || []).forEach(function (x) {
+      if (!x || !x.item_key) return;
+      for (var i = 0; i < S.review.length; i++) if (S.review[i].k === x.item_key) return;
+      S.review.push({ k: x.item_key, w: x.word, ar: x.ar || '', syn: x.syn || '', ant: x.ant || '', ex: x.ex || '' });
+      changed = true;
+    });
+    (d.subs || []).forEach(function (s) {
+      if (!s) return;
+      if (s.kind === 'writing' && s.body && !S.writing[s.lesson]) { S.writing[s.lesson] = s.body; changed = true; }
+      if (s.kind === 'speaking' && s.body) {
+        var sp = S.speaking[s.lesson] || {};
+        if (!sp.text && !sp.typed) sp.text = s.body;
+        sp.sec = Math.max(num(sp.sec), num(s.amount));
+        S.speaking[s.lesson] = sp;
+        changed = true;
+      }
+    });
+    if (changed) { save(); paintXp(); }
+    return changed;
   }
 
   // ---------- boot ----------
@@ -882,7 +1110,9 @@
     lessonXp: lessonXp,
     passed: passed,
     lessons: function () { return DATA_LESSONS.length; },
-    getState: function () { return S; }
+    getState: function () { return S; },
+    applyRemote: applyRemote,
+    applyLegacy: applyLegacy
   };
   VIEW.lesson = 1;
   applyTheme(theme());
@@ -908,7 +1138,13 @@
       el('fbtext').value = ''; closeSheet(); toast('Thank you, sent');
     };
   }
-  if (!fromHash()) render();
+  var BOOTED = false;
+  function boot() { if (BOOTED) return; BOOTED = true; if (!fromHash()) render(); }
+  if (window.AUTH_READY && typeof window.AUTH_READY.then === 'function') {
+    window.AUTH_READY.then(boot, boot);
+    setTimeout(boot, 3000);
+  } else boot();
+  window.addEventListener('hashchange', function () { fromHash(); });
 
   // ---------- opening splash ----------
   (function () {

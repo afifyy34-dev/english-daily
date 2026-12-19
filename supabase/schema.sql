@@ -326,3 +326,30 @@ as $$
   limit 50;
 $$;
 grant execute on function public.leaderboard() to authenticated;
+
+-- ============================================================
+-- v3: progress restore across devices + speaking audio in Storage
+-- (applied to the live project on 19 Dec 2026)
+-- ============================================================
+
+-- the whole client state per user, restored before the first render
+alter table public.profiles add column if not exists state jsonb;
+
+-- path of the recording object, instead of the audio itself in a text column
+alter table public.submissions add column if not exists audio_path text;
+
+-- private bucket: one object per speaking take, under <user id>/
+insert into storage.buckets (id, name, public) values ('recordings','recordings', false)
+on conflict (id) do nothing;
+
+drop policy if exists "rec read own or admin" on storage.objects;
+create policy "rec read own or admin" on storage.objects for select to authenticated
+  using (bucket_id = 'recordings' and ((storage.foldername(name))[1] = auth.uid()::text or public.is_admin()));
+
+drop policy if exists "rec insert own" on storage.objects;
+create policy "rec insert own" on storage.objects for insert to authenticated
+  with check (bucket_id = 'recordings' and (storage.foldername(name))[1] = auth.uid()::text);
+
+drop policy if exists "rec delete own" on storage.objects;
+create policy "rec delete own" on storage.objects for delete to authenticated
+  using (bucket_id = 'recordings' and (storage.foldername(name))[1] = auth.uid()::text);

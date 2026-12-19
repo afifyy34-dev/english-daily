@@ -42,12 +42,89 @@
     if (!sb || !USER) return;
     sb.from('review_items').delete().eq('user_id', USER.id).eq('item_key', k).then(function () {});
   };
-  window.HOOKS.submit = function (lesson, kind, text, n, audio) {
+  window.HOOKS.submit = function (lesson, kind, text, n) {
     if (!sb || !USER) return;
     var row = { user_id: USER.id, lesson: lesson, kind: kind, body: text, amount: n || 0, created_at: new Date().toISOString() };
-    if (audio) row.audio = audio;
     sb.from('submissions').insert(row).then(function (r) { if (r.error) console.warn('submit', r.error.message); });
   };
+
+  // ---------- speaking audio: Supabase Storage, one object per take ----------
+  var BUCKET = 'recordings';
+  function speakingNow(lesson) {
+    var S = window.APP ? APP.getState() : null;
+    return (S && S.speaking && S.speaking[lesson]) || {};
+  }
+  function insertSpeaking(lesson, path) {
+    var sp = speakingNow(lesson);
+    var row = { user_id: USER.id, lesson: lesson, kind: 'speaking', body: sp.text || sp.typed || '', amount: sp.sec || 0, created_at: new Date().toISOString(), audio_path: path };
+    return sb.from('submissions').insert(row).then(function (r) {
+      if (!r.error) return true;
+      // older schema without audio_path: keep the row, store the path in the old text column
+      var row2 = { user_id: USER.id, lesson: lesson, kind: 'speaking', body: row.body, amount: row.amount, created_at: row.created_at, audio: path || '' };
+      return sb.from('submissions').insert(row2).then(function (r2) { if (r2.error) console.warn('submission', r2.error.message); return !r2.error; });
+    });
+  }
+  window.HOOKS.audio = function (lesson, blob) {
+    if (!sb || !USER || !blob) return Promise.resolve(null);
+    var ext = /mp4|m4a|aac/.test(blob.type || '') ? 'm4a' : 'webm';
+    var path = USER.id + '/' + lesson + '-' + Date.now() + '.' + ext;
+    return sb.storage.from(BUCKET).upload(path, blob, { contentType: blob.type || 'audio/webm', upsert: false }).then(function (r) {
+      if (r.error) { console.warn('audio upload', r.error.message); return insertSpeaking(lesson, null).then(function () { return null; }); }
+      return insertSpeaking(lesson, path).then(function () { return path; });
+    }).catch(function (e) { console.warn('audio upload', e && e.message); return null; });
+  };
+  window.HOOKS.audioUrl = function (path) {
+    if (!sb || !USER || !path) return Promise.resolve(null);
+    return sb.storage.from(BUCKET).createSignedUrl(path, 3600).then(function (r) {
+      if (r && r.data && r.data.signedUrl) return r.data.signedUrl;
+      return null;
+    }).catch(function () { return null; });
+  };
+
+  // ---------- progress state: pushed to profiles.state, restored on sign-in ----------
+  var SYNC_MODE = 'local', STATE_OK = true, STATE_TIMER = null;
+  window.SYNC = 'local';
+  function setSync(m) { SYNC_MODE = m; window.SYNC = m; }
+  function snapshot() {
+    var S = window.APP ? APP.getState() : null;
+    if (!S) return null;
+    try { return JSON.parse(JSON.stringify(S)); } catch (e) { return null; }
+  }
+  function pushState() {
+    if (!sb || !USER) return Promise.resolve(false);
+    var snap = snapshot();
+    if (!snap) return Promise.resolve(false);
+    return sb.from('profiles').update({ state: snap }).eq('id', USER.id).then(function (r) {
+      if (r.error) {
+        var m = (r.error.message || '') + ' ' + (r.error.code || '');
+        if (r.error.code === 'PGRST204' || /state|column|schema/i.test(m)) { STATE_OK = false; setSync('partial'); }
+        return false;
+      }
+      STATE_OK = true; setSync('full');
+      return true;
+    }).catch(function () { return false; });
+  }
+  window.HOOKS.state = function () {
+    if (!sb || !USER || !STATE_OK) return;
+    clearTimeout(STATE_TIMER);
+    STATE_TIMER = setTimeout(function () { pushState(); }, 2000);
+  };
+  function restoreTables() {
+    return Promise.all([
+      sb.from('progress').select('day,item_key').eq('user_id', USER.id),
+      sb.from('quiz_attempts').select('day,score,total').eq('user_id', USER.id),
+      sb.from('exam_attempts').select('exam,score,total,passed').eq('user_id', USER.id),
+      sb.from('review_items').select('item_key,word,ar,syn,ant,ex').eq('user_id', USER.id),
+      sb.from('submissions').select('lesson,kind,body,amount').eq('user_id', USER.id).order('created_at', { ascending: false }).limit(200)
+    ]).then(function (res) {
+      var d = {
+        progress: (res[0] && res[0].data) || [], quiz: (res[1] && res[1].data) || [],
+        exams: (res[2] && res[2].data) || [], review: (res[3] && res[3].data) || [],
+        subs: (res[4] && res[4].data) || []
+      };
+      if (window.APP && APP.applyLegacy) APP.applyLegacy(d);
+    });
+  }
 
   window.HOOKS.feedback = function (kind, body) {
     if (!sb || !USER) { if (window.APP) APP.toast('Saved on this device only'); return; }
@@ -80,6 +157,12 @@
     });
   }
 
+  function syncLine() {
+    if (!sb) return 'The server is not reachable right now, so progress is saved on this device only.';
+    if (!USER) return 'Saved on this device. Sign in to keep it on your account.';
+    if (SYNC_MODE === 'full') return 'Your progress is saved to your account and opens on any device.';
+    return 'Words, quizzes, exams, writing and speaking notes sync to your account. Book answers and grammar practice stay on this device.';
+  }
   function updateBtn() {
     var b = el('accbtn'); if (!b) return;
     if (USER) { var n = (PROFILE && PROFILE.display_name) || ''; b.textContent = n ? n.slice(0, 1) : 'Account'; b.classList.add('on'); }
@@ -102,7 +185,7 @@
       h += '<div class="w" style="font-size:17px">' + esc(name) + ' <span class="badge' + (adm ? ' adm' : '') + '">' + (adm ? 'admin' : 'student') + '</span></div>';
       h += '<div class="em" style="margin-top:4px">' + esc(USER.email || '') + '</div>';
       h += '<div class="meta"><span class="mini">XP <b>' + (window.APP ? APP.totalXp() : 0) + '</b></span><span class="mini">lessons passed <b>' + passedCount() + '</b></span></div>';
-      h += '<p class="muted" style="margin-top:10px">Your progress syncs to the server.</p>';
+      h += '<p class="muted" style="margin-top:10px">' + syncLine() + '</p>';
       if (adm) h += '<button class="btn" id="toadmin">Dashboard</button>';
       h += '<button class="btn ghost" id="signout">Sign out</button></div>';
       h += '<div class="card"><div class="w" style="font-size:15px">The name shown to others</div>';
@@ -110,7 +193,7 @@
       h += '<button class="btn small" id="savedn">Save name</button></div>';
     } else {
       h = '<h1 class="pt">Account</h1><div class="card">';
-      h += '<p class="muted" style="margin:0 0 12px">Sign in so your progress is saved on the server and opens on any device.</p>';
+      h += '<p class="muted" style="margin:0 0 12px">Sign in so your progress is saved to your account.</p>';
       h += '<div class="seg2"><button data-mode="signin" class="' + (MODE === 'signin' ? 'on' : '') + '">Sign in</button><button data-mode="signup" class="' + (MODE === 'signup' ? 'on' : '') + '">New account</button></div>';
       if (MODE === 'signup') h += '<label class="field"><span>Your name</span><input id="f-name" type="text" maxlength="40"></label>';
       h += '<label class="field"><span>Email</span><input id="f-email" type="email" dir="ltr"></label>';
@@ -134,8 +217,8 @@
     h += '<img class="gmark" src="assets/icon.svg" alt="" width="56" height="56">';
     h += '<div class="gbrand">Afify <span>English Plan</span></div>';
     h += '<p class="gsub">' + (MODE === 'signup'
-      ? 'Create your account so your progress follows you to any device.'
-      : 'Sign in to keep your progress on every device.') + '</p>';
+      ? 'Create your account so your progress is saved to it, not just to this phone.'
+      : 'Sign in to keep your progress on your account.') + '</p>';
     h += '<div class="gcard">';
     if (MODE === 'signup') h += '<label class="field"><span>Your name</span><input id="f-name" type="text" maxlength="40" autocomplete="name"></label>';
     h += '<label class="field"><span>Email</span><input id="f-email" type="email" dir="ltr" autocomplete="email"></label>';
@@ -229,19 +312,22 @@
   function afterLogin() {
     updateBtn();
     closeGate();
-    loadProfile().then(function () {
+    return loadProfile().then(function () {
       updateBtn();
-      sb.from('review_items').select('*').eq('user_id', USER.id).then(function (r) {
-        var S = window.APP ? APP.getState() : null;
-        if (!S || !r.data) return;
-        r.data.forEach(function (x) { S.review.push({ k: x.item_key, w: x.word, ar: x.ar || '', syn: x.syn || '', ant: x.ant || '', ex: x.ex || '' }); });
-        var seen = {}, uniq = [];
-        S.review.forEach(function (x) { if (!seen[x.k]) { seen[x.k] = 1; uniq.push(x); } });
-        S.review = uniq;
-        sb.from('profiles').update({ last_active: new Date().toISOString() }).eq('id', USER.id);
-        pushXp(); loadLeaderboard();
-        window.AUTH_PAINT();
-      });
+      var remote = PROFILE && PROFILE.state ? PROFILE.state : null;
+      var merged = !!(remote && window.APP && APP.applyRemote && APP.applyRemote(remote));
+      if (remote) setSync('full'); else setSync('partial');
+      return (merged ? Promise.resolve() : restoreTables());
+    }).then(function () {
+      return pushState();
+    }).then(function () {
+      sb.from('profiles').update({ last_active: new Date().toISOString() }).eq('id', USER.id);
+      pushXp(); loadLeaderboard();
+      if (window.APP) APP.render();
+      window.AUTH_PAINT();
+    }).catch(function () {
+      if (window.APP) APP.render();
+      window.AUTH_PAINT();
     });
   }
 
@@ -290,6 +376,10 @@
   }
 
   // ---------- boot ----------
+  var resolveAuthReady = null, AUTH_RESOLVED = false;
+  window.AUTH_READY = new Promise(function (res) { resolveAuthReady = res; });
+  function authReady() { if (AUTH_RESOLVED) return; AUTH_RESOLVED = true; try { resolveAuthReady(); } catch (e) {} }
+  setTimeout(authReady, 2800);
   var b = el('accbtn');
   if (b) b.onclick = function () {
     if (!USER && sb) { MODE = 'signin'; LASTMSG = null; paintGate(); return; }
@@ -300,11 +390,12 @@
     sb.auth.getSession().then(function (r) {
       var s = r && r.data && r.data.session;
       GATE_READY = true;
-      if (s && s.user) { USER = s.user; afterLogin(); }
-      else { updateBtn(); if (SPLASH_DONE) maybeGate(); }
-    });
+      if (s && s.user) { USER = s.user; return afterLogin(); }
+      updateBtn(); if (SPLASH_DONE) maybeGate();
+      return null;
+    }).then(authReady, authReady);
     sb.auth.onAuthStateChange(function (e) { if (e === 'SIGNED_OUT') { USER = null; PROFILE = null; updateBtn(); } });
-  } else updateBtn();
+  } else { updateBtn(); authReady(); }
   if (/^#\/signup/.test(location.hash || '')) { MODE = 'signup'; window.addEventListener('splash:done', function () { SPLASH_DONE = true; paintGate(); }); }
   try { window.AUTH_PAINT(); } catch (e) {}
 })();
