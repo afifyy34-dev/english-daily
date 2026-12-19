@@ -52,6 +52,11 @@
       return { id: g.group_id || g.pattern_id || null, patterns: g.accepted_patterns || g.patterns || [], min: g.minimum_matches || 1 };
     });
   }
+  function elementKey(el) { return (typeof el === 'string') ? el : (el.element || el.id || 'element'); }
+  function elementLabel(el) {
+    var n = elementKey(el);
+    return String(n).replace(/_/g, ' ');
+  }
   function detectElements(text, elements) {
     var hit = [];
     (elements || []).forEach(function (el) {
@@ -482,8 +487,21 @@
       var rec = s.speaking[key] || {};
       var spec = u.scoring.speaking[si];
       var h2 = '<h1 class="pt" style="font-size:16px;margin-top:16px">' + (si + 1) + ' · ' + (sp.target_seconds || 45) + ' seconds</h1>';
+      var els = spec.required_elements || [];
+      var scoredText = rec.typed || rec.text || '';
+      var foundMap = {};
+      if (scoredText) detectElements(scoredText, els).forEach(function (k) { foundMap[k] = 1; });
       h2 += '<div class="card"><div class="ar" style="font-size:15px">' + esc(sp.prompt) + '</div>';
-      if (sp.key_phrases && sp.key_phrases.length) h2 += '<div class="chips" style="margin-top:8px">' + sp.key_phrases.map(function (k) { return '<span class="chip">' + esc(k) + '</span>'; }).join('') + '</div>';
+      if (els.length) {
+        h2 += '<div class="muted" style="margin:10px 0 4px;font-size:12.5px">' + (scoredText ? 'What this prompt must contain, and what we found:' : 'What this prompt must contain:') + '</div>';
+        h2 += '<div class="chips">' + els.map(function (el) {
+          var k = elementKey(el), lab = elementLabel(el);
+          if (!scoredText) return '<span class="chip">' + esc(lab) + '</span>';
+          var ok = !!foundMap[k];
+          return '<span class="chip" style="' + (ok ? 'border-color:#0e7c6b;color:#0e7c6b' : 'opacity:.55') + '">' + (ok ? '✓ ' : '✗ ') + esc(lab) + '</span>';
+        }).join('') + '</div>';
+        h2 += '<div class="muted" style="margin-top:6px;font-size:12px">' + spec.minimum_required_elements + ' of these ' + els.length + ' must be found' + (spec.minimum_intelligible_words ? ', in at least ' + spec.minimum_intelligible_words + ' words' : '') + '.</div>';
+      }
       h2 += '</div>';
       h2 += '<div class="card"><div id="ustate-' + key + '" class="muted">Ready to record</div>';
       h2 += '<button class="btn" data-urec="' + n + '|' + key + '">🎙️ Start recording</button>';
