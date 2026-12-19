@@ -388,8 +388,10 @@
         h += '<div class="fchint">Tap the card to see the meaning</div>';
       }
       h += '</div>';
-      h += '<div class="acts"><button class="iconbtn" data-speak="' + esc(w.word) + '">🔊 Word</button>';
-      if (w.sentence) h += '<button class="iconbtn" data-say="' + esc(w.sentence) + '">🔊 Sentence</button>';
+      var wslug = String(w.word).toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '');
+      var wpath = 'audio/uw/u' + n + '-' + wslug + '.mp3';
+      h += '<div class="acts"><button class="iconbtn" data-uword="' + esc(wpath) + '" data-speak="' + esc(w.word) + '">🔊 Word</button>';
+      if (w.sentence) h += '<button class="iconbtn" data-usentence="' + esc(wpath.replace(/\.mp3$/, '-s.mp3')) + '" data-say="' + esc(w.sentence) + '">🔊 Sentence</button>';
       h += '</div></div>';
     });
     return h;
@@ -634,9 +636,53 @@
     });
     return found;
   }
+  function speakFallback(text) {
+    if (window.speechSynthesis && text) {
+      try {
+        var u2 = new SpeechSynthesisUtterance(text);
+        u2.lang = 'en-US'; u2.rate = 0.95;
+        var started = false;
+        u2.onstart = function () { started = true; };
+        window.speechSynthesis.cancel();
+        window.speechSynthesis.speak(u2);
+        setTimeout(function () {
+          if (!started && window.APP && APP.toast) APP.toast('Audio unavailable on this device');
+        }, 1300);
+        return true;
+      } catch (e) { /* fall through */ }
+    }
+    if (window.APP && APP.toast) APP.toast('Audio unavailable on this device');
+    return false;
+  }
+  function playClip(src, btn, fallbackText) {
+    var done = false;
+    function fail() { if (done) return; done = true; if (btn) btn.classList.remove('busy'); speakFallback(fallbackText); }
+    if (!src) { fail(); return; }
+    try {
+      var a = new Audio();
+      a.preload = 'auto';
+      a.setAttribute('playsinline', '');
+      a.addEventListener('ended', function () { done = true; if (btn) btn.classList.remove('busy'); });
+      a.addEventListener('error', fail);
+      if (btn) btn.classList.add('busy');
+      a.src = src;
+      var pr = a.play();
+      if (pr && pr.catch) pr.catch(fail);
+      setTimeout(function () { if (!done && a.readyState < 2) { if (btn) btn.classList.remove('busy'); fail(); } }, 4000);
+    } catch (e) { fail(); }
+  }
   function wire(m, n) {
     var u = get(n); if (!u) return;
     var d = st(n);
+    m.querySelectorAll('[data-uword]').forEach(function (b) {
+      b.onclick = function (e) { e.stopPropagation(); playClip(b.getAttribute('data-uword'), b, b.getAttribute('data-speak')); };
+    });
+    m.querySelectorAll('[data-usentence]').forEach(function (b) {
+      b.onclick = function (e) { e.stopPropagation(); playClip(b.getAttribute('data-usentence'), b, b.getAttribute('data-say')); };
+    });
+    m.querySelectorAll('[data-speak]:not([data-uword])').forEach(function (b) {
+      b.onclick = function (e) { e.stopPropagation(); speakFallback(b.getAttribute('data-speak')); };
+    });
     m.querySelectorAll('[data-ureveal]').forEach(function (c) {
       c.onclick = function () {
         var k = c.getAttribute('data-ureveal'), S0 = S();

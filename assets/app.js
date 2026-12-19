@@ -906,6 +906,9 @@
     m.querySelectorAll('[data-audio]').forEach(function (b) {
       b.onclick = function () { playWord(b); };
     });
+    m.querySelectorAll('[data-speak]:not([data-audio])').forEach(function (b) {
+      b.onclick = function () { speak(b.getAttribute('data-speak'), 0.9); };
+    });
     m.querySelectorAll('[data-sentence]').forEach(function (b) {
       b.onclick = function () { playSentence(b); };
     });
