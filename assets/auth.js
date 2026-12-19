@@ -49,6 +49,37 @@
     sb.from('submissions').insert(row).then(function (r) { if (r.error) console.warn('submit', r.error.message); });
   };
 
+  window.HOOKS.feedback = function (kind, body) {
+    if (!sb || !USER) { if (window.APP) APP.toast('Saved on this device only'); return; }
+    var row = { user_id: USER.id, kind: kind, body: body, created_at: new Date().toISOString() };
+    sb.from('feedback').insert(row).then(function (r) {
+      if (r.error) { console.warn('feedback', r.error.message); if (window.APP) APP.toast('Could not send, try again later'); }
+    });
+  };
+  window.HOOKS.exam = function (r) {
+    if (!sb || !USER) return;
+    sb.from('exam_attempts').insert({ user_id: USER.id, exam: r.exam, score: r.score, total: r.total, passed: !!r.passed })
+      .then(function (x) { if (x.error) console.warn('exam', x.error.message); });
+    pushXp();
+  };
+  var XP_PUSHED = 0;
+  function pushXp() {
+    if (!sb || !USER || !window.APP) return;
+    var xp = APP.totalXp();
+    if (xp === XP_PUSHED) return;
+    XP_PUSHED = xp;
+    sb.from('profiles').update({ xp: xp }).eq('id', USER.id).then(function () {});
+  }
+  function loadLeaderboard() {
+    if (!sb || !USER) { window.LEADER = null; return; }
+    sb.rpc('leaderboard').then(function (r) {
+      if (r.error) { window.LEADER = null; return; }
+      window.LEADER = (r.data || []).map(function (x) { return { name: x.display_name, xp: x.xp }; });
+      window.ME_NAME = (PROFILE && PROFILE.display_name) || '';
+      if (window.APP && window.VIEWTAB === 'board') APP.render();
+    });
+  }
+
   function updateBtn() {
     var b = el('accbtn'); if (!b) return;
     if (USER) { var n = (PROFILE && PROFILE.display_name) || ''; b.textContent = n ? n.slice(0, 1) : 'Account'; b.classList.add('on'); }
@@ -113,7 +144,8 @@
     h += '<button class="btn" id="go">' + (MODE === 'signup' ? 'Create account' : 'Sign in') + '</button>';
     h += '<button class="gswitch" data-gmode="' + (MODE === 'signup' ? 'signin' : 'signup') + '">' + (MODE === 'signup' ? 'I already have an account' : 'New here? Create an account') + '</button>';
     h += '</div>';
-    h += '<button class="gskip" id="gskip">Continue without an account</button>';
+    if (!seenBefore()) h += '<button class="gskip" id="gskip">Continue as guest, this first time only</button>';
+    else h += '<p class="gskip2">Sign in to continue. Your progress is on your account.</p>';
     return h;
   }
   function paintGate() {
@@ -123,7 +155,7 @@
     g.hidden = false;
     document.body.classList.add('gated');
     var go = el('go'); if (go) go.onclick = submit;
-    var sk = el('gskip'); if (sk) sk.onclick = closeGate;
+    var sk = el('gskip'); if (sk) sk.onclick = function () { markSeen(); closeGate(); };
     g.querySelectorAll('[data-gmode]').forEach(function (b) {
       b.onclick = function () { MODE = b.getAttribute('data-gmode'); LASTMSG = null; paintGate(); };
     });
@@ -133,9 +165,10 @@
     if (g) { g.hidden = true; g.innerHTML = ''; }
     document.body.classList.remove('gated');
   }
+  function seenBefore() { try { return !!localStorage.getItem('engdaily.seen'); } catch (e) { return false; } }
+  function markSeen() { try { localStorage.setItem('engdaily.seen', '1'); } catch (e) {} }
   function maybeGate() {
     if (!sb || USER || !SPLASH_DONE) return;
-    if (/[?&]nogate/.test(location.search)) return;
     paintGate();
   }
 
@@ -200,6 +233,7 @@
         S.review.forEach(function (x) { if (!seen[x.k]) { seen[x.k] = 1; uniq.push(x); } });
         S.review = uniq;
         sb.from('profiles').update({ last_active: new Date().toISOString() }).eq('id', USER.id);
+        pushXp(); loadLeaderboard();
         window.AUTH_PAINT();
       });
     });
@@ -214,9 +248,11 @@
       sb.from('profiles').select('*').order('last_active', { ascending: false }),
       sb.from('quiz_attempts').select('user_id,day,score,total,taken_at').order('taken_at', { ascending: false }).limit(2000),
       sb.from('progress').select('user_id'),
-      sb.from('submissions').select('user_id,lesson,kind,amount,created_at').order('created_at', { ascending: false }).limit(200)
+      sb.from('submissions').select('user_id,lesson,kind,amount,created_at').order('created_at', { ascending: false }).limit(200),
+      sb.from('feedback').select('user_id,kind,body,created_at').order('created_at', { ascending: false }).limit(200)
     ]).then(function (res) {
-      var users = res[0].data || [], quizzes = res[1].data || [], prog = res[2].data || [], subs = res[3].data || [];
+      var users = res[0].data || [], quizzes = res[1].data || [], prog = res[2].data || [], subs = res[3].data || [], fbs = res[4].data || [];
+      var nameOf = {}; users.forEach(function (u) { nameOf[u.id] = u.display_name || u.email; });
       var byU = {}, prU = {}, subU = {};
       quizzes.forEach(function (q) { (byU[q.user_id] = byU[q.user_id] || []).push(q); });
       prog.forEach(function (p) { prU[p.user_id] = (prU[p.user_id] || 0) + 1; });
@@ -235,6 +271,14 @@
         if (ss.length) { h += '<div class="scores">'; ss.slice(0, 6).forEach(function (s) { h += '<span class="sc">' + (s.kind === 'speaking' ? '🎙️' : '✍️') + ' lessons ' + s.lesson + ' · ' + (s.amount || 0) + (s.kind === 'speaking' ? 's' : 'words') + '</span>'; }); h += '</div>'; }
         h += '</div>';
       });
+      if (fbs.length) {
+        h += '<h1 class="pt" style="font-size:16px;margin-top:18px">Suggestions and problems (' + fbs.length + ')</h1>';
+        fbs.forEach(function (f) {
+          h += '<div class="urow"><div class="nm">' + esc(nameOf[f.user_id] || 'Unknown') + ' <span class="badge">' + esc(f.kind) + '</span></div>';
+          h += '<div class="em">' + esc(fmtDate(f.created_at)) + '</div>';
+          h += '<div style="margin-top:6px;font-size:14px">' + esc(f.body) + '</div></div>';
+        });
+      }
       box.innerHTML = h;
     });
   }

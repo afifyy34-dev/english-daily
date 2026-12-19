@@ -16,6 +16,7 @@
   <img class="mark" src="assets/icon.svg" alt="" width="30" height="30">
   <div class="brand">Afify <span>English Plan</span></div>
   <div class="xppill" id="xppill">0 XP</div>
+  <button class="themebtn" id="themebtn" type="button" title="Theme">◐</button>
   <button class="accbtn" id="accbtn" type="button">Sign in</button>
 </div></div>
 <main class="wrap" id="main"></main>
@@ -32,6 +33,15 @@
   <div class="sline"><i></i></div>
 </div>
 <div id="gate" class="gate" hidden></div>
+<button class="fab" id="fab" type="button">💬 Suggestion</button>
+<div class="sheet" id="sheet" hidden>
+  <div class="in">
+    <h3>Tell me something</h3>
+    <div class="seg2"><button data-fb="suggestion" class="on">Suggestion</button><button data-fb="problem">Problem</button></div>
+    <textarea id="fbtext" placeholder="What would make this better, or what is not working?"></textarea>
+    <div class="pager" style="margin-top:10px"><button id="fbcancel">Cancel</button><button id="fbsend">Send</button></div>
+  </div>
+</div>
 <div class="toast"><div id="toast"></div></div>
 <script src="assets/vendor/supabase.js"></script>
 <script src="data/config.js"></script>

@@ -1,6 +1,9 @@
 (function () {
   'use strict';
   var LS = 'engdaily.v2';
+  var THEME_KEY = 'engdaily.theme';
+  function theme() { try { return localStorage.getItem(THEME_KEY) || 'dark'; } catch (e) { return 'dark'; } }
+  function applyTheme(t) { document.documentElement.setAttribute('data-theme', t); try { localStorage.setItem(THEME_KEY, t); } catch (e) {} }
   var MEAN_KEY = 'engdaily.mean';
   function meaningLang() { try { return localStorage.getItem(MEAN_KEY) || 'ar'; } catch (e) { return 'ar'; } }
   function setMeaningLang(v) { try { localStorage.setItem(MEAN_KEY, v); } catch (e) {} render(); }
@@ -12,11 +15,13 @@
   function load() {
     var s = null;
     try { s = JSON.parse(localStorage.getItem(LS) || 'null'); } catch (e) {}
-    if (!s || s.v !== 2) s = { revealed: {}, v: 2, start: todayISO(), xp: {}, words: {}, answers: {}, quiz: {}, review: [], writing: {}, speaking: {}, grammar: {}, book: {}, listen: {} };
+    if (!s || s.v !== 2) s = { revealed: {}, exams: {}, xpBonus: {}, v: 2, start: todayISO(), xp: {}, words: {}, answers: {}, quiz: {}, review: [], writing: {}, speaking: {}, grammar: {}, book: {}, listen: {} };
     return s;
   }
   var S = load();
   if (!S.revealed) S.revealed = {};
+  if (!S.exams) S.exams = {};
+  if (!S.xpBonus) S.xpBonus = {};
   function save() { try { localStorage.setItem(LS, JSON.stringify(S)); } catch (e) {} }
   function toast(m) { var t = document.getElementById('toast'); t.textContent = m; t.classList.add('show'); clearTimeout(toast._h); toast._h = setTimeout(function () { t.classList.remove('show'); }, 1600); }
   function el(id) { return document.getElementById(id); }
@@ -49,12 +54,57 @@
   function lessonMax(n) { var L = lesson(n); return XPMAX.words + XPMAX.quiz + XPMAX.book + XPMAX.listening + XPMAX.speaking + XPMAX.grammar; }
   function passMark(n) { return Math.ceil(lessonMax(n) * 0.8); }
   function passed(n) { return lessonXp(n) >= passMark(n); }
-  function unlocked(n) { return n === 1 || passed(n - 1); }
-  function totalXp() { var t = 0; for (var k in S.xp) t += lessonXp(+k); return t; }
+  var EXAM_XP = 5;              // XP per exam question
+  var EXAMS = [
+    { id: 'e1', units: [1, 2], title: 'Cumulative exam 1', covers: 'Workplace Environment and Personal Management' },
+    { id: 'e2', units: [3, 4], title: 'Cumulative exam 2', covers: 'Workplace Communications and Clients and Customers' },
+    { id: 'e3', units: [5], title: 'Final exam', covers: 'Career Management' }
+  ];
+  function examById(id) { for (var i = 0; i < EXAMS.length; i++) if (EXAMS[i].id === id) return EXAMS[i]; return null; }
+  function examState(id) { return S.exams[id] || null; }
+  function examPassed(id) { var e = examState(id); return !!(e && e.passed); }
+  function unitMaxXp(units) {
+    var t = 0;
+    DATA_LESSONS.forEach(function (L) { if (units.indexOf(L.ch) >= 0) t += lessonMax(L.n); });
+    return t;
+  }
+  function unitXp(units) {
+    var t = 0;
+    DATA_LESSONS.forEach(function (L) { if (units.indexOf(L.ch) >= 0) t += lessonXp(L.n); });
+    return t;
+  }
+  function xpGateFor(unit) {           // 60% of the XP of everything before this unit
+    var prev = [];
+    for (var c = 1; c < unit; c++) prev.push(c);
+    return Math.round(unitMaxXp(prev) * 0.6);
+  }
+  function examGateFor(unit) {         // the exam that must be passed to enter this unit
+    if (unit === 3) return 'e1';
+    if (unit === 5) return 'e2';
+    return null;
+  }
+  function unlocked(n) {
+    if (n === 1) return true;
+    var L = lesson(n);
+    if (!passed(n - 1)) return false;
+    var g = examGateFor(L.ch);
+    if (g && !examPassed(g)) return false;
+    if (L.ch > 1 && unitXp([L.ch]) === 0 && unitXp((function () { var a = []; for (var c = 1; c < L.ch; c++) a.push(c); return a; })()) < xpGateFor(L.ch)) return false;
+    return true;
+  }
+  function unitLockReason(unit) {
+    var g = examGateFor(unit);
+    if (g && !examPassed(g)) return 'Pass ' + examById(g).title + ' to open this unit';
+    var need = xpGateFor(unit);
+    if (need && unitXp((function () { var a = []; for (var c = 1; c < unit; c++) a.push(c); return a; })()) < need) return 'Need ' + need + ' XP in the earlier units to open this unit';
+    return '';
+  }
+  function examXpTotal() { var t = 0; for (var k in (S.xpBonus || {})) { var e = examState(k); if (e && e.passed) t += e.total * EXAM_XP; } return t; }
+  function totalXp() { var t = 0; for (var k in S.xp) t += lessonXp(+k); return t + examXpTotal(); }
   function paintXp() { var p = el('xppill'); if (p) p.textContent = totalXp() + ' XP'; }
 
   // ---------- routing ----------
-  var VIEW = { tab: 'home', lesson: null, part: null, page: 0 };
+  var VIEW = { tab: 'home', lesson: null, part: null, page: 0, exam: null };
   function hashFor() {
     var h = '#/' + VIEW.tab;
     if (VIEW.tab === 'lesson' && VIEW.lesson) { h += '/' + VIEW.lesson; if (VIEW.part) h += '/' + VIEW.part; }
@@ -69,6 +119,8 @@
     var bits = String(location.hash || '').replace(/^#\/?/, '').split('/');
     if (!bits[0]) return false;
     if (bits[0] === 'home' || bits[0] === 'review' || bits[0] === 'account') { go(bits[0]); return true; }
+    if (bits[0] === 'exam' && bits[1]) { VIEW.exam = bits[1]; VIEW.tab = 'exam'; render(); return true; }
+    if (bits[0] === 'board') { go('board'); return true; }
     if (bits[0] === 'lesson' && bits[1]) {
       var n = Math.max(1, Math.min(DATA_LESSONS.length, +bits[1] || 1));
       go('lesson', n, bits[2] || null);
@@ -83,12 +135,111 @@
     else if (VIEW.tab === 'home') m.innerHTML = viewHome();
     else if (VIEW.tab === 'lesson') m.innerHTML = VIEW.part ? viewPart() : viewLesson();
     else if (VIEW.tab === 'review') m.innerHTML = viewReview();
+    else if (VIEW.tab === 'exam') m.innerHTML = EXAMRUN && EXAMRUN.id === VIEW.exam ? viewExamRun(VIEW.exam) : viewExamIntro(VIEW.exam);
+    else if (VIEW.tab === 'board') m.innerHTML = viewBoard();
     else if (VIEW.tab === 'account') m.innerHTML = viewAccount();
     Array.prototype.forEach.call(document.querySelectorAll('nav.tabs button'), function (b) {
       b.classList.toggle('on', b.getAttribute('data-tab') === VIEW.tab);
     });
     paintXp(); wire();
     if (VIEW.tab === 'account' && window.AUTH_PAINT) window.AUTH_PAINT();
+  }
+
+  // ---------- leaderboard ----------
+  function viewBoard() {
+    var rows = window.LEADER || null;
+    var h = '<button class="back" data-go="home">‹ Journey</button>';
+    h += '<h1 class="pt">Leaderboard</h1><p class="sub">Points across everyone on the plan. Yours updates as you study.</p>';
+    if (rows === null) { h += '<div class="empty">Sign in to see the leaderboard.</div>'; return h; }
+    if (!rows.length) { h += '<div class="empty">No scores yet. Be the first.</div>'; return h; }
+    var me = (window.ME_NAME || '');
+    h += '<div class="card" style="padding:6px 0">';
+    rows.slice(0, 20).forEach(function (r, i) {
+      var mine = me && r.name === me;
+      h += '<div class="urow" style="display:flex;align-items:center;gap:10px;padding:10px 14px' + (mine ? ';background:var(--teal-soft)' : '') + '">';
+      h += '<b style="width:22px;color:var(--muted)">' + (i + 1) + '</b>';
+      h += '<span style="flex:1;font-weight:700">' + esc(r.name || 'No name') + (mine ? ' (you)' : '') + '</span>';
+      h += '<b style="color:var(--teal)">' + (r.xp || 0) + ' XP</b></div>';
+    });
+    h += '</div>';
+    return h;
+  }
+
+  // ---------- exam screens ----------
+  function viewExamIntro(id) {
+    var ex = examById(id), st = examState(id);
+    var h = '<button class="back" data-go="home">‹ Journey</button>';
+    h += '<h1 class="pt">' + esc(ex.title) + '</h1>';
+    h += '<p class="sub">Covers ' + esc(ex.covers) + ' · 20 questions · ' + (20 * EXAM_XP) + ' XP · pass mark 70%</p>';
+    if (st) h += '<p class="msg ' + (st.passed ? 'ok' : '') + '">Last attempt: ' + st.score + ' of ' + st.total + ' (' + Math.round(st.score * 100 / st.total) + '%)</p>';
+    h += '<div class="card"><p class="muted" style="margin:0">Answer all 20 questions. You need 70% to pass. Passing opens the next unit and adds the XP to your total.</p></div>';
+    h += '<button class="btn" data-exstart="' + id + '">' + (st ? 'Take it again' : 'Start the exam') + '</button>';
+    return h;
+  }
+  function viewExamRun(id) {
+    var E = EXAMRUN;
+    if (!E || E.id !== id) { E = EXAMRUN = { id: id, qs: examQuestions(examById(id)), ans: {}, i: 0 }; }
+    var q = E.qs[E.i];
+    var h = '<button class="back" data-go="home">‹ Journey</button>';
+    h += '<h1 class="pt">' + esc(examById(id).title) + '</h1>';
+    h += '<p class="sub">Question ' + (E.i + 1) + ' of ' + E.qs.length + ' · ' + (E.qs.length * EXAM_XP) + ' XP</p>';
+    h += '<div class="qbox"><div class="muted" style="margin-bottom:6px">' + (q.kind === 'word' ? 'Choose the English word that means:' : 'Complete the sentence:') + '</div>';
+    h += '<div class="qt" dir="ltr" style="text-align:left">' + esc(q.q) + '</div>';
+    q.o.forEach(function (o) {
+      var cls = E.ans[E.i] === o ? ' ok' : '';
+      h += '<button class="opt' + cls + '" data-exopt="' + E.i + '" data-val="' + esc(o) + '">' + esc(o) + '</button>';
+    });
+    h += '</div>';
+    h += '<div class="pager"><button data-expage="' + (E.i - 1) + '"' + (E.i === 0 ? ' disabled' : '') + '>‹ Prev</button>';
+    if (E.i < E.qs.length - 1) h += '<button data-expage="' + (E.i + 1) + '">Next ›</button>';
+    else h += '<button data-exsubmit="1">Finish</button>';
+    h += '</div>';
+    return h;
+  }
+  function examResult(id) {
+    var E = EXAMRUN, correct = 0;
+    E.qs.forEach(function (q, i) { if (E.ans[i] === q.a) correct++; });
+    var total = E.qs.length, pct = Math.round(correct * 100 / total), ok = pct >= 70;
+    var prev = examState(id);
+    var best = prev && prev.passed ? prev : { score: correct, total: total, passed: ok };
+    if (!prev || correct > prev.score) S.exams[id] = { score: correct, total: total, passed: ok || (prev ? prev.passed : false) };
+    else if (ok && !prev.passed) S.exams[id] = { score: prev.score, total: total, passed: true };
+    if (ok) { S.xpBonus = S.xpBonus || {}; if (!S.xpBonus[id]) { S.xpBonus[id] = 1; } }
+    save(); paintXp();
+    if (window.HOOKS && HOOKS.exam) HOOKS.exam({ exam: id, score: correct, total: total, passed: ok });
+    var h = '<button class="back" data-go="home">‹ Journey</button>';
+    h += '<h1 class="pt">' + esc(examById(id).title) + '</h1>';
+    h += '<div class="qbox"><div class="score" dir="ltr">' + correct + ' / ' + total + '</div><p class="sub">' + pct + '%</p>';
+    h += '<p class="msg ' + (ok ? 'ok' : '') + '">' + (ok ? 'Passed. The next unit is open.' : 'Not yet. You need 70%. Read the words of both units again, then try once more.') + '</p></div>';
+    if (ok) h += '<div class="card"><b>Unit complete.</b><p class="muted" style="margin:6px 0 0">You finished ' + esc(examById(id).covers) + '. That is real progress, and it came from showing up on the days you did not feel like it. Keep the streak, and start the next unit while this one is still fresh.</p></div>';
+    h += '<button class="btn" data-go="home">Back to the journey</button>';
+    return h;
+  }
+
+  // ---------- exams ----------
+  function examQuestions(ex) {
+    var words = [], gram = [];
+    DATA_LESSONS.forEach(function (L) {
+      if (ex.units.indexOf(L.ch) < 0) return;
+      words = words.concat(wordItems(L.n).filter(function (it) { return it.ar; }));
+      var g = DATA_GRAMMAR[L.grammar];
+      if (g) g.q.forEach(function (q) { gram.push(q); });
+    });
+    words = shuffle(words).slice(0, 12);
+    gram = shuffle(gram).slice(0, 8);
+    var qs = [];
+    words.forEach(function (it) {
+      var opts = [it.w], guard = 0;
+      var local = words.filter(function (x) { return x.w !== it.w; }).map(function (x) { return x.w; });
+      while (opts.length < 4 && guard++ < 300) {
+        var src = (local.length && guard < 150) ? local : DATA_WORDS.map(function (r) { return r[0]; });
+        var c = src[Math.floor(Math.random() * src.length)];
+        if (opts.indexOf(c) === -1) opts.push(c);
+      }
+      qs.push({ q: it.ar, o: shuffle(opts), a: it.w, kind: 'word' });
+    });
+    gram.forEach(function (q) { qs.push({ q: q.q, o: q.o.slice(), a: q.a, kind: 'gram' }); });
+    return qs;
   }
 
   // ---------- home ----------
@@ -108,7 +259,8 @@
     h += '<div class="bar"><i style="width:' + Math.round(passedN * 100 / DATA_LESSONS.length) + '%"></i></div>';
     h += '<div class="row"><span class="chip2"><bdi>' + passedN + '</bdi> of <bdi>' + DATA_LESSONS.length + '</bdi> lessons passed</span>';
     h += '<span class="chip2">Current lesson: <bdi>' + cur + '</bdi></span>';
-    h += '<button data-go="lesson" data-n="' + cur + '">Continue ›</button></div></div>';
+    h += '<button data-go="lesson" data-n="' + cur + '">Continue ›</button></div>';
+    h += '<div class="row" style="margin-top:8px"><button class="chip2" data-go="board" style="border:0;cursor:pointer">🏆 Leaderboard</button></div></div>';
     h += '<h1 class="pt" style="font-size:17px">Chapters and lessons</h1><p class="sub">Five chapters in order. Each lesson unlocks when you pass the one before it.</p>';
     var chapters = {}, order = [];
     DATA_LESSONS.forEach(function (L) { if (!chapters[L.ch]) { chapters[L.ch] = []; order.push(L.ch); } chapters[L.ch].push(L); });
@@ -118,11 +270,21 @@
         var open = unlocked(L.n), pct = Math.round(lessonXp(L.n) * 100 / lessonMax(L.n));
         h += '<a class="les' + (open ? '' : ' locked') + (passed(L.n) ? ' pass' : '') + '" data-go="lesson" data-n="' + L.n + '">';
         h += ring(pct, open ? pct + '%' : '');
-        h += '<span class="ttl">' + esc(L.title) + '<small>' + (passed(L.n) ? 'Passed ✓' : open ? 'Open · <bdi>' + lessonXp(L.n) + '/' + passMark(L.n) + '</bdi> XP' : 'Locked') + '</small></span>';
+        var why = '';
+        if (!open && L.lesson === 1 && L.ch > 1) why = unitLockReason(L.ch);
+        h += '<span class="ttl">' + esc(L.title) + '<small>' + (passed(L.n) ? 'Passed ✓' : open ? 'Open · <bdi>' + lessonXp(L.n) + '/' + passMark(L.n) + '</bdi> XP' : (why ? esc(why) : 'Locked')) + '</small></span>';
         h += open ? '<span class="lock">›</span>' : '<span class="lock" style="font-size:12px;color:#c3bdb1">Locked</span>';
         h += '</a>';
       });
       h += '</div>';
+      var ex = null;
+      EXAMS.forEach(function (e) { if (e.units[e.units.length - 1] === c) ex = e; });
+      if (ex) {
+        var st = examState(ex.id), ok = examPassed(ex.id);
+        h += '<div class="chap" style="border-color:' + (ok ? '#2f7d6d' : 'var(--line)') + '"><div class="hd" style="background:transparent"><div class="no" style="background:' + (ok ? '#0e7c6b' : '#8a9691') + '">★</div><b>' + esc(ex.title) + '</b></div>';
+        h += '<div class="les" style="cursor:default"><span class="ttl" style="font-size:13px">' + esc(ex.covers) + '<small>' + (ok ? 'Passed ✓ · ' + st.score + '/' + st.total : st ? 'Last try ' + st.score + '/' + st.total + ' · pass mark 70%' : '20 questions · ' + (20 * EXAM_XP) + ' XP · pass mark 70%') + '</small></span>';
+        h += '<button class="iconbtn" data-go="exam" data-exam="' + ex.id + '">' + (ok ? 'Retake' : 'Take exam') + '</button></div></div>';
+      }
     });
     return h;
   }
@@ -197,11 +359,21 @@
     } catch (e) { toast('Speech is not available'); }
   }
   var RECW = {};   // per-word recordings made by the learner (data URLs, this session)
-  function wordCard(n, it, done) {
+  var FCPAL = [
+    ['#eef7f4', '#cfe6df', '#0e7c6b', '#13211f', '#22322f'],
+    ['#fdf3e7', '#f0dcc2', '#b45309', '#241d16', '#3b2f22'],
+    ['#eef2fb', '#d3ddf3', '#2b4fa2', '#161d2b', '#28324a'],
+    ['#f7eef8', '#e6d3ea', '#7a3b8f', '#221a26', '#372a3d'],
+    ['#f0f7ee', '#d5e8d0', '#3f7a34', '#182418', '#2a3a27'],
+    ['#fdf0f0', '#f2d3d3', '#a23b3b', '#251a1a', '#3d2a2a']
+  ];
+  function wordCard(n, it, done, idx) {
     var key = n + ':' + it.k;
     var revealed = !!S.revealed[key];
     var mine = RECW[it.k];
-    var h = '<div class="wcard fc' + (done ? ' done' : '') + '">';
+    var pal = FCPAL[(idx || 0) % FCPAL.length];
+    var st = ' style="--fcbg:' + pal[0] + ';--fcbd:' + pal[1] + ';--fcin:' + pal[2] + ';--fcdk:' + pal[3] + ';--fcbddk:' + pal[4] + '"';
+    var h = '<div class="wcard fc' + (done ? ' done' : '') + '"' + st + '>';
     h += '<div class="fctap" data-reveal="' + esc(key) + '">';
     if (revealed) {
       h += '<div class="fcmedia"><div class="emoji">' + (it.em || '·') + '</div></div>';
@@ -241,7 +413,7 @@
     h += '<div class="pager"><button data-page="' + (VIEW.page - 1) + '"' + (VIEW.page === 0 ? ' disabled' : '') + '>‹ Prev</button>';
     h += '<span class="num" dir="ltr">' + (VIEW.page + 1) + ' / ' + pages + '</span>';
     h += '<button data-page="' + (VIEW.page + 1) + '"' + (VIEW.page >= pages - 1 ? ' disabled' : '') + '>Next ›</button></div>';
-    slice.forEach(function (it) { h += wordCard(n, it, !!S.words[n + ':' + it.k]); });
+    slice.forEach(function (it, i) { h += wordCard(n, it, !!S.words[n + ':' + it.k], i); });
     h += '<div class="pager"><button data-page="' + (VIEW.page - 1) + '"' + (VIEW.page === 0 ? ' disabled' : '') + '>‹ Prev</button>';
     h += '<span class="num" dir="ltr">' + (VIEW.page + 1) + ' / ' + pages + '</span>';
     h += '<button data-page="' + (VIEW.page + 1) + '"' + (VIEW.page >= pages - 1 ? ' disabled' : '') + '>Next ›</button></div>';
@@ -485,7 +657,7 @@
   }
 
   // ---------- wiring ----------
-  var Q = null;
+  var Q = null, EXAMRUN = null;
   function wire() {
     var m = el('main');
     m.querySelectorAll('[data-go]').forEach(function (b) {
@@ -496,7 +668,25 @@
         else if (t === 'lesson') go('lesson', +(b.getAttribute('data-n') || VIEW.lesson));
         else if (t === 'part') { VIEW.part = b.getAttribute('data-part'); VIEW.page = 0; Q = null; if (VIEW.part === 'quiz') { VIEW.tab = 'lesson'; renderQuizView(); } else { VIEW.tab = 'lesson'; render(); } }
         else if (t === 'review') go('review');
+        else if (t === 'board') go('board');
+        else if (t === 'exam') { VIEW.exam = b.getAttribute('data-exam'); VIEW.tab = 'exam'; EXAMRUN = null; syncHash(); render(); window.scrollTo(0, 0); }
         else if (t === 'quiz') { VIEW.part = 'quiz'; renderQuizView(); }
+      };
+    });
+    m.querySelectorAll('[data-exstart]').forEach(function (b) {
+      b.onclick = function () { EXAMRUN = null; VIEW.tab = 'exam'; VIEW.exam = b.getAttribute('data-exstart'); syncHash(); render(); };
+    });
+    m.querySelectorAll('[data-exopt]').forEach(function (b) {
+      b.onclick = function () { EXAMRUN.ans[+b.getAttribute('data-exopt')] = b.getAttribute('data-val'); render(); };
+    });
+    m.querySelectorAll('[data-expage]').forEach(function (b) {
+      b.onclick = function () { EXAMRUN.i = +b.getAttribute('data-expage'); render(); };
+    });
+    m.querySelectorAll('[data-exsubmit]').forEach(function (b) {
+      b.onclick = function () {
+        if (Object.keys(EXAMRUN.ans).length < EXAMRUN.qs.length) { toast('Answer all ' + EXAMRUN.qs.length + ' questions first'); return; }
+        var id = EXAMRUN.id; EXAMRUN = null; VIEW.tab = 'exam'; VIEW.exam = id;
+        el('main').innerHTML = examResult(id); wire();
       };
     });
     m.querySelectorAll('[data-mean]').forEach(function (b) {
@@ -695,6 +885,29 @@
     getState: function () { return S; }
   };
   VIEW.lesson = 1;
+  applyTheme(theme());
+  var tb = el('themebtn');
+  if (tb) tb.onclick = function () { applyTheme(theme() === 'dark' ? 'light' : 'dark'); };
+  var fab = el('fab'), sheet = el('sheet'), fbMode = 'suggestion';
+  function openSheet() { if (sheet) sheet.hidden = false; }
+  function closeSheet() { if (sheet) sheet.hidden = true; }
+  if (fab) fab.onclick = openSheet;
+  if (sheet) {
+    sheet.querySelectorAll('[data-fb]').forEach(function (b) {
+      b.onclick = function () {
+        fbMode = b.getAttribute('data-fb');
+        sheet.querySelectorAll('[data-fb]').forEach(function (x) { x.classList.toggle('on', x === b); });
+      };
+    });
+    el('fbcancel').onclick = closeSheet;
+    el('fbsend').onclick = function () {
+      var t = (el('fbtext').value || '').trim();
+      if (t.length < 4) { toast('Write a little more first'); return; }
+      if (window.HOOKS && HOOKS.feedback) HOOKS.feedback(fbMode, t);
+      else toast('Saved on this device only');
+      el('fbtext').value = ''; closeSheet(); toast('Thank you, sent');
+    };
+  }
   if (!fromHash()) render();
 
   // ---------- opening splash ----------

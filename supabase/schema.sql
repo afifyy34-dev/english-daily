@@ -274,3 +274,55 @@ create policy submissions_delete on public.submissions
   using (user_id = auth.uid());
 
 grant select, insert, delete on public.submissions to authenticated;
+
+-- ---------- round 3: leaderboard, feedback, exams ----------
+alter table public.profiles add column if not exists xp int not null default 0;
+
+create table if not exists public.feedback (
+  id         uuid primary key default gen_random_uuid(),
+  user_id    uuid not null references auth.users(id) on delete cascade,
+  kind       text not null check (kind in ('suggestion','problem')),
+  body       text not null,
+  created_at timestamptz not null default now()
+);
+create index if not exists feedback_created on public.feedback (created_at desc);
+alter table public.feedback enable row level security;
+drop policy if exists feedback_insert on public.feedback;
+create policy feedback_insert on public.feedback
+  for insert to authenticated with check (user_id = auth.uid());
+drop policy if exists feedback_select on public.feedback;
+create policy feedback_select on public.feedback
+  for select to authenticated using (public.is_admin());
+grant select, insert on public.feedback to authenticated;
+
+create table if not exists public.exam_attempts (
+  id         uuid primary key default gen_random_uuid(),
+  user_id    uuid not null references auth.users(id) on delete cascade,
+  exam       text not null,
+  score      int not null default 0,
+  total      int not null default 0,
+  passed     boolean not null default false,
+  taken_at   timestamptz not null default now()
+);
+alter table public.exam_attempts enable row level security;
+drop policy if exists exam_select on public.exam_attempts;
+create policy exam_select on public.exam_attempts
+  for select to authenticated using (user_id = auth.uid() or public.is_admin());
+drop policy if exists exam_insert on public.exam_attempts;
+create policy exam_insert on public.exam_attempts
+  for insert to authenticated with check (user_id = auth.uid());
+grant select, insert on public.exam_attempts to authenticated;
+
+-- leaderboard: names and XP only, never email
+create or replace function public.leaderboard()
+returns table (display_name text, xp int)
+language sql
+security definer
+set search_path = public
+as $$
+  select coalesce(nullif(p.display_name,''), 'Student') as display_name, coalesce(p.xp,0) as xp
+  from public.profiles p
+  order by coalesce(p.xp,0) desc
+  limit 50;
+$$;
+grant execute on function public.leaderboard() to authenticated;
