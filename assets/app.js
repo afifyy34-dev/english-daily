@@ -826,8 +826,10 @@
     m.querySelectorAll('[data-exsubmit]').forEach(function (b) {
       b.onclick = function () {
         if (Object.keys(EXAMRUN.ans).length < EXAMRUN.qs.length) { toast('Answer all ' + EXAMRUN.qs.length + ' questions first'); return; }
-        var id = EXAMRUN.id; EXAMRUN = null; VIEW.tab = 'exam'; VIEW.exam = id;
-        el('main').innerHTML = examResult(id); wire();
+        var id = EXAMRUN.id; VIEW.tab = 'exam'; VIEW.exam = id;
+        var html = examResult(id);   // examResult reads the run, so it must still exist here
+        EXAMRUN = null;
+        el('main').innerHTML = html; wire();
       };
     });
     m.querySelectorAll('[data-mean]').forEach(function (b) {
