@@ -236,7 +236,9 @@
     var h = '<button class="back" data-go="home">‹ Journey</button>';
     h += '<h1 class="pt">' + esc(examById(id).title) + '</h1>';
     h += '<p class="sub">Question ' + (E.i + 1) + ' of ' + E.qs.length + ' · ' + (E.qs.length * EXAM_XP) + ' XP</p>';
-    var lead = q.kind === 'reading' ? 'From the unit reading:' : q.kind === 'listening' ? 'From the unit listening:' : q.kind === 'grammar' ? 'Complete the sentence:' : 'Choose the correct answer:';
+    var lead = q.kind === 'reading' ? 'Read the passage, then answer:' : q.kind === 'listening' ? 'Listen, then answer:' : q.kind === 'grammar' ? 'Complete the sentence:' : 'Choose the correct answer:';
+    if (q.kind === 'reading' && q.passage) h += '<div class="passage" style="max-height:38vh;overflow-y:auto">' + esc(q.passage) + '</div>';
+    if (q.kind === 'listening' && q.audio) h += '<audio controls preload="metadata" src="' + esc(q.audio) + '"></audio>';
     h += '<div class="qbox"><div class="muted" style="margin-bottom:6px">' + lead + '</div>';
     h += '<div class="qt" dir="ltr" style="text-align:left">' + esc(q.q) + '</div>';
     q.o.forEach(function (o) {
@@ -272,6 +274,7 @@
   }
 
   // ---------- exams ----------
+  function unitAudio(id) { return 'audio/units/' + String(id || '').toLowerCase().replace(/_/g, '-') + '.mp3'; }
   function examQuestions(ex) {
     var out = [];
     (ex.units || []).forEach(function (n) {
@@ -288,24 +291,28 @@
       var own = {};
       (u.assessment || []).forEach(function (q) { if (q && q.id) own[q.id] = 1; });
       var picked = [];
-      function take(list, limit, kind) {
+      function take(list, limit, kind, extra) {
         var items = [];
         (list || []).forEach(function (q) {
           if (!q || !q.options || !q.options.length) return;   // a typed blank cannot be offered as choices
           if (own[q.id]) return;                               // never repeat a question from the unit's own assessment
           var a = answers[q.id] || q.answer;
           if (!a || q.options.indexOf(a) < 0) return;
-          items.push({ q: q.question, o: shuffle(q.options.slice()), a: a, kind: kind });
+          var item = { q: q.question, o: shuffle(q.options.slice()), a: a, kind: kind };
+          if (q.passage) item.passage = q.passage;
+          if (q.audio) item.audio = q.audio;
+          items.push(item);
         });
         picked = picked.concat(shuffle(items).slice(0, limit));
       }
       var gq = [], rq = [], lq = [];
       (u.grammar || []).forEach(function (sec) { gq = gq.concat(sec.exercises || []); });
-      (u.reading || []).forEach(function (sec) { rq = rq.concat(sec.questions || []); });
-      (u.listening || []).forEach(function (sec) { lq = lq.concat(sec.questions || []); });
+      (u.reading || []).forEach(function (sec) { rq = rq.concat((sec.questions || []).map(function (q) { return { q: q, passage: sec.text, title: sec.title }; })); });
+      (u.listening || []).forEach(function (sec) { lq = lq.concat((sec.questions || []).map(function (q) { return { q: q, audio: unitAudio(sec.id), title: sec.title }; })); });
       take(gq, 3, 'grammar');     // five questions per unit, four units to an exam
-      take(rq, 1, 'reading');
-      take(lq, 1, 'listening');
+      take(rq.map(function (x) { x.q.passage = x.passage; x.q.passageTitle = x.title; return x.q; }), 1, 'reading');
+      var lqFlat = lq.map(function (x) { x.q.audio = x.audio; x.q.audioTitle = x.title; return x.q; });
+      take(lqFlat, 1, 'listening');
       out = out.concat(picked);
     });
     return shuffle(out);
@@ -342,7 +349,6 @@
     h += '<span class="chip2">Next: ' + esc(nextLabel) + nextExtra + '</span>';
     h += '<button data-go="lesson" data-n="' + cur + '">Continue ›</button></div>';
     h += '<div class="row" style="margin-top:8px"><button class="chip2" data-go="board" style="border:0;cursor:pointer">🏆 Leaderboard</button></div></div>';
-    h += '<h1 class="pt" style="font-size:17px">Chapters and lessons</h1><p class="sub">Five chapters in order. Each lesson unlocks when you pass the one before it.</p>';
     var chapters = {}, order = [];
     var UN = (window.UNITS && UNITS.count) ? UNITS.count() : 0;
     if (UN) {
@@ -363,6 +369,7 @@
       });
     }
     DATA_LESSONS.forEach(function (L) { if (L.n <= UN) return; if (!chapters[L.ch]) { chapters[L.ch] = []; order.push(L.ch); } chapters[L.ch].push(L); });
+    if (order.length) h += '<h1 class="pt" style="font-size:17px">Chapters and lessons</h1><p class="sub">Five chapters in order. Each lesson unlocks when you pass the one before it.</p>';
     order.forEach(function (c) {
       h += '<div class="chap"><div class="hd"><div class="no">' + c + '</div><b>' + esc(chapters[c][0].chName) + '</b></div>';
       chapters[c].forEach(function (L) {
@@ -841,6 +848,9 @@
   var Q = null, EXAMRUN = null;
   function wire() {
     var m = el('main');
+    m.querySelectorAll('audio[preload="metadata"]').forEach(function (a) {
+      try { a.load(); } catch (e) {}   // without this the control sits at 0:00 until the user presses play
+    });
     m.querySelectorAll('[data-go]').forEach(function (b) {
       b.onclick = function (e) {
         e.preventDefault();
