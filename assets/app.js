@@ -8,6 +8,8 @@
   function meaningLang() { try { return localStorage.getItem(MEAN_KEY) || 'ar'; } catch (e) { return 'ar'; } }
   function setMeaningLang(v) { try { localStorage.setItem(MEAN_KEY, v); } catch (e) {} render(); }
   var PER = { words: 40, work: 10, func: 5 };
+  var PASS_PCT = 80;        // a lesson unlocks at this share of its XP
+  var EXAM_PASS_PCT = 70;   // an exam passes at this share of its questions
   var XPMAX = { words: 55, quiz: 15, book: 20, listening: 15, speaking: 15, grammar: 15 };
 
   function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
@@ -52,7 +54,7 @@
   }
   function lessonXp(n) { var t = 0; for (var k in XPMAX) t += xpOf(n, k); return t; }
   function lessonMax(n) { var L = lesson(n); return XPMAX.words + XPMAX.quiz + XPMAX.book + XPMAX.listening + XPMAX.speaking + XPMAX.grammar; }
-  function passMark(n) { return Math.ceil(lessonMax(n) * 0.8); }
+  function passMark(n) { return Math.ceil(lessonMax(n) * PASS_PCT / 100); }
   function passed(n) { return lessonXp(n) >= passMark(n); }
   var EXAM_XP = 5;              // XP per exam question
   var EXAMS = [
@@ -139,7 +141,9 @@
     else if (VIEW.tab === 'board') m.innerHTML = viewBoard();
     else if (VIEW.tab === 'account') m.innerHTML = viewAccount();
     Array.prototype.forEach.call(document.querySelectorAll('nav.tabs button'), function (b) {
-      b.classList.toggle('on', b.getAttribute('data-tab') === VIEW.tab);
+      var on = b.getAttribute('data-tab') === VIEW.tab;
+      b.classList.toggle('on', on);
+      if (on) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
     });
     paintXp(); wire();
     if (VIEW.tab === 'account' && window.AUTH_PAINT) window.AUTH_PAINT();
@@ -170,7 +174,7 @@
     var ex = examById(id), st = examState(id);
     var h = '<button class="back" data-go="home">‹ Journey</button>';
     h += '<h1 class="pt">' + esc(ex.title) + '</h1>';
-    h += '<p class="sub">Covers ' + esc(ex.covers) + ' · 20 questions · ' + (20 * EXAM_XP) + ' XP · pass mark 70%</p>';
+    h += '<p class="sub">Covers ' + esc(ex.covers) + ' · 20 questions · ' + (20 * EXAM_XP) + ' XP · pass mark ' + EXAM_PASS_PCT + '%</p>';
     if (st) h += '<p class="msg ' + (st.passed ? 'ok' : '') + '">Last attempt: ' + st.score + ' of ' + st.total + ' (' + Math.round(st.score * 100 / st.total) + '%)</p>';
     h += '<div class="card"><p class="muted" style="margin:0">Answer all 20 questions. You need 70% to pass. Passing opens the next unit and adds the XP to your total.</p></div>';
     h += '<button class="btn" data-exstart="' + id + '">' + (st ? 'Take it again' : 'Start the exam') + '</button>';
@@ -199,7 +203,7 @@
   function examResult(id) {
     var E = EXAMRUN, correct = 0;
     E.qs.forEach(function (q, i) { if (E.ans[i] === q.a) correct++; });
-    var total = E.qs.length, pct = Math.round(correct * 100 / total), ok = pct >= 70;
+    var total = E.qs.length, pct = Math.round(correct * 100 / total), ok = pct >= EXAM_PASS_PCT;
     var prev = examState(id);
     var best = prev && prev.passed ? prev : { score: correct, total: total, passed: ok };
     if (!prev || correct > prev.score) S.exams[id] = { score: correct, total: total, passed: ok || (prev ? prev.passed : false) };
@@ -210,7 +214,7 @@
     var h = '<button class="back" data-go="home">‹ Journey</button>';
     h += '<h1 class="pt">' + esc(examById(id).title) + '</h1>';
     h += '<div class="qbox"><div class="score" dir="ltr">' + correct + ' / ' + total + '</div><p class="sub">' + pct + '%</p>';
-    h += '<p class="msg ' + (ok ? 'ok' : '') + '">' + (ok ? 'Passed. The next unit is open.' : 'Not yet. You need 70%. Read the words of both units again, then try once more.') + '</p></div>';
+    h += '<p class="msg ' + (ok ? 'ok' : '') + '">' + (ok ? 'Passed. The next unit is open.' : 'Not yet. You need ' + EXAM_PASS_PCT + '%. Read the words of both units again, then try once more.') + '</p></div>';
     if (ok) h += '<div class="card"><b>Unit complete.</b><p class="muted" style="margin:6px 0 0">You finished ' + esc(examById(id).covers) + '. That is real progress, and it came from showing up on the days you did not feel like it. Keep the streak, and start the next unit while this one is still fresh.</p></div>';
     h += '<button class="btn" data-go="home">Back to the journey</button>';
     return h;
@@ -282,7 +286,7 @@
       if (ex) {
         var st = examState(ex.id), ok = examPassed(ex.id);
         h += '<div class="chap" style="border-color:' + (ok ? '#2f7d6d' : 'var(--line)') + '"><div class="hd" style="background:transparent"><div class="no" style="background:' + (ok ? '#0e7c6b' : '#8a9691') + '">★</div><b>' + esc(ex.title) + '</b></div>';
-        h += '<div class="les" style="cursor:default"><span class="ttl" style="font-size:13px">' + esc(ex.covers) + '<small>' + (ok ? 'Passed ✓ · ' + st.score + '/' + st.total : st ? 'Last try ' + st.score + '/' + st.total + ' · pass mark 70%' : '20 questions · ' + (20 * EXAM_XP) + ' XP · pass mark 70%') + '</small></span>';
+        h += '<div class="les" style="cursor:default"><span class="ttl" style="font-size:13px">' + esc(ex.covers) + '<small>' + (ok ? 'Passed ✓ · ' + st.score + '/' + st.total : st ? 'Last try ' + st.score + '/' + st.total + ' · pass mark ' + EXAM_PASS_PCT + '%' : '20 questions · ' + (20 * EXAM_XP) + ' XP · pass mark ' + EXAM_PASS_PCT + '%') + '</small></span>';
         h += '<button class="iconbtn" data-go="exam" data-exam="' + ex.id + '">' + (ok ? 'Retake' : 'Take exam') + '</button></div></div>';
       }
     });
@@ -381,7 +385,7 @@
     h += '<div class="w">' + esc(it.w) + (it.pos ? '<span class="pos">' + esc(it.pos) + '</span>' : '') + '</div>';
     if (revealed) {
       if (meaningLang() === 'ar' && it.ar) {
-        h += '<div class="ar" dir="rtl" style="text-align:center">' + esc(it.ar) + (it.how ? ' · <span class="muted" style="font-size:12.5px">' + esc(it.how) + '</span>' : '') + '</div>';
+        h += '<div class="ar" lang="ar" dir="auto" style="text-align:center">' + esc(it.ar) + (it.how ? ' · <span class="muted" style="font-size:12.5px">' + esc(it.how) + '</span>' : '') + '</div>';
       } else if (it.how) {
         h += '<div class="ar" style="font-size:12.5px">' + esc(it.how) + '</div>';
       }
@@ -662,7 +666,7 @@
     if (!S.review.length) return h + '<div class="empty">No words yet. Any word you miss in a quiz shows up here.</div>';
     h += '<p class="sub">' + S.review.length + ' words</p>';
     S.review.forEach(function (it) {
-      h += '<div class="wcard"><div class="wtop"><div class="wmain"><div class="w">' + esc(it.w) + '</div>' + (meaningLang() === 'ar' ? '<div class="ar" dir="rtl" style="text-align:right">' + esc(it.ar) + '</div>' : '') + '';
+      h += '<div class="wcard"><div class="wtop"><div class="wmain"><div class="w">' + esc(it.w) + '</div>' + (meaningLang() === 'ar' ? '<div class="ar" lang="ar" dir="auto" style="text-align:right">' + esc(it.ar) + '</div>' : '') + '';
       if (it.ex) h += '<div class="ex">' + esc(it.ex) + '</div>';
       h += '</div></div><div class="acts"><button class="iconbtn" data-speak="' + esc(it.w) + '">🔊</button><button class="iconbtn" data-rm="' + esc(it.k) + '">Remove ✓</button></div></div>';
     });
@@ -1119,14 +1123,15 @@
   var tb = el('themebtn');
   if (tb) tb.onclick = function () { applyTheme(theme() === 'dark' ? 'light' : 'dark'); };
   var fab = el('fab'), sheet = el('sheet'), fbMode = 'suggestion';
-  function openSheet() { if (sheet) sheet.hidden = false; }
-  function closeSheet() { if (sheet) sheet.hidden = true; }
+  function openSheet() { if (!sheet) return; sheet.hidden = false; var t = el('fbtext'); if (t) t.focus(); }
+  function closeSheet() { if (!sheet) return; sheet.hidden = true; if (fab) fab.focus(); }
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && sheet && !sheet.hidden) closeSheet(); });
   if (fab) fab.onclick = openSheet;
   if (sheet) {
     sheet.querySelectorAll('[data-fb]').forEach(function (b) {
       b.onclick = function () {
         fbMode = b.getAttribute('data-fb');
-        sheet.querySelectorAll('[data-fb]').forEach(function (x) { x.classList.toggle('on', x === b); });
+        sheet.querySelectorAll('[data-fb]').forEach(function (x) { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
       };
     });
     el('fbcancel').onclick = closeSheet;
