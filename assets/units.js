@@ -179,12 +179,14 @@
     m.distinct_required_vocabulary_count = distinct;
     listOfGroups(spec.required_grammar_patterns).forEach(function (g) {
       var n = countOccurrences(t, g.patterns);
-      if (g.id) {
-        m[g.id + '_matches'] = n;
-        m['grammar_' + g.id + '_matches'] = n;
-        var head = String(g.id).split('_')[0];
-        if (m[head + '_matches'] === undefined) m[head + '_matches'] = n;
-        if (m['grammar_' + head + '_matches'] === undefined) m['grammar_' + head + '_matches'] = n;
+      if (!g.id) return;
+      // a rule may name a pattern by a shorter form (present_simple_matches for
+      // present_simple_first_person), so register every prefix of the id
+      var parts = String(g.id).split('_');
+      for (var k = parts.length; k >= 1; k--) {
+        var name = parts.slice(0, k).join('_');
+        if (m[name + '_matches'] === undefined) m[name + '_matches'] = n;
+        if (m['grammar_' + name + '_matches'] === undefined) m['grammar_' + name + '_matches'] = n;
       }
     });
     m.present_simple_matches = m.present_simple_matches || countAny(t, ['i ', 'you ', 'we ', 'they ', 'he ', 'she ', 'do ', 'does ', 'don\'t ', 'doesn\'t ']);
