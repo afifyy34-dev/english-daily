@@ -109,7 +109,12 @@
   // ---------- metrics ----------
   function sameAnswer(given, expected) {
     if (given == null || expected == null) return false;
-    return stripEnd(norm(given)).replace(/\s+/g, ' ') === stripEnd(norm(expected)).replace(/\s+/g, ' ');
+    var list = Array.isArray(expected) ? expected : [expected];
+    var g = stripEnd(norm(given)).replace(/\s+/g, ' ');
+    for (var i = 0; i < list.length; i++) {
+      if (g === stripEnd(norm(list[i])).replace(/\s+/g, ' ')) return true;
+    }
+    return false;
   }
   function mcMetrics(answers, key, total) {
     var correct = 0, wrong = [];
