@@ -57,12 +57,23 @@
   function passMark(n) { return Math.ceil(lessonMax(n) * PASS_PCT / 100); }
   function passed(n) { if (window.UNITS && UNITS.isUnit(n)) return UNITS.passed(n); return lessonXp(n) >= passMark(n); }
   var EXAM_XP = 5;              // XP per exam question
-  var EXAMS = [
-    { id: 'e1', units: [1, 2], title: 'Cumulative exam 1', covers: 'Unit 1 Introducing Yourself and Unit 2 Daily Routines & Time' },
-    { id: 'e2', units: [3, 4], title: 'Cumulative exam 2', covers: 'Unit 3 People & Workplace and Unit 4 Family & Home' },
-    { id: 'e3', units: [5], title: 'Final exam', covers: 'Career Management' }
-  ];
-  function examById(id) { for (var i = 0; i < EXAMS.length; i++) if (EXAMS[i].id === id) return EXAMS[i]; return null; }
+  var UNITS_PER_EXAM = 4;   // one cumulative exam per four units, built from the units that exist
+  function exams() {
+    var n = (window.UNITS && UNITS.count) ? UNITS.count() : 0;
+    var chapters = Math.ceil(n / UNITS_PER_EXAM), list = [];
+    for (var c = 1; c <= chapters; c++) {
+      var us = [], u;
+      for (u = (c - 1) * UNITS_PER_EXAM + 1; u <= Math.min(c * UNITS_PER_EXAM, n); u++) us.push(u);
+      var first = us[0], last = us[us.length - 1];
+      list.push({
+        id: 'e' + c, chapter: c, units: us,
+        title: (c === chapters ? 'Final exam' : 'Cumulative exam ' + c),
+        covers: (last > first ? 'Units ' + first + ' to ' + last : 'Unit ' + first)
+      });
+    }
+    return list;
+  }
+  function examById(id) { var l = exams(); for (var i = 0; i < l.length; i++) if (l[i].id === id) return l[i]; return null; }
   function examState(id) { return S.exams[id] || null; }
   function examPassed(id) { var e = examState(id); return !!(e && e.passed); }
   function unitMaxXp(units) {
@@ -81,9 +92,9 @@
     return Math.round(unitMaxXp(prev) * 0.6);
   }
   function examGateFor(unit) {         // the exam that must be passed to enter this unit
-    if (unit === 3) return 'e1';
-    if (unit === 5) return 'e2';
-    return null;
+    if (!(window.UNITS && UNITS.isUnit(unit))) return null;
+    var ch = Math.ceil(unit / UNITS_PER_EXAM);
+    return ch > 1 ? 'e' + (ch - 1) : null;
   }
   function isAdmin() { return !!(window.IS_ADMIN); }
   function unlocked(n) {
@@ -188,7 +199,8 @@
     var qn = examQuestions(ex).length;
     h += '<p class="sub">Covers ' + esc(ex.covers) + ' · ' + qn + ' questions · ' + (qn * EXAM_XP) + ' XP · pass mark ' + EXAM_PASS_PCT + '%</p>';
     if (st) h += '<p class="msg ' + (st.passed ? 'ok' : '') + '">Last attempt: ' + st.score + ' of ' + st.total + ' (' + Math.round(st.score * 100 / st.total) + '%)</p>';
-    h += '<div class="card"><p class="muted" style="margin:0">Answer all ' + qn + ' questions. You need 70% to pass. Passing opens the next unit and adds the XP to your total.</p></div>';
+    var isLast = ex.chapter === exams().length;
+    h += '<div class="card"><p class="muted" style="margin:0">Answer all ' + qn + ' questions. You need 70% to pass. ' + (isLast ? 'Passing adds the XP to your total.' : 'Passing opens the next unit and adds the XP to your total.') + '</p></div>';
     h += '<button class="btn" data-exstart="' + id + '">' + (st ? 'Take it again' : 'Start the exam') + '</button>';
     return h;
   }
@@ -227,7 +239,8 @@
     var h = '<button class="back" data-go="home">‹ Journey</button>';
     h += '<h1 class="pt">' + esc(examById(id).title) + '</h1>';
     h += '<div class="qbox"><div class="score" dir="ltr">' + correct + ' / ' + total + '</div><p class="sub">' + pct + '%</p>';
-    h += '<p class="msg ' + (ok ? 'ok' : '') + '">' + (ok ? 'Passed. The next unit is open.' : 'Not yet. You need ' + EXAM_PASS_PCT + '%. Read the words of both units again, then try once more.') + '</p></div>';
+    var lastEx = (function () { var ex = examById(id); return ex && ex.chapter === exams().length; })();
+    h += '<p class="msg ' + (ok ? 'ok' : '') + '">' + (ok ? (lastEx ? 'Passed. That is the last exam in the course.' : 'Passed. The next unit is open.') : 'Not yet. You need ' + EXAM_PASS_PCT + '%. Read the words of the units again, then try once more.') + '</p></div>';
     if (ok) h += '<div class="card"><b>Unit complete.</b><p class="muted" style="margin:6px 0 0">You finished ' + esc(examById(id).covers) + '. That is real progress, and it came from showing up on the days you did not feel like it. Keep the streak, and start the next unit while this one is still fresh.</p></div>';
     h += '<button class="btn" data-go="home">Back to the journey</button>';
     return h;
@@ -265,9 +278,9 @@
       (u.grammar || []).forEach(function (sec) { gq = gq.concat(sec.exercises || []); });
       (u.reading || []).forEach(function (sec) { rq = rq.concat(sec.questions || []); });
       (u.listening || []).forEach(function (sec) { lq = lq.concat(sec.questions || []); });
-      take(gq, 5, 'grammar');
-      take(rq, 3, 'reading');
-      take(lq, 2, 'listening');
+      take(gq, 3, 'grammar');     // five questions per unit, four units to an exam
+      take(rq, 1, 'reading');
+      take(lq, 1, 'listening');
       out = out.concat(picked);
     });
     return shuffle(out);
@@ -281,6 +294,13 @@
   function currentLesson() {
     for (var i = 1; i <= DATA_LESSONS.length; i++) if (!passed(i)) return i;
     return DATA_LESSONS.length;
+  }
+  function examCard(ex) {
+    var st = examState(ex.id), ok = examPassed(ex.id);
+    var h = '<div class="chap" style="border-color:' + (ok ? '#2f7d6d' : 'var(--line)') + '"><div class="hd" style="background:transparent"><div class="no" style="background:' + (ok ? '#0e7c6b' : '#8a9691') + '">★</div><b>' + esc(ex.title) + '</b></div>';
+    h += '<div class="les" style="cursor:default"><span class="ttl" style="font-size:13px">' + esc(ex.covers) + '<small>' + (ok ? 'Passed ✓ · ' + st.score + '/' + st.total : st ? 'Last try ' + st.score + '/' + st.total + ' · pass mark ' + EXAM_PASS_PCT + '%' : '20 questions · ' + (20 * EXAM_XP) + ' XP · pass mark ' + EXAM_PASS_PCT + '%') + '</small></span>';
+    h += '<button class="iconbtn" data-go="exam" data-exam="' + ex.id + '">' + (ok ? 'Retake' : 'Take exam') + '</button></div></div>';
+    return h;
   }
   function viewHome() {
     var cur = currentLesson(), passedN = 0;
@@ -300,16 +320,21 @@
     var chapters = {}, order = [];
     var UN = (window.UNITS && UNITS.count) ? UNITS.count() : 0;
     if (UN) {
-      h += '<h1 class="pt" style="font-size:17px">Units</h1><p class="sub">One unit at a time. A unit opens when the one before it is complete.</p><div class="chap">';
-      for (var ui = 1; ui <= UN; ui++) {
-        var u = UNITS.get(ui), pg = UNITS.progress(ui), uok = unlocked(ui);
-        h += '<a class="les' + (uok ? '' : ' locked') + (UNITS.passed(ui) ? ' pass' : '') + '" data-go="lesson" data-n="' + ui + '">';
-        h += ring(pg.pct, uok ? pg.pct + '%' : '');
-        h += '<span class="ttl">Unit ' + ui + ': ' + esc(u.title) + '<small>' + (UNITS.passed(ui) ? 'Complete ✓' : uok ? pg.got + ' of ' + pg.total + ' parts · ' + UNITS.xp(ui) + '/' + UNITS.maxXp(ui) + ' XP' : 'Locked') + '</small></span>';
-        h += uok ? '<span class="lock">›</span>' : '<span class="lock" style="font-size:12px;color:#c3bdb1">Locked</span>';
-        h += '</a>';
-      }
-      h += '</div>';
+      h += '<h1 class="pt" style="font-size:17px">Units</h1><p class="sub">One unit at a time. A unit opens when the one before it is complete.</p>';
+      var exs = exams();
+      exs.forEach(function (ex) {
+        h += '<div class="chap">';
+        ex.units.forEach(function (ui) {
+          var u = UNITS.get(ui), pg = UNITS.progress(ui), uok = unlocked(ui);
+          h += '<a class="les' + (uok ? '' : ' locked') + (UNITS.passed(ui) ? ' pass' : '') + '" data-go="lesson" data-n="' + ui + '">';
+          h += ring(pg.pct, uok ? pg.pct + '%' : '');
+          h += '<span class="ttl">Unit ' + ui + ': ' + esc(u.title) + '<small>' + (UNITS.passed(ui) ? 'Complete ✓' : uok ? pg.got + ' of ' + pg.total + ' parts · ' + UNITS.xp(ui) + '/' + UNITS.maxXp(ui) + ' XP' : 'Locked') + '</small></span>';
+          h += uok ? '<span class="lock">›</span>' : '<span class="lock" style="font-size:12px;color:#c3bdb1">Locked</span>';
+          h += '</a>';
+        });
+        h += '</div>';
+        h += examCard(ex);
+      });
     }
     DATA_LESSONS.forEach(function (L) { if (L.n <= UN) return; if (!chapters[L.ch]) { chapters[L.ch] = []; order.push(L.ch); } chapters[L.ch].push(L); });
     order.forEach(function (c) {
@@ -325,14 +350,6 @@
         h += '</a>';
       });
       h += '</div>';
-      var ex = null;
-      EXAMS.forEach(function (e) { if (e.units[e.units.length - 1] === c) ex = e; });
-      if (ex) {
-        var st = examState(ex.id), ok = examPassed(ex.id);
-        h += '<div class="chap" style="border-color:' + (ok ? '#2f7d6d' : 'var(--line)') + '"><div class="hd" style="background:transparent"><div class="no" style="background:' + (ok ? '#0e7c6b' : '#8a9691') + '">★</div><b>' + esc(ex.title) + '</b></div>';
-        h += '<div class="les" style="cursor:default"><span class="ttl" style="font-size:13px">' + esc(ex.covers) + '<small>' + (ok ? 'Passed ✓ · ' + st.score + '/' + st.total : st ? 'Last try ' + st.score + '/' + st.total + ' · pass mark ' + EXAM_PASS_PCT + '%' : '20 questions · ' + (20 * EXAM_XP) + ' XP · pass mark ' + EXAM_PASS_PCT + '%') + '</small></span>';
-        h += '<button class="iconbtn" data-go="exam" data-exam="' + ex.id + '">' + (ok ? 'Retake' : 'Take exam') + '</button></div></div>';
-      }
     });
     return h;
   }

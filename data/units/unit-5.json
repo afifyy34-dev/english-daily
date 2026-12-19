@@ -1,0 +1,1486 @@
+{
+  "unit": 5,
+  "title": "Food & Eating Out",
+  "objectives": [
+    "Name common foods, drinks and things on a restaurant table.",
+    "Talk about countable and uncountable food nouns.",
+    "Use some and any correctly in sentences and questions.",
+    "Ask and answer questions with how much, how many, much, many and a lot of.",
+    "Use the present continuous to say what you are eating or drinking now.",
+    "Understand short restaurant conversations and find prices and orders in a dialogue.",
+    "Write a short review of a meal using food vocabulary and quantity words."
+  ],
+  "words": [
+    {
+      "word": "menu",
+      "pos": "noun",
+      "meaning_ar": "قائمة الطعام",
+      "synonym": "list of dishes",
+      "antonym": "",
+      "sentence": "Can I see the menu, please?",
+      "emoji": "📋"
+    },
+    {
+      "word": "order",
+      "pos": "verb",
+      "meaning_ar": "يطلب",
+      "synonym": "ask for",
+      "antonym": "cancel",
+      "sentence": "We are ordering now.",
+      "emoji": "📝"
+    },
+    {
+      "word": "waiter",
+      "pos": "noun",
+      "meaning_ar": "نادل",
+      "synonym": "server",
+      "antonym": "customer",
+      "sentence": "The waiter is bringing some bread.",
+      "emoji": "🧑‍🍳"
+    },
+    {
+      "word": "bill",
+      "pos": "noun",
+      "meaning_ar": "الفاتورة",
+      "synonym": "check",
+      "antonym": "",
+      "sentence": "Can we have the bill, please?",
+      "emoji": "🧾"
+    },
+    {
+      "word": "tip",
+      "pos": "noun",
+      "meaning_ar": "بقشيش",
+      "synonym": "gratuity",
+      "antonym": "",
+      "sentence": "We are leaving a tip for the waiter.",
+      "emoji": "💰"
+    },
+    {
+      "word": "dish",
+      "pos": "noun",
+      "meaning_ar": "طبق",
+      "synonym": "meal",
+      "antonym": "",
+      "sentence": "This dish has got a lot of rice.",
+      "emoji": "🍲"
+    },
+    {
+      "word": "soup",
+      "pos": "noun",
+      "meaning_ar": "شوربة",
+      "synonym": "broth",
+      "antonym": "",
+      "sentence": "There isn't any soup today.",
+      "emoji": "🍜"
+    },
+    {
+      "word": "salad",
+      "pos": "noun",
+      "meaning_ar": "سلطة",
+      "synonym": "mixed vegetables",
+      "antonym": "",
+      "sentence": "I am having a green salad.",
+      "emoji": "🥗"
+    },
+    {
+      "word": "chicken",
+      "pos": "noun",
+      "meaning_ar": "دجاج",
+      "synonym": "poultry",
+      "antonym": "",
+      "sentence": "The chicken is very fresh today.",
+      "emoji": "🍗"
+    },
+    {
+      "word": "rice",
+      "pos": "noun",
+      "meaning_ar": "أرز",
+      "synonym": "grain",
+      "antonym": "",
+      "sentence": "How much rice do you want?",
+      "emoji": "🍚"
+    },
+    {
+      "word": "bread",
+      "pos": "noun",
+      "meaning_ar": "خبز",
+      "synonym": "loaf",
+      "antonym": "",
+      "sentence": "There is some bread on the table.",
+      "emoji": "🍞"
+    },
+    {
+      "word": "cheese",
+      "pos": "noun",
+      "meaning_ar": "جبن",
+      "synonym": "dairy food",
+      "antonym": "",
+      "sentence": "I haven't got any cheese at home.",
+      "emoji": "🧀"
+    },
+    {
+      "word": "sugar",
+      "pos": "noun",
+      "meaning_ar": "سكر",
+      "synonym": "sweetener",
+      "antonym": "",
+      "sentence": "Is there any sugar in your tea?",
+      "emoji": "🍬"
+    },
+    {
+      "word": "salt",
+      "pos": "noun",
+      "meaning_ar": "ملح",
+      "synonym": "seasoning",
+      "antonym": "",
+      "sentence": "This soup needs a little salt.",
+      "emoji": "🧂"
+    },
+    {
+      "word": "hungry",
+      "pos": "adjective",
+      "meaning_ar": "جائع",
+      "synonym": "starving",
+      "antonym": "full",
+      "sentence": "I am hungry, so let's eat now.",
+      "emoji": "🤤"
+    },
+    {
+      "word": "thirsty",
+      "pos": "adjective",
+      "meaning_ar": "عطشان",
+      "synonym": "dry",
+      "antonym": "",
+      "sentence": "He is thirsty after the walk.",
+      "emoji": "🥤"
+    },
+    {
+      "word": "delicious",
+      "pos": "adjective",
+      "meaning_ar": "لذيذ",
+      "synonym": "tasty",
+      "antonym": "awful",
+      "sentence": "The fish is absolutely delicious.",
+      "emoji": "😋"
+    },
+    {
+      "word": "spicy",
+      "pos": "adjective",
+      "meaning_ar": "حار",
+      "synonym": "hot",
+      "antonym": "mild",
+      "sentence": "This dish is too spicy for me.",
+      "emoji": "🌶️"
+    },
+    {
+      "word": "sweet",
+      "pos": "adjective",
+      "meaning_ar": "حلو",
+      "synonym": "sugary",
+      "antonym": "sour",
+      "sentence": "The dessert is very sweet.",
+      "emoji": "🍯"
+    },
+    {
+      "word": "fresh",
+      "pos": "adjective",
+      "meaning_ar": "طازج",
+      "synonym": "new",
+      "antonym": "old",
+      "sentence": "The vegetables are fresh this morning.",
+      "emoji": "🥬"
+    },
+    {
+      "word": "bottle",
+      "pos": "noun",
+      "meaning_ar": "زجاجة",
+      "synonym": "flask",
+      "antonym": "",
+      "sentence": "There is a bottle of water in the bag.",
+      "emoji": "🍾"
+    },
+    {
+      "word": "glass",
+      "pos": "noun",
+      "meaning_ar": "كوب",
+      "synonym": "tumbler",
+      "antonym": "",
+      "sentence": "Can I have a glass of juice?",
+      "emoji": "🥛"
+    },
+    {
+      "word": "plate",
+      "pos": "noun",
+      "meaning_ar": "طبق",
+      "synonym": "dish",
+      "antonym": "",
+      "sentence": "The waiter is putting the plate on the table.",
+      "emoji": "🍽️"
+    },
+    {
+      "word": "fork",
+      "pos": "noun",
+      "meaning_ar": "شوكة",
+      "synonym": "eating tool",
+      "antonym": "",
+      "sentence": "I need a fork for the salad.",
+      "emoji": "🍴"
+    },
+    {
+      "word": "spoon",
+      "pos": "noun",
+      "meaning_ar": "ملعقة",
+      "synonym": "utensil",
+      "antonym": "",
+      "sentence": "There isn't a clean spoon in the drawer.",
+      "emoji": "🥄"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Some and Any with Countable and Uncountable Nouns",
+      "explanation": "Countable nouns have a plural: an egg, two eggs. Uncountable nouns have no plural and take no a or an: rice, bread, cheese, sugar. Use some in positive sentences with both kinds: There is some bread. We need some eggs. Use any in negatives and in questions: There isn't any milk. Is there any sugar? Some and any never take -s.",
+      "examples": [
+        "There is some cheese in the fridge.",
+        "We haven't got any bread.",
+        "Is there any sugar in your tea?",
+        "I need some tomatoes for the salad.",
+        "There isn't any water in the bottle."
+      ],
+      "exercises": [
+        {
+          "id": "U5-G1-E1",
+          "type": "multiple_choice",
+          "question": "There is ___ milk in the fridge.",
+          "options": [
+            "some",
+            "any",
+            "a",
+            "many"
+          ],
+          "answer": "some"
+        },
+        {
+          "id": "U5-G1-E2",
+          "type": "multiple_choice",
+          "question": "We haven't got ___ bread.",
+          "options": [
+            "some",
+            "any",
+            "a",
+            "much"
+          ],
+          "answer": "any"
+        },
+        {
+          "id": "U5-G1-E3",
+          "type": "multiple_choice",
+          "question": "Is there ___ sugar in the kitchen?",
+          "options": [
+            "some",
+            "any",
+            "many",
+            "a"
+          ],
+          "answer": "any"
+        },
+        {
+          "id": "U5-G1-E4",
+          "type": "fill_blank",
+          "question": "I need ___ eggs for the cake. (some / any)",
+          "options": [],
+          "answer": "some"
+        },
+        {
+          "id": "U5-G1-E5",
+          "type": "fill_blank",
+          "question": "There isn't ___ cheese on the table. (some / any)",
+          "options": [],
+          "answer": "any"
+        }
+      ]
+    },
+    {
+      "title": "How Much, How Many, Much, Many and a Lot of",
+      "explanation": "Use many with countable nouns and much with uncountable nouns. In positive sentences we usually say a lot of: There are a lot of eggs. There is a lot of rice. Much and many are common in negatives and questions: We haven't got much time. How many people are coming? How much water do you want? How much also asks about price: How much is the soup?",
+      "examples": [
+        "How many chairs do we need?",
+        "How much rice is there?",
+        "We haven't got much sugar.",
+        "There are a lot of people in the restaurant.",
+        "How much is the chicken?"
+      ],
+      "exercises": [
+        {
+          "id": "U5-G2-E1",
+          "type": "multiple_choice",
+          "question": "How ___ people are coming for lunch?",
+          "options": [
+            "many",
+            "much",
+            "a lot",
+            "some"
+          ],
+          "answer": "many"
+        },
+        {
+          "id": "U5-G2-E2",
+          "type": "multiple_choice",
+          "question": "How ___ rice do you want?",
+          "options": [
+            "many",
+            "much",
+            "a lot",
+            "few"
+          ],
+          "answer": "much"
+        },
+        {
+          "id": "U5-G2-E3",
+          "type": "multiple_choice",
+          "question": "We have ___ of bread, so we don't need more.",
+          "options": [
+            "a lot",
+            "many",
+            "much",
+            "any"
+          ],
+          "answer": "a lot"
+        },
+        {
+          "id": "U5-G2-E4",
+          "type": "fill_blank",
+          "question": "There isn't ___ time before the restaurant closes. (much / many)",
+          "options": [],
+          "answer": "much"
+        },
+        {
+          "id": "U5-G2-E5",
+          "type": "fill_blank",
+          "question": "How ___ cups of tea do you drink every day? (many / much)",
+          "options": [],
+          "answer": "many"
+        }
+      ]
+    },
+    {
+      "title": "Present Continuous: What Are You Having?",
+      "explanation": "Use am, is or are + verb-ing for something happening now, or for a choice you are making at this moment. At a restaurant the waiter asks: What are you having? I'm having the chicken. The negative is I'm not having any dessert. For questions, put am, is or are before the subject: Are you having the soup? Short answers are Yes, I am and No, I'm not. Use the present simple for habits and the present continuous for now.",
+      "examples": [
+        "What are you having?",
+        "I'm having the chicken with rice.",
+        "She's drinking a glass of water.",
+        "We aren't having any dessert.",
+        "Are you having the soup?"
+      ],
+      "exercises": [
+        {
+          "id": "U5-G3-E1",
+          "type": "multiple_choice",
+          "question": "What ___ you having?",
+          "options": [
+            "are",
+            "do",
+            "is",
+            "have"
+          ],
+          "answer": "are"
+        },
+        {
+          "id": "U5-G3-E2",
+          "type": "multiple_choice",
+          "question": "I ___ having the chicken with rice.",
+          "options": [
+            "am",
+            "is",
+            "are",
+            "do"
+          ],
+          "answer": "am"
+        },
+        {
+          "id": "U5-G3-E3",
+          "type": "multiple_choice",
+          "question": "She ___ drinking a glass of water.",
+          "options": [
+            "is",
+            "are",
+            "am",
+            "does"
+          ],
+          "answer": "is"
+        },
+        {
+          "id": "U5-G3-E4",
+          "type": "fill_blank",
+          "question": "We ___ having any dessert. (aren't / don't)",
+          "options": [],
+          "answer": "aren't"
+        },
+        {
+          "id": "U5-G3-E5",
+          "type": "fill_blank",
+          "question": "___ you having the soup? (Are / Do)",
+          "options": [],
+          "answer": "Are"
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "id": "U5-L1",
+      "title": "At the Restaurant",
+      "script": "Waiter: Good evening. Are you ready to order?\nHana: Yes. Can I have the chicken with rice, please?\nWaiter: Of course. Are you having any soup first?\nHana: No, thank you. But I'm having a green salad.\nWaiter: Anything to drink?\nHana: Just a bottle of water, please. How much is the chicken?\nWaiter: Ninety pounds. The salad is thirty.\nHana: Fine. Can we have the bill after the meal?\nWaiter: Certainly. I can bring it with the dessert menu.",
+      "questions": [
+        {
+          "id": "U5-L1-Q1",
+          "type": "multiple_choice",
+          "question": "What does Hana order first?",
+          "options": [
+            "The chicken with rice",
+            "The fish with salad",
+            "Only some soup",
+            "A sandwich"
+          ],
+          "answer": "The chicken with rice"
+        },
+        {
+          "id": "U5-L1-Q2",
+          "type": "multiple_choice",
+          "question": "Is she having any soup?",
+          "options": [
+            "Yes, she is",
+            "No, she isn't",
+            "Only a little",
+            "The waiter doesn't say"
+          ],
+          "answer": "No, she isn't"
+        },
+        {
+          "id": "U5-L1-Q3",
+          "type": "multiple_choice",
+          "question": "What is she having instead of soup?",
+          "options": [
+            "A green salad",
+            "Some bread",
+            "A dessert",
+            "A cup of tea"
+          ],
+          "answer": "A green salad"
+        },
+        {
+          "id": "U5-L1-Q4",
+          "type": "multiple_choice",
+          "question": "How much is the chicken?",
+          "options": [
+            "Thirty pounds",
+            "Sixty pounds",
+            "Ninety pounds",
+            "A hundred pounds"
+          ],
+          "answer": "Ninety pounds"
+        },
+        {
+          "id": "U5-L1-Q5",
+          "type": "multiple_choice",
+          "question": "What can the waiter bring with the dessert menu?",
+          "options": [
+            "The bill",
+            "A bottle of water",
+            "Some soup",
+            "A tip"
+          ],
+          "answer": "The bill"
+        }
+      ]
+    },
+    {
+      "id": "U5-L2",
+      "title": "Lunch at Work",
+      "script": "Karim: Are you hungry? It's one o'clock.\nDalia: Very. Is there any food in the kitchen?\nKarim: There is some bread and cheese, but there isn't any salad.\nDalia: Let's order something. How much is the chicken dish from the restaurant downstairs?\nKarim: Sixty pounds, and the soup is twenty.\nDalia: Can I have the soup and a glass of juice? What about you?\nKarim: I want the chicken, but it is too spicy for me.\nDalia: Then take the rice dish. It isn't spicy at all.\nKarim: Good idea. I'm calling them now.",
+      "questions": [
+        {
+          "id": "U5-L2-Q1",
+          "type": "multiple_choice",
+          "question": "What time is it?",
+          "options": [
+            "Twelve o'clock",
+            "One o'clock",
+            "Two o'clock",
+            "Half past one"
+          ],
+          "answer": "One o'clock"
+        },
+        {
+          "id": "U5-L2-Q2",
+          "type": "multiple_choice",
+          "question": "What is there in the kitchen?",
+          "options": [
+            "Some bread and cheese",
+            "Some salad and rice",
+            "Some soup",
+            "Nothing at all"
+          ],
+          "answer": "Some bread and cheese"
+        },
+        {
+          "id": "U5-L2-Q3",
+          "type": "multiple_choice",
+          "question": "How much is the soup?",
+          "options": [
+            "Twenty pounds",
+            "Sixty pounds",
+            "Ninety pounds",
+            "Thirty pounds"
+          ],
+          "answer": "Twenty pounds"
+        },
+        {
+          "id": "U5-L2-Q4",
+          "type": "multiple_choice",
+          "question": "Why doesn't Karim want the chicken?",
+          "options": [
+            "It is too expensive",
+            "It is too spicy",
+            "It is cold",
+            "There isn't any"
+          ],
+          "answer": "It is too spicy"
+        },
+        {
+          "id": "U5-L2-Q5",
+          "type": "multiple_choice",
+          "question": "What does Dalia suggest for Karim?",
+          "options": [
+            "The rice dish",
+            "The salad",
+            "A glass of juice",
+            "Some bread"
+          ],
+          "answer": "The rice dish"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "U5-R1",
+      "title": "The Small Restaurant on El Geish Street",
+      "text": "Nadia works in a small restaurant on El Geish Street in Ismailia. The restaurant has got only eight tables, but there are a lot of customers at lunchtime. The menu is short: soup, salad, chicken with rice, and one fish dish. Nadia's father cooks the chicken, and her mother makes the bread every morning, so it is always fresh. There isn't any frozen food in the kitchen. The soup changes every day, and on Friday there is a spicy fish soup that people ask for by name. Nadia takes the orders and serves the food. She says the bill is difficult, because some customers want to pay together and some want to pay separately. In the evening the restaurant closes at ten, and the family sits down and eats together. Nadia wants to open a second restaurant next year, but she hasn't got enough money yet.",
+      "questions": [
+        {
+          "id": "U5-R1-Q1",
+          "type": "multiple_choice",
+          "question": "How many tables has the restaurant got?",
+          "options": [
+            "Four",
+            "Six",
+            "Eight",
+            "Twelve"
+          ],
+          "answer": "Eight"
+        },
+        {
+          "id": "U5-R1-Q2",
+          "type": "multiple_choice",
+          "question": "Who makes the bread?",
+          "options": [
+            "Nadia",
+            "Nadia's father",
+            "Nadia's mother",
+            "The waiter"
+          ],
+          "answer": "Nadia's mother"
+        },
+        {
+          "id": "U5-R1-Q3",
+          "type": "multiple_choice",
+          "question": "What is on the menu every day?",
+          "options": [
+            "Fish soup",
+            "Chicken with rice",
+            "Pizza",
+            "Frozen food"
+          ],
+          "answer": "Chicken with rice"
+        },
+        {
+          "id": "U5-R1-Q4",
+          "type": "multiple_choice",
+          "question": "What is difficult for Nadia?",
+          "options": [
+            "Cooking the chicken",
+            "Making the bread",
+            "Taking the orders",
+            "The bill"
+          ],
+          "answer": "The bill"
+        },
+        {
+          "id": "U5-R1-Q5",
+          "type": "multiple_choice",
+          "question": "When does the restaurant close?",
+          "options": [
+            "At nine",
+            "At ten",
+            "At eleven",
+            "At midnight"
+          ],
+          "answer": "At ten"
+        },
+        {
+          "id": "U5-R1-Q6",
+          "type": "multiple_choice",
+          "question": "Why can't Nadia open a second restaurant now?",
+          "options": [
+            "She hasn't got enough money",
+            "She hasn't got time",
+            "There are no customers",
+            "She doesn't like cooking"
+          ],
+          "answer": "She hasn't got enough money"
+        }
+      ]
+    }
+  ],
+  "speaking": [
+    {
+      "id": "U5-S1",
+      "prompt": "Describe a meal you like. Say what food is in it, where you eat it, and why you like it. Use some or any at least once, and much or many at least once.",
+      "target_seconds": 60,
+      "key_phrases": [
+        "My favourite meal is",
+        "There is some",
+        "I usually eat it",
+        "It is delicious",
+        "How much",
+        "I am having"
+      ]
+    },
+    {
+      "id": "U5-S2",
+      "prompt": "Role-play ordering a meal in a restaurant. Ask to see the menu, order a main dish and a drink, ask one question about the price, and ask for the bill at the end. Be polite.",
+      "target_seconds": 50,
+      "key_phrases": [
+        "Can I see the menu",
+        "Can I have",
+        "How much is",
+        "A glass of water",
+        "Can we have the bill",
+        "Thank you"
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "U5-W1",
+      "prompt": "Write a short review of a restaurant or a cafe (90-110 words). Say where it is and what food they serve, describe two dishes with an adjective, mention the price or the bill, and give your opinion. Use some, any, much or many at least twice, and the present continuous at least once.",
+      "min_words": 90
+    }
+  ],
+  "assessment": [
+    {
+      "id": "U5-A1",
+      "type": "multiple_choice",
+      "question": "There isn't ___ salad left.",
+      "options": [
+        "some",
+        "any",
+        "many",
+        "a"
+      ],
+      "answer": "any"
+    },
+    {
+      "id": "U5-A2",
+      "type": "multiple_choice",
+      "question": "How ___ sugar do you take in your tea?",
+      "options": [
+        "many",
+        "much",
+        "a lot",
+        "some"
+      ],
+      "answer": "much"
+    },
+    {
+      "id": "U5-A3",
+      "type": "multiple_choice",
+      "question": "How ___ people are waiting for a table?",
+      "options": [
+        "much",
+        "many",
+        "a lot",
+        "any"
+      ],
+      "answer": "many"
+    },
+    {
+      "id": "U5-A4",
+      "type": "multiple_choice",
+      "question": "What ___ you having tonight?",
+      "options": [
+        "are",
+        "do",
+        "is",
+        "have"
+      ],
+      "answer": "are"
+    },
+    {
+      "id": "U5-A5",
+      "type": "multiple_choice",
+      "question": "Which sentence asks about the price of a dish?",
+      "options": [
+        "How much is the chicken?",
+        "How many chicken is it?",
+        "How much chicken are they?",
+        "How is much the chicken?"
+      ],
+      "answer": "How much is the chicken?"
+    },
+    {
+      "id": "U5-A6",
+      "type": "multiple_choice",
+      "question": "We have ___ of rice, so we don't need to buy any.",
+      "options": [
+        "a lot",
+        "much",
+        "many",
+        "any"
+      ],
+      "answer": "a lot"
+    },
+    {
+      "id": "U5-A7",
+      "type": "multiple_choice",
+      "question": "Which word means 'لذيذ'?",
+      "options": [
+        "Spicy",
+        "Fresh",
+        "Delicious",
+        "Thirsty"
+      ],
+      "answer": "Delicious"
+    },
+    {
+      "id": "U5-A8",
+      "type": "multiple_choice",
+      "question": "Which thing do you use to eat soup?",
+      "options": [
+        "A fork",
+        "A spoon",
+        "A plate",
+        "A glass"
+      ],
+      "answer": "A spoon"
+    },
+    {
+      "id": "U5-A9",
+      "type": "multiple_choice",
+      "question": "Fill in the gap: She ___ drinking a glass of water.",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "does"
+      ],
+      "answer": "is"
+    },
+    {
+      "id": "U5-A10",
+      "type": "multiple_choice",
+      "question": "Which sentence is correct in a restaurant?",
+      "options": [
+        "I want the bill now.",
+        "Can we have the bill, please?",
+        "Give me the bill.",
+        "The bill you bring me."
+      ],
+      "answer": "Can we have the bill, please?"
+    }
+  ],
+  "scoring": {
+    "normalization": {
+      "trim_whitespace": true,
+      "case_insensitive": true,
+      "collapse_internal_whitespace": true,
+      "ignore_terminal_punctuation": true
+    },
+    "listening": [
+      {
+        "recording_id": "U5-L1",
+        "question_ids": [
+          "U5-L1-Q1",
+          "U5-L1-Q2",
+          "U5-L1-Q3",
+          "U5-L1-Q4",
+          "U5-L1-Q5"
+        ],
+        "correct_answers": {
+          "U5-L1-Q1": [
+            "The chicken with rice"
+          ],
+          "U5-L1-Q2": [
+            "No, she isn't"
+          ],
+          "U5-L1-Q3": [
+            "A green salad"
+          ],
+          "U5-L1-Q4": [
+            "Ninety pounds"
+          ],
+          "U5-L1-Q5": [
+            "The bill"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "recording_id": "U5-L2",
+        "question_ids": [
+          "U5-L2-Q1",
+          "U5-L2-Q2",
+          "U5-L2-Q3",
+          "U5-L2-Q4",
+          "U5-L2-Q5"
+        ],
+        "correct_answers": {
+          "U5-L2-Q1": [
+            "One o'clock"
+          ],
+          "U5-L2-Q2": [
+            "Some bread and cheese"
+          ],
+          "U5-L2-Q3": [
+            "Twenty pounds"
+          ],
+          "U5-L2-Q4": [
+            "It is too spicy"
+          ],
+          "U5-L2-Q5": [
+            "The rice dish"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "exercise_ids": [
+          "U5-G1-E1",
+          "U5-G1-E2",
+          "U5-G1-E3",
+          "U5-G1-E4",
+          "U5-G1-E5"
+        ],
+        "correct_answers": {
+          "U5-G1-E1": [
+            "some"
+          ],
+          "U5-G1-E2": [
+            "any"
+          ],
+          "U5-G1-E3": [
+            "any"
+          ],
+          "U5-G1-E4": [
+            "some"
+          ],
+          "U5-G1-E5": [
+            "any"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U5-G2-E1",
+          "U5-G2-E2",
+          "U5-G2-E3",
+          "U5-G2-E4",
+          "U5-G2-E5"
+        ],
+        "correct_answers": {
+          "U5-G2-E1": [
+            "many"
+          ],
+          "U5-G2-E2": [
+            "much"
+          ],
+          "U5-G2-E3": [
+            "a lot"
+          ],
+          "U5-G2-E4": [
+            "much"
+          ],
+          "U5-G2-E5": [
+            "many"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U5-G3-E1",
+          "U5-G3-E2",
+          "U5-G3-E3",
+          "U5-G3-E4",
+          "U5-G3-E5"
+        ],
+        "correct_answers": {
+          "U5-G3-E1": [
+            "are"
+          ],
+          "U5-G3-E2": [
+            "am"
+          ],
+          "U5-G3-E3": [
+            "is"
+          ],
+          "U5-G3-E4": [
+            "aren't"
+          ],
+          "U5-G3-E5": [
+            "Are"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "speaking": [
+      {
+        "prompt_id": "U5-S1",
+        "required_elements": [
+          {
+            "element": "food_items",
+            "phrase_groups": [
+              [
+                "chicken",
+                "rice",
+                "bread",
+                "cheese",
+                "soup",
+                "salad",
+                "fish",
+                "eggs",
+                "meat"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "quantity_words",
+            "phrase_groups": [
+              [
+                "some",
+                "any",
+                "much",
+                "many",
+                "a lot"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "opinion",
+            "phrase_groups": [
+              [
+                "delicious",
+                "spicy",
+                "sweet",
+                "fresh",
+                "i like",
+                "i love",
+                "my favourite"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 3,
+        "minimum_intelligible_words": 45,
+        "required_phrase_groups": [
+          {
+            "group_id": "food_items",
+            "accepted_patterns": [
+              "chicken",
+              "rice",
+              "bread",
+              "cheese",
+              "soup",
+              "salad",
+              "fish",
+              "eggs",
+              "meat"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "group_id": "quantity_words",
+            "accepted_patterns": [
+              "some",
+              "any",
+              "much",
+              "many",
+              "a lot"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "group_id": "opinion",
+            "accepted_patterns": [
+              "delicious",
+              "spicy",
+              "sweet",
+              "fresh",
+              "i like",
+              "i love",
+              "my favourite"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 45 intelligible words.",
+          "Fewer than two food items are named.",
+          "Fewer than two quantity words are used.",
+          "No opinion about the food is given."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 45 AND detected_required_elements >= 3 AND food_items_matches >= 2 AND quantity_words_matches >= 2 AND opinion_matches >= 1",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Natural fluency",
+            "Whether the meal described is real"
+          ],
+          "closest_checkable_proxy": "Check the food words, the quantity words and the opinion; do not treat keyword detection as a complete speaking assessment."
+        }
+      },
+      {
+        "prompt_id": "U5-S2",
+        "required_elements": [
+          {
+            "element": "ordering",
+            "phrase_groups": [
+              [
+                "can i have",
+                "can we have",
+                "i want",
+                "i am having",
+                "i'm having"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "price_question",
+            "phrase_groups": [
+              [
+                "how much",
+                "how much is",
+                "how much are"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "politeness",
+            "phrase_groups": [
+              [
+                "please",
+                "thank you",
+                "can i see",
+                "can we have"
+              ]
+            ],
+            "minimum_matches": 2
+          }
+        ],
+        "minimum_required_elements": 3,
+        "minimum_intelligible_words": 40,
+        "required_phrase_groups": [
+          {
+            "group_id": "ordering",
+            "accepted_patterns": [
+              "can i have",
+              "can we have",
+              "i want",
+              "i am having",
+              "i'm having"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "price_question",
+            "accepted_patterns": [
+              "how much",
+              "how much is",
+              "how much are"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "politeness",
+            "accepted_patterns": [
+              "please",
+              "thank you",
+              "can i see",
+              "can we have"
+            ],
+            "minimum_matches": 2
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 40 intelligible words.",
+          "No ordering phrase is detected.",
+          "No question about the price is detected.",
+          "Fewer than two polite phrases are detected."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 40 AND detected_required_elements >= 3 AND ordering_matches >= 1 AND price_question_matches >= 1 AND politeness_matches >= 2",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Natural turn-taking",
+            "Politeness and tone"
+          ],
+          "closest_checkable_proxy": "Check the ordering, price and politeness phrases; human review is needed for conversational quality."
+        }
+      }
+    ],
+    "writing": [
+      {
+        "task_id": "U5-W1",
+        "minimum_words": 90,
+        "minimum_sentences": 8,
+        "maximum_identical_sentences": 1,
+        "required_elements": [
+          {
+            "element": "place_and_meal",
+            "phrase_groups": [
+              [
+                "restaurant",
+                "cafe",
+                "at home",
+                "they serve",
+                "i eat",
+                "we eat",
+                "the food"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "food_items",
+            "phrase_groups": [
+              [
+                "chicken",
+                "rice",
+                "bread",
+                "cheese",
+                "soup",
+                "salad",
+                "fish",
+                "dessert"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "describing_adjectives",
+            "phrase_groups": [
+              [
+                "delicious",
+                "spicy",
+                "sweet",
+                "fresh",
+                "tasty",
+                "hot",
+                "cold"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "price_or_bill",
+            "phrase_groups": [
+              [
+                "bill",
+                "price",
+                "pounds",
+                "expensive",
+                "cheap",
+                "cost"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "quantity_words",
+            "phrase_groups": [
+              [
+                "some",
+                "any",
+                "much",
+                "many",
+                "a lot"
+              ]
+            ],
+            "minimum_matches": 2
+          }
+        ],
+        "minimum_required_elements": 5,
+        "required_vocabulary": [
+          "menu",
+          "order",
+          "waiter",
+          "bill",
+          "tip",
+          "dish",
+          "dishes",
+          "soup",
+          "salad",
+          "chicken",
+          "rice",
+          "bread",
+          "cheese",
+          "delicious",
+          "spicy",
+          "fresh",
+          "tables"
+        ],
+        "minimum_required_vocabulary_count": 6,
+        "required_grammar_patterns": [
+          {
+            "pattern_id": "some_any",
+            "accepted_patterns": [
+              "some bread",
+              "some rice",
+              "some salad",
+              "some cheese",
+              "any soup",
+              "any bread",
+              "not any",
+              "some water"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "pattern_id": "much_many",
+            "accepted_patterns": [
+              "how much",
+              "how many",
+              "much rice",
+              "many people",
+              "a lot of"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "pattern_id": "present_continuous",
+            "accepted_patterns": [
+              "i am having",
+              "i'm having",
+              "we are having",
+              "she is having",
+              "they are eating"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "structure_checklist": [
+          {
+            "element": "place_and_meal",
+            "required_elements": [
+              "place_and_meal"
+            ]
+          },
+          {
+            "element": "food_items",
+            "required_elements": [
+              "food_items"
+            ]
+          },
+          {
+            "element": "describing_adjectives",
+            "required_elements": [
+              "describing_adjectives"
+            ]
+          },
+          {
+            "element": "price_or_bill",
+            "required_elements": [
+              "price_or_bill"
+            ]
+          },
+          {
+            "element": "quantity_words",
+            "required_elements": [
+              "quantity_words"
+            ]
+          }
+        ],
+        "fail_conditions": [
+          "Text is empty or contains fewer than 90 words.",
+          "Text contains fewer than 8 detectable sentences.",
+          "Fewer than five required content elements are detected.",
+          "Fewer than six distinct required vocabulary items are detected.",
+          "Two or more sentences are identical after normalization.",
+          "More than 50 percent of the text is an exact continuous copy of the task prompt."
+        ],
+        "xp_rule": {
+          "award_xp_if": "word_count >= 90 AND sentence_count >= 8 AND detected_required_elements >= 5 AND distinct_required_vocabulary_count >= 6 AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Keyword and phrase matching, sentence-boundary counting, vocabulary counting, and duplicate-text detection.",
+          "not_automatically_assessed": [
+            "Full grammatical accuracy",
+            "Natural paragraph flow",
+            "Whether the restaurant described is real"
+          ],
+          "closest_checkable_proxy": "Evaluate only the explicit checklist; do not label the whole text grammatically correct because the checklist is complete."
+        }
+      }
+    ],
+    "reading": [
+      {
+        "passage_id": "U5-R1",
+        "question_ids": [
+          "U5-R1-Q1",
+          "U5-R1-Q2",
+          "U5-R1-Q3",
+          "U5-R1-Q4",
+          "U5-R1-Q5",
+          "U5-R1-Q6"
+        ],
+        "correct_answers": {
+          "U5-R1-Q1": [
+            "Eight"
+          ],
+          "U5-R1-Q2": [
+            "Nadia's mother"
+          ],
+          "U5-R1-Q3": [
+            "Chicken with rice"
+          ],
+          "U5-R1-Q4": [
+            "The bill"
+          ],
+          "U5-R1-Q5": [
+            "At ten"
+          ],
+          "U5-R1-Q6": [
+            "She hasn't got enough money"
+          ]
+        },
+        "min_correct": 5,
+        "total_questions": 6,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 5",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "assessment": {
+      "question_ids": [
+        "U5-A1",
+        "U5-A2",
+        "U5-A3",
+        "U5-A4",
+        "U5-A5",
+        "U5-A6",
+        "U5-A7",
+        "U5-A8",
+        "U5-A9",
+        "U5-A10"
+      ],
+      "correct_answers": {
+        "U5-A1": [
+          "any"
+        ],
+        "U5-A2": [
+          "much"
+        ],
+        "U5-A3": [
+          "many"
+        ],
+        "U5-A4": [
+          "are"
+        ],
+        "U5-A5": [
+          "How much is the chicken?"
+        ],
+        "U5-A6": [
+          "a lot"
+        ],
+        "U5-A7": [
+          "Delicious"
+        ],
+        "U5-A8": [
+          "A spoon"
+        ],
+        "U5-A9": [
+          "is"
+        ],
+        "U5-A10": [
+          "Can we have the bill, please?"
+        ]
+      },
+      "min_correct": 8,
+      "total_questions": 10,
+      "xp_rule": {
+        "award_xp_if": "correct_count >= 8",
+        "xp": 30,
+        "no_xp_if_below_threshold": true
+      }
+    },
+    "unit_completion": {
+      "completion_rule": "Award unit completion only when both listening recordings, all three grammar sections, the reading passage, both speaking prompts, the writing task, and the final assessment meet their individual scoring thresholds."
+    }
+  }
+}

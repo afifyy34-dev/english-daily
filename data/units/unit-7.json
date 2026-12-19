@@ -1,0 +1,1467 @@
+{
+  "unit": 7,
+  "title": "Getting Around",
+  "objectives": [
+    "Name common means of transport and the places connected with them.",
+    "Give directions with imperatives and join two steps with then.",
+    "Give negative directions and add please to be polite.",
+    "Use the present continuous to talk about a journey happening now.",
+    "Ask for and understand simple directions to a place.",
+    "Read a short text about a daily journey and find times, fares and routes.",
+    "Write clear directions from one place to another."
+  ],
+  "words": [
+    {
+      "word": "bus",
+      "pos": "noun",
+      "meaning_ar": "أتوبيس",
+      "synonym": "coach",
+      "antonym": "",
+      "sentence": "The bus is waiting at the stop.",
+      "emoji": "🚌"
+    },
+    {
+      "word": "train",
+      "pos": "noun",
+      "meaning_ar": "قطار",
+      "synonym": "railway service",
+      "antonym": "",
+      "sentence": "The train is very quiet in the morning.",
+      "emoji": "🚆"
+    },
+    {
+      "word": "metro",
+      "pos": "noun",
+      "meaning_ar": "مترو",
+      "synonym": "underground",
+      "antonym": "",
+      "sentence": "Take the metro for two stops.",
+      "emoji": "🚇"
+    },
+    {
+      "word": "taxi",
+      "pos": "noun",
+      "meaning_ar": "تاكسي",
+      "synonym": "cab",
+      "antonym": "",
+      "sentence": "There is a taxi in front of the station.",
+      "emoji": "🚕"
+    },
+    {
+      "word": "bike",
+      "pos": "noun",
+      "meaning_ar": "دراجة",
+      "synonym": "bicycle",
+      "antonym": "",
+      "sentence": "I go to work by bike when the weather is good.",
+      "emoji": "🚲"
+    },
+    {
+      "word": "station",
+      "pos": "noun",
+      "meaning_ar": "محطة",
+      "synonym": "terminal",
+      "antonym": "",
+      "sentence": "The station is near the bridge.",
+      "emoji": "🚉"
+    },
+    {
+      "word": "ticket",
+      "pos": "noun",
+      "meaning_ar": "تذكرة",
+      "synonym": "fare card",
+      "antonym": "",
+      "sentence": "I am buying a ticket for the metro.",
+      "emoji": "🎫"
+    },
+    {
+      "word": "fare",
+      "pos": "noun",
+      "meaning_ar": "أجرة المواصلات",
+      "synonym": "travel price",
+      "antonym": "",
+      "sentence": "The fare is sixty pounds each way.",
+      "emoji": "🎟️"
+    },
+    {
+      "word": "driver",
+      "pos": "noun",
+      "meaning_ar": "سائق",
+      "synonym": "person who drives",
+      "antonym": "passenger",
+      "sentence": "The driver is stopping at the corner.",
+      "emoji": "🧑‍✈️"
+    },
+    {
+      "word": "passenger",
+      "pos": "noun",
+      "meaning_ar": "راكب",
+      "synonym": "traveller",
+      "antonym": "driver",
+      "sentence": "Every passenger needs a ticket.",
+      "emoji": "🧍"
+    },
+    {
+      "word": "platform",
+      "pos": "noun",
+      "meaning_ar": "رصيف المحطة",
+      "synonym": "train area",
+      "antonym": "",
+      "sentence": "We are waiting on platform four.",
+      "emoji": "🛤️"
+    },
+    {
+      "word": "route",
+      "pos": "noun",
+      "meaning_ar": "خط السير",
+      "synonym": "way",
+      "antonym": "",
+      "sentence": "This route is quiet in the evening.",
+      "emoji": "🛣️"
+    },
+    {
+      "word": "map",
+      "pos": "noun",
+      "meaning_ar": "خريطة",
+      "synonym": "plan of the area",
+      "antonym": "",
+      "sentence": "There is a map inside the station.",
+      "emoji": "🗺️"
+    },
+    {
+      "word": "direction",
+      "pos": "noun",
+      "meaning_ar": "اتجاه",
+      "synonym": "way to go",
+      "antonym": "",
+      "sentence": "Ask for directions at the ticket office.",
+      "emoji": "🧭"
+    },
+    {
+      "word": "corner",
+      "pos": "noun",
+      "meaning_ar": "ناصية",
+      "synonym": "turning point",
+      "antonym": "",
+      "sentence": "The pharmacy is on the corner.",
+      "emoji": "📍"
+    },
+    {
+      "word": "bridge",
+      "pos": "noun",
+      "meaning_ar": "كوبري",
+      "synonym": "crossing",
+      "antonym": "",
+      "sentence": "Don't cross the bridge; the station is before it.",
+      "emoji": "🌉"
+    },
+    {
+      "word": "traffic",
+      "pos": "noun",
+      "meaning_ar": "مرور",
+      "synonym": "cars on the road",
+      "antonym": "",
+      "sentence": "The traffic is heavy in the morning.",
+      "emoji": "🚦"
+    },
+    {
+      "word": "walk",
+      "pos": "verb",
+      "meaning_ar": "يمشي",
+      "synonym": "go on foot",
+      "antonym": "drive",
+      "sentence": "I walk to the station every day.",
+      "emoji": "🚶"
+    },
+    {
+      "word": "drive",
+      "pos": "verb",
+      "meaning_ar": "يقود",
+      "synonym": "go by car",
+      "antonym": "walk",
+      "sentence": "She doesn't drive in the city.",
+      "emoji": "🚗"
+    },
+    {
+      "word": "turn",
+      "pos": "verb",
+      "meaning_ar": "ينعطف",
+      "synonym": "change direction",
+      "antonym": "",
+      "sentence": "Turn left at the traffic lights.",
+      "emoji": "↪️"
+    },
+    {
+      "word": "cross",
+      "pos": "verb",
+      "meaning_ar": "يعبر",
+      "synonym": "go across",
+      "antonym": "",
+      "sentence": "Cross the road after the bus.",
+      "emoji": "🚸"
+    },
+    {
+      "word": "far",
+      "pos": "adjective",
+      "meaning_ar": "بعيد",
+      "synonym": "distant",
+      "antonym": "near",
+      "sentence": "The station isn't far from here.",
+      "emoji": "🔭"
+    },
+    {
+      "word": "timetable",
+      "pos": "noun",
+      "meaning_ar": "جدول المواعيد",
+      "synonym": "schedule",
+      "antonym": "",
+      "sentence": "The timetable is on the wall.",
+      "emoji": "🕒"
+    },
+    {
+      "word": "stop",
+      "pos": "noun",
+      "meaning_ar": "موقف",
+      "synonym": "bus stop",
+      "antonym": "",
+      "sentence": "The bus stop is next to the market.",
+      "emoji": "🚏"
+    },
+    {
+      "word": "travel",
+      "pos": "verb",
+      "meaning_ar": "يسافر",
+      "synonym": "journey",
+      "antonym": "stay",
+      "sentence": "They travel to Cairo by train.",
+      "emoji": "✈️"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Imperatives for Directions",
+      "explanation": "Use the base verb with no subject to give directions: Turn left. Go straight. Take the second street. Walk along this road. Join two steps with and: Go straight and turn left at the bank. Add please to be polite: Please wait here. The imperative is the same for one person or many people.",
+      "examples": [
+        "Go straight for two hundred metres.",
+        "Turn left at the traffic lights.",
+        "Take the second street on the right.",
+        "Walk along this street and cross the bridge.",
+        "Please wait at the bus stop."
+      ],
+      "exercises": [
+        {
+          "id": "U7-G1-E1",
+          "type": "multiple_choice",
+          "question": "___ left at the traffic lights.",
+          "options": [
+            "Turn",
+            "Turns",
+            "Turning",
+            "To turn"
+          ],
+          "answer": "Turn"
+        },
+        {
+          "id": "U7-G1-E2",
+          "type": "multiple_choice",
+          "question": "___ straight for two hundred metres.",
+          "options": [
+            "Go",
+            "Goes",
+            "Going",
+            "To go"
+          ],
+          "answer": "Go"
+        },
+        {
+          "id": "U7-G1-E3",
+          "type": "multiple_choice",
+          "question": "___ the second street on the right.",
+          "options": [
+            "Take",
+            "Takes",
+            "Taking",
+            "To take"
+          ],
+          "answer": "Take"
+        },
+        {
+          "id": "U7-G1-E4",
+          "type": "fill_blank",
+          "question": "___ along this street and cross the bridge. (Walk / Walks)",
+          "options": [],
+          "answer": "Walk"
+        },
+        {
+          "id": "U7-G1-E5",
+          "type": "fill_blank",
+          "question": "Please ___ at the bus stop. (wait / waiting)",
+          "options": [],
+          "answer": "wait"
+        }
+      ]
+    },
+    {
+      "title": "Negative Imperatives and Polite Directions",
+      "explanation": "The negative imperative is Don't + base verb: Don't turn right at the bridge. Don't cross the road here. Put please at the beginning or the end to be polite: Please wait at the corner. Take the first street, please. Use then to show the order of two steps: Turn left, then go straight.",
+      "examples": [
+        "Don't turn right at the bridge.",
+        "Don't cross the road here.",
+        "Please wait at the corner.",
+        "Take the first street on the left, please.",
+        "Turn left, then go straight."
+      ],
+      "exercises": [
+        {
+          "id": "U7-G2-E1",
+          "type": "multiple_choice",
+          "question": "___ cross the road here; it is dangerous.",
+          "options": [
+            "Not",
+            "No",
+            "Don't",
+            "Doesn't"
+          ],
+          "answer": "Don't"
+        },
+        {
+          "id": "U7-G2-E2",
+          "type": "multiple_choice",
+          "question": "___ turn right at the bridge.",
+          "options": [
+            "Not",
+            "Don't",
+            "No",
+            "Doesn't"
+          ],
+          "answer": "Don't"
+        },
+        {
+          "id": "U7-G2-E3",
+          "type": "multiple_choice",
+          "question": "Please ___ at the corner.",
+          "options": [
+            "wait",
+            "waits",
+            "waiting",
+            "to wait"
+          ],
+          "answer": "wait"
+        },
+        {
+          "id": "U7-G2-E4",
+          "type": "fill_blank",
+          "question": "___ take the second street; it is closed. (Don't / Not)",
+          "options": [],
+          "answer": "Don't"
+        },
+        {
+          "id": "U7-G2-E5",
+          "type": "fill_blank",
+          "question": "Turn left, ___ go straight. (then / than)",
+          "options": [],
+          "answer": "then"
+        }
+      ]
+    },
+    {
+      "title": "Present Continuous: Travelling Now",
+      "explanation": "Use am, is or are + verb-ing for a journey happening now: I'm waiting for the bus. We're taking the train to Cairo. The negative is I'm not driving today. Questions: Are you taking the metro? Short answers are Yes, I am and No, I'm not. Use the present simple for timetables and habits: The train leaves at nine.",
+      "examples": [
+        "I'm waiting for the bus.",
+        "We're taking the train to Cairo.",
+        "She isn't driving today.",
+        "Are you taking the metro?",
+        "They're crossing the bridge now."
+      ],
+      "exercises": [
+        {
+          "id": "U7-G3-E1",
+          "type": "multiple_choice",
+          "question": "I ___ for the bus at the moment.",
+          "options": [
+            "wait",
+            "am waiting",
+            "waits",
+            "waiting"
+          ],
+          "answer": "am waiting"
+        },
+        {
+          "id": "U7-G3-E2",
+          "type": "multiple_choice",
+          "question": "We ___ to Cairo by train.",
+          "options": [
+            "go",
+            "are going",
+            "goes",
+            "going"
+          ],
+          "answer": "are going"
+        },
+        {
+          "id": "U7-G3-E3",
+          "type": "multiple_choice",
+          "question": "___ you taking the metro?",
+          "options": [
+            "Do",
+            "Are",
+            "Is",
+            "Have"
+          ],
+          "answer": "Are"
+        },
+        {
+          "id": "U7-G3-E4",
+          "type": "fill_blank",
+          "question": "She isn't ___ today. (driving / drive)",
+          "options": [],
+          "answer": "driving"
+        },
+        {
+          "id": "U7-G3-E5",
+          "type": "fill_blank",
+          "question": "They ___ crossing the bridge now. (are / is)",
+          "options": [],
+          "answer": "are"
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "id": "U7-L1",
+      "title": "Asking the Way",
+      "script": "Tourist: Excuse me. Is there a metro station near here?\nYara: Yes. Go straight along this street and turn left at the traffic lights.\nTourist: Left at the traffic lights. Is it far?\nYara: No, it is about five minutes on foot. Don't cross the bridge; the station is before it.\nTourist: Thank you. And where can I buy a ticket?\nYara: There is a machine inside the station, next to the platform.\nTourist: Do I need cash?\nYara: No, you can pay by card.\nTourist: Great. Thanks a lot.",
+      "questions": [
+        {
+          "id": "U7-L1-Q1",
+          "type": "multiple_choice",
+          "question": "What is the tourist looking for?",
+          "options": [
+            "A metro station",
+            "A bus stop",
+            "A taxi",
+            "A bridge"
+          ],
+          "answer": "A metro station"
+        },
+        {
+          "id": "U7-L1-Q2",
+          "type": "multiple_choice",
+          "question": "Where does he turn left?",
+          "options": [
+            "At the bridge",
+            "At the traffic lights",
+            "At the corner",
+            "At the market"
+          ],
+          "answer": "At the traffic lights"
+        },
+        {
+          "id": "U7-L1-Q3",
+          "type": "multiple_choice",
+          "question": "How far is the station?",
+          "options": [
+            "About five minutes on foot",
+            "About fifteen minutes on foot",
+            "Two kilometres",
+            "He doesn't ask"
+          ],
+          "answer": "About five minutes on foot"
+        },
+        {
+          "id": "U7-L1-Q4",
+          "type": "multiple_choice",
+          "question": "What does Yara tell him not to cross?",
+          "options": [
+            "The road",
+            "The bridge",
+            "The platform",
+            "The street"
+          ],
+          "answer": "The bridge"
+        },
+        {
+          "id": "U7-L1-Q5",
+          "type": "multiple_choice",
+          "question": "How can he pay for the ticket?",
+          "options": [
+            "Only in cash",
+            "By card",
+            "With coins only",
+            "He can't pay"
+          ],
+          "answer": "By card"
+        }
+      ]
+    },
+    {
+      "id": "U7-L2",
+      "title": "The Train to Alexandria",
+      "script": "Omar: Are you taking the nine o'clock train to Alexandria?\nHana: Yes. I'm waiting on platform four.\nOmar: Is the train late?\nHana: No, it is on time. The timetable says nine o'clock exactly.\nOmar: Good. How much is the fare?\nHana: Eighty pounds each way. I'm buying the return ticket at the station in Alexandria.\nOmar: Are you taking a taxi from the station there?\nHana: No. My cousin is meeting me, and her flat is near the station, so we are walking.",
+      "questions": [
+        {
+          "id": "U7-L2-Q1",
+          "type": "multiple_choice",
+          "question": "Which train is Hana taking?",
+          "options": [
+            "The eight o'clock",
+            "The nine o'clock",
+            "The nine fifteen",
+            "The ten o'clock"
+          ],
+          "answer": "The nine o'clock"
+        },
+        {
+          "id": "U7-L2-Q2",
+          "type": "multiple_choice",
+          "question": "Which platform is she on?",
+          "options": [
+            "Two",
+            "Three",
+            "Four",
+            "Five"
+          ],
+          "answer": "Four"
+        },
+        {
+          "id": "U7-L2-Q3",
+          "type": "multiple_choice",
+          "question": "Is the train late?",
+          "options": [
+            "Yes, by ten minutes",
+            "No, it is on time",
+            "Yes, by an hour",
+            "She doesn't know"
+          ],
+          "answer": "No, it is on time"
+        },
+        {
+          "id": "U7-L2-Q4",
+          "type": "multiple_choice",
+          "question": "How much is the fare each way?",
+          "options": [
+            "Eighteen pounds",
+            "Fifty pounds",
+            "Eighty pounds",
+            "A hundred pounds"
+          ],
+          "answer": "Eighty pounds"
+        },
+        {
+          "id": "U7-L2-Q5",
+          "type": "multiple_choice",
+          "question": "How is she getting to her cousin's flat?",
+          "options": [
+            "By taxi",
+            "By bus",
+            "On foot",
+            "By metro"
+          ],
+          "answer": "On foot"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "U7-R1",
+      "title": "The Train to Cairo",
+      "text": "Amira works in a call centre in Cairo, but she lives in Ismailia. Every morning she walks to the station at half past six and takes the train to Cairo. The journey is about two hours. She doesn't drive, because the traffic in Cairo is very heavy and there isn't any parking near her office. The fare is sixty pounds each way, so she buys a weekly ticket, and it saves her a lot of money. At the station she waits on platform three with a book in her bag. When she arrives in Cairo, she takes the metro for two stops and then walks for ten minutes. Some of her colleagues come by bus, and a few come by car. Amira says the train journey is her favourite part of the day, because it is quiet and she can sit down and read.",
+      "questions": [
+        {
+          "id": "U7-R1-Q1",
+          "type": "multiple_choice",
+          "question": "Where does Amira live?",
+          "options": [
+            "In Cairo",
+            "In Ismailia",
+            "Near her office",
+            "In Alexandria"
+          ],
+          "answer": "In Ismailia"
+        },
+        {
+          "id": "U7-R1-Q2",
+          "type": "multiple_choice",
+          "question": "How does she get to the station?",
+          "options": [
+            "By bus",
+            "On foot",
+            "By taxi",
+            "By bike"
+          ],
+          "answer": "On foot"
+        },
+        {
+          "id": "U7-R1-Q3",
+          "type": "multiple_choice",
+          "question": "How long is the journey to Cairo?",
+          "options": [
+            "About half an hour",
+            "About one hour",
+            "About two hours",
+            "About three hours"
+          ],
+          "answer": "About two hours"
+        },
+        {
+          "id": "U7-R1-Q4",
+          "type": "multiple_choice",
+          "question": "Why doesn't she drive to work?",
+          "options": [
+            "She hasn't got a car",
+            "The traffic is heavy and there is no parking",
+            "The train is free",
+            "She doesn't like driving"
+          ],
+          "answer": "The traffic is heavy and there is no parking"
+        },
+        {
+          "id": "U7-R1-Q5",
+          "type": "multiple_choice",
+          "question": "What does she do on the train?",
+          "options": [
+            "She sleeps",
+            "She reads a book",
+            "She talks to colleagues",
+            "She works on her laptop"
+          ],
+          "answer": "She reads a book"
+        },
+        {
+          "id": "U7-R1-Q6",
+          "type": "multiple_choice",
+          "question": "How does she get from the metro to her office?",
+          "options": [
+            "She takes a taxi",
+            "She walks for ten minutes",
+            "She takes a bus",
+            "She drives"
+          ],
+          "answer": "She walks for ten minutes"
+        }
+      ]
+    }
+  ],
+  "speaking": [
+    {
+      "id": "U7-S1",
+      "prompt": "Describe your journey to work, college or the place you go to every day. Say how you travel, how long it takes, and what you do on the way. Use the present continuous at least once.",
+      "target_seconds": 60,
+      "key_phrases": [
+        "I go to",
+        "I take the",
+        "It takes about",
+        "I am waiting",
+        "The station is",
+        "On the way"
+      ]
+    },
+    {
+      "id": "U7-S2",
+      "prompt": "Role-play asking a stranger for directions to the metro station. Ask the question politely, repeat the directions you hear, and ask one more question about the ticket or the platform.",
+      "target_seconds": 50,
+      "key_phrases": [
+        "Excuse me",
+        "How can I get to",
+        "Turn left",
+        "Go straight",
+        "Where can I buy a ticket",
+        "Thank you"
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "U7-W1",
+      "prompt": "Write clear directions from your home to a place near you, such as a station, a pharmacy or a market (90-110 words). Say how to start, give at least three steps with imperatives, say how long it takes, and name one means of transport people can use. Use please once and don't once.",
+      "min_words": 90
+    }
+  ],
+  "assessment": [
+    {
+      "id": "U7-A1",
+      "type": "multiple_choice",
+      "question": "___ straight and take the first street on the left.",
+      "options": [
+        "Go",
+        "Goes",
+        "Going",
+        "To go"
+      ],
+      "answer": "Go"
+    },
+    {
+      "id": "U7-A2",
+      "type": "multiple_choice",
+      "question": "___ cross the road here; the traffic is heavy.",
+      "options": [
+        "Not",
+        "No",
+        "Don't",
+        "Doesn't"
+      ],
+      "answer": "Don't"
+    },
+    {
+      "id": "U7-A3",
+      "type": "multiple_choice",
+      "question": "Turn right, ___ walk for two minutes.",
+      "options": [
+        "than",
+        "then",
+        "that",
+        "them"
+      ],
+      "answer": "then"
+    },
+    {
+      "id": "U7-A4",
+      "type": "multiple_choice",
+      "question": "I ___ for the metro at the moment.",
+      "options": [
+        "wait",
+        "am waiting",
+        "waits",
+        "waiting"
+      ],
+      "answer": "am waiting"
+    },
+    {
+      "id": "U7-A5",
+      "type": "multiple_choice",
+      "question": "___ she taking the bus to work today?",
+      "options": [
+        "Do",
+        "Is",
+        "Are",
+        "Does"
+      ],
+      "answer": "Is"
+    },
+    {
+      "id": "U7-A6",
+      "type": "multiple_choice",
+      "question": "How much is the ___ from Ismailia to Cairo?",
+      "options": [
+        "fare",
+        "platform",
+        "route",
+        "corner"
+      ],
+      "answer": "fare"
+    },
+    {
+      "id": "U7-A7",
+      "type": "multiple_choice",
+      "question": "Which word means 'كوبري'?",
+      "options": [
+        "Bridge",
+        "Corner",
+        "Platform",
+        "Route"
+      ],
+      "answer": "Bridge"
+    },
+    {
+      "id": "U7-A8",
+      "type": "multiple_choice",
+      "question": "Where do you wait before the train comes?",
+      "options": [
+        "On the platform",
+        "In the fare",
+        "On the map",
+        "In the timetable"
+      ],
+      "answer": "On the platform"
+    },
+    {
+      "id": "U7-A9",
+      "type": "multiple_choice",
+      "question": "Fill in the gap: The station isn't ___ from here; it is five minutes on foot.",
+      "options": [
+        "far",
+        "near",
+        "next",
+        "long"
+      ],
+      "answer": "far"
+    },
+    {
+      "id": "U7-A10",
+      "type": "multiple_choice",
+      "question": "Which sentence gives a direction politely?",
+      "options": [
+        "Please take the second street.",
+        "You take second street.",
+        "Taking the second street.",
+        "The second street you take."
+      ],
+      "answer": "Please take the second street."
+    }
+  ],
+  "scoring": {
+    "normalization": {
+      "trim_whitespace": true,
+      "case_insensitive": true,
+      "collapse_internal_whitespace": true,
+      "ignore_terminal_punctuation": true
+    },
+    "listening": [
+      {
+        "recording_id": "U7-L1",
+        "question_ids": [
+          "U7-L1-Q1",
+          "U7-L1-Q2",
+          "U7-L1-Q3",
+          "U7-L1-Q4",
+          "U7-L1-Q5"
+        ],
+        "correct_answers": {
+          "U7-L1-Q1": [
+            "A metro station"
+          ],
+          "U7-L1-Q2": [
+            "At the traffic lights"
+          ],
+          "U7-L1-Q3": [
+            "About five minutes on foot"
+          ],
+          "U7-L1-Q4": [
+            "The bridge"
+          ],
+          "U7-L1-Q5": [
+            "By card"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "recording_id": "U7-L2",
+        "question_ids": [
+          "U7-L2-Q1",
+          "U7-L2-Q2",
+          "U7-L2-Q3",
+          "U7-L2-Q4",
+          "U7-L2-Q5"
+        ],
+        "correct_answers": {
+          "U7-L2-Q1": [
+            "The nine o'clock"
+          ],
+          "U7-L2-Q2": [
+            "Four"
+          ],
+          "U7-L2-Q3": [
+            "No, it is on time"
+          ],
+          "U7-L2-Q4": [
+            "Eighty pounds"
+          ],
+          "U7-L2-Q5": [
+            "On foot"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "exercise_ids": [
+          "U7-G1-E1",
+          "U7-G1-E2",
+          "U7-G1-E3",
+          "U7-G1-E4",
+          "U7-G1-E5"
+        ],
+        "correct_answers": {
+          "U7-G1-E1": [
+            "Turn"
+          ],
+          "U7-G1-E2": [
+            "Go"
+          ],
+          "U7-G1-E3": [
+            "Take"
+          ],
+          "U7-G1-E4": [
+            "Walk"
+          ],
+          "U7-G1-E5": [
+            "wait"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U7-G2-E1",
+          "U7-G2-E2",
+          "U7-G2-E3",
+          "U7-G2-E4",
+          "U7-G2-E5"
+        ],
+        "correct_answers": {
+          "U7-G2-E1": [
+            "Don't"
+          ],
+          "U7-G2-E2": [
+            "Don't"
+          ],
+          "U7-G2-E3": [
+            "wait"
+          ],
+          "U7-G2-E4": [
+            "Don't"
+          ],
+          "U7-G2-E5": [
+            "then"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U7-G3-E1",
+          "U7-G3-E2",
+          "U7-G3-E3",
+          "U7-G3-E4",
+          "U7-G3-E5"
+        ],
+        "correct_answers": {
+          "U7-G3-E1": [
+            "am waiting"
+          ],
+          "U7-G3-E2": [
+            "are going"
+          ],
+          "U7-G3-E3": [
+            "Are"
+          ],
+          "U7-G3-E4": [
+            "driving"
+          ],
+          "U7-G3-E5": [
+            "are"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "speaking": [
+      {
+        "prompt_id": "U7-S1",
+        "required_elements": [
+          {
+            "element": "transport",
+            "phrase_groups": [
+              [
+                "bus",
+                "train",
+                "metro",
+                "taxi",
+                "bike",
+                "car",
+                "walk",
+                "on foot"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "journey_details",
+            "phrase_groups": [
+              [
+                "minutes",
+                "hour",
+                "station",
+                "stop",
+                "platform",
+                "ticket",
+                "fare"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "travelling_now",
+            "phrase_groups": [
+              [
+                "i am waiting",
+                "i'm waiting",
+                "i am going",
+                "i'm going",
+                "i am taking",
+                "i'm taking",
+                "are going"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 3,
+        "minimum_intelligible_words": 45,
+        "required_phrase_groups": [
+          {
+            "group_id": "transport",
+            "accepted_patterns": [
+              "bus",
+              "train",
+              "metro",
+              "taxi",
+              "bike",
+              "car",
+              "walk",
+              "on foot"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "group_id": "journey_details",
+            "accepted_patterns": [
+              "minutes",
+              "hour",
+              "station",
+              "stop",
+              "platform",
+              "ticket",
+              "fare"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "group_id": "travelling_now",
+            "accepted_patterns": [
+              "i am waiting",
+              "i'm waiting",
+              "i am going",
+              "i'm going",
+              "i am taking",
+              "i'm taking",
+              "are going"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 45 intelligible words.",
+          "Fewer than two means of transport are named.",
+          "Fewer than two journey details are given.",
+          "No present continuous sentence is detected."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 45 AND detected_required_elements >= 3 AND transport_matches >= 2 AND journey_details_matches >= 2 AND travelling_now_matches >= 1",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Natural fluency",
+            "Whether the journey described is real"
+          ],
+          "closest_checkable_proxy": "Check the transport words, the journey details and one present continuous sentence; do not treat keyword detection as a complete speaking assessment."
+        }
+      },
+      {
+        "prompt_id": "U7-S2",
+        "required_elements": [
+          {
+            "element": "asking_directions",
+            "phrase_groups": [
+              [
+                "excuse me",
+                "how can i get",
+                "where is",
+                "is there a",
+                "how do i get"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "direction_words",
+            "phrase_groups": [
+              [
+                "turn left",
+                "turn right",
+                "go straight",
+                "take the",
+                "corner",
+                "traffic lights",
+                "bridge"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "transport_words",
+            "phrase_groups": [
+              [
+                "metro",
+                "bus",
+                "station",
+                "platform",
+                "ticket"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 3,
+        "minimum_intelligible_words": 40,
+        "required_phrase_groups": [
+          {
+            "group_id": "asking_directions",
+            "accepted_patterns": [
+              "excuse me",
+              "how can i get",
+              "where is",
+              "is there a",
+              "how do i get"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "direction_words",
+            "accepted_patterns": [
+              "turn left",
+              "turn right",
+              "go straight",
+              "take the",
+              "corner",
+              "traffic lights",
+              "bridge"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "group_id": "transport_words",
+            "accepted_patterns": [
+              "metro",
+              "bus",
+              "station",
+              "platform",
+              "ticket"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 40 intelligible words.",
+          "No polite question about the way is detected.",
+          "Fewer than two direction phrases are detected.",
+          "No transport word is detected."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 40 AND detected_required_elements >= 3 AND asking_directions_matches >= 1 AND direction_words_matches >= 2 AND transport_words_matches >= 1",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Natural turn-taking",
+            "Politeness and tone"
+          ],
+          "closest_checkable_proxy": "Check the asking phrase, the direction words and one transport word; human review is needed for conversational quality."
+        }
+      }
+    ],
+    "writing": [
+      {
+        "task_id": "U7-W1",
+        "minimum_words": 90,
+        "minimum_sentences": 8,
+        "maximum_identical_sentences": 1,
+        "required_elements": [
+          {
+            "element": "starting_point",
+            "phrase_groups": [
+              [
+                "from my home",
+                "from my flat",
+                "from the station",
+                "start at",
+                "my home",
+                "my street"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "imperative_steps",
+            "phrase_groups": [
+              [
+                "turn left",
+                "turn right",
+                "go straight",
+                "take the",
+                "cross",
+                "walk along",
+                "don't"
+              ]
+            ],
+            "minimum_matches": 3
+          },
+          {
+            "element": "time_or_distance",
+            "phrase_groups": [
+              [
+                "minutes",
+                "metres",
+                "kilometres",
+                "about",
+                "far"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "transport",
+            "phrase_groups": [
+              [
+                "bus",
+                "train",
+                "metro",
+                "taxi",
+                "bike",
+                "on foot",
+                "car"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 4,
+        "required_vocabulary": [
+          "bus",
+          "train",
+          "metro",
+          "taxi",
+          "station",
+          "ticket",
+          "platform",
+          "route",
+          "map",
+          "direction",
+          "corner",
+          "bridge",
+          "traffic",
+          "walk",
+          "timetable"
+        ],
+        "minimum_required_vocabulary_count": 6,
+        "required_grammar_patterns": [
+          {
+            "pattern_id": "imperative",
+            "accepted_patterns": [
+              "turn left",
+              "turn right",
+              "go straight",
+              "take the first",
+              "take the second",
+              "cross the",
+              "walk along"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "pattern_id": "polite_please",
+            "accepted_patterns": [
+              "please",
+              "thank you"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "pattern_id": "negative_imperative",
+            "accepted_patterns": [
+              "don't",
+              "do not"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "structure_checklist": [
+          {
+            "element": "starting_point",
+            "required_elements": [
+              "starting_point"
+            ]
+          },
+          {
+            "element": "imperative_steps",
+            "required_elements": [
+              "imperative_steps"
+            ]
+          },
+          {
+            "element": "time_or_distance",
+            "required_elements": [
+              "time_or_distance"
+            ]
+          },
+          {
+            "element": "transport",
+            "required_elements": [
+              "transport"
+            ]
+          }
+        ],
+        "fail_conditions": [
+          "Text is empty or contains fewer than 90 words.",
+          "Text contains fewer than 8 detectable sentences.",
+          "Fewer than four required content elements are detected.",
+          "Fewer than six distinct required vocabulary items are detected.",
+          "Two or more sentences are identical after normalization.",
+          "More than 50 percent of the text is an exact continuous copy of the task prompt."
+        ],
+        "xp_rule": {
+          "award_xp_if": "word_count >= 90 AND sentence_count >= 8 AND detected_required_elements >= 4 AND distinct_required_vocabulary_count >= 6 AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Keyword and phrase matching, sentence-boundary counting, vocabulary counting, and duplicate-text detection.",
+          "not_automatically_assessed": [
+            "Full grammatical accuracy",
+            "Whether the directions are correct in the real streets",
+            "Natural paragraph flow"
+          ],
+          "closest_checkable_proxy": "Evaluate only the explicit checklist; do not label the whole text grammatically correct because the checklist is complete."
+        }
+      }
+    ],
+    "reading": [
+      {
+        "passage_id": "U7-R1",
+        "question_ids": [
+          "U7-R1-Q1",
+          "U7-R1-Q2",
+          "U7-R1-Q3",
+          "U7-R1-Q4",
+          "U7-R1-Q5",
+          "U7-R1-Q6"
+        ],
+        "correct_answers": {
+          "U7-R1-Q1": [
+            "In Ismailia"
+          ],
+          "U7-R1-Q2": [
+            "On foot"
+          ],
+          "U7-R1-Q3": [
+            "About two hours"
+          ],
+          "U7-R1-Q4": [
+            "The traffic is heavy and there is no parking"
+          ],
+          "U7-R1-Q5": [
+            "She reads a book"
+          ],
+          "U7-R1-Q6": [
+            "She walks for ten minutes"
+          ]
+        },
+        "min_correct": 5,
+        "total_questions": 6,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 5",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "assessment": {
+      "question_ids": [
+        "U7-A1",
+        "U7-A2",
+        "U7-A3",
+        "U7-A4",
+        "U7-A5",
+        "U7-A6",
+        "U7-A7",
+        "U7-A8",
+        "U7-A9",
+        "U7-A10"
+      ],
+      "correct_answers": {
+        "U7-A1": [
+          "Go"
+        ],
+        "U7-A2": [
+          "Don't"
+        ],
+        "U7-A3": [
+          "then"
+        ],
+        "U7-A4": [
+          "am waiting"
+        ],
+        "U7-A5": [
+          "Is"
+        ],
+        "U7-A6": [
+          "fare"
+        ],
+        "U7-A7": [
+          "Bridge"
+        ],
+        "U7-A8": [
+          "On the platform"
+        ],
+        "U7-A9": [
+          "far"
+        ],
+        "U7-A10": [
+          "Please take the second street."
+        ]
+      },
+      "min_correct": 8,
+      "total_questions": 10,
+      "xp_rule": {
+        "award_xp_if": "correct_count >= 8",
+        "xp": 30,
+        "no_xp_if_below_threshold": true
+      }
+    },
+    "unit_completion": {
+      "completion_rule": "Award unit completion only when both listening recordings, all three grammar sections, the reading passage, both speaking prompts, the writing task, and the final assessment meet their individual scoring thresholds."
+    }
+  }
+}

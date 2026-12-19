@@ -1,0 +1,1483 @@
+{
+  "unit": 6,
+  "title": "Shopping & Money",
+  "objectives": [
+    "Name everyday things connected with shopping and money.",
+    "Ask about prices with how much is and how much are.",
+    "Say prices clearly and talk about paying in cash or by card.",
+    "Use much, many, a lot of, not much and not many about money and things.",
+    "Use the present continuous in negatives and questions.",
+    "Understand short shopping conversations and find prices and payment details.",
+    "Describe a shop or market in writing with clear prices and quantities."
+  ],
+  "words": [
+    {
+      "word": "price",
+      "pos": "noun",
+      "meaning_ar": "السعر",
+      "synonym": "cost",
+      "antonym": "",
+      "sentence": "The price is on the ticket.",
+      "emoji": "🏷️"
+    },
+    {
+      "word": "cheap",
+      "pos": "adjective",
+      "meaning_ar": "رخيص",
+      "synonym": "low-cost",
+      "antonym": "expensive",
+      "sentence": "This bag is cheap, but it is good.",
+      "emoji": "💸"
+    },
+    {
+      "word": "expensive",
+      "pos": "adjective",
+      "meaning_ar": "غالي",
+      "synonym": "costly",
+      "antonym": "cheap",
+      "sentence": "That watch is very expensive.",
+      "emoji": "💎"
+    },
+    {
+      "word": "cost",
+      "pos": "verb",
+      "meaning_ar": "يكلف",
+      "synonym": "be priced at",
+      "antonym": "",
+      "sentence": "How much does this jacket cost?",
+      "emoji": "🧮"
+    },
+    {
+      "word": "cash",
+      "pos": "noun",
+      "meaning_ar": "نقدي",
+      "synonym": "notes and coins",
+      "antonym": "card",
+      "sentence": "Can I pay in cash?",
+      "emoji": "💵"
+    },
+    {
+      "word": "card",
+      "pos": "noun",
+      "meaning_ar": "بطاقة",
+      "synonym": "bank card",
+      "antonym": "cash",
+      "sentence": "I am paying by card.",
+      "emoji": "💳"
+    },
+    {
+      "word": "change",
+      "pos": "noun",
+      "meaning_ar": "الباقي",
+      "synonym": "money back",
+      "antonym": "",
+      "sentence": "Here is your change, two pounds.",
+      "emoji": "💱"
+    },
+    {
+      "word": "receipt",
+      "pos": "noun",
+      "meaning_ar": "إيصال",
+      "synonym": "proof of purchase",
+      "antonym": "",
+      "sentence": "Keep the receipt for the refund.",
+      "emoji": "📃"
+    },
+    {
+      "word": "sale",
+      "pos": "noun",
+      "meaning_ar": "تخفيضات",
+      "synonym": "special offer",
+      "antonym": "",
+      "sentence": "The shop has a sale this week.",
+      "emoji": "🔖"
+    },
+    {
+      "word": "discount",
+      "pos": "noun",
+      "meaning_ar": "خصم",
+      "synonym": "reduction",
+      "antonym": "",
+      "sentence": "There is a discount on these shoes.",
+      "emoji": "🔻"
+    },
+    {
+      "word": "size",
+      "pos": "noun",
+      "meaning_ar": "مقاس",
+      "synonym": "measurement",
+      "antonym": "",
+      "sentence": "What size do you want?",
+      "emoji": "📏"
+    },
+    {
+      "word": "fit",
+      "pos": "verb",
+      "meaning_ar": "يناسب",
+      "synonym": "be the right size",
+      "antonym": "",
+      "sentence": "These shoes don't fit me.",
+      "emoji": "📐"
+    },
+    {
+      "word": "customer",
+      "pos": "noun",
+      "meaning_ar": "عميل",
+      "synonym": "buyer",
+      "antonym": "seller",
+      "sentence": "The customer is waiting at the till.",
+      "emoji": "🛍️"
+    },
+    {
+      "word": "cashier",
+      "pos": "noun",
+      "meaning_ar": "أمين الصندوق",
+      "synonym": "till operator",
+      "antonym": "",
+      "sentence": "The cashier is counting the money.",
+      "emoji": "🧑‍💼"
+    },
+    {
+      "word": "basket",
+      "pos": "noun",
+      "meaning_ar": "سلة",
+      "synonym": "shopping basket",
+      "antonym": "",
+      "sentence": "My basket is full of food.",
+      "emoji": "🧺"
+    },
+    {
+      "word": "bag",
+      "pos": "noun",
+      "meaning_ar": "حقيبة",
+      "synonym": "shopping bag",
+      "antonym": "",
+      "sentence": "Can I have a bag, please?",
+      "emoji": "👜"
+    },
+    {
+      "word": "queue",
+      "pos": "noun",
+      "meaning_ar": "طابور",
+      "synonym": "line",
+      "antonym": "",
+      "sentence": "There is a long queue at the till.",
+      "emoji": "🚶"
+    },
+    {
+      "word": "refund",
+      "pos": "noun",
+      "meaning_ar": "استرداد المال",
+      "synonym": "money back",
+      "antonym": "",
+      "sentence": "I want a refund for this shirt.",
+      "emoji": "↩️"
+    },
+    {
+      "word": "exchange",
+      "pos": "verb",
+      "meaning_ar": "يستبدل",
+      "synonym": "swap",
+      "antonym": "",
+      "sentence": "Can I exchange this shirt for another size?",
+      "emoji": "🔄"
+    },
+    {
+      "word": "spend",
+      "pos": "verb",
+      "meaning_ar": "ينفق",
+      "synonym": "pay out",
+      "antonym": "save",
+      "sentence": "I spend too much money on clothes.",
+      "emoji": "🛒"
+    },
+    {
+      "word": "save",
+      "pos": "verb",
+      "meaning_ar": "يوفر",
+      "synonym": "put money aside",
+      "antonym": "spend",
+      "sentence": "I save a little money every month.",
+      "emoji": "🐖"
+    },
+    {
+      "word": "borrow",
+      "pos": "verb",
+      "meaning_ar": "يستعير",
+      "synonym": "take a loan",
+      "antonym": "lend",
+      "sentence": "Can I borrow ten pounds?",
+      "emoji": "📥"
+    },
+    {
+      "word": "wallet",
+      "pos": "noun",
+      "meaning_ar": "محفظة",
+      "synonym": "purse",
+      "antonym": "",
+      "sentence": "My wallet is in my bag.",
+      "emoji": "👛"
+    },
+    {
+      "word": "coin",
+      "pos": "noun",
+      "meaning_ar": "عملة معدنية",
+      "synonym": "piece of money",
+      "antonym": "note",
+      "sentence": "There are some coins in my pocket.",
+      "emoji": "🪙"
+    },
+    {
+      "word": "market",
+      "pos": "noun",
+      "meaning_ar": "سوق",
+      "synonym": "bazaar",
+      "antonym": "",
+      "sentence": "The market is busy on Friday.",
+      "emoji": "🏪"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "How Much Is and How Much Are: Asking About Prices",
+      "explanation": "Use how much is with one thing and how much are with two or more things: How much is this shirt? How much are these shoes? Answer with It is or They are: It's two hundred pounds. They're forty pounds. You can also use how much does ... cost? with a verb: How much does this jacket cost? Prices are usually said in pounds: one hundred and sixty pounds.",
+      "examples": [
+        "How much is this shirt?",
+        "How much are these shoes?",
+        "It's two hundred pounds.",
+        "They're forty pounds.",
+        "How much does the bag cost?"
+      ],
+      "exercises": [
+        {
+          "id": "U6-G1-E1",
+          "type": "multiple_choice",
+          "question": "How much ___ this shirt?",
+          "options": [
+            "is",
+            "are",
+            "do",
+            "does"
+          ],
+          "answer": "is"
+        },
+        {
+          "id": "U6-G1-E2",
+          "type": "multiple_choice",
+          "question": "How much ___ these shoes?",
+          "options": [
+            "is",
+            "are",
+            "does",
+            "do"
+          ],
+          "answer": "are"
+        },
+        {
+          "id": "U6-G1-E3",
+          "type": "multiple_choice",
+          "question": "___ does this jacket cost?",
+          "options": [
+            "How much",
+            "How many",
+            "What much",
+            "How price"
+          ],
+          "answer": "How much"
+        },
+        {
+          "id": "U6-G1-E4",
+          "type": "fill_blank",
+          "question": "How much ___ the bags? (is / are)",
+          "options": [],
+          "answer": "are"
+        },
+        {
+          "id": "U6-G1-E5",
+          "type": "fill_blank",
+          "question": "It ___ a hundred and sixty pounds. (is / are)",
+          "options": [],
+          "answer": "is"
+        }
+      ]
+    },
+    {
+      "title": "Present Continuous: Negative and Questions",
+      "explanation": "The negative of the present continuous is am not, is not or are not + verb-ing: I'm not buying anything today. She isn't working this morning. To make a question, put am, is or are before the subject: Are you looking for something? Is the cashier counting the money? Short answers are Yes, I am and No, she isn't. Use the present continuous for something happening now, and the present simple for habits.",
+      "examples": [
+        "I'm not buying anything today.",
+        "She isn't working this morning.",
+        "Are you looking for something?",
+        "Is the cashier counting the money?",
+        "They aren't waiting in the queue."
+      ],
+      "exercises": [
+        {
+          "id": "U6-G2-E1",
+          "type": "multiple_choice",
+          "question": "I ___ buying anything today.",
+          "options": [
+            "am not",
+            "is not",
+            "are not",
+            "don't"
+          ],
+          "answer": "am not"
+        },
+        {
+          "id": "U6-G2-E2",
+          "type": "multiple_choice",
+          "question": "She ___ working this morning.",
+          "options": [
+            "isn't",
+            "aren't",
+            "amn't",
+            "doesn't"
+          ],
+          "answer": "isn't"
+        },
+        {
+          "id": "U6-G2-E3",
+          "type": "multiple_choice",
+          "question": "___ you looking for something?",
+          "options": [
+            "Are",
+            "Do",
+            "Is",
+            "Have"
+          ],
+          "answer": "Are"
+        },
+        {
+          "id": "U6-G2-E4",
+          "type": "fill_blank",
+          "question": "They ___ waiting in the queue. (aren't / don't)",
+          "options": [],
+          "answer": "aren't"
+        },
+        {
+          "id": "U6-G2-E5",
+          "type": "fill_blank",
+          "question": "___ the cashier counting the money? (Is / Does)",
+          "options": [],
+          "answer": "Is"
+        }
+      ]
+    },
+    {
+      "title": "A Lot of, Not Much, Not Many",
+      "explanation": "Use a lot of with countable and uncountable nouns in positive sentences: There are a lot of shops in this street. She spends a lot of money. Use not much with uncountable nouns and not many with countable nouns: I haven't got much money. There aren't many customers today. Much and many without not are usual in questions: How much is it? How many do you want?",
+      "examples": [
+        "There are a lot of shops in this street.",
+        "I haven't got much money this week.",
+        "There aren't many customers today.",
+        "She spends a lot of money on clothes.",
+        "How many do you want?"
+      ],
+      "exercises": [
+        {
+          "id": "U6-G3-E1",
+          "type": "multiple_choice",
+          "question": "There are ___ of shops in this street.",
+          "options": [
+            "a lot",
+            "much",
+            "many",
+            "any"
+          ],
+          "answer": "a lot"
+        },
+        {
+          "id": "U6-G3-E2",
+          "type": "multiple_choice",
+          "question": "I haven't got ___ money this week.",
+          "options": [
+            "much",
+            "many",
+            "a lot",
+            "some"
+          ],
+          "answer": "much"
+        },
+        {
+          "id": "U6-G3-E3",
+          "type": "multiple_choice",
+          "question": "There aren't ___ customers today.",
+          "options": [
+            "much",
+            "many",
+            "a lot",
+            "any"
+          ],
+          "answer": "many"
+        },
+        {
+          "id": "U6-G3-E4",
+          "type": "fill_blank",
+          "question": "She spends ___ of money on clothes. (a lot / many)",
+          "options": [],
+          "answer": "a lot"
+        },
+        {
+          "id": "U6-G3-E5",
+          "type": "fill_blank",
+          "question": "There aren't ___ shops open on Friday. (many / much)",
+          "options": [],
+          "answer": "many"
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "id": "U6-L1",
+      "title": "At the Clothes Shop",
+      "script": "Assistant: Good morning. Are you looking for something?\nSami: Yes. Have you got any blue shirts?\nAssistant: We have got some blue ones, but not many. What size are you?\nSami: Medium. How much is this one?\nAssistant: Two hundred pounds. There is a discount this week, so it is one hundred and sixty.\nSami: Good. Can I pay by card?\nAssistant: Of course. The cashier is at the till near the door.\nSami: Thank you. Can I have a bag, please?\nAssistant: Yes, here you are. Keep the receipt for a refund.",
+      "questions": [
+        {
+          "id": "U6-L1-Q1",
+          "type": "multiple_choice",
+          "question": "What is Sami looking for?",
+          "options": [
+            "A blue shirt",
+            "A black jacket",
+            "A pair of shoes",
+            "A bag"
+          ],
+          "answer": "A blue shirt"
+        },
+        {
+          "id": "U6-L1-Q2",
+          "type": "multiple_choice",
+          "question": "What size is he?",
+          "options": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra large"
+          ],
+          "answer": "Medium"
+        },
+        {
+          "id": "U6-L1-Q3",
+          "type": "multiple_choice",
+          "question": "How much is the shirt this week?",
+          "options": [
+            "One hundred pounds",
+            "One hundred and sixty pounds",
+            "Two hundred pounds",
+            "Two hundred and sixty pounds"
+          ],
+          "answer": "One hundred and sixty pounds"
+        },
+        {
+          "id": "U6-L1-Q4",
+          "type": "multiple_choice",
+          "question": "How is he paying?",
+          "options": [
+            "In cash",
+            "By card",
+            "With coins",
+            "He isn't paying"
+          ],
+          "answer": "By card"
+        },
+        {
+          "id": "U6-L1-Q5",
+          "type": "multiple_choice",
+          "question": "Why does he keep the receipt?",
+          "options": [
+            "For a refund",
+            "For his friend",
+            "For the bag",
+            "For the discount"
+          ],
+          "answer": "For a refund"
+        }
+      ]
+    },
+    {
+      "id": "U6-L2",
+      "title": "At the Market",
+      "script": "Mona: How much are these tomatoes?\nSeller: Ten pounds a kilo. They are very fresh this morning.\nMona: I need some for the salad. And have you got any small cucumbers?\nSeller: We haven't got any cucumbers today, but there are a lot of peppers.\nMona: Fine. I'm taking two kilos of tomatoes and some peppers.\nSeller: Anything else?\nMona: How much is that cheese?\nSeller: Eighty pounds. It is expensive, but it is delicious.\nMona: I'm not buying any cheese today. Here is the money.\nSeller: Thank you. Here is your change.",
+      "questions": [
+        {
+          "id": "U6-L2-Q1",
+          "type": "multiple_choice",
+          "question": "How much are the tomatoes?",
+          "options": [
+            "Five pounds a kilo",
+            "Ten pounds a kilo",
+            "Fifteen pounds a kilo",
+            "Eighty pounds a kilo"
+          ],
+          "answer": "Ten pounds a kilo"
+        },
+        {
+          "id": "U6-L2-Q2",
+          "type": "multiple_choice",
+          "question": "What does Mona need the tomatoes for?",
+          "options": [
+            "A salad",
+            "A soup",
+            "A sandwich",
+            "A cake"
+          ],
+          "answer": "A salad"
+        },
+        {
+          "id": "U6-L2-Q3",
+          "type": "multiple_choice",
+          "question": "What haven't they got today?",
+          "options": [
+            "Tomatoes",
+            "Cucumbers",
+            "Peppers",
+            "Cheese"
+          ],
+          "answer": "Cucumbers"
+        },
+        {
+          "id": "U6-L2-Q4",
+          "type": "multiple_choice",
+          "question": "How much is the cheese?",
+          "options": [
+            "Ten pounds",
+            "Sixty pounds",
+            "Eighty pounds",
+            "A hundred pounds"
+          ],
+          "answer": "Eighty pounds"
+        },
+        {
+          "id": "U6-L2-Q5",
+          "type": "multiple_choice",
+          "question": "What is Mona not buying?",
+          "options": [
+            "Tomatoes",
+            "Peppers",
+            "Cheese",
+            "Nothing"
+          ],
+          "answer": "Cheese"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "U6-R1",
+      "title": "The Friday Market",
+      "text": "The Friday market in Ismailia opens early and closes at two o'clock. There are a lot of stalls, and some of them sell only vegetables and fruit. Umm Ahmed has a small stall near the entrance. She sells tomatoes, peppers, cucumbers and sometimes cheese from her village. Her prices are good, so there is always a queue at her stall in the morning. She doesn't take cards; her customers pay in cash, and she keeps the coins in a small bag under the table. She says she isn't working for money only: she likes talking to people, and many of her customers are her neighbours. At the end of the day she counts her money, writes the numbers in a small book, and buys some bread and fish for the family. Her son wants her to open a shop, but she says the market is her home.",
+      "questions": [
+        {
+          "id": "U6-R1-Q1",
+          "type": "multiple_choice",
+          "question": "When does the market close?",
+          "options": [
+            "At twelve",
+            "At one",
+            "At two",
+            "At four"
+          ],
+          "answer": "At two"
+        },
+        {
+          "id": "U6-R1-Q2",
+          "type": "multiple_choice",
+          "question": "What does Umm Ahmed sell?",
+          "options": [
+            "Only cheese",
+            "Vegetables and sometimes cheese",
+            "Clothes",
+            "Bread and fish"
+          ],
+          "answer": "Vegetables and sometimes cheese"
+        },
+        {
+          "id": "U6-R1-Q3",
+          "type": "multiple_choice",
+          "question": "Why is there always a queue at her stall?",
+          "options": [
+            "Her prices are good",
+            "She gives free bags",
+            "Her stall is near the door",
+            "She sells cheese only"
+          ],
+          "answer": "Her prices are good"
+        },
+        {
+          "id": "U6-R1-Q4",
+          "type": "multiple_choice",
+          "question": "How do her customers pay?",
+          "options": [
+            "By card",
+            "In cash",
+            "With a receipt",
+            "They don't pay"
+          ],
+          "answer": "In cash"
+        },
+        {
+          "id": "U6-R1-Q5",
+          "type": "multiple_choice",
+          "question": "What does she buy for the family at the end of the day?",
+          "options": [
+            "Bread and fish",
+            "Cheese and rice",
+            "Fruit and milk",
+            "Nothing"
+          ],
+          "answer": "Bread and fish"
+        },
+        {
+          "id": "U6-R1-Q6",
+          "type": "multiple_choice",
+          "question": "Why doesn't she want to open a shop?",
+          "options": [
+            "She hasn't got money",
+            "She says the market is her home",
+            "She is too old",
+            "Her son doesn't want it"
+          ],
+          "answer": "She says the market is her home"
+        }
+      ]
+    }
+  ],
+  "speaking": [
+    {
+      "id": "U6-S1",
+      "prompt": "Describe a shop or a market you know. Say where it is, what it sells, and how the prices are. Use some or any at least once, and much or many at least once.",
+      "target_seconds": 60,
+      "key_phrases": [
+        "There is a shop",
+        "It sells",
+        "The prices are",
+        "I am paying",
+        "Some of them",
+        "Many people"
+      ]
+    },
+    {
+      "id": "U6-S2",
+      "prompt": "Role-play buying something in a shop. Ask about the item and your size, ask the price, choose how to pay, and ask for a receipt. Be polite.",
+      "target_seconds": 50,
+      "key_phrases": [
+        "Have you got",
+        "How much is",
+        "I am paying by card",
+        "Can I have a bag",
+        "Here is the money",
+        "Thank you"
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "U6-W1",
+      "prompt": "Write a short description of a shop or market you know (90-110 words). Say where it is and what it sells, describe two things you can buy there and their prices, explain how people pay, and give your opinion. Use some, any, much or many at least twice, and the present continuous at least once.",
+      "min_words": 90
+    }
+  ],
+  "assessment": [
+    {
+      "id": "U6-A1",
+      "type": "multiple_choice",
+      "question": "Have you got ___ bags of sugar?",
+      "options": [
+        "some",
+        "any",
+        "a",
+        "much"
+      ],
+      "answer": "any"
+    },
+    {
+      "id": "U6-A2",
+      "type": "multiple_choice",
+      "question": "There are ___ nice shoes in that shop.",
+      "options": [
+        "some",
+        "any",
+        "much",
+        "a"
+      ],
+      "answer": "some"
+    },
+    {
+      "id": "U6-A3",
+      "type": "multiple_choice",
+      "question": "I haven't got ___ money for the bus.",
+      "options": [
+        "much",
+        "many",
+        "a lot",
+        "some"
+      ],
+      "answer": "much"
+    },
+    {
+      "id": "U6-A4",
+      "type": "multiple_choice",
+      "question": "There aren't ___ people in the market today.",
+      "options": [
+        "much",
+        "many",
+        "a lot",
+        "some"
+      ],
+      "answer": "many"
+    },
+    {
+      "id": "U6-A5",
+      "type": "multiple_choice",
+      "question": "Complete the question: ___ the cashier counting the money?",
+      "options": [
+        "Is",
+        "Does",
+        "Are",
+        "Has"
+      ],
+      "answer": "Is"
+    },
+    {
+      "id": "U6-A6",
+      "type": "multiple_choice",
+      "question": "I ___ buying anything today, thank you.",
+      "options": [
+        "am not",
+        "isn't",
+        "aren't",
+        "doesn't"
+      ],
+      "answer": "am not"
+    },
+    {
+      "id": "U6-A7",
+      "type": "multiple_choice",
+      "question": "Which word means 'إيصال'?",
+      "options": [
+        "Receipt",
+        "Refund",
+        "Discount",
+        "Basket"
+      ],
+      "answer": "Receipt"
+    },
+    {
+      "id": "U6-A8",
+      "type": "multiple_choice",
+      "question": "Which place do people usually go to buy food every day?",
+      "options": [
+        "A market",
+        "A wallet",
+        "A receipt",
+        "A queue"
+      ],
+      "answer": "A market"
+    },
+    {
+      "id": "U6-A9",
+      "type": "multiple_choice",
+      "question": "Fill in the gap: These shoes don't ___ me; they are too small.",
+      "options": [
+        "fit",
+        "cost",
+        "spend",
+        "save"
+      ],
+      "answer": "fit"
+    },
+    {
+      "id": "U6-A10",
+      "type": "multiple_choice",
+      "question": "Which question asks the price politely?",
+      "options": [
+        "How much is this bag?",
+        "How many this bag?",
+        "How much this bag are?",
+        "How is much the bag?"
+      ],
+      "answer": "How much is this bag?"
+    }
+  ],
+  "scoring": {
+    "normalization": {
+      "trim_whitespace": true,
+      "case_insensitive": true,
+      "collapse_internal_whitespace": true,
+      "ignore_terminal_punctuation": true
+    },
+    "listening": [
+      {
+        "recording_id": "U6-L1",
+        "question_ids": [
+          "U6-L1-Q1",
+          "U6-L1-Q2",
+          "U6-L1-Q3",
+          "U6-L1-Q4",
+          "U6-L1-Q5"
+        ],
+        "correct_answers": {
+          "U6-L1-Q1": [
+            "A blue shirt"
+          ],
+          "U6-L1-Q2": [
+            "Medium"
+          ],
+          "U6-L1-Q3": [
+            "One hundred and sixty pounds"
+          ],
+          "U6-L1-Q4": [
+            "By card"
+          ],
+          "U6-L1-Q5": [
+            "For a refund"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "recording_id": "U6-L2",
+        "question_ids": [
+          "U6-L2-Q1",
+          "U6-L2-Q2",
+          "U6-L2-Q3",
+          "U6-L2-Q4",
+          "U6-L2-Q5"
+        ],
+        "correct_answers": {
+          "U6-L2-Q1": [
+            "Ten pounds a kilo"
+          ],
+          "U6-L2-Q2": [
+            "A salad"
+          ],
+          "U6-L2-Q3": [
+            "Cucumbers"
+          ],
+          "U6-L2-Q4": [
+            "Eighty pounds"
+          ],
+          "U6-L2-Q5": [
+            "Cheese"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "exercise_ids": [
+          "U6-G1-E1",
+          "U6-G1-E2",
+          "U6-G1-E3",
+          "U6-G1-E4",
+          "U6-G1-E5"
+        ],
+        "correct_answers": {
+          "U6-G1-E1": [
+            "is"
+          ],
+          "U6-G1-E2": [
+            "are"
+          ],
+          "U6-G1-E3": [
+            "How much"
+          ],
+          "U6-G1-E4": [
+            "are"
+          ],
+          "U6-G1-E5": [
+            "is"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U6-G2-E1",
+          "U6-G2-E2",
+          "U6-G2-E3",
+          "U6-G2-E4",
+          "U6-G2-E5"
+        ],
+        "correct_answers": {
+          "U6-G2-E1": [
+            "am not"
+          ],
+          "U6-G2-E2": [
+            "isn't"
+          ],
+          "U6-G2-E3": [
+            "Are"
+          ],
+          "U6-G2-E4": [
+            "aren't"
+          ],
+          "U6-G2-E5": [
+            "Is"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U6-G3-E1",
+          "U6-G3-E2",
+          "U6-G3-E3",
+          "U6-G3-E4",
+          "U6-G3-E5"
+        ],
+        "correct_answers": {
+          "U6-G3-E1": [
+            "a lot"
+          ],
+          "U6-G3-E2": [
+            "much"
+          ],
+          "U6-G3-E3": [
+            "many"
+          ],
+          "U6-G3-E4": [
+            "a lot"
+          ],
+          "U6-G3-E5": [
+            "many"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "speaking": [
+      {
+        "prompt_id": "U6-S1",
+        "required_elements": [
+          {
+            "element": "shop_or_market",
+            "phrase_groups": [
+              [
+                "shop",
+                "market",
+                "supermarket",
+                "mall",
+                "stall"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "money_words",
+            "phrase_groups": [
+              [
+                "price",
+                "prices",
+                "cheap",
+                "expensive",
+                "cash",
+                "card",
+                "discount",
+                "cost"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "quantity_words",
+            "phrase_groups": [
+              [
+                "some",
+                "any",
+                "much",
+                "many",
+                "a lot"
+              ]
+            ],
+            "minimum_matches": 2
+          }
+        ],
+        "minimum_required_elements": 3,
+        "minimum_intelligible_words": 45,
+        "required_phrase_groups": [
+          {
+            "group_id": "shop_or_market",
+            "accepted_patterns": [
+              "shop",
+              "market",
+              "supermarket",
+              "mall",
+              "stall"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "money_words",
+            "accepted_patterns": [
+              "price",
+              "prices",
+              "cheap",
+              "expensive",
+              "cash",
+              "card",
+              "discount",
+              "cost"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "group_id": "quantity_words",
+            "accepted_patterns": [
+              "some",
+              "any",
+              "much",
+              "many",
+              "a lot"
+            ],
+            "minimum_matches": 2
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 45 intelligible words.",
+          "No shop or market is named.",
+          "Fewer than two money words are used.",
+          "Fewer than two quantity words are used."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 45 AND detected_required_elements >= 3 AND shop_or_market_matches >= 1 AND money_words_matches >= 2 AND quantity_words_matches >= 2",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Natural fluency",
+            "Whether the shop described is real"
+          ],
+          "closest_checkable_proxy": "Check the place, the money words and the quantity words; do not treat keyword detection as a complete speaking assessment."
+        }
+      },
+      {
+        "prompt_id": "U6-S2",
+        "required_elements": [
+          {
+            "element": "asking",
+            "phrase_groups": [
+              [
+                "have you got",
+                "do you have",
+                "how much",
+                "what size"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "paying",
+            "phrase_groups": [
+              [
+                "pay by card",
+                "pay in cash",
+                "i am paying",
+                "i'm paying",
+                "here is the money",
+                "can i pay"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "politeness",
+            "phrase_groups": [
+              [
+                "please",
+                "thank you",
+                "excuse me"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 3,
+        "minimum_intelligible_words": 40,
+        "required_phrase_groups": [
+          {
+            "group_id": "asking",
+            "accepted_patterns": [
+              "have you got",
+              "do you have",
+              "how much",
+              "what size"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "group_id": "paying",
+            "accepted_patterns": [
+              "pay by card",
+              "pay in cash",
+              "i am paying",
+              "i'm paying",
+              "here is the money",
+              "can i pay"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "politeness",
+            "accepted_patterns": [
+              "please",
+              "thank you",
+              "excuse me"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 40 intelligible words.",
+          "Fewer than two questions about the item or the price are detected.",
+          "No payment phrase is detected.",
+          "No polite phrase is detected."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 40 AND detected_required_elements >= 3 AND asking_matches >= 2 AND paying_matches >= 1 AND politeness_matches >= 1",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Natural turn-taking",
+            "Politeness and tone"
+          ],
+          "closest_checkable_proxy": "Check the asking, payment and politeness phrases; human review is needed for conversational quality."
+        }
+      }
+    ],
+    "writing": [
+      {
+        "task_id": "U6-W1",
+        "minimum_words": 90,
+        "minimum_sentences": 8,
+        "maximum_identical_sentences": 1,
+        "required_elements": [
+          {
+            "element": "place",
+            "phrase_groups": [
+              [
+                "shop",
+                "market",
+                "supermarket",
+                "mall",
+                "stall"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "things_for_sale",
+            "phrase_groups": [
+              [
+                "shirts",
+                "shoes",
+                "bags",
+                "vegetables",
+                "fruit",
+                "cheese",
+                "bread",
+                "clothes",
+                "tickets"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "price_or_payment",
+            "phrase_groups": [
+              [
+                "price",
+                "prices",
+                "pounds",
+                "cheap",
+                "expensive",
+                "cash",
+                "card",
+                "cost",
+                "discount"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "quantity_words",
+            "phrase_groups": [
+              [
+                "some",
+                "any",
+                "much",
+                "many",
+                "a lot"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "opinion",
+            "phrase_groups": [
+              [
+                "i like",
+                "i love",
+                "my favourite",
+                "good",
+                "busy",
+                "quiet"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 5,
+        "required_vocabulary": [
+          "price",
+          "prices",
+          "cheap",
+          "expensive",
+          "cost",
+          "costs",
+          "cash",
+          "card",
+          "cards",
+          "change",
+          "receipt",
+          "discount",
+          "size",
+          "basket",
+          "queue",
+          "market",
+          "customer",
+          "customers",
+          "shops"
+        ],
+        "minimum_required_vocabulary_count": 6,
+        "required_grammar_patterns": [
+          {
+            "pattern_id": "some_any",
+            "accepted_patterns": [
+              "some bread",
+              "some cheese",
+              "some shirts",
+              "any bags",
+              "not any",
+              "have you got any"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "pattern_id": "much_many",
+            "accepted_patterns": [
+              "how much",
+              "how many",
+              "a lot of",
+              "not much",
+              "not many"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "pattern_id": "present_continuous",
+            "accepted_patterns": [
+              "i am buying",
+              "i'm buying",
+              "people are buying",
+              "she is selling",
+              "they are paying"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "structure_checklist": [
+          {
+            "element": "place",
+            "required_elements": [
+              "place"
+            ]
+          },
+          {
+            "element": "things_for_sale",
+            "required_elements": [
+              "things_for_sale"
+            ]
+          },
+          {
+            "element": "price_or_payment",
+            "required_elements": [
+              "price_or_payment"
+            ]
+          },
+          {
+            "element": "quantity_words",
+            "required_elements": [
+              "quantity_words"
+            ]
+          },
+          {
+            "element": "opinion",
+            "required_elements": [
+              "opinion"
+            ]
+          }
+        ],
+        "fail_conditions": [
+          "Text is empty or contains fewer than 90 words.",
+          "Text contains fewer than 8 detectable sentences.",
+          "Fewer than five required content elements are detected.",
+          "Fewer than six distinct required vocabulary items are detected.",
+          "Two or more sentences are identical after normalization.",
+          "More than 50 percent of the text is an exact continuous copy of the task prompt."
+        ],
+        "xp_rule": {
+          "award_xp_if": "word_count >= 90 AND sentence_count >= 8 AND detected_required_elements >= 5 AND distinct_required_vocabulary_count >= 6 AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Keyword and phrase matching, sentence-boundary counting, vocabulary counting, and duplicate-text detection.",
+          "not_automatically_assessed": [
+            "Full grammatical accuracy",
+            "Natural paragraph flow",
+            "Whether the shop described is real"
+          ],
+          "closest_checkable_proxy": "Evaluate only the explicit checklist; do not label the whole text grammatically correct because the checklist is complete."
+        }
+      }
+    ],
+    "reading": [
+      {
+        "passage_id": "U6-R1",
+        "question_ids": [
+          "U6-R1-Q1",
+          "U6-R1-Q2",
+          "U6-R1-Q3",
+          "U6-R1-Q4",
+          "U6-R1-Q5",
+          "U6-R1-Q6"
+        ],
+        "correct_answers": {
+          "U6-R1-Q1": [
+            "At two"
+          ],
+          "U6-R1-Q2": [
+            "Vegetables and sometimes cheese"
+          ],
+          "U6-R1-Q3": [
+            "Her prices are good"
+          ],
+          "U6-R1-Q4": [
+            "In cash"
+          ],
+          "U6-R1-Q5": [
+            "Bread and fish"
+          ],
+          "U6-R1-Q6": [
+            "She says the market is her home"
+          ]
+        },
+        "min_correct": 5,
+        "total_questions": 6,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 5",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "assessment": {
+      "question_ids": [
+        "U6-A1",
+        "U6-A2",
+        "U6-A3",
+        "U6-A4",
+        "U6-A5",
+        "U6-A6",
+        "U6-A7",
+        "U6-A8",
+        "U6-A9",
+        "U6-A10"
+      ],
+      "correct_answers": {
+        "U6-A1": [
+          "any"
+        ],
+        "U6-A2": [
+          "some"
+        ],
+        "U6-A3": [
+          "much"
+        ],
+        "U6-A4": [
+          "many"
+        ],
+        "U6-A5": [
+          "Is"
+        ],
+        "U6-A6": [
+          "am not"
+        ],
+        "U6-A7": [
+          "Receipt"
+        ],
+        "U6-A8": [
+          "A market"
+        ],
+        "U6-A9": [
+          "fit"
+        ],
+        "U6-A10": [
+          "How much is this bag?"
+        ]
+      },
+      "min_correct": 8,
+      "total_questions": 10,
+      "xp_rule": {
+        "award_xp_if": "correct_count >= 8",
+        "xp": 30,
+        "no_xp_if_below_threshold": true
+      }
+    },
+    "unit_completion": {
+      "completion_rule": "Award unit completion only when both listening recordings, all three grammar sections, the reading passage, both speaking prompts, the writing task, and the final assessment meet their individual scoring thresholds."
+    }
+  }
+}

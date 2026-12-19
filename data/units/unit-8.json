@@ -1,0 +1,1496 @@
+{
+  "unit": 8,
+  "title": "Health & How You Feel",
+  "objectives": [
+    "Name common health problems and the people who help you.",
+    "Say where it hurts and describe two symptoms clearly.",
+    "Use too and enough to talk about sleep, rest and feeling strong.",
+    "Ask and answer questions with how much, how many, much and many.",
+    "Use the present continuous to say how you feel now.",
+    "Understand short conversations at the doctor's and at the pharmacy.",
+    "Write about your health habits with clear quantities."
+  ],
+  "words": [
+    {
+      "word": "health",
+      "pos": "noun",
+      "meaning_ar": "صحة",
+      "synonym": "wellbeing",
+      "antonym": "illness",
+      "sentence": "Good health is very important for everyone.",
+      "emoji": "💚"
+    },
+    {
+      "word": "healthy",
+      "pos": "adjective",
+      "meaning_ar": "صحي",
+      "synonym": "well",
+      "antonym": "ill",
+      "sentence": "Fruit and vegetables are healthy food.",
+      "emoji": "🍎"
+    },
+    {
+      "word": "ill",
+      "pos": "adjective",
+      "meaning_ar": "مريض",
+      "synonym": "sick",
+      "antonym": "healthy",
+      "sentence": "She is ill and she isn't going out today.",
+      "emoji": "🤒"
+    },
+    {
+      "word": "pain",
+      "pos": "noun",
+      "meaning_ar": "ألم",
+      "synonym": "ache",
+      "antonym": "",
+      "sentence": "I have got a pain in my back.",
+      "emoji": "😖"
+    },
+    {
+      "word": "headache",
+      "pos": "noun",
+      "meaning_ar": "صداع",
+      "synonym": "pain in the head",
+      "antonym": "",
+      "sentence": "I have got a bad headache this morning.",
+      "emoji": "🤕"
+    },
+    {
+      "word": "stomachache",
+      "pos": "noun",
+      "meaning_ar": "مغص في البطن",
+      "synonym": "pain in the stomach",
+      "antonym": "",
+      "sentence": "He has got a stomachache after lunch.",
+      "emoji": "🤢"
+    },
+    {
+      "word": "fever",
+      "pos": "noun",
+      "meaning_ar": "حرارة",
+      "synonym": "high temperature",
+      "antonym": "",
+      "sentence": "She has got a fever and she is resting.",
+      "emoji": "🔥"
+    },
+    {
+      "word": "cough",
+      "pos": "noun",
+      "meaning_ar": "كحة",
+      "synonym": "chesty cold",
+      "antonym": "",
+      "sentence": "My cough is bad at night.",
+      "emoji": "😷"
+    },
+    {
+      "word": "medicine",
+      "pos": "noun",
+      "meaning_ar": "دواء",
+      "synonym": "medication",
+      "antonym": "",
+      "sentence": "Take this medicine twice a day.",
+      "emoji": "💊"
+    },
+    {
+      "word": "doctor",
+      "pos": "noun",
+      "meaning_ar": "طبيب",
+      "synonym": "physician",
+      "antonym": "patient",
+      "sentence": "The doctor is asking about my symptoms.",
+      "emoji": "🧑‍⚕️"
+    },
+    {
+      "word": "nurse",
+      "pos": "noun",
+      "meaning_ar": "ممرض أو ممرضة",
+      "synonym": "carer",
+      "antonym": "",
+      "sentence": "The nurse is taking my temperature.",
+      "emoji": "👩‍⚕️"
+    },
+    {
+      "word": "hospital",
+      "pos": "noun",
+      "meaning_ar": "مستشفى",
+      "synonym": "clinic",
+      "antonym": "",
+      "sentence": "The hospital is near the station.",
+      "emoji": "🏥"
+    },
+    {
+      "word": "pharmacy",
+      "pos": "noun",
+      "meaning_ar": "صيدلية",
+      "synonym": "chemist",
+      "antonym": "",
+      "sentence": "There is a pharmacy on the corner.",
+      "emoji": "⚕️"
+    },
+    {
+      "word": "rest",
+      "pos": "noun",
+      "meaning_ar": "راحة",
+      "synonym": "sleep",
+      "antonym": "work",
+      "sentence": "You need some rest this week.",
+      "emoji": "😴"
+    },
+    {
+      "word": "tired",
+      "pos": "adjective",
+      "meaning_ar": "متعب",
+      "synonym": "sleepy",
+      "antonym": "fresh",
+      "sentence": "I am tired because I sleep badly.",
+      "emoji": "😪"
+    },
+    {
+      "word": "stressed",
+      "pos": "adjective",
+      "meaning_ar": "متوتر",
+      "synonym": "worried",
+      "antonym": "calm",
+      "sentence": "He is stressed before the test.",
+      "emoji": "😰"
+    },
+    {
+      "word": "hurt",
+      "pos": "verb",
+      "meaning_ar": "يؤلم أو يجرح",
+      "synonym": "cause pain",
+      "antonym": "",
+      "sentence": "My knee hurts when I walk.",
+      "emoji": "🩹"
+    },
+    {
+      "word": "injury",
+      "pos": "noun",
+      "meaning_ar": "إصابة",
+      "synonym": "wound",
+      "antonym": "",
+      "sentence": "He has got an injury in his leg.",
+      "emoji": "🦴"
+    },
+    {
+      "word": "symptom",
+      "pos": "noun",
+      "meaning_ar": "عَرَض مرضي",
+      "synonym": "sign of illness",
+      "antonym": "",
+      "sentence": "A cough is a common symptom.",
+      "emoji": "🔍"
+    },
+    {
+      "word": "temperature",
+      "pos": "noun",
+      "meaning_ar": "درجة الحرارة",
+      "synonym": "heat level",
+      "antonym": "",
+      "sentence": "The nurse is checking my temperature.",
+      "emoji": "🌡️"
+    },
+    {
+      "word": "sore",
+      "pos": "adjective",
+      "meaning_ar": "ملتهب أو مؤلم",
+      "synonym": "painful",
+      "antonym": "",
+      "sentence": "I have got a sore throat.",
+      "emoji": "😣"
+    },
+    {
+      "word": "sneeze",
+      "pos": "verb",
+      "meaning_ar": "يعطس",
+      "synonym": "cough out",
+      "antonym": "",
+      "sentence": "I am sneezing a lot today.",
+      "emoji": "🤧"
+    },
+    {
+      "word": "sleep",
+      "pos": "verb",
+      "meaning_ar": "ينام",
+      "synonym": "rest",
+      "antonym": "wake",
+      "sentence": "I sleep about seven hours every night.",
+      "emoji": "💤"
+    },
+    {
+      "word": "diet",
+      "pos": "noun",
+      "meaning_ar": "نظام غذائي",
+      "synonym": "eating plan",
+      "antonym": "",
+      "sentence": "A good diet has got a lot of vegetables.",
+      "emoji": "🥦"
+    },
+    {
+      "word": "breathe",
+      "pos": "verb",
+      "meaning_ar": "يتنفس",
+      "synonym": "take air",
+      "antonym": "",
+      "sentence": "It is difficult to breathe when you have a cold.",
+      "emoji": "😮‍💨"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Too and Enough: Too Tired, Not Enough Sleep",
+      "explanation": "Use too + adjective when there is more than you want: I'm too tired to work. This medicine is too strong for a child. Use not enough + noun when the amount is small: She hasn't got enough sleep. He doesn't drink enough water. The adjective goes before enough: He isn't strong enough to walk. So too comes before the adjective, and enough comes after it.",
+      "examples": [
+        "I'm too tired to work today.",
+        "This medicine is too strong for a child.",
+        "She hasn't got enough sleep this week.",
+        "He doesn't drink enough water.",
+        "I'm not strong enough to walk to the pharmacy."
+      ],
+      "exercises": [
+        {
+          "id": "U8-G1-E1",
+          "type": "multiple_choice",
+          "question": "I'm ___ tired to work today.",
+          "options": [
+            "too",
+            "enough",
+            "much",
+            "many"
+          ],
+          "answer": "too"
+        },
+        {
+          "id": "U8-G1-E2",
+          "type": "multiple_choice",
+          "question": "She hasn't got ___ sleep this week.",
+          "options": [
+            "enough",
+            "too",
+            "much",
+            "many"
+          ],
+          "answer": "enough"
+        },
+        {
+          "id": "U8-G1-E3",
+          "type": "multiple_choice",
+          "question": "This medicine is ___ strong for a child.",
+          "options": [
+            "too",
+            "enough",
+            "much",
+            "many"
+          ],
+          "answer": "too"
+        },
+        {
+          "id": "U8-G1-E4",
+          "type": "fill_blank",
+          "question": "He isn't strong ___ to walk to the pharmacy. (enough / too)",
+          "options": [],
+          "answer": "enough"
+        },
+        {
+          "id": "U8-G1-E5",
+          "type": "fill_blank",
+          "question": "You are drinking ___ much coffee. (too / enough)",
+          "options": [],
+          "answer": "too"
+        }
+      ]
+    },
+    {
+      "title": "How Much and How Many: Sleep, Water and Rest",
+      "explanation": "Use how many with countable nouns and how much with uncountable nouns: How many hours do you sleep? How much water do you drink? Use a lot of in positive sentences: I drink a lot of water. Use not much and not many when the amount is small: I haven't got much energy. There aren't many tablets in the box.",
+      "examples": [
+        "How many hours do you sleep?",
+        "How much water do you drink every day?",
+        "I drink a lot of water when I am ill.",
+        "She hasn't got much energy today.",
+        "There aren't many tablets in the box."
+      ],
+      "exercises": [
+        {
+          "id": "U8-G2-E1",
+          "type": "multiple_choice",
+          "question": "How ___ hours do you sleep?",
+          "options": [
+            "many",
+            "much",
+            "a lot",
+            "some"
+          ],
+          "answer": "many"
+        },
+        {
+          "id": "U8-G2-E2",
+          "type": "multiple_choice",
+          "question": "How ___ water do you drink every day?",
+          "options": [
+            "many",
+            "much",
+            "a lot",
+            "few"
+          ],
+          "answer": "much"
+        },
+        {
+          "id": "U8-G2-E3",
+          "type": "multiple_choice",
+          "question": "There aren't ___ tablets in the box.",
+          "options": [
+            "much",
+            "many",
+            "a lot",
+            "any"
+          ],
+          "answer": "many"
+        },
+        {
+          "id": "U8-G2-E4",
+          "type": "fill_blank",
+          "question": "I drink ___ of water when I am ill. (a lot / many)",
+          "options": [],
+          "answer": "a lot"
+        },
+        {
+          "id": "U8-G2-E5",
+          "type": "fill_blank",
+          "question": "She hasn't got ___ energy today. (much / many)",
+          "options": [],
+          "answer": "much"
+        }
+      ]
+    },
+    {
+      "title": "Present Continuous: How You Feel Now",
+      "explanation": "Use am, is or are + verb-ing to talk about how you feel at this moment: I'm feeling tired. My head is hurting. She's resting in bed. The negative is I'm not sleeping well. Questions: Are you feeling ill? Short answers are Yes, I am and No, I'm not. Use the present simple for things that are always true: I usually sleep eight hours.",
+      "examples": [
+        "I'm feeling tired today.",
+        "My head is hurting.",
+        "She's resting in bed.",
+        "I'm not sleeping well this week.",
+        "Are you feeling ill?"
+      ],
+      "exercises": [
+        {
+          "id": "U8-G3-E1",
+          "type": "multiple_choice",
+          "question": "I ___ feeling tired today.",
+          "options": [
+            "am",
+            "is",
+            "are",
+            "do"
+          ],
+          "answer": "am"
+        },
+        {
+          "id": "U8-G3-E2",
+          "type": "multiple_choice",
+          "question": "My head ___ hurting.",
+          "options": [
+            "is",
+            "are",
+            "am",
+            "does"
+          ],
+          "answer": "is"
+        },
+        {
+          "id": "U8-G3-E3",
+          "type": "multiple_choice",
+          "question": "___ you feeling ill?",
+          "options": [
+            "Are",
+            "Do",
+            "Is",
+            "Have"
+          ],
+          "answer": "Are"
+        },
+        {
+          "id": "U8-G3-E4",
+          "type": "fill_blank",
+          "question": "She ___ resting in bed. (is / are)",
+          "options": [],
+          "answer": "is"
+        },
+        {
+          "id": "U8-G3-E5",
+          "type": "fill_blank",
+          "question": "I'm not ___ well this week. (sleeping / sleep)",
+          "options": [],
+          "answer": "sleeping"
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "id": "U8-L1",
+      "title": "At the Doctor's",
+      "script": "Doctor: Good morning. How are you feeling today?\nYoussef: Not well. I'm feeling very tired, and my head is hurting.\nDoctor: I see. Are you sleeping well?\nYoussef: No. I'm coughing at night and I'm not sleeping much.\nDoctor: Have you got a temperature?\nYoussef: Yes, a little. And I haven't got any appetite.\nDoctor: You have got a bad cold. Take some medicine twice a day and rest for two days.\nYoussef: Can I go to work?\nDoctor: No. Stay at home this week and drink a lot of water.\nYoussef: Are there any tablets I can take at night?\nDoctor: Yes. Here is a prescription for the pharmacy downstairs.",
+      "questions": [
+        {
+          "id": "U8-L1-Q1",
+          "type": "multiple_choice",
+          "question": "How is Youssef feeling?",
+          "options": [
+            "Very tired",
+            "Very hungry",
+            "Very happy",
+            "Very strong"
+          ],
+          "answer": "Very tired"
+        },
+        {
+          "id": "U8-L1-Q2",
+          "type": "multiple_choice",
+          "question": "What is hurting?",
+          "options": [
+            "His stomach",
+            "His head",
+            "His leg",
+            "His back"
+          ],
+          "answer": "His head"
+        },
+        {
+          "id": "U8-L1-Q3",
+          "type": "multiple_choice",
+          "question": "Is he sleeping well?",
+          "options": [
+            "Yes, very well",
+            "No, he is coughing at night",
+            "Yes, eight hours",
+            "He doesn't say"
+          ],
+          "answer": "No, he is coughing at night"
+        },
+        {
+          "id": "U8-L1-Q4",
+          "type": "multiple_choice",
+          "question": "What has he got, according to the doctor?",
+          "options": [
+            "A bad cold",
+            "A broken leg",
+            "A stomachache",
+            "An injury"
+          ],
+          "answer": "A bad cold"
+        },
+        {
+          "id": "U8-L1-Q5",
+          "type": "multiple_choice",
+          "question": "Where is the pharmacy?",
+          "options": [
+            "Upstairs",
+            "Downstairs",
+            "Next to the hospital",
+            "In another street"
+          ],
+          "answer": "Downstairs"
+        }
+      ]
+    },
+    {
+      "id": "U8-L2",
+      "title": "A Sick Day",
+      "script": "Mona: Hello, Karim. Are you coming to the office today?\nKarim: No, I'm staying at home. I'm feeling ill.\nMona: What is the problem?\nKarim: I have got a stomachache and a fever. I'm not eating much.\nMona: Do you need anything from the pharmacy?\nKarim: Yes, please. Some tablets for the fever, and any cough medicine too.\nMona: There is a pharmacy on the corner. How many do you need?\nKarim: Just one box. How much are they?\nMona: About forty pounds. Don't worry about the money.\nKarim: Thank you. I'm resting now, so I can't talk for long.\nMona: Of course. Get well soon.",
+      "questions": [
+        {
+          "id": "U8-L2-Q1",
+          "type": "multiple_choice",
+          "question": "Where is Karim today?",
+          "options": [
+            "At the office",
+            "At home",
+            "At the hospital",
+            "At the pharmacy"
+          ],
+          "answer": "At home"
+        },
+        {
+          "id": "U8-L2-Q2",
+          "type": "multiple_choice",
+          "question": "What is the problem?",
+          "options": [
+            "A headache and a cough",
+            "A stomachache and a fever",
+            "An injury",
+            "A sore throat"
+          ],
+          "answer": "A stomachache and a fever"
+        },
+        {
+          "id": "U8-L2-Q3",
+          "type": "multiple_choice",
+          "question": "What does Mona offer to buy?",
+          "options": [
+            "Some food",
+            "Some tablets",
+            "A ticket",
+            "A book"
+          ],
+          "answer": "Some tablets"
+        },
+        {
+          "id": "U8-L2-Q4",
+          "type": "multiple_choice",
+          "question": "How many boxes does Karim need?",
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four"
+          ],
+          "answer": "One"
+        },
+        {
+          "id": "U8-L2-Q5",
+          "type": "multiple_choice",
+          "question": "How much are the tablets?",
+          "options": [
+            "About twenty pounds",
+            "About forty pounds",
+            "About sixty pounds",
+            "They are free"
+          ],
+          "answer": "About forty pounds"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "U8-R1",
+      "title": "A Week in Bed",
+      "text": "Salma is ill this week. She has got a bad cough and a high temperature, so she is staying at home. Her doctor says it is a virus and she needs rest, not a lot of medicine. Every morning she drinks a lot of water and eats some fruit. She hasn't got much appetite, so she doesn't eat a big lunch. In the afternoon she sleeps for two hours. Her sister brings some tablets from the pharmacy and makes soup for her. Salma's manager calls every day and asks how she is feeling. He says there aren't many people in the office this week, because three colleagues are also ill. Salma is not worried about her work, but she is bored. She says staying in bed is difficult when the weather is good. She is reading a long book and listening to the radio, and she is drinking a lot of tea.",
+      "questions": [
+        {
+          "id": "U8-R1-Q1",
+          "type": "multiple_choice",
+          "question": "What is wrong with Salma?",
+          "options": [
+            "A broken arm",
+            "A bad cough and a high temperature",
+            "A stomachache",
+            "An injury"
+          ],
+          "answer": "A bad cough and a high temperature"
+        },
+        {
+          "id": "U8-R1-Q2",
+          "type": "multiple_choice",
+          "question": "What does the doctor say she needs?",
+          "options": [
+            "Medicine",
+            "Rest",
+            "A hospital",
+            "A nurse"
+          ],
+          "answer": "Rest"
+        },
+        {
+          "id": "U8-R1-Q3",
+          "type": "multiple_choice",
+          "question": "Who brings the tablets?",
+          "options": [
+            "Her manager",
+            "Her sister",
+            "The doctor",
+            "A colleague"
+          ],
+          "answer": "Her sister"
+        },
+        {
+          "id": "U8-R1-Q4",
+          "type": "multiple_choice",
+          "question": "Why aren't there many people in the office?",
+          "options": [
+            "It is a holiday",
+            "Three colleagues are also ill",
+            "The office is closed",
+            "They are on a trip"
+          ],
+          "answer": "Three colleagues are also ill"
+        },
+        {
+          "id": "U8-R1-Q5",
+          "type": "multiple_choice",
+          "question": "What is difficult for Salma?",
+          "options": [
+            "The medicine",
+            "Staying in bed",
+            "The phone calls",
+            "The soup"
+          ],
+          "answer": "Staying in bed"
+        },
+        {
+          "id": "U8-R1-Q6",
+          "type": "multiple_choice",
+          "question": "What is she doing while she rests?",
+          "options": [
+            "Working on her laptop",
+            "Reading and listening to the radio",
+            "Walking in the park",
+            "Cooking"
+          ],
+          "answer": "Reading and listening to the radio"
+        }
+      ]
+    }
+  ],
+  "speaking": [
+    {
+      "id": "U8-S1",
+      "prompt": "Describe how you feel today and what you do to stay healthy. Say how many hours you sleep and how much water you drink. Use the present continuous at least once.",
+      "target_seconds": 60,
+      "key_phrases": [
+        "Today I am feeling",
+        "I usually sleep",
+        "How many hours",
+        "How much water",
+        "I eat some",
+        "To stay healthy"
+      ]
+    },
+    {
+      "id": "U8-S2",
+      "prompt": "Role-play a visit to the pharmacy. Explain two symptoms, ask for something for them, ask how many you need or how much it costs, and say thank you.",
+      "target_seconds": 50,
+      "key_phrases": [
+        "I have got a",
+        "Can I have something for",
+        "Have you got any",
+        "How much is it",
+        "How many do I need",
+        "Thank you"
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "U8-W1",
+      "prompt": "Write a short text about your health habits (90-110 words). Say how you feel today, how many hours you sleep, how much water you drink, what you eat, and what you do when you are ill. Use some, any, much or many at least twice, and the present continuous at least once.",
+      "min_words": 90
+    }
+  ],
+  "assessment": [
+    {
+      "id": "U8-A1",
+      "type": "multiple_choice",
+      "question": "I haven't got ___ medicine at home.",
+      "options": [
+        "some",
+        "any",
+        "a",
+        "many"
+      ],
+      "answer": "any"
+    },
+    {
+      "id": "U8-A2",
+      "type": "multiple_choice",
+      "question": "The nurse is giving me ___ tablets.",
+      "options": [
+        "some",
+        "any",
+        "a",
+        "much"
+      ],
+      "answer": "some"
+    },
+    {
+      "id": "U8-A3",
+      "type": "multiple_choice",
+      "question": "How ___ hours do you sleep every night?",
+      "options": [
+        "much",
+        "many",
+        "a lot",
+        "some"
+      ],
+      "answer": "many"
+    },
+    {
+      "id": "U8-A4",
+      "type": "multiple_choice",
+      "question": "How ___ water do you drink in the morning?",
+      "options": [
+        "many",
+        "much",
+        "a lot",
+        "few"
+      ],
+      "answer": "much"
+    },
+    {
+      "id": "U8-A5",
+      "type": "multiple_choice",
+      "question": "My head ___ hurting and I am tired.",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "does"
+      ],
+      "answer": "is"
+    },
+    {
+      "id": "U8-A6",
+      "type": "multiple_choice",
+      "question": "Complete the question: ___ you feeling ill today?",
+      "options": [
+        "Are",
+        "Do",
+        "Is",
+        "Have"
+      ],
+      "answer": "Are"
+    },
+    {
+      "id": "U8-A7",
+      "type": "multiple_choice",
+      "question": "Which word means 'صيدلية'?",
+      "options": [
+        "Hospital",
+        "Pharmacy",
+        "Nurse",
+        "Fever"
+      ],
+      "answer": "Pharmacy"
+    },
+    {
+      "id": "U8-A8",
+      "type": "multiple_choice",
+      "question": "What do you take when you have a fever?",
+      "options": [
+        "A ticket",
+        "Medicine",
+        "A map",
+        "A receipt"
+      ],
+      "answer": "Medicine"
+    },
+    {
+      "id": "U8-A9",
+      "type": "multiple_choice",
+      "question": "Fill in the gap: I have got a ___ throat and a cough.",
+      "options": [
+        "sore",
+        "sour",
+        "sure",
+        "sort"
+      ],
+      "answer": "sore"
+    },
+    {
+      "id": "U8-A10",
+      "type": "multiple_choice",
+      "question": "Which sentence says how you feel at this moment?",
+      "options": [
+        "I am feeling tired today.",
+        "I sleep eight hours.",
+        "I like tea.",
+        "I work in an office."
+      ],
+      "answer": "I am feeling tired today."
+    }
+  ],
+  "scoring": {
+    "normalization": {
+      "trim_whitespace": true,
+      "case_insensitive": true,
+      "collapse_internal_whitespace": true,
+      "ignore_terminal_punctuation": true
+    },
+    "listening": [
+      {
+        "recording_id": "U8-L1",
+        "question_ids": [
+          "U8-L1-Q1",
+          "U8-L1-Q2",
+          "U8-L1-Q3",
+          "U8-L1-Q4",
+          "U8-L1-Q5"
+        ],
+        "correct_answers": {
+          "U8-L1-Q1": [
+            "Very tired"
+          ],
+          "U8-L1-Q2": [
+            "His head"
+          ],
+          "U8-L1-Q3": [
+            "No, he is coughing at night"
+          ],
+          "U8-L1-Q4": [
+            "A bad cold"
+          ],
+          "U8-L1-Q5": [
+            "Downstairs"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "recording_id": "U8-L2",
+        "question_ids": [
+          "U8-L2-Q1",
+          "U8-L2-Q2",
+          "U8-L2-Q3",
+          "U8-L2-Q4",
+          "U8-L2-Q5"
+        ],
+        "correct_answers": {
+          "U8-L2-Q1": [
+            "At home"
+          ],
+          "U8-L2-Q2": [
+            "A stomachache and a fever"
+          ],
+          "U8-L2-Q3": [
+            "Some tablets"
+          ],
+          "U8-L2-Q4": [
+            "One"
+          ],
+          "U8-L2-Q5": [
+            "About forty pounds"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "exercise_ids": [
+          "U8-G1-E1",
+          "U8-G1-E2",
+          "U8-G1-E3",
+          "U8-G1-E4",
+          "U8-G1-E5"
+        ],
+        "correct_answers": {
+          "U8-G1-E1": [
+            "too"
+          ],
+          "U8-G1-E2": [
+            "enough"
+          ],
+          "U8-G1-E3": [
+            "too"
+          ],
+          "U8-G1-E4": [
+            "enough"
+          ],
+          "U8-G1-E5": [
+            "too"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U8-G2-E1",
+          "U8-G2-E2",
+          "U8-G2-E3",
+          "U8-G2-E4",
+          "U8-G2-E5"
+        ],
+        "correct_answers": {
+          "U8-G2-E1": [
+            "many"
+          ],
+          "U8-G2-E2": [
+            "much"
+          ],
+          "U8-G2-E3": [
+            "many"
+          ],
+          "U8-G2-E4": [
+            "a lot"
+          ],
+          "U8-G2-E5": [
+            "much"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      },
+      {
+        "exercise_ids": [
+          "U8-G3-E1",
+          "U8-G3-E2",
+          "U8-G3-E3",
+          "U8-G3-E4",
+          "U8-G3-E5"
+        ],
+        "correct_answers": {
+          "U8-G3-E1": [
+            "am"
+          ],
+          "U8-G3-E2": [
+            "is"
+          ],
+          "U8-G3-E3": [
+            "Are"
+          ],
+          "U8-G3-E4": [
+            "is"
+          ],
+          "U8-G3-E5": [
+            "sleeping"
+          ]
+        },
+        "min_correct": 4,
+        "total_questions": 5,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 4",
+          "xp": 15,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "speaking": [
+      {
+        "prompt_id": "U8-S1",
+        "required_elements": [
+          {
+            "element": "health_words",
+            "phrase_groups": [
+              [
+                "tired",
+                "healthy",
+                "ill",
+                "headache",
+                "stressed",
+                "energy",
+                "sleep",
+                "well"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "quantity_words",
+            "phrase_groups": [
+              [
+                "how many",
+                "how much",
+                "a lot",
+                "much",
+                "many",
+                "some"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "feeling_now",
+            "phrase_groups": [
+              [
+                "i am feeling",
+                "i'm feeling",
+                "i am not feeling",
+                "i'm not feeling",
+                "i am resting",
+                "i'm resting",
+                "i am sleeping",
+                "i'm sleeping"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 3,
+        "minimum_intelligible_words": 45,
+        "required_phrase_groups": [
+          {
+            "group_id": "health_words",
+            "accepted_patterns": [
+              "tired",
+              "healthy",
+              "ill",
+              "headache",
+              "stressed",
+              "energy",
+              "sleep",
+              "well"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "group_id": "quantity_words",
+            "accepted_patterns": [
+              "how many",
+              "how much",
+              "a lot",
+              "much",
+              "many",
+              "some"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "group_id": "feeling_now",
+            "accepted_patterns": [
+              "i am feeling",
+              "i'm feeling",
+              "i am not feeling",
+              "i'm not feeling",
+              "i am resting",
+              "i'm resting",
+              "i am sleeping",
+              "i'm sleeping"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 45 intelligible words.",
+          "Fewer than two health words are used.",
+          "Fewer than two quantity phrases are used.",
+          "No present continuous sentence about how you feel is detected."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 45 AND detected_required_elements >= 3 AND health_words_matches >= 2 AND quantity_words_matches >= 2 AND feeling_now_matches >= 1",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Natural fluency",
+            "Whether the health details are accurate"
+          ],
+          "closest_checkable_proxy": "Check the health words, the quantity phrases and one present continuous sentence; do not treat keyword detection as a complete speaking assessment."
+        }
+      },
+      {
+        "prompt_id": "U8-S2",
+        "required_elements": [
+          {
+            "element": "symptoms",
+            "phrase_groups": [
+              [
+                "headache",
+                "cough",
+                "fever",
+                "stomachache",
+                "pain",
+                "temperature",
+                "sore throat",
+                "hurts"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "asking_for_medicine",
+            "phrase_groups": [
+              [
+                "can i have",
+                "have you got",
+                "is there any",
+                "something for"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "quantity_or_price",
+            "phrase_groups": [
+              [
+                "how much",
+                "how many",
+                "one box",
+                "twice a day",
+                "some",
+                "any"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 3,
+        "minimum_intelligible_words": 40,
+        "required_phrase_groups": [
+          {
+            "group_id": "symptoms",
+            "accepted_patterns": [
+              "headache",
+              "cough",
+              "fever",
+              "stomachache",
+              "pain",
+              "temperature",
+              "sore throat",
+              "hurts"
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "group_id": "asking_for_medicine",
+            "accepted_patterns": [
+              "can i have",
+              "have you got",
+              "is there any",
+              "something for"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "group_id": "quantity_or_price",
+            "accepted_patterns": [
+              "how much",
+              "how many",
+              "one box",
+              "twice a day",
+              "some",
+              "any"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "fail_conditions": [
+          "Response is empty or contains fewer than 40 intelligible words.",
+          "Fewer than two symptoms are described.",
+          "No request for medicine is detected.",
+          "No question about quantity or price is detected."
+        ],
+        "xp_rule": {
+          "award_xp_if": "intelligible_word_count >= 40 AND detected_required_elements >= 3 AND symptoms_matches >= 2 AND asking_for_medicine_matches >= 1 AND quantity_or_price_matches >= 1",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Speech transcription plus phrase and keyword matching.",
+          "not_automatically_assessed": [
+            "Pronunciation quality",
+            "Natural turn-taking",
+            "Politeness and tone"
+          ],
+          "closest_checkable_proxy": "Check the symptoms, the request and the quantity or price question; human review is needed for conversational quality."
+        }
+      }
+    ],
+    "writing": [
+      {
+        "task_id": "U8-W1",
+        "minimum_words": 90,
+        "minimum_sentences": 8,
+        "maximum_identical_sentences": 1,
+        "required_elements": [
+          {
+            "element": "how_i_feel_now",
+            "phrase_groups": [
+              [
+                "i am feeling",
+                "i'm feeling",
+                "i feel",
+                "i am not feeling",
+                "i'm not feeling"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "sleep_or_water",
+            "phrase_groups": [
+              [
+                "hours",
+                "sleep",
+                "water",
+                "rest",
+                "litres"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "food_or_diet",
+            "phrase_groups": [
+              [
+                "vegetables",
+                "fruit",
+                "food",
+                "diet",
+                "bread",
+                "rice",
+                "tea",
+                "coffee"
+              ]
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "element": "quantity_words",
+            "phrase_groups": [
+              [
+                "some",
+                "any",
+                "much",
+                "many",
+                "a lot"
+              ]
+            ],
+            "minimum_matches": 2
+          },
+          {
+            "element": "when_ill",
+            "phrase_groups": [
+              [
+                "when i am ill",
+                "when i'm ill",
+                "medicine",
+                "doctor",
+                "pharmacy",
+                "rest"
+              ]
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "minimum_required_elements": 5,
+        "required_vocabulary": [
+          "health",
+          "healthy",
+          "ill",
+          "pain",
+          "headache",
+          "medicine",
+          "doctor",
+          "rest",
+          "tired",
+          "stressed",
+          "sleep",
+          "diet",
+          "fever",
+          "cough",
+          "hospital",
+          "hours",
+          "tablets",
+          "vegetables"
+        ],
+        "minimum_required_vocabulary_count": 6,
+        "required_grammar_patterns": [
+          {
+            "pattern_id": "some_any",
+            "accepted_patterns": [
+              "some water",
+              "some fruit",
+              "some medicine",
+              "some tablets",
+              "any medicine",
+              "not any"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "pattern_id": "much_many",
+            "accepted_patterns": [
+              "how much",
+              "how many",
+              "a lot of",
+              "not much",
+              "not many"
+            ],
+            "minimum_matches": 1
+          },
+          {
+            "pattern_id": "present_continuous",
+            "accepted_patterns": [
+              "i am feeling",
+              "i'm feeling",
+              "i am not feeling",
+              "i'm not feeling",
+              "i am resting",
+              "i'm resting"
+            ],
+            "minimum_matches": 1
+          }
+        ],
+        "structure_checklist": [
+          {
+            "element": "how_i_feel_now",
+            "required_elements": [
+              "how_i_feel_now"
+            ]
+          },
+          {
+            "element": "sleep_or_water",
+            "required_elements": [
+              "sleep_or_water"
+            ]
+          },
+          {
+            "element": "food_or_diet",
+            "required_elements": [
+              "food_or_diet"
+            ]
+          },
+          {
+            "element": "quantity_words",
+            "required_elements": [
+              "quantity_words"
+            ]
+          },
+          {
+            "element": "when_ill",
+            "required_elements": [
+              "when_ill"
+            ]
+          }
+        ],
+        "fail_conditions": [
+          "Text is empty or contains fewer than 90 words.",
+          "Text contains fewer than 8 detectable sentences.",
+          "Fewer than five required content elements are detected.",
+          "Fewer than six distinct required vocabulary items are detected.",
+          "Two or more sentences are identical after normalization.",
+          "More than 50 percent of the text is an exact continuous copy of the task prompt."
+        ],
+        "xp_rule": {
+          "award_xp_if": "word_count >= 90 AND sentence_count >= 8 AND detected_required_elements >= 5 AND distinct_required_vocabulary_count >= 6 AND duplicate_sentence_count <= 1 AND copied_prompt_ratio <= 0.5",
+          "xp": 25,
+          "no_xp_if_fail_condition": true
+        },
+        "assessment_limitations": {
+          "automatic_proxy": "Keyword and phrase matching, sentence-boundary counting, vocabulary counting, and duplicate-text detection.",
+          "not_automatically_assessed": [
+            "Full grammatical accuracy",
+            "Medical accuracy of the advice",
+            "Natural paragraph flow"
+          ],
+          "closest_checkable_proxy": "Evaluate only the explicit checklist; do not label the whole text grammatically correct because the checklist is complete."
+        }
+      }
+    ],
+    "reading": [
+      {
+        "passage_id": "U8-R1",
+        "question_ids": [
+          "U8-R1-Q1",
+          "U8-R1-Q2",
+          "U8-R1-Q3",
+          "U8-R1-Q4",
+          "U8-R1-Q5",
+          "U8-R1-Q6"
+        ],
+        "correct_answers": {
+          "U8-R1-Q1": [
+            "A bad cough and a high temperature"
+          ],
+          "U8-R1-Q2": [
+            "Rest"
+          ],
+          "U8-R1-Q3": [
+            "Her sister"
+          ],
+          "U8-R1-Q4": [
+            "Three colleagues are also ill"
+          ],
+          "U8-R1-Q5": [
+            "Staying in bed"
+          ],
+          "U8-R1-Q6": [
+            "Reading and listening to the radio"
+          ]
+        },
+        "min_correct": 5,
+        "total_questions": 6,
+        "xp_rule": {
+          "award_xp_if": "correct_count >= 5",
+          "xp": 20,
+          "no_xp_if_below_threshold": true
+        }
+      }
+    ],
+    "assessment": {
+      "question_ids": [
+        "U8-A1",
+        "U8-A2",
+        "U8-A3",
+        "U8-A4",
+        "U8-A5",
+        "U8-A6",
+        "U8-A7",
+        "U8-A8",
+        "U8-A9",
+        "U8-A10"
+      ],
+      "correct_answers": {
+        "U8-A1": [
+          "any"
+        ],
+        "U8-A2": [
+          "some"
+        ],
+        "U8-A3": [
+          "many"
+        ],
+        "U8-A4": [
+          "much"
+        ],
+        "U8-A5": [
+          "is"
+        ],
+        "U8-A6": [
+          "Are"
+        ],
+        "U8-A7": [
+          "Pharmacy"
+        ],
+        "U8-A8": [
+          "Medicine"
+        ],
+        "U8-A9": [
+          "sore"
+        ],
+        "U8-A10": [
+          "I am feeling tired today."
+        ]
+      },
+      "min_correct": 8,
+      "total_questions": 10,
+      "xp_rule": {
+        "award_xp_if": "correct_count >= 8",
+        "xp": 30,
+        "no_xp_if_below_threshold": true
+      }
+    },
+    "unit_completion": {
+      "completion_rule": "Award unit completion only when both listening recordings, all three grammar sections, the reading passage, both speaking prompts, the writing task, and the final assessment meet their individual scoring thresholds."
+    }
+  }
+}
