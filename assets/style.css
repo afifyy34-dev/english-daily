@@ -265,3 +265,8 @@ html[data-theme="dark"] .wcard.fc .w{color:var(--fcin, #5fd3b8)}
 @media (max-width:400px){.brand{font-size:13.5px}.xppill{font-size:12px;padding:4px 9px}.accbtn{font-size:11.5px;padding:4px 9px}}
 body{padding-bottom:calc(118px + env(safe-area-inset-bottom))}
 .fab{font-size:12.5px;padding:9px 13px}
+
+/* dark: sheet segmented control */
+html[data-theme="dark"] .sheet .in{background:var(--card)}
+html[data-theme="dark"] .seg2{background:transparent}
+html[data-theme="dark"] .seg2 button.on{background:rgba(47,168,148,.16);color:var(--teal)}
