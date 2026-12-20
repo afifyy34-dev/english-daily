@@ -2,8 +2,16 @@
   'use strict';
   var LS = 'engdaily.v2';
   var THEME_KEY = 'engdaily.theme';
-  function theme() { try { return localStorage.getItem(THEME_KEY) || 'dark'; } catch (e) { return 'dark'; } }
-  function applyTheme(t) { document.documentElement.setAttribute('data-theme', t); try { localStorage.setItem(THEME_KEY, t); } catch (e) {} }
+  function theme() { try { return localStorage.getItem(THEME_KEY) || 'system'; } catch (e) { return 'system'; } }
+  function resolvedTheme(t) { return t === 'system' ? ((window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light') : t; }
+  function applyTheme(t) {
+    var preference = (t === 'light' || t === 'dark') ? t : 'system';
+    document.documentElement.setAttribute('data-theme', resolvedTheme(preference));
+    document.documentElement.setAttribute('data-theme-preference', preference);
+    try { localStorage.setItem(THEME_KEY, preference); } catch (e) {}
+    var button = document.getElementById('themebtn');
+    if (button) { button.textContent = preference === 'system' ? 'Auto' : preference === 'dark' ? 'Dark' : 'Light'; button.title = 'Theme: ' + preference + ' (tap to change)'; button.setAttribute('aria-label', 'Theme: ' + preference + '. Change theme'); }
+  }
   var MEAN_KEY = 'engdaily.mean';
   function meaningLang() { try { return localStorage.getItem(MEAN_KEY) || 'ar'; } catch (e) { return 'ar'; } }
   function setMeaningLang(v) { try { localStorage.setItem(MEAN_KEY, v); } catch (e) {} render(); }
@@ -1294,7 +1302,8 @@
   VIEW.lesson = 1;
   applyTheme(theme());
   var tb = el('themebtn');
-  if (tb) tb.onclick = function () { applyTheme(theme() === 'dark' ? 'light' : 'dark'); };
+  if (tb) tb.onclick = function () { var current = theme(); applyTheme(current === 'system' ? 'light' : current === 'light' ? 'dark' : 'system'); };
+  if (window.matchMedia) { var systemTheme = window.matchMedia('(prefers-color-scheme: dark)'); var onSystemTheme = function () { if (theme() === 'system') applyTheme('system'); }; if (systemTheme.addEventListener) systemTheme.addEventListener('change', onSystemTheme); else if (systemTheme.addListener) systemTheme.addListener(onSystemTheme); }
   var fab = el('fab'), sheet = el('sheet'), fbMode = 'suggestion';
   function openSheet() { if (!sheet) return; sheet.hidden = false; var t = el('fbtext'); if (t) t.focus(); }
   function closeSheet() { if (!sheet) return; sheet.hidden = true; if (fab) fab.focus(); }
@@ -1342,5 +1351,5 @@
     sp.addEventListener('touchstart', done, { passive: true });
     setTimeout(done, 1650);
   })();
-  window.addEventListener('hashchange', function () { fromHash(); });
+
 })();
