@@ -92,6 +92,9 @@
   }
   function pushState() {
     if (!sb || !USER) return Promise.resolve(false);
+    // The server copy is only safe to overwrite once the profile has been read.
+    // If that read failed, PROFILE is null and the local state may be thinner.
+    if (!PROFILE) return Promise.resolve(false);
     var snap = snapshot();
     if (!snap) return Promise.resolve(false);
     return sb.from('profiles').update({ state: snap }).eq('id', USER.id).then(function (r) {
@@ -161,6 +164,7 @@
     if (!sb) return 'The server is not reachable right now, so progress is saved on this device only.';
     if (!USER) return 'Saved on this device. Sign in to keep it on your account.';
     if (SYNC_MODE === 'full') return 'Your progress is saved to your account and opens on any device.';
+    if (SYNC_MODE === 'unknown') return 'Could not read your saved progress just now. Nothing on the server was overwritten; your work is on this device until it loads.';
     return 'Words, quizzes, exams, writing and speaking notes sync to your account. Book answers and grammar practice stay on this device.';
   }
   function updateBtn() {
@@ -327,16 +331,25 @@
         else APP.setOwner(USER.id);
       }
       var remote = PROFILE && PROFILE.state ? PROFILE.state : null;
+      // A failed profile read leaves PROFILE null and the server state unknown.
+      // Pushing now would replace whatever is stored there with the local copy.
+      if (!PROFILE) {
+        setSync('unknown');
+        if (window.APP) { APP.render(); APP.toast('Could not load your saved progress. Nothing was overwritten.'); }
+        window.AUTH_PAINT();
+        return false;
+      }
       var merged = !!(remote && window.APP && APP.applyRemote && APP.applyRemote(remote));
       if (remote) setSync('full'); else setSync('partial');
-      return (merged ? Promise.resolve() : restoreTables());
-    }).then(function () {
-      return pushState();
-    }).then(function () {
-      sb.from('profiles').update({ last_active: new Date().toISOString() }).eq('id', USER.id);
-      pushXp(); loadLeaderboard();
-      if (window.APP) APP.render();
-      window.AUTH_PAINT();
+      return (merged ? Promise.resolve() : restoreTables()).then(function () {
+        return pushState();
+      }).then(function () {
+        sb.from('profiles').update({ last_active: new Date().toISOString() }).eq('id', USER.id);
+        pushXp(); loadLeaderboard();
+        if (window.APP) APP.render();
+        window.AUTH_PAINT();
+        return true;
+      });
     }).catch(function () {
       if (window.APP) APP.render();
       window.AUTH_PAINT();

@@ -1161,14 +1161,29 @@
       var ru = r.units[k] || {}, mu = S.units[k];
       if (!mu) { S.units[k] = ru; continue; }
       mu.done = mergeFlags(mu.done, ru.done);
-      ['grammar', 'reading', 'listening', 'assessment'].forEach(function (part) {
+      // Reading and assessment keep one flat answers map, {answers: {qid: value}}.
+      // Grammar and listening nest one map per section. Running reading and
+      // assessment through the nested loop dropped the other device's answers
+      // and left a stray empty answers object inside the map, so the unit could
+      // look complete until the next answer recomputed its XP.
+      ['reading', 'assessment'].forEach(function (part) {
+        var rp = ru[part]; if (!rp || !rp.answers) return;
+        mu[part] = mu[part] || {};
+        var mine = mu[part].answers = mu[part].answers || {};
+        for (var stray in mine) {
+          var sv = mine[stray];
+          if (sv && typeof sv === 'object' && !Array.isArray(sv) && !Object.keys(sv).length) delete mine[stray];
+        }
+        for (var aq in rp.answers) if (mine[aq] == null) mine[aq] = rp.answers[aq];
+      });
+      ['grammar', 'listening'].forEach(function (part) {
         var rp = ru[part]; if (!rp) return;
         mu[part] = mu[part] || {};
         for (var key in rp) {
           var rsec = rp[key] || {}, msec = mu[part][key];
           if (!msec) { mu[part][key] = rsec; continue; }
           msec.answers = msec.answers || {};
-          for (var q in (rsec.answers || {})) if (msec.answers[q] == null) msec.answers[q] = rsec.answers[q];
+          for (var gq in (rsec.answers || {})) if (msec.answers[gq] == null) msec.answers[gq] = rsec.answers[gq];
         }
       });
       if (ru.writing && ru.writing.text && (!mu.writing || String(ru.writing.text).length > String(mu.writing.text || '').length)) mu.writing = ru.writing;
