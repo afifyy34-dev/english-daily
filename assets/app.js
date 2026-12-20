@@ -2,8 +2,16 @@
   'use strict';
   var LS = 'engdaily.v2';
   var THEME_KEY = 'engdaily.theme';
-  function theme() { try { return localStorage.getItem(THEME_KEY) || 'dark'; } catch (e) { return 'dark'; } }
-  function applyTheme(t) { document.documentElement.setAttribute('data-theme', t); try { localStorage.setItem(THEME_KEY, t); } catch (e) {} }
+  function theme() { try { return localStorage.getItem(THEME_KEY) || 'system'; } catch (e) { return 'system'; } }
+  function resolvedTheme(t) { return t === 'system' ? ((window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light') : t; }
+  function applyTheme(t) {
+    var preference = (t === 'light' || t === 'dark') ? t : 'system';
+    document.documentElement.setAttribute('data-theme', resolvedTheme(preference));
+    document.documentElement.setAttribute('data-theme-preference', preference);
+    try { localStorage.setItem(THEME_KEY, preference); } catch (e) {}
+    var button = document.getElementById('themebtn');
+    if (button) { button.textContent = preference === 'system' ? 'Auto' : preference === 'dark' ? 'Dark' : 'Light'; button.title = 'Theme: ' + preference + ' (tap to change)'; button.setAttribute('aria-label', 'Theme: ' + preference + '. Change theme'); }
+  }
   var MEAN_KEY = 'engdaily.mean';
   function meaningLang() { try { return localStorage.getItem(MEAN_KEY) || 'ar'; } catch (e) { return 'ar'; } }
   function setMeaningLang(v) { try { localStorage.setItem(MEAN_KEY, v); } catch (e) {} render(); }
@@ -338,52 +346,74 @@
   function viewHome() {
     var cur = currentLesson(), passedN = 0;
     for (var i = 1; i <= DATA_LESSONS.length; i++) if (passed(i)) passedN++;
+    var pct = DATA_LESSONS.length ? Math.round(passedN * 100 / DATA_LESSONS.length) : 0;
     var isUnitNow = window.UNITS && UNITS.isUnit(cur);
     var nextLabel = isUnitNow ? ('Unit ' + cur + ' · ' + UNITS.get(cur).title) : lesson(cur).title;
     var nextExtra = '';
-    if (isUnitNow) { var pg = UNITS.progress(cur); nextExtra = ' (' + pg.got + ' of ' + pg.total + ' parts)'; }
-    var h = '<div class="hero"><div class="lbl">Total XP</div>';
-    h += '<div class="big"><bdi>' + totalXp() + '</bdi> <small>XP</small></div>';
-    h += '<div class="bar"><i style="width:' + Math.round(passedN * 100 / DATA_LESSONS.length) + '%"></i></div>';
-    h += '<div class="row"><span class="chip2"><bdi>' + passedN + '</bdi>/<bdi>' + DATA_LESSONS.length + '</bdi> done</span>';
-    h += '<span class="chip2">Next: ' + esc(nextLabel) + nextExtra + '</span>';
-    h += '<button data-go="lesson" data-n="' + cur + '">Continue ›</button></div>';
-    h += '<div class="row" style="margin-top:8px"><button class="chip2" data-go="board" style="border:0;cursor:pointer">🏆 Leaderboard</button></div></div>';
+    if (isUnitNow) { var pg = UNITS.progress(cur); nextExtra = pg.got + ' of ' + pg.total + ' learning sections completed'; }
+    var complete = passedN === DATA_LESSONS.length;
+    var h = '<section class="dash-intro"><div><div class="dash-kicker">AFIFY ENGLISH · YOUR LEARNING SPACE</div>';
+    h += '<h1 class="dash-title">Your learning journey</h1><p class="dash-sub">Build your English step by step. Every lesson takes you closer to your goal.</p></div>';
+    h += '<div class="dash-level"><span class="dash-level-dot"></span> Keep your progress moving</div></section>';
+
+    h += '<section class="dash-overview">';
+    h += '<div class="dash-mainstat"><div class="dash-stat-label">TOTAL EXPERIENCE</div><div class="dash-xp"><bdi>' + totalXp() + '</bdi><span>XP</span></div>';
+    h += '<div class="dash-progress-track"><i style="width:' + pct + '%"></i></div>';
+    h += '<div class="dash-progress-meta"><span>' + passedN + ' of ' + DATA_LESSONS.length + ' lessons completed</span><b>' + pct + '%</b></div></div>';
+    h += '<div class="dash-stat-grid"><div class="dash-stat"><span class="dash-stat-icon">✓</span><b>' + passedN + '</b><small>Completed</small></div>';
+    h += '<div class="dash-stat"><span class="dash-stat-icon">◷</span><b>' + (DATA_LESSONS.length - passedN) + '</b><small>Remaining</small></div></div></section>';
+
+    h += '<section class="continue-card"><div class="continue-copy"><span class="dash-kicker">YOUR NEXT STEP</span>';
+    h += '<h2>' + (complete ? 'Course completed!' : 'Ready to continue?') + '</h2>';
+    h += '<p>' + (complete ? 'You have completed every lesson. Revisit any lesson to keep practising.' : esc(nextLabel) + (nextExtra ? ' · ' + esc(nextExtra) : '')) + '</p>';
+    h += '<button class="continue-btn" data-go="lesson" data-n="' + cur + '">' + (complete ? 'Review last lesson' : 'Continue learning') + '<span>→</span></button></div>';
+    h += '<div class="continue-art" aria-hidden="true"><div class="art-circle art-one"></div><div class="art-circle art-two"></div><div class="art-book">Aa</div><span class="art-star">✦</span></div></section>';
+
+    h += '<section class="dash-shortcuts"><button class="shortcut-card" data-go="review"><span class="shortcut-icon">↻</span><span><b>Review words</b><small>Practise your saved vocabulary</small></span><span class="shortcut-arrow">→</span></button>';
+    h += '<button class="shortcut-card" data-go="board"><span class="shortcut-icon">♛</span><span><b>Leaderboard</b><small>See how learners are progressing</small></span><span class="shortcut-arrow">→</span></button></section>';
+
     var chapters = {}, order = [];
     var UN = (window.UNITS && UNITS.count) ? UNITS.count() : 0;
     if (UN) {
-      h += '<h1 class="pt" style="font-size:17px">Units</h1><p class="sub">One unit at a time. A unit opens when the one before it is complete.</p>';
+      h += '<section class="journey-section"><div class="section-heading"><div><div class="dash-kicker">START WHERE YOU LEFT OFF</div><h2>Learning units</h2></div><span class="section-count">' + UN + ' units</span></div>';
       var exs = exams();
-      exs.forEach(function (ex) {
-        h += '<div class="chap">';
+      exs.forEach(function (ex, exi) {
+        var exDone = examPassed(ex.id), lockN = examLockedBy(ex);
+        h += '<div class="learning-group"><div class="learning-group-head"><span class="group-index">' + String(exi + 1).padStart(2, '0') + '</span><div><b>' + esc(ex.title) + '</b><small>' + esc(ex.covers) + '</small></div><span class="group-status' + (exDone ? ' is-done' : '') + '">' + (exDone ? 'Passed' : lockN ? 'In progress' : 'Available') + '</span></div>';
         ex.units.forEach(function (ui) {
           var u = UNITS.get(ui), pg = UNITS.progress(ui), uok = unlocked(ui);
-          h += '<a class="les' + (uok ? '' : ' locked') + (UNITS.passed(ui) ? ' pass' : '') + '" data-go="lesson" data-n="' + ui + '">';
+          h += '<a class="les dash-lesson' + (uok ? '' : ' locked') + (UNITS.passed(ui) ? ' pass' : '') + '" data-go="lesson" data-n="' + ui + '">';
           h += ring(pg.pct, uok ? pg.pct + '%' : '');
-          h += '<span class="ttl">Unit ' + ui + ': ' + esc(u.title) + '<small>' + (UNITS.passed(ui) ? 'Complete ✓' : uok ? pg.got + ' of ' + pg.total + ' parts · ' + UNITS.xp(ui) + '/' + UNITS.maxXp(ui) + ' XP' : 'Locked') + '</small></span>';
-          h += uok ? '<span class="lock">›</span>' : '<span class="lock" style="font-size:12px;color:#c3bdb1">Locked</span>';
+          h += '<span class="ttl"><b>Unit ' + ui + ': ' + esc(u.title) + '</b><small>' + (UNITS.passed(ui) ? 'Completed successfully' : uok ? pg.got + ' of ' + pg.total + ' sections · ' + UNITS.xp(ui) + '/' + UNITS.maxXp(ui) + ' XP' : 'Complete the previous unit to unlock') + '</small></span>';
+          h += uok ? '<span class="lock">→</span>' : '<span class="lock">🔒</span>';
           h += '</a>';
         });
         h += '</div>';
-        h += examCard(ex);
+        h += '<div class="exam-strip"><span>✦</span><div><b>' + esc(ex.title) + '</b><small>' + (lockN ? 'Complete Unit ' + lockN + ' to unlock this exam' : exDone ? 'Exam passed · ' + (examState(ex.id).score || 0) + '/' + (examState(ex.id).total || 0) : 'Test what you have learned') + '</small></div>';
+        h += lockN ? '<span class="exam-locked">Locked</span>' : '<button class="iconbtn" data-go="exam" data-exam="' + ex.id + '">' + (exDone ? 'Retake' : 'Start exam') + '</button>';
+        h += '</div>';
       });
+      h += '</section>';
     }
     DATA_LESSONS.forEach(function (L) { if (L.n <= UN) return; if (!chapters[L.ch]) { chapters[L.ch] = []; order.push(L.ch); } chapters[L.ch].push(L); });
-    if (order.length) h += '<h1 class="pt" style="font-size:17px">Chapters and lessons</h1><p class="sub">Five chapters in order. Each lesson unlocks when you pass the one before it.</p>';
-    order.forEach(function (c) {
-      h += '<div class="chap"><div class="hd"><div class="no">' + c + '</div><b>' + esc(chapters[c][0].chName) + '</b></div>';
-      chapters[c].forEach(function (L) {
-        var open = unlocked(L.n), pct = Math.round(lessonXp(L.n) * 100 / lessonMax(L.n));
-        h += '<a class="les' + (open ? '' : ' locked') + (passed(L.n) ? ' pass' : '') + '" data-go="lesson" data-n="' + L.n + '">';
-        h += ring(pct, open ? pct + '%' : '');
-        var why = '';
-        if (!open && L.lesson === 1 && L.ch > 1) why = unitLockReason(L.ch);
-        h += '<span class="ttl">' + esc(L.title) + '<small>' + (passed(L.n) ? 'Passed ✓' : open ? 'Open · <bdi>' + lessonXp(L.n) + '/' + passMark(L.n) + '</bdi> XP' : (why ? esc(why) : 'Locked')) + '</small></span>';
-        h += open ? '<span class="lock">›</span>' : '<span class="lock" style="font-size:12px;color:#c3bdb1">Locked</span>';
-        h += '</a>';
+    if (order.length) {
+      h += '<section class="journey-section"><div class="section-heading"><div><div class="dash-kicker">THE FULL COURSE</div><h2>Chapters and lessons</h2></div><span class="section-count">' + order.length + ' chapters</span></div>';
+      order.forEach(function (c) {
+        h += '<div class="learning-group"><div class="learning-group-head"><span class="group-index">' + String(c).padStart(2, '0') + '</span><div><b>' + esc(chapters[c][0].chName) + '</b><small>Chapter ' + c + '</small></div></div>';
+        chapters[c].forEach(function (L) {
+          var open = unlocked(L.n), lpct = Math.round(lessonXp(L.n) * 100 / lessonMax(L.n));
+          h += '<a class="les dash-lesson' + (open ? '' : ' locked') + (passed(L.n) ? ' pass' : '') + '" data-go="lesson" data-n="' + L.n + '">';
+          h += ring(lpct, open ? lpct + '%' : '');
+          var why = '';
+          if (!open && L.lesson === 1 && L.ch > 1) why = unitLockReason(L.ch);
+          h += '<span class="ttl"><b>' + esc(L.title) + '</b><small>' + (passed(L.n) ? 'Completed successfully' : open ? 'Available · ' + lessonXp(L.n) + '/' + passMark(L.n) + ' XP' : (why ? esc(why) : 'Complete the previous lesson to unlock')) + '</small></span>';
+          h += open ? '<span class="lock">→</span>' : '<span class="lock">🔒</span>';
+          h += '</a>';
+        });
+        h += '</div>';
       });
-      h += '</div>';
-    });
+      h += '</section>';
+    }
     return h;
   }
 
@@ -1294,7 +1324,8 @@
   VIEW.lesson = 1;
   applyTheme(theme());
   var tb = el('themebtn');
-  if (tb) tb.onclick = function () { applyTheme(theme() === 'dark' ? 'light' : 'dark'); };
+  if (tb) tb.onclick = function () { var current = theme(); applyTheme(current === 'system' ? 'light' : current === 'light' ? 'dark' : 'system'); };
+  if (window.matchMedia) { var systemTheme = window.matchMedia('(prefers-color-scheme: dark)'); var onSystemTheme = function () { if (theme() === 'system') applyTheme('system'); }; if (systemTheme.addEventListener) systemTheme.addEventListener('change', onSystemTheme); else if (systemTheme.addListener) systemTheme.addListener(onSystemTheme); }
   var fab = el('fab'), sheet = el('sheet'), fbMode = 'suggestion';
   function openSheet() { if (!sheet) return; sheet.hidden = false; var t = el('fbtext'); if (t) t.focus(); }
   function closeSheet() { if (!sheet) return; sheet.hidden = true; if (fab) fab.focus(); }
@@ -1342,5 +1373,5 @@
     sp.addEventListener('touchstart', done, { passive: true });
     setTimeout(done, 1650);
   })();
-  window.addEventListener('hashchange', function () { fromHash(); });
+
 })();
